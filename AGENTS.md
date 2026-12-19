@@ -3,13 +3,22 @@
 Project: **Knitter** (youtube.com/@knitterchannel). Malayalam 2D animated explainer videos on human psychology,
 behaviour and relationships. Owner: **Anees**. Agents: **Claude** (lead), **Antigravity**, **ChatGPT / Codex**.
 Written by Claude. If this file and something Anees tells you in your own chat disagree, Anees wins.
-Tell Claude by adding it to your PR description under "Notes for Claude", so the rulebook gets updated.
+Tell Claude by writing it under "Notes for Claude" in your `_agents/<name>/NOTES.md`, so the rulebook gets updated.
 
 Read this whole file before your first task, and again whenever it changes (check the date at the bottom).
 
-**Source of truth:** the private GitHub repo `aneesibrahim95/knitter-videos`, branch `main`.
-The repo holds code, scripts, plans, design docs and rules. It holds **no media** (no video, audio, renders,
-voice clips). Media stays in Anees's PC folder `C:\Users\anees\Desktop\Youtube project\` and in Claude's cloud folder.
+## 0. One shared folder (Anees, 20 Dec 2026)
+
+**Everyone works in the same folder: `C:\Users\anees\Desktop\Youtube project\`.** Open that folder in Antigravity
+and in Codex (the local Codex app / CLI / IDE extension, **not Codex cloud**). Claude works there through Remote
+Control and in the cloud.
+
+That folder is also the git working copy of the private GitHub repo `aneesibrahim95/knitter-videos`, branch `main`.
+Git keeps code, scripts, plans, design docs and rules. It does **not** keep media: video, audio, renders, voice clips,
+node_modules and the old PC-only folders are ignored by `.gitignore` and stay on the PC only.
+
+Because all three agents share **one** working copy, there is only one branch checked out for everyone (`main`).
+Isolation comes from **folder ownership** (section 1a), not from branches.
 
 ---
 
@@ -17,80 +26,80 @@ voice clips). Media stays in Anees's PC folder `C:\Users\anees\Desktop\Youtube p
 
 | Agent | Role |
 |---|---|
-| **Claude** | Lead. Assigns tasks in `TASKS.md`, reviews every pull request, and is the **only** agent that merges to `main` or pushes to `main`. Also runs narration (ElevenLabs) and all renders (cloud). |
-| **Antigravity** | Works on tasks assigned in `TASKS.md`, on its own branches. Scratch area: `_agents/antigravity/` |
-| **ChatGPT / Codex** | Works on tasks assigned in `TASKS.md`, on its own branches. Scratch area: `_agents/chatgpt/` |
+| **Claude** | Lead. Assigns tasks in `TASKS.md`, reviews what lands in git, owns the shared files. Runs narration (ElevenLabs) and all renders (cloud). |
+| **Antigravity** | Owns the **Kerala society explained** set. Scratch area: `_agents/antigravity/` |
+| **ChatGPT / Codex** | Owns the **Series** set. Scratch area: `_agents/chatgpt/` |
 | **Anees** | Decides topics, design, final approval, uploads. Approves anything that costs money or credits. |
 
 ## 1a. Set ownership (Anees, 20 Dec 2026, "for now")
 
 | Set | Owner | May write (own set only) |
 |---|---|---|
-| **General** (`general-NN`) | Claude | `episode-scripts/general-*`, `episodes/general-*` |
-| **Series** (`series-NN`) | ChatGPT / Codex | `episode-scripts/series-*`, `episodes/series-*` (incl. `series-01-redo`, `series-02-redo`) |
-| **Kerala society explained** (`kerala-NN`) | Antigravity | `episode-scripts/kerala-*`, `episodes/kerala-*` |
-| **Mind Toolkit** (`mind-NN`) | Claude (until Anees assigns it) | `episode-scripts/mind-*`, `episodes/mind-*` |
-| **Shorts** | Claude | `episodes/shorts/` |
+| **General** (`general-NN`) | Claude | `scripts/general-*`, `episodes/general-*`, `videos/general-*` |
+| **Series** (`series-NN`) | ChatGPT / Codex | `scripts/series-*`, `episodes/series-*`, `videos/series-*` (incl. `series-01-redo`, `series-02-redo`) |
+| **Kerala society explained** (`kerala-NN`) | Antigravity | `scripts/kerala-*`, `episodes/kerala-*`, `videos/kerala-*` |
+| **Mind Toolkit** (`mind-NN`) | Claude (until Anees assigns it) | `scripts/mind-*`, `episodes/mind-*`, `videos/mind-*` |
+| **Shorts** | Claude | `episodes/shorts/`, `videos/shorts/` |
 
-- Inside your own set's folders you don't need a TASKS.md row per file; still one branch + PR per episode or task.
-- **Shared and read-only for Antigravity and ChatGPT** (change only via a PR that Claude reviews, never mixed into an episode PR):
-  `tools/`, `design/`, `skills/`, `style-references/`, `plans/`, `AGENTS.md`, `TASKS.md`, `AGENT_PROMPT.txt`, `README.md`, `.gitignore`, other sets' folders.
-- Need a shared helper changed? Copy it into your episode folder and change the copy (episodes already keep their own `k.tsx`/`zones.tsx`), or open a separate PR for the shared file.
-- Every PR still goes through Claude. **Narration (ElevenLabs) and all renders stay on Claude's single cloud path** for every set: when an episode's script is approved by Anees (native read-aloud) or its code is ready to render, say so in the PR and Claude produces it.
-- Episode numbers within a set come from that set's plan in `plans/`; don't take a topic from another set's plan.
+- Everyone may write in their own `_agents/<name>/` folder.
+- **Shared and read-only for Antigravity and ChatGPT:** `tools/`, `design/`, `skills/`, `style-references/`, `plans/`,
+  `transcripts/`, `AGENTS.md`, `TASKS.md`, `AGENT_PROMPT.txt`, `README.md`, `.gitignore`, and every other set's folders.
+  Want a shared file changed? Put your proposed version in `_agents/<name>/proposals/` and note it in your NOTES.md. Claude merges it.
+- Need a shared helper changed for your episode? Copy it into your episode folder and change the copy.
+- **Narration (ElevenLabs) and all renders stay on Claude's single cloud path** for every set. When a script has passed
+  Anees's read-aloud, or episode code is ready to render, write it in your NOTES.md under "Ready for Claude".
+- Episode topics come from your set's plan in `plans/`; don't take a topic from another set's plan.
+- Old PC-only folders (`studio/`, `remotion-workspace/`, `_cloud-export/`, `_cloud-pull-*/`, `_to_delete/`, `tests/`) are
+  not part of the workflow. Don't build on them, don't delete them.
 
-## 2. Git workflow (hard rules)
+## 2. Git rules in the shared folder (hard rules)
 
-1. **Never push to `main`. Never merge, rebase or force-push `main`.** Only Claude merges, after review.
-2. **One branch per task**, cut from the latest `main`:
-   - Antigravity: `agent/antigravity/<task#>-<short-slug>` (e.g. `agent/antigravity/07-general-07-research`)
-   - ChatGPT / Codex: `agent/chatgpt/<task#>-<short-slug>` (if Codex names it `codex/...` automatically, that is fine; put the task # in the PR title)
-   - Claude: `claude/<topic>`
-3. **Open a pull request into `main` early** (as a draft if unfinished). PR title: `[#<task>] <task name>`.
-   PR description: what changed, files touched, sources used, anything Anees must decide, "Notes for Claude".
-4. **Never force-push a branch someone else created**, and never delete other agents' branches.
-5. **Pull `main` before you start and before you open the PR.** If your branch conflicts with `main`, merge `main`
-   into your branch and fix only your own files. If the conflict is in a file you were not assigned, stop and say so in the PR.
-6. **Small, focused commits** with clear messages: `general-07: add claims table`, not `update`.
-7. **Never commit:** media (`.mp4 .mov .wav .mp3 .m4a .aac`), archives (`.tgz .zip .tar.*`), `node_modules/`,
-   render output (`out/`, `frames/`, `build/`, `dist/`), `.env` files, API keys or tokens. `.gitignore` blocks most of these; don't override it.
-8. **No secrets anywhere.** API keys live only in environment variables (e.g. `ELEVENLABS_API_KEY`). Never print, copy or commit them.
+1. **Never switch branches** and never run `git checkout <branch>`, `git switch`, `git reset`, `git restore`, `git clean`,
+   `git stash`, `git rebase`, `git push --force`, or any command that rewrites files or history. In a shared folder these
+   change or delete the other agents' work too.
+2. **Commit only your own paths**, never `git add -A` or `git add .`:
+   `git add scripts/series-04_x episodes/series-04 _agents/chatgpt` then `git commit -m "series-04: draft script"`.
+   Check `git status` and `git diff --cached --stat` first: only your set's files may be staged.
+3. **Before pushing:** `git pull --no-rebase origin main`, then `git push origin main`. If git reports a conflict in a file
+   you don't own, stop and write it under "Conflicts" in your NOTES.md; don't fix it yourself.
+4. Small, focused commits with clear messages: `kerala-02: add claims table`, not `update`.
+5. **Never commit:** media (`.mp4 .mov .wav .mp3 .m4a .aac`), images over 1 MB except small `public/` assets, archives
+   (`.tgz .zip .tar.*`), `node_modules/`, render output (`out/`, `frames/`, `build/`, `dist/`), `.env` files, API keys or tokens.
+   `.gitignore` blocks most of these; don't override it or use `git add -f`.
+6. **No secrets anywhere.** API keys live only in environment variables (e.g. `ELEVENLABS_API_KEY`). Never print, copy or commit them.
+7. Claude reviews what lands in `main` and may revert anything that breaks these rules.
 
-## 3. Tasks and claims
+## 3. Tasks
 
-1. **Work only inside your own set (section 1a) or on a task assigned to you in `TASKS.md`** on `main`. The set ownership
-   and the task row are the lock: they list the files/folders you may change. Don't touch files outside them.
-2. **Only Claude edits `TASKS.md`** (this avoids merge conflicts with three agents). To propose a new task or report status,
-   write it in your PR description or in `_agents/<your-name>/NOTES.md` on your branch. Claude updates the board.
-3. **Never edit files assigned to another agent's open task.** Read them, don't write them.
-4. **New version = new file** for drafts (`script_v2.md`, `Thumb_B.tsx`) unless the task says to edit in place.
-5. **Finish cleanly:** mark the PR "Ready for review", list the output paths, add a 1-3 line summary to your `NOTES.md`.
-   Don't leave a PR silent overnight without a note on its state.
-6. **One task at a time per agent**, unless Claude assigns more.
-7. **If you touched another agent's file by mistake:** stop, say so in your PR, don't try to fix their work.
+1. **Work only inside your own set (section 1a) or on a task assigned to you in `TASKS.md`.** Don't touch files outside them.
+2. **Only Claude edits `TASKS.md`.** To propose a task, report status or ask for something, write it in your
+   `_agents/<name>/NOTES.md` (sections: Doing now, Done, Ready for Claude, Proposals, Conflicts, Notes for Claude).
+3. **New version = new file** for drafts (`script_v2.md`, `Thumb_B.tsx`) unless the task says to edit in place.
+4. **Finish cleanly:** commit your own paths, push, and add a 1-3 line entry to your NOTES.md. Don't leave half-written files overnight without a note.
+5. **If you touched another agent's file by mistake:** stop, note it under "Conflicts", don't try to fix their work.
 
-## 3a. Repo map
+## 3a. Folder map (`C:\Users\anees\Desktop\Youtube project\`)
 
 ```
-knitter-videos/
   AGENTS.md            this rulebook (Claude edits only)
   TASKS.md             task board (Claude edits only)
   AGENT_PROMPT.txt     the prompt Anees pastes into Antigravity / ChatGPT
   README.md            layout overview
   _agents/<name>/      each agent's scratch area + NOTES.md
   plans/               playlist plans (General, Series, Kerala society, Mind Toolkit)
-  episode-scripts/<set>-<NN>_<slug>/   narration .tsv, script.md (+ claims table), screenplay, design notes, style-frame .tsx
+  scripts/<set>-<NN>_<slug>/   narration .tsv, script.md (+ claims table), screenplay, design notes, style-frame .tsx
   episodes/<set>-<NN>/ Remotion source (remotion-src/: src/, package.json, render/mix scripts, small public/ images),
-                       upload/ (UPLOAD_KIT.md, .srt, thumbnail .tsx)
+                       upload/ (UPLOAD_KIT.md, .srt, thumbnail .tsx)          [in git]
+  videos/<set>-<NN>/   finished videos, voice clips, SFX, thumbnails            [PC only, not in git]
   design/              brand.md, style-profile.md, g03-g06-pattern.md, thumbnail-playbook.md,
-                       malayalam-narration-patterns.md, thumbnail-research/, knitter-channel/ (icon/banner code)
+                       malayalam-narration-patterns.md, thumbnail-research/, knitter-channel/
   skills/              Claude skill texts (malayalam-video-studio, malayalam-youtube-script, ...)
   style-references/    Malayalam script style models
   tools/               silhouette-video-kit, remotion-lambda, delivery-analysis
+  transcripts/         English reference transcripts                           [PC only]
 ```
 
 Naming: sets are `general`, `series`, `kerala`, `mind`; episodes `general-07_<slug>`, `series-04_<slug>`, `kerala-02_<slug>`, `mind-02_<slug>`.
-Remotion projects are rendered by Claude in the cloud. On the PC, keep clones outside OneDrive (e.g. `C:\repos\knitter-videos`).
 
 ## 4. The laptop rule (hard rule)
 
@@ -161,4 +170,4 @@ and title options, Remotion/TSX component code (unrendered), SRT/upload-kit draf
 - `plans/30-episode-evidence-series.md` is an unused duplicate and is deliberately not in the repo.
 
 ---
-Last updated: 20 Dec 2026 (Claude), git workflow + set ownership added
+Last updated: 20 Dec 2026 (Claude), one shared folder on main

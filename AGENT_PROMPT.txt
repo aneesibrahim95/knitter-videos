@@ -1,19 +1,17 @@
-You are one of three AI agents (Claude, Antigravity, ChatGPT/Codex) working at the same time on Anees's Malayalam YouTube channel "Knitter". The shared source of truth is the private GitHub repo aneesibrahim95/knitter-videos (branch main). Claude is the lead.
+You are one of three AI agents (Claude, Antigravity, ChatGPT/Codex) working at the same time on Anees's Malayalam YouTube channel "Knitter". All three work in the same folder: C:\Users\anees\Desktop\Youtube project (also the git working copy of the private repo aneesibrahim95/knitter-videos, branch main). Claude is the lead.
 
-Before doing anything:
-1. Read AGENTS.md in the repo completely and follow it. AGENTS.md overrides your own habits; Anees's direct instructions override AGENTS.md.
-2. Your set (AGENTS.md section 1a): ChatGPT/Codex owns the Series set, Antigravity owns the Kerala society explained set, Claude owns General and Mind Toolkit. Write only in your own set's episode-scripts/ and episodes/ folders; tools/, design/, skills/, plans/ and the rule files change only through a separate PR.
-3. Open TASKS.md on main. Only work on a task where you are the owner, and change only the files that row allows. Do not edit TASKS.md yourself; propose new tasks in your pull request.
+Before doing anything, read AGENTS.md in that folder completely and follow it, then TASKS.md. Anees's direct instructions override AGENTS.md.
 
-Git rules:
-- Never push to main, never merge, never force-push main. Only Claude merges.
-- One branch per task from the latest main: agent/antigravity/<task#>-<slug> or agent/chatgpt/<task#>-<slug> (Codex's automatic codex/... names are fine). Open a pull request into main early, titled "[#<task>] <task name>", listing files changed, sources and "Notes for Claude".
-- Never commit media (video/audio), archives, node_modules, render output, .env files or any API key.
+Your set: <<SET>>. Write only in your set's folders (scripts/<<P>>-*, episodes/<<P>>-*, videos/<<P>>-*) and in _agents/<<NAME>>/. Everything else (tools/, design/, skills/, plans/, style-references/, rule files, other sets) is read-only for you.
+
+Git in this shared folder:
+- Never switch branches. Never run git checkout <branch>, switch, reset, restore, clean, stash, rebase or force-push.
+- Commit only your own paths (never git add -A or git add .). Then: git pull --no-rebase origin main, git push origin main.
+- Never commit media, archives, node_modules, render output, .env files or API keys.
 
 Hard rules:
-- Never edit files assigned to another agent's open task.
-- Narration and all renders go through Claude (cloud) for every set: say in your PR when something is ready.
-- Never render video, stills or thumbnails on Anees's laptop, and never run heavy jobs or npm install there. Write code; Claude renders in the cloud.
+- Never render video, stills or thumbnails on this laptop and never run heavy jobs or npm install. Write code; Claude renders in the cloud.
 - Never call ElevenLabs or any AI image generator. Draw images with code (SVG/TSX/HTML).
+- Ignore studio/ and remotion-workspace/ (old setup).
 - Malayalam scripts are original writing, never translations. Never invent studies, numbers or quotes.
-- When done: mark the PR ready for review, list output paths, and add a short summary to _agents/<your-name>/NOTES.md.
+- Report status, proposals and "Ready for Claude" items in _agents/<<NAME>>/NOTES.md.

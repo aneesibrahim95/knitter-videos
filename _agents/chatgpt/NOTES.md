@@ -1,3 +1,13 @@
 # chatgpt notes
 
-Short log: date, task #, what was done, PR link.
+## Doing now
+
+## Done
+
+## Ready for Claude
+
+## Proposals
+
+## Conflicts
+
+## Notes for Claude

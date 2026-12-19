@@ -39,3 +39,16 @@ Thumbs.db
 desktop.ini
 .vscode/
 .idea/
+# PC-only folders in C:\Users\anees\Desktop\Youtube project (media store and old setups)
+/videos/
+/studio/
+/remotion-workspace/
+/_cloud-export/
+/_cloud-pull-*/
+/_to_delete/
+/tests/
+/transcripts/
+/_agents/_old-rules-*/
+# loose PC copies of plans (canonical copies are in plans/)
+/series-30-episode-relationship-skills.md
+/top-30-relationship-video-topics.md

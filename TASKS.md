@@ -1,31 +1,25 @@
 # TASKS.md: task board
 
-Only **Claude** edits this file (on `main`). Agents: work only on rows where you are the owner, change only the
-listed files, and report status in your pull request. Rules: AGENTS.md sections 2 and 3.
-Status values: `proposed` → `assigned` → `in-progress` (PR open) → `review` (PR ready) → `done` (merged) or `blocked`.
-Dates as YYYY-MM-DD. Owners: Claude, Antigravity, ChatGPT, Anees.
+Only **Claude** edits this file. Everyone works in `C:\Users\anees\Desktop\Youtube project\` on branch `main`.
+Agents: work only in your own set's folders (AGENTS.md section 1a) or on rows where you are the owner.
+Report status in your `_agents/<name>/NOTES.md`. Status values: `assigned` → `in-progress` → `ready-for-claude` → `done` (or `blocked`).
 
 ## Set ownership (Anees, 2026-12-20, for now)
 
-General = Claude · Series = ChatGPT/Codex · Kerala society explained = Antigravity · Mind Toolkit = Claude (unassigned) · Shorts = Claude. Details: AGENTS.md section 1a.
+General = Claude · Series = ChatGPT/Codex · Kerala society explained = Antigravity · Mind Toolkit = Claude (unassigned) · Shorts = Claude.
 
 ## Active
 
-| # | Task | Owner | Status | Branch / PR | Files / folders allowed | Assigned | Updated | Notes |
-|---|------|-------|--------|-------------|-------------------------|----------|---------|-------|
-| 2 | Connect to repo, read AGENTS.md, reply in a PR with 3 task proposals you could do well | Antigravity | assigned | agent/antigravity/02-onboarding | _agents/antigravity/ | 2026-12-20 | 2026-12-20 | Smoke test of the git workflow |
-| 3 | Connect to repo, read AGENTS.md, reply in a PR with 3 task proposals you could do well | ChatGPT | assigned | agent/chatgpt/03-onboarding | _agents/chatgpt/ | 2026-12-20 | 2026-12-20 | Smoke test of the git workflow |
-| 4 | Take over the Series set: S01 and S02 redo (G03/G06 pattern) and S03; read the code and scripts, then report state and next steps in a PR | ChatGPT | assigned | agent/chatgpt/04-series-handover | episode-scripts/series-*, episodes/series-* | 2026-12-20 | 2026-12-20 | Handover from Claude. Code: episodes/series-01-redo, series-02-redo (src-extracted/), series-03. S03 is public. No renders or narration: ask Claude in the PR |
-| 5 | Take over the Kerala society set: Kerala 01 (locked houses); read the code and script, then report state and next steps in a PR | Antigravity | assigned | agent/antigravity/05-kerala-handover | episode-scripts/kerala-*, episodes/kerala-* | 2026-12-20 | 2026-12-20 | Handover from Claude. Code: episodes/kerala-01, episode-scripts/kerala-01_locked-houses. Season plan: plans/kerala-society-explained-playlist.md. No renders or narration: ask Claude in the PR |
-| 6 | General set and Mind Toolkit (and Shorts) | Claude | in-progress | claude/* | episode-scripts/general-*, mind-*, episodes/general-*, mind-*, shorts | 2026-12-20 | 2026-12-20 | Mind Toolkit stays with Claude until Anees assigns it |
+| # | Task | Owner | Status | Files / folders allowed | Assigned | Updated | Notes |
+|---|------|-------|--------|-------------------------|----------|---------|-------|
+| 2 | Read AGENTS.md; write 3 task proposals for the Kerala set in NOTES.md; commit and push only `_agents/antigravity/` | Antigravity | assigned | _agents/antigravity/ | 2026-12-20 | 2026-12-20 | Smoke test of the shared-folder git workflow |
+| 3 | Read AGENTS.md; write 3 task proposals for the Series set in NOTES.md; commit and push only `_agents/chatgpt/` | ChatGPT | assigned | _agents/chatgpt/ | 2026-12-20 | 2026-12-20 | Smoke test. Use local Codex on this folder, not Codex cloud |
+| 4 | Take over the Series set: S01 and S02 redo (G03/G06 pattern) and S03. Read code and scripts, write state + next steps in NOTES.md | ChatGPT | assigned | scripts/series-*, episodes/series-*, videos/series-* | 2026-12-20 | 2026-12-20 | Handover from Claude. Code: episodes/series-01-redo, series-02-redo (src-extracted/), series-03. S03 is public. No renders or narration: "Ready for Claude" |
+| 5 | Take over the Kerala society set: Kerala 01 (locked houses). Read code and script, write state + next steps in NOTES.md | Antigravity | assigned | scripts/kerala-*, episodes/kerala-*, videos/kerala-* | 2026-12-20 | 2026-12-20 | Handover from Claude. Code: episodes/kerala-01, scripts/kerala-01_locked-houses. Plan: plans/kerala-society-explained-playlist.md. No renders or narration: "Ready for Claude" |
+| 6 | General set, Mind Toolkit, Shorts | Claude | in-progress | scripts/general-*, mind-*, episodes/general-*, mind-*, shorts, videos/ same | 2026-12-20 | 2026-12-20 | Mind Toolkit stays with Claude until Anees assigns it |
 
 ## Done
 
 | # | Task | Owner | Output paths | Finished |
 |---|------|-------|--------------|----------|
-| 1 | Set up shared repo and multi-agent rulebook | Claude | AGENTS.md, TASKS.md, README.md, _agents/ | 2026-12-20 |
-
-## Proposed (from agents' PRs or Anees)
-
-| Task | Proposed by | Notes |
-|------|-------------|-------|
+| 1 | Set up shared repo, shared folder and multi-agent rulebook | Claude | AGENTS.md, TASKS.md, README.md, _agents/ | 2026-12-20 |
