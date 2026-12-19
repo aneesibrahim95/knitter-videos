@@ -22,6 +22,23 @@ voice clips). Media stays in Anees's PC folder `C:\Users\anees\Desktop\Youtube p
 | **ChatGPT / Codex** | Works on tasks assigned in `TASKS.md`, on its own branches. Scratch area: `_agents/chatgpt/` |
 | **Anees** | Decides topics, design, final approval, uploads. Approves anything that costs money or credits. |
 
+## 1a. Set ownership (Anees, 20 Dec 2026, "for now")
+
+| Set | Owner | May write (own set only) |
+|---|---|---|
+| **General** (`general-NN`) | Claude | `episode-scripts/general-*`, `episodes/general-*` |
+| **Series** (`series-NN`) | ChatGPT / Codex | `episode-scripts/series-*`, `episodes/series-*` (incl. `series-01-redo`, `series-02-redo`) |
+| **Kerala society explained** (`kerala-NN`) | Antigravity | `episode-scripts/kerala-*`, `episodes/kerala-*` |
+| **Mind Toolkit** (`mind-NN`) | Claude (until Anees assigns it) | `episode-scripts/mind-*`, `episodes/mind-*` |
+| **Shorts** | Claude | `episodes/shorts/` |
+
+- Inside your own set's folders you don't need a TASKS.md row per file; still one branch + PR per episode or task.
+- **Shared and read-only for Antigravity and ChatGPT** (change only via a PR that Claude reviews, never mixed into an episode PR):
+  `tools/`, `design/`, `skills/`, `style-references/`, `plans/`, `AGENTS.md`, `TASKS.md`, `AGENT_PROMPT.txt`, `README.md`, `.gitignore`, other sets' folders.
+- Need a shared helper changed? Copy it into your episode folder and change the copy (episodes already keep their own `k.tsx`/`zones.tsx`), or open a separate PR for the shared file.
+- Every PR still goes through Claude. **Narration (ElevenLabs) and all renders stay on Claude's single cloud path** for every set: when an episode's script is approved by Anees (native read-aloud) or its code is ready to render, say so in the PR and Claude produces it.
+- Episode numbers within a set come from that set's plan in `plans/`; don't take a topic from another set's plan.
+
 ## 2. Git workflow (hard rules)
 
 1. **Never push to `main`. Never merge, rebase or force-push `main`.** Only Claude merges, after review.
@@ -41,8 +58,8 @@ voice clips). Media stays in Anees's PC folder `C:\Users\anees\Desktop\Youtube p
 
 ## 3. Tasks and claims
 
-1. **Work only on a task assigned to you in `TASKS.md`** on `main` (owner = your name). The assignment is the lock:
-   it lists the files/folders you may change. Don't touch files outside that list.
+1. **Work only inside your own set (section 1a) or on a task assigned to you in `TASKS.md`** on `main`. The set ownership
+   and the task row are the lock: they list the files/folders you may change. Don't touch files outside them.
 2. **Only Claude edits `TASKS.md`** (this avoids merge conflicts with three agents). To propose a new task or report status,
    write it in your PR description or in `_agents/<your-name>/NOTES.md` on your branch. Claude updates the board.
 3. **Never edit files assigned to another agent's open task.** Read them, don't write them.
@@ -144,4 +161,4 @@ and title options, Remotion/TSX component code (unrendered), SRT/upload-kit draf
 - `plans/30-episode-evidence-series.md` is an unused duplicate and is deliberately not in the repo.
 
 ---
-Last updated: 20 Dec 2026 (Claude), git workflow added
+Last updated: 20 Dec 2026 (Claude), git workflow + set ownership added

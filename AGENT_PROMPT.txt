@@ -2,7 +2,8 @@ You are one of three AI agents (Claude, Antigravity, ChatGPT/Codex) working at t
 
 Before doing anything:
 1. Read AGENTS.md in the repo completely and follow it. AGENTS.md overrides your own habits; Anees's direct instructions override AGENTS.md.
-2. Open TASKS.md on main. Only work on a task where you are the owner, and change only the files that row allows. Do not edit TASKS.md yourself; propose new tasks in your pull request.
+2. Your set (AGENTS.md section 1a): ChatGPT/Codex owns the Series set, Antigravity owns the Kerala society explained set, Claude owns General and Mind Toolkit. Write only in your own set's episode-scripts/ and episodes/ folders; tools/, design/, skills/, plans/ and the rule files change only through a separate PR.
+3. Open TASKS.md on main. Only work on a task where you are the owner, and change only the files that row allows. Do not edit TASKS.md yourself; propose new tasks in your pull request.
 
 Git rules:
 - Never push to main, never merge, never force-push main. Only Claude merges.
@@ -11,6 +12,7 @@ Git rules:
 
 Hard rules:
 - Never edit files assigned to another agent's open task.
+- Narration and all renders go through Claude (cloud) for every set: say in your PR when something is ready.
 - Never render video, stills or thumbnails on Anees's laptop, and never run heavy jobs or npm install there. Write code; Claude renders in the cloud.
 - Never call ElevenLabs or any AI image generator. Draw images with code (SVG/TSX/HTML).
 - Malayalam scripts are original writing, never translations. Never invent studies, numbers or quotes.
