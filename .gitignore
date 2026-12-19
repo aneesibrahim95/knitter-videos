@@ -1,0 +1,41 @@
+# Media: never in git
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+# Archives
+*.tgz
+*.zip
+*.tar
+*.tar.*
+*.gz
+*.xz
+*.7z
+# Dependencies, builds, renders, caches
+node_modules/
+out/
+dist/
+build/
+frames/
+.remotion/
+__pycache__/
+*.pyc
+.cache/
+# Secrets and local config
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

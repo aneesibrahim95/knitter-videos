@@ -1,0 +1,8 @@
+[
+ {"id": "amb_house_night", "text": "Quiet Kerala house at night: slow ceiling fan whir, crickets outside, a distant dog bark, very calm, no voices", "dur": 12, "loop": true},
+ {"id": "amb_tv_room", "text": "Muffled television news murmur from another room, ceiling fan, wall clock ticking, no clear words", "dur": 12, "loop": true},
+ {"id": "amb_morning_ground", "text": "Early morning village ground in Kerala: birds, crows, footsteps on gravel, distant friendly chatter, unintelligible", "dur": 12, "loop": true},
+ {"id": "sfx_videocall", "text": "Smartphone video call ringing tone, two soft rings, then a connect blip", "dur": 3, "loop": false},
+ {"id": "sfx_cooker", "text": "Pressure cooker building steam then one loud whistle release in a kitchen", "dur": 4, "loop": false},
+ {"id": "sfx_heartbeat", "text": "Slow calm heartbeat, two soft beats, close and warm", "dur": 2, "loop": false}
+]

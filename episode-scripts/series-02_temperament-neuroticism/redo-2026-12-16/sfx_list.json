@@ -1,0 +1,9 @@
+[
+ {"id": "amb_flat_night", "text": "Quiet city apartment at night in Kochi: distant traffic, ceiling fan, faint rain on a window, no voices", "dur": 12, "loop": true},
+ {"id": "amb_office", "text": "Busy open-plan office: keyboards typing, phones, air conditioning, distant unintelligible chatter", "dur": 12, "loop": true},
+ {"id": "amb_traffic", "text": "Evening traffic jam in an Indian city: car horns, scooters, idling engines, from inside a car", "dur": 12, "loop": true},
+ {"id": "sfx_thunder", "text": "Low soft rumble of distant thunder, short", "dur": 3, "loop": false},
+ {"id": "sfx_smokealarm", "text": "Household smoke alarm beeping three times, then stops", "dur": 3, "loop": false},
+ {"id": "sfx_doorslam", "text": "Bedroom door shut hard in an apartment, single slam", "dur": 1.5, "loop": false},
+ {"id": "sfx_teacups", "text": "Two ceramic tea cups set gently on a table, soft clink", "dur": 1.5, "loop": false}
+]

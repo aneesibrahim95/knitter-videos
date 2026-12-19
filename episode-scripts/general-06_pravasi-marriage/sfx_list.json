@@ -1,0 +1,8 @@
+[
+ {"id": "amb_acroom", "text": "Small shared worker room in Dubai at night: steady air conditioner hum, faint distant traffic, very calm, no voices", "dur": 12, "loop": true},
+ {"id": "amb_airport", "text": "Busy airport departure hall ambience, distant announcements unintelligible, rolling suitcases, murmuring crowd", "dur": 12, "loop": true},
+ {"id": "sfx_videocall", "text": "Smartphone video call ringing tone, two soft rings, then a connect blip", "dur": 3, "loop": false},
+ {"id": "sfx_callend", "text": "Short soft phone call ended beep", "dur": 0.8, "loop": false},
+ {"id": "sfx_suitcase", "text": "Hard suitcase wheels rolling on a tiled floor, then stopping", "dur": 3, "loop": false},
+ {"id": "sfx_glasscrack", "text": "Thin glass panel cracking slowly, short and clean", "dur": 1.5, "loop": false}
+]

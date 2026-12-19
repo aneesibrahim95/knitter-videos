@@ -1,0 +1,6 @@
+[
+ {"id": "sfx_buzz", "text": "Smartphone vibrating twice on a wooden table, short buzz buzz, close", "dur": 1.2, "loop": false},
+ {"id": "sfx_typing", "text": "Fast tapping on a smartphone touch keyboard with soft key clicks", "dur": 2.5, "loop": false},
+ {"id": "sfx_ball", "text": "Small rubber ball thrown and caught by hand, soft toss then catch, short", "dur": 1.0, "loop": false},
+ {"id": "sfx_sent", "text": "Short soft upward swoosh of a chat message being sent on a phone", "dur": 0.6, "loop": false}
+]

@@ -1,0 +1,13 @@
+[
+ {"id": "amb_night", "text": "Quiet Kerala house living room at night: ceiling fan whirring softly, crickets outside the window, very calm, no voices", "dur": 12, "loop": true},
+ {"id": "sfx_scooter", "text": "Scooter arriving and the engine switching off outside a house in the evening", "dur": 3, "loop": false},
+ {"id": "sfx_door_shut", "text": "Bedroom door being shut firmly, not slammed, with a latch click", "dur": 1.5, "loop": false},
+ {"id": "sfx_heartbeat", "text": "Fast tense human heartbeat, close and muffled, steady rhythm", "dur": 5, "loop": true},
+ {"id": "sfx_whoosh", "text": "Short fast whoosh of something thrown past the listener", "dur": 0.8, "loop": false},
+ {"id": "sfx_thud", "text": "Soft heavy thud of a cushion hitting a wall, short", "dur": 0.7, "loop": false},
+ {"id": "sfx_brick", "text": "One concrete brick placed down on top of another, short solid clunk", "dur": 0.8, "loop": false},
+ {"id": "sfx_clock", "text": "Wall clock ticking slowly in a silent room", "dur": 4, "loop": true},
+ {"id": "sfx_pills", "text": "Crinkle of a medicine tablet strip being picked up from a table", "dur": 1.2, "loop": false},
+ {"id": "sfx_chime", "text": "Gentle warm single bell chime, soft and hopeful, short tail", "dur": 2, "loop": false},
+ {"id": "sfx_rewind", "text": "Short tape rewind sound effect, fast whirr", "dur": 1.2, "loop": false}
+]

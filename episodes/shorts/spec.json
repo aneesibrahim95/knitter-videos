@@ -1,0 +1,18 @@
+{
+ "g03": {"title":"ഡിവോഴ്സിന്റെ ആദ്യ ലക്ഷണം വഴക്കല്ല", "src":"SRC/g03_0.mp4", "off":0, "tsv":"V/general-03/narration.tsv", "tim":"V/general-03/voice/timings_hookfirst.json",
+   "lines":["c_12","c_02","c_03","c_04","c_05","c_06","c_07","c_08","c_09","c_10","N:g03_cta"]},
+ "g05a": {"title":"ഈ 4 ശീലങ്ങൾ വീട്ടിലുണ്ടോ?", "src":"V/general-05/general-05_final.mp4", "off":0, "tsv":"V/general-05/narration_final.tsv", "tim":"V/general-05/timings.json",
+   "lines":["h_01","s_03","s_04","s_05","s_06","s_07","s_08","s_11","N:g05a_cta"]},
+ "g05b": {"title":"94% പ്രവചനം: സത്യമോ?", "src":"V/general-05/general-05_final.mp4", "off":0, "tsv":"V/general-05/narration_final.tsv", "tim":"V/general-05/timings.json",
+   "lines":["N:g05b_hook","m_02","m_03","m_04","m_05","m_06","N:g05b_cta"]},
+ "s01": {"title":"15 സിഗരറ്റ് vs ഏകാന്തത", "src":"SRC/s01_0.mp4", "off":0, "tsv":"V/series-01/narration.tsv", "tim":"V/series-01/voice_v2/timings.json",
+   "lines":["x_01","x_02","x_03","x_04","x_05","N:s01_cta"]},
+ "s02": {"title":"സ്വഭാവപ്പൊരുത്തം വേണോ?", "src":"SRC/s02_220.mp4", "off":220, "tsv":"V/series-02/narration.tsv", "tim":"V/series-02/voice/timings.json",
+   "lines":["N:s02_hook","p_02","p_03","p_04","p_05","p_06","N:s02_cta"]},
+ "g02": {"title":"അറേഞ്ച്ഡ് മാരേജിൽ സ്നേഹം കൂടുമോ?", "src":"SRC/g02_150.mp4", "off":150, "tsv":"V/general-02/narration.tsv", "tim":"V/general-02/voice/timings.json",
+   "lines":["N:g02_hook","s2_02","s2_03","s2_05","s2_06","s2_07","s2_08","s2_09","s2_15","s2_17","N:g02_cta"]},
+ "g04": {"title":"അമ്മയോ ഭാര്യയോ?", "src":"V/general-04/general-04_final.mp4", "off":0, "tsv":"V/general-04/narration.tsv", "tim":"V/general-04/voice/timings.json",
+   "lines":["h_01","h_02","h_03","h_04","h_05","h_06","h_07","N:g04_cta"]},
+ "g06": {"title":"ലീവിന് വന്നാൽ വഴക്ക്?", "src":"V/general-06/general-06_final.mp4", "off":0, "tsv":"PF/scripts/general-06_pravasi-marriage/narration.tsv", "tim":"V/general-06/timings.json",
+   "lines":["h_01","h_02","l_02","l_03","l_04","l_05","l_07","h_04","N:g06_cta"]}
+}

@@ -1,0 +1,9 @@
+[
+ {"id": "amb_kitchen", "text": "Kerala home kitchen in the morning: soft gas stove hiss, a pot simmering, occasional steel vessel clink, crows far outside, calm", "dur": 12, "loop": true},
+ {"id": "amb_house_night", "text": "Quiet house at night in Kerala: ceiling fan whirring, crickets outside the window, very calm", "dur": 12, "loop": true},
+ {"id": "sfx_door", "text": "Wooden bedroom door closing softly with a click", "dur": 1.5, "loop": false},
+ {"id": "sfx_steps", "text": "Slow bare footsteps walking across a tiled floor in a hallway, four steps", "dur": 2.5, "loop": false},
+ {"id": "sfx_ladle", "text": "Steel ladle stirring sambar in a steel pot, a soft tap on the rim", "dur": 2, "loop": false},
+ {"id": "sfx_cooker", "text": "Indian pressure cooker whistle, one short whistle in a kitchen", "dur": 2.5, "loop": false},
+ {"id": "sfx_scooter", "text": "Scooter arriving and engine switching off outside a house in the evening", "dur": 3, "loop": false}
+]

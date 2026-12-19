@@ -1,0 +1,118 @@
+# Natural Malayalam narration: sentence and delivery patterns
+
+Written 14 Dec 2026 for Anees ("sentence structure needs to be more natural"). Applies to every script from General 05 onward. Companion: skill `malayalam-youtube-script` (the proposed edit adds these rules to it).
+
+## What this is based on (and how strong it is)
+
+| Evidence | What it gives | Limits |
+|---|---|---|
+| 20 Malayalam auto-caption transcripts: 17 Science 4 Mass long videos (50K–613K views) + JBI Tv, Aadhil Unais (301K), Sharique Samsudheen (636K) | How often each spoken form appears, per 1,000 words, compared with our G05 v1 script | Auto-captions have spelling errors and no punctuation, so sentence length can't be measured from them; only word-form counts |
+| Word-timed captions + ffmpeg pause detection, fetched on the laptop for 3 Science 4 Mass videos (dopamine 171K, Y-chromosome Adam 613K, ballistic missiles 579K) and 3 Vaisakhan Thampi talks (personality 481K, dreams 493K, cognitive biases 263K) | Speaking rate, pause length, words between pauses, and which words come right before and after a pause | Clean pause data only for S4M Y-Adam, S4M ballistic and VT personality. The other three had music or hall noise under the voice, so their pause numbers are not used |
+| My reading of the transcripts | The example lines below | Judgement, checked against the counts |
+
+No study tells us which Malayalam register keeps YouTube viewers best. This is "what the successful channels actually do", not proof that it causes views. Anees's ear overrides any rule here.
+
+## The diagnosis: why v1 sounded written
+
+Counts per 1,000 words. S4M = mean of 17 videos.
+
+| Feature | S4M | JBI / Aadhil / Sharique | G05 v1 | G05 v2 |
+|---|---|---|---|---|
+| Present tense finite verb `-ുന്നു` (ആക്രമിക്കുന്നു) | 3.6 | 1.1 / 6.6 / 4.4 | **17.9** | 8.8 (mostly past `-ിരുന്നു`) |
+| Verb-nouns ending `-ൽ` as a sentence (കണ്ണുരുട്ടൽ. വാതിലടയ്ക്കൽ.) | 0.0 | 0 / 0.3 / 0 | **9.6** | 1.0 |
+| `എന്നത് / എന്നതാണ്` nominaliser | 1.0 | 0 / 0 / 0.3 | **6.0** | 0 |
+| `അഥവാ` term pairing | 2.2 | 0 / 0 / 0.1 | **7.2** | 1.0 |
+| `നമ്മൾ / നമുക്ക് / നമ്മുടെ` | 17.6 | 16.6 / 15.0 / 37.8 | **6.0** | 10.7 |
+| Habitual `-ആറ്` (പറയാറ്, കാണാറുണ്ട്) | 4.6 | 6.0 / 3.7 / 5.5 | **1.2** | 1.9 |
+| `അങ്ങനെ` | 3.3 | 7.4 / 4.5 / 3.9 | **0** | 1.0 |
+| `ആയിട്ട്` adverbs (സ്വാഭാവികമായിട്ട്) | 7.4 | 29.6 / 19.5 / 9.4 | **0** | 1.0 |
+| Words per sentence (our scripts only) | n/a | n/a | 4.8 | 7.0 |
+
+Plain reading: v1 was built like English. Short "X is Y" sentences, English-style commas around asides ("ദേഷ്യം പോലും, അത് മാത്രമായി, ..."), verbs turned into nouns, present tense where speakers use `-ും` or `-ആറുണ്ട്`, and a term pair on every heading. Kerala explainers do the opposite.
+
+## Delivery: how they say it (measured)
+
+| | S4M Y-Adam | S4M ballistic | VT personality (live talk) |
+|---|---|---|---|
+| Overall rate incl. pauses | 109 wpm | 108 wpm | 132 wpm |
+| Words between pauses ≥0.3 s (median / 90th pct) | 10 / 16 | 7 / 11 | 6 / 17 |
+| Pauses ≥0.3 s per minute | 10.6 | 15.6 | 15.5 |
+| Typical pause (median / 90th pct of pauses ≥0.3 s) | 0.50 / 0.60 s | 0.54 / 0.72 s | 0.43 / 0.72 s |
+| Pauses ≥0.8 s | 1% | 3% | 7% |
+
+What it means for us:
+1. **They speak in runs of 7–10 words, then a half-second pause.** Our v1 had a sentence (and a 0.6 s clip gap) every 4.8 words. That is the choppy, "slide-like" feel. Fix it in the script: join short sentences so a clip carries 7–12 words; keep the gaps Anees approved (0.6 s normal, 1.0 s before a reveal or after a question, 1.8 s at chapter starts). Those gaps already match S4M's 0.5–0.7 s.
+2. **Long dramatic pauses are rare** (1–7% of pauses). Save the 1.0 s and 1.8 s gaps for real beats.
+3. **The pause comes before the connector, not after it.** The words most often heard right after a pause are അതായത്, പക്ഷേ, എന്നാൽ, അങ്ങനെ, അതുകൊണ്ട്, അപ്പൊ, ഈ / ആ. So start a sentence or clip with the connector and do not put a comma after it ("പക്ഷേ അതുകൊണ്ട്...", not "പക്ഷേ, അതുകൊണ്ട്...").
+4. **Runs end on a finite verb**: ആണ്, ഉണ്ട്, കഴിയും, ആയിരിക്കും, വിളിക്കുന്നത്, നോക്കാം. End sentences on the verb; don't trail a phrase after it.
+5. Our rate is already right. Amal at 1.25x with these gaps lands near S4M's ~105–110 words per minute overall.
+
+## The patterns, with real lines
+
+Each pattern: what the channels do (quoted from the auto-captions, light spelling fixes), then G05 v1 → v2.
+
+**P1. General truths take `-ും` or `-ആറുണ്ട്`, not `-ുന്നു`.**
+S4M: "ഡോപ്പാമിൻ ഒരു ഫീൽ ഗുഡ് കെമിക്കൽ ആയിട്ടാണ് പൊതുവെ കണക്കാക്കാറ്." / "അത് നമ്മുടെ മനസ്സിൽ സന്തോഷം തരുന്ന ഒരു ഫീൽ ഉണ്ടാക്കും."
+v1: "കുറ്റപ്പെടുത്തൽ ആളെ ആക്രമിക്കുന്നു." → v2: "പരാതി ചെയ്ത കാര്യത്തെ കുറിച്ചാണ്, കുറ്റപ്പെടുത്തൽ ആളെ കുറിച്ചും."
+
+**P2. Actions as verbs, not nouns.** Lists of `-ൽ` nouns read like a textbook.
+v1: "കണ്ണുരുട്ടൽ. കളിയാക്കുന്ന ചിരി." → v2: "കണ്ണുരുട്ടി കാണിക്കും. കളിയാക്കി ചിരിക്കും."
+v1: "വാതിലടയ്ക്കൽ. ഫോണിലേക്ക് മുഖം താഴ്ത്തൽ." → v2: "വാതിൽ വലിച്ചടയ്ക്കും. ഫോണിലേക്ക് മുഖം താഴ്ത്തി ഇരിക്കും. ദിവസങ്ങളോളം ഒരക്ഷരം മിണ്ടില്ല."
+
+**P3. No English-style asides between commas. Modifiers go before the noun.**
+v1: "ദേഷ്യം പോലും, അത് മാത്രമായി, ബന്ധം തകർക്കുന്നില്ല..." → v2: "ദേഷ്യം വരുന്നതുകൊണ്ട് മാത്രം ഒരു ബന്ധം തകരണമെന്നില്ല..."
+v1: "സ്വന്തം ഭാഗത്തെ തെറ്റ്, ചെറുതാണെങ്കിലും, ഏറ്റെടുക്കുക." → v2: "ചെറുതാണെങ്കിൽ പോലും സ്വന്തം ഭാഗത്തെ തെറ്റ് സമ്മതിക്കുക."
+
+**P4. Say "when you say X, you are doing Y", not "X is a Y".** Drop `എന്നത്`.
+S4M: "കെമിക്കൽസ് എന്ന് പറയുമ്പോൾ ... പുറത്തുനിന്നുള്ള കെമിക്കൽസിന്റെ കാര്യമല്ല ഉദ്ദേശിക്കുന്നത്."
+v1: "...ശ്രദ്ധയില്ല എന്നത്, ആ മനുഷ്യനെക്കുറിച്ചുള്ള ഒരു വിധിയാണ്." → v2: "...ശ്രദ്ധയില്ല എന്ന് പറയുമ്പോൾ, നമ്മൾ ആ ആളെ തന്നെ ജഡ്ജ് ചെയ്യുകയാണ്."
+
+**P5. Show the thing first, then name it: "ഇതിനെയാണ് X എന്ന് വിളിക്കുന്നത്."** (S4M uses it in nearly every video.)
+S4M: "...കൂടുതൽ കുടിക്കേണ്ട ഒരു അവസ്ഥ വരും. ഇതിനെയാണ് ടോളറൻസ് എന്ന് വിളിക്കുന്നത്."
+v1: "ഇതിനെ ഫ്ലഡിങ് എന്ന് പറയുന്നു. അഥവാ മനസ്സ് മുങ്ങിപ്പോകൽ. ശരീരം..." → v2: "ശരീരം ഒരു അപകടത്തിൽ പെട്ട പോലെ അലാറം അടിക്കാൻ തുടങ്ങും... ഇതിനെയാണ് ഗോട്ട്മാൻ ഫ്ലഡിങ് എന്ന് വിളിക്കുന്നത്."
+
+**P6. Set up the point with a question to yourself: "...എന്താണെന്ന് വെച്ചാൽ".** About once per 3–4 minutes.
+S4M: "പക്ഷേ പ്രശ്നം എന്താണെന്ന് വെച്ചാൽ, ഈ അഡാപ്റ്റീവ് ഇമ്മ്യൂൺ സിസ്റ്റം ആക്ടീവ് ആവാൻ കുറച്ചു സമയം വേണം."
+v2 m_03: "പ്രശ്നം എന്താണെന്ന് വെച്ചാൽ, പ്രവചിക്കാനുള്ള ഫോർമുല ഉണ്ടാക്കിയതും അത് ടെസ്റ്റ് ചെയ്തതും ഇതേ ദമ്പതികളിൽ തന്നെയാണ്."
+
+**P7. Pull the viewer in with "-ആറില്ലേ?" and "നമ്മൾ".**
+S4M dopamine opens with three: "...ഒരു സന്തോഷം തോന്നാറില്ലേ? ...വീണ്ടും വീണ്ടും കഴിക്കാൻ തോന്നാറില്ലേ? ...ഒരുതരം പേടി തോന്നാറില്ലേ?"
+v2 k1_05: "എപ്പോഴും, ഒരിക്കലും, ഈ രണ്ട് വാക്കുകൾ വഴക്കിനിടയിൽ നമ്മൾ പറയാറില്ലേ?"
+
+**P8. Spoken connectors carry the flow.** Use അങ്ങനെ വരുമ്പോൾ, അതുകൊണ്ടുതന്നെ, അതുപോലെതന്നെ, ഇനി നമുക്ക് നോക്കാം, ചുരുക്കി പറഞ്ഞാൽ, ശരിക്കും, അത്രയേ ഉള്ളൂ. Mix പക്ഷേ and എന്നാൽ (S4M uses them equally); don't stack the same one.
+S4M: "...അത് മോട്ടോർ ആയി, അത്രയേ ഉള്ളൂ വ്യത്യാസം." / "ചുരുക്കി പറഞ്ഞാൽ..."
+v2 k2_04: "ബോൾ തിരിച്ച് അങ്ങോട്ട് എറിയുന്നു, അത്രയേ ഉള്ളൂ." / k2_05: "അങ്ങനെ വരുമ്പോൾ ശബ്ദം കൂടും."
+
+**P9. Use `അഥവാ` once or twice a video, for a genuinely new term.** Vary the rest: "അതായത്", "എന്ന് വെച്ചാൽ", "നമ്മുടെ ഭാഷയിൽ പറഞ്ഞാൽ".
+v2: "ഒന്നാമത്തേത് ക്രിട്ടിസിസം, അതായത് കുറ്റപ്പെടുത്തൽ." / "മൂന്നാമത്തേത് കണ്ടെംപ്റ്റ്. നമ്മുടെ ഭാഷയിൽ പറഞ്ഞാൽ, പുച്ഛം."
+
+**P10. Everyday English where Keralites say it in English.** S4M: "ബേസിക്കലി", "സൈഡ് എഫക്ട്", "ഈസിലി അവൈലബിൾ", "ഫീലിംഗ്", "റോൾ". Sanskrit nouns nobody says at home (സന്ദേശം, പ്രവൃത്തി, വിധി, പ്രതികരണം) sound like a news bulletin.
+v2: ഫോളോ ചെയ്തു, ജഡ്ജ് ചെയ്യുക, അറ്റാക്ക്, റിയാക്ഷൻ, ടെസ്റ്റ്, ബ്രേക്ക്, വാണിംഗ് സിഗ്നൽ, കൂളായി. Keep Malayalam where it is the everyday word (വഴക്ക്, പുച്ഛം, കുത്തുവാക്ക്, ഹൃദയമിടിപ്പ്).
+
+**P11. Join fragments into 7–12-word sentences with `-ുമ്പോൾ / -ാൽ / -ിട്ട് / -പ്പോൾ`.**
+v1: "രാത്രി എട്ട് മണിക്ക് നിഖിൽ വന്നു. കയ്യിൽ മരുന്നില്ല." → v2: "പക്ഷേ രാത്രി എട്ട് മണിക്ക് നിഖിൽ വന്നപ്പോൾ, കയ്യിൽ മരുന്നില്ല."
+v1: "നിഖിലും ആശയും. കല്യാണം കഴിഞ്ഞിട്ട് ആറ് വർഷം. ഒരു മോളുണ്ട്." → v2: "നിഖിലിന്റെയും ആശയുടെയും കല്യാണം കഴിഞ്ഞിട്ട് ആറ് വർഷമായി, ഇവർക്ക് ഒരു മോളുണ്ട്."
+Keep short fragments only for a deliberate list (k3_02, k4_02) or a punch line.
+
+**P12. Hedge the spoken way, with `-ിട്ടുണ്ടാവും` / `-ആയിരിക്കും`** (VT's most common pre-pause word is ആയിരിക്കും).
+v2: "...മാറിക്കഴിഞ്ഞിട്ടുണ്ടാവും." / "...നെഞ്ചിടിപ്പ് കുതിച്ചുകയറുകയായിരിക്കും." / "നിങ്ങൾ ഒരുപക്ഷേ ഇങ്ങനെ ഒരു കാര്യം കേട്ടിട്ടുണ്ടാവും."
+
+**P13. No poetry, no imagery for its own sake.** Plain contrast beats metaphor.
+v1: "ഈ നാല് ശീലങ്ങൾ ഒരു ജ്യോത്സ്യനല്ല. ഒരു മുന്നറിയിപ്പ് വിളക്കാണ്." → v2: "ഈ നാല് ശീലങ്ങൾ നോക്കി ഒരു ബന്ധത്തിന്റെ ഭാവി പറയാൻ പറ്റില്ല. ഇതൊരു വാണിംഗ് സിഗ്നൽ മാത്രമാണ്."
+
+## What NOT to copy
+
+- Talking-head fillers (JBI's "ആ ഒരു", repeated "കല്യാണം കഴിക്കാനായിട്ട് വിവാഹം കഴിക്കാനായിട്ട്"; Sharique's "ഓക്കെ", "അപ്പൊ" every line). They are natural on camera and sound like errors in a TTS voice.
+- Heavy regional or very casual forms (തന്നെയാ, ട്ടോ, കിട്ടണില്ല). ElevenLabs may misread them, and they narrow the audience.
+- S4M's long run-on chains. He gets away with them because a human voice phrases them; TTS reads each clip flat, so we cap at about 12–15 words a sentence.
+
+## Writer's checklist (add to every script)
+
+- [ ] `-ുന്നു` present tense only in story narration; general truths use `-ും` / `-ആറുണ്ട്` / `ആണ്`.
+- [ ] No sentence that is just a `-ൽ` verb-noun; no `എന്നത്`.
+- [ ] No comma-bracketed asides in the middle of a sentence.
+- [ ] Each term is shown before it is named ("ഇതിനെയാണ് X എന്ന് വിളിക്കുന്നത്") where possible; `അഥവാ` at most twice.
+- [ ] At least one "-ആറില്ലേ?" or "നമ്മൾ" relatable line per section.
+- [ ] Sentences average 7–10 words; fragments only for lists or punch lines.
+- [ ] Connectors open sentences with no comma after them.
+- [ ] Read it aloud: if Anees would not say it to a friend over tea, rewrite it.
