@@ -2,6 +2,8 @@
 
 ## Doing now
 
+- Same-scene character selection in episodes/series-04/character-comparison/Compare.html. A is the original kitchen pair, B–F change only the portraits. Manu and Meera can be selected independently. Await Anees's choice.
+
 - Six further Series 04 stills A–F in episodes/series-04/geometric-studies-v2/Review.html explore the hook, attention, body cues, defensive thoughts, pause and return. Await Anees's selection before production.
 
 - Series 04 now uses Kurzgesagt as a visual reference for review only. Three original SVG studies in episodes/series-04/geometric-studies/Review.html supersede the options below. Await Anees's review. No video or narration.
