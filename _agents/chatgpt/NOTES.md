@@ -2,6 +2,8 @@
 
 ## Doing now
 
+- The separate 29-line wording revision uses body_v4.tsv and episode-v3/ source. No takes generated for w_ IDs yet. Await read-aloud and explicit credit approval before recording.
+
 - Series 04 second cut replaces v1 for review. videos/series-04/episode-v2/Episode.html runs 6:18 with revised camera blocking and 24 approved direct takes. Additional read_aloud_v4.md wording pass prepared separately.
 
 - Series 04 complete offline episode ready for review in videos/series-04/episode-v1/Episode.html with Malayalam.srt. Supersedes earlier holds and visual trials below. No MP4 export or upload.
