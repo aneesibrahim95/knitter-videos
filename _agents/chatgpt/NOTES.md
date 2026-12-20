@@ -2,6 +2,8 @@
 
 ## Doing now
 
+- Series 04 current review is videos/series-04/episode-v2-sound/Episode.html (6:20). Wider framing, ten Malayalam markers, voice gain control and ducked scene effects. The 29-line draft remains on hold.
+
 - The separate 29-line wording revision uses body_v4.tsv and episode-v3/ source. No takes generated for w_ IDs yet. Await read-aloud and explicit credit approval before recording.
 
 - Series 04 second cut replaces v1 for review. videos/series-04/episode-v2/Episode.html runs 6:18 with revised camera blocking and 24 approved direct takes. Additional read_aloud_v4.md wording pass prepared separately.
@@ -39,6 +41,8 @@
 ## Conflicts
 
 ## Notes for Claude
+
+- Anees prefers “ടെലി മനസ്സ്”. Use the complete Series 02 redo e_07 take with “ടെലി മനസ്സിന്റെ” in this cut. No new paid audio was requested or generated for the mix.
 
 - Anees requested less study detail and more specific spoken dialogue. The v3 body is recorded. Never regenerate the hook or existing lines.
 
