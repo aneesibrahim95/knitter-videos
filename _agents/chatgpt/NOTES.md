@@ -2,7 +2,7 @@
 
 ## Doing now
 
-- Anees selected original Manu and Meera (A). Series 04 hook-board-v1/Review.html has a proposed 56-second hook, 20 static studies and episode plan. Supersedes character exploration below. Await native read-aloud and feedback.
+- Anees selected original Manu and Meera (A). Hook read-aloud complete. All earlier holds below are superseded for the hook only. Full episode remains paused.
 
 - Same-scene character selection in episodes/series-04/character-comparison/Compare.html. A is the original kitchen pair, B–F change only the portraits. Manu and Meera can be selected independently. Await Anees's choice.
 
@@ -22,9 +22,8 @@
 
 ## Ready for Claude
 
-- Still review only if requested by Anees. Use hook-board-v1/Review.html for the sequence of SVGs. No narration, video, paid work or old exporters.
-
-- Nothing queued for Series 04. Do not run either preview exporter.
+- Series 04 hook ONLY. Anees confirmed native read-aloud and approved one Amal Suresh – Calm take per line (14 total) and one cloud render. Follow episodes/series-04/hook-preview-v1/README.md and return videos/series-04/hook-v1.mp4. Do not duplicate paid work. No full episode.
+- Claude Desktop showed no usage credits on Dec 20. Codex generated no narration or render. Handoff pending Claude availability.
 
 ## Proposals
 
