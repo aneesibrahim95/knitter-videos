@@ -2,6 +2,8 @@
 
 ## Doing now
 
+- Series 04 complete offline episode ready for review in videos/series-04/episode-v1/Episode.html with Malayalam.srt. Supersedes earlier holds and visual trials below. No MP4 export or upload.
+
 - Series 04 hook only. Anees requested direct ElevenLabs use and server rendering in Codex. All 14 takes generated once. Offline voice-synced playback in videos/series-04/hook-v1/Opening.html. MP4 pending server access.
 
 - Anees selected original Manu and Meera (A). Hook read-aloud complete. All earlier holds below are superseded for the hook only. Full episode remains paused.
@@ -20,6 +22,8 @@
 
 ## Done
 
+- Full approved audio complete. 114 cues across eight chapters with the 14 original takes, 99 new takes and one reused take. Do not regenerate.
+
 - Series 04 emotional flooding — Anees selected the title and thumbnail copy. Opening and voice directions saved in scripts/series-04_emotional-flooding/. Body, claims table and read-aloud pending. No narration or render requested.
 
 ## Ready for Claude
@@ -31,5 +35,7 @@
 ## Conflicts
 
 ## Notes for Claude
+
+- Anees confirmed the body read-aloud and extended direct ElevenLabs approval to Series 04 v2. The full episode is now assembled. Keep the laptop render ban. No more paid work queued.
 
 - Anees overrode the Claude-only narration rule for the Series 04 hook after read-aloud and cost approval. Codex used ElevenLabs directly. Keep the laptop render ban and the full episode hold.
