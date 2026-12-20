@@ -2,6 +2,8 @@
 
 ## Doing now
 
+- Series 04 Cut 7 at videos/series-04/episode-v7/Episode.html replaces the static guide with character gestures, short labels and prop actions. All 107 takes and timing retained.
+
 - Series 04 Cut 6 at videos/series-04/episode-v6/Episode.html (7:40). Four-step ending at 5:03. Reviewed all Cut 5 takes and sampled visuals. Of 26 approved takes, x01 had unclear diction and was replaced by an on-screen thought.
 
 - Series 04 Cut 5 at videos/series-04/episode-v5/Episode.html (5:25). Anees requested one chronological story after the hook. The apology and pause now happen in the same evening, with no alternate replay. 77 existing voice cues.
