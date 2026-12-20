@@ -2,6 +2,8 @@
 
 ## Doing now
 
+- Series 04 Cut 5 at videos/series-04/episode-v5/Episode.html (5:25). Anees requested one chronological story after the hook. The apology and pause now happen in the same evening, with no alternate replay. 77 existing voice cues.
+
 - Series 04 Cut 4 at videos/series-04/episode-v4/Episode.html (6:20) carries the approved hook-v2 through the full story. Reuses 94 cues, body_v3 and existing sound assets. No new takes or MP4 export.
 
 - Series 04 hook-preview-v2 packaged at videos/series-04/hook-v2/Opening.html. Revised kitchen and adult proportions, reused 14 takes, scene sound toggle. No new voice spend or video render.

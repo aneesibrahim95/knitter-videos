@@ -1,0 +1,214 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Knitter · പറയരുതെന്ന് അറിയാം. എന്നിട്ടും എന്തുകൊണ്ട് പറയുന്നു?</title>
+<style>
+@font-face{font-family:KnitterML;font-weight:900;src:url(data:font/woff2;base64,/*FONT*/) format("woff2")}
+#caption{font-family:KnitterML,sans-serif!important;font-weight:900!important}footer{gap:8px!important}
+
+*{box-sizing:border-box}body{margin:0;background:#100e21;color:#fff4dc;font:16px system-ui}main{margin:2vh auto;width:min(96vw,1260px,133vh)}header,footer,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:12px;color:#b8b4d7;font-weight:600;font-size:13px;letter-spacing:1px}header span{letter-spacing:0;font-size:16px}header strong{color:#ffcb70}#screen{aspect-ratio:16/9;width:100%;background:#251c4a;overflow:hidden;border-radius:12px;position:relative;cursor:pointer}svg{width:100%;height:100%;display:block}button,select{font:inherit;cursor:pointer;color:inherit;border:1px solid #504866;background:#221e3b;padding:8px 15px;border-radius:22px}#play{min-width:90px;background:#69efce;color:#18132d;border:none;font-weight:700}button:hover{border-color:#69efce}#seek{flex:1;min-width:90px;accent-color:#69efce}#time{font-variant-numeric:tabular-nums;font-size:14px}nav{margin:14px 0}footer{font-size:14px}#caption{margin:12px auto;text-align:center;font:600 20px/1.6 "Noto Sans Malayalam",sans-serif}#film:fullscreen{background:black;display:grid;align-content:center}#film:fullscreen #screen{max-height:82vh;width:min(100vw,144vh);margin:auto}#film:fullscreen nav{padding:0 3vw}button:disabled{opacity:.5}
+</style>
+<main><header><strong>KNITTER &nbsp; / &nbsp; 04 &nbsp; · &nbsp; CUT 5</strong><span lang="ml">പറയരുതെന്ന് അറിയാം. എന്നിട്ടും എന്തുകൊണ്ട് പറയുന്നു?</span></header>
+<section id="film"><div id="screen"></div><nav>
+<button id="play" disabled>Loading</button><input aria-label="Position" id="seek" type="range" min="0" max="1" step=".01" value="0">
+<span id="time"></span><select aria-label="Playback speed" id="rate"><option value="1">1× recorded</option><option value="1.25" selected>1.25× channel</option></select>
+<button id="full">Full screen</button></nav><p id="caption" lang="ml"></p></section>
+<footer><select id="chapters" aria-label="Chapters"><option value="">Jump to chapter</option></select><select id="mix" aria-label="Sound mix"><option value="1">Scene sound</option><option value=".5">Softer effects</option><option value="0">Voice only</option></select><button id="helpLine">Check 14416</button><button id="story">Skip hook</button><button id="question">Replay the conversation at nine</button><button id="cc">Malayalam captions off</button></footer>
+<audio id="track" preload="auto"></audio></main>
+<script>
+const lengths=new Map()
+function bannerWidth(label,fallback){
+ if(!lengths.has(label)){
+  const ctx=document.createElement('canvas').getContext('2d')
+  if(!ctx)return fallback
+  ctx.font='900 42px KnitterML, "Noto Sans Malayalam", sans-serif'
+  lengths.set(label,Math.ceil(ctx.measureText(label).width)+78)
+ }
+ return lengths.get(label)
+}
+/*RIG*/
+const takes=/*TAKES*/
+const $=id=>document.getElementById(id),audio=$('track'),cues={},hz=24000
+let captions=false,ready=false,last=-1,raf=0
+function levels(data){
+ const a=[]
+ for(let i=0;i<data.length;i+=400){
+  let sum=0
+  for(let j=i;j<i+400&&j<data.length;j++)sum+=data[j]*data[j]
+  a.push(Math.sqrt(sum/400))
+ }
+ const ref=a.slice().sort((x,y)=>x-y)[Math.floor(a.length*.93)]||1
+ const amp=a.map(v=>Math.pow(Math.min(1,Math.max(0,(v/ref-.045)*1.2)),.68))
+ return amp.map((v,i)=>((amp[i-1]||0)+v+(amp[i+1]||0))/3)
+}
+function timeline(clips){
+ const gap=/*GAPS*/
+ let n=0
+ for(const [key,line,data] of clips){
+  cues[key]={line,start:n/hz,end:(n+data.length)/hz,env:levels(data)}
+  n+=data.length+Math.round((gap[key]||.6)*hz*1.25)
+ }
+ soundDesign(clips,n)
+}
+// Sources are mono PCM at 24 kHz. Nothing here makes network requests.
+const bank={}, samples=/*SAMPLES*/
+let bed,dialogue,fxLevel=1
+const sec=x=>Math.round(x*hz)
+function soundDesign(clips,n){
+ const voice=new Float32Array(n),fx=new Float32Array(n),duck=new Float32Array(Math.ceil(n/400)+10)
+ // Measure active speech in 50 ms blocks. Preserve each line's own dynamics.
+ for(const [id,,data] of clips){
+  const q=cues[id],pos=sec(q.start)
+  let energy=0,count=0,peak=0
+  for(let i=0;i<data.length;i+=1200){
+   const len=Math.min(1200,data.length-i)
+   let ss=0
+   for(let j=i;j<i+len;j++){
+    const v=data[j];ss+=v*v;peak=Math.max(peak,Math.abs(v))
+   }
+   if(ss/len>.0009){energy+=ss;count+=len}
+  }
+  const rms=Math.sqrt(energy/Math.max(1,count))
+  if(!count)throw Error('No speech in '+id)
+  const target=({h_01:.181,h_10:.148,h_10b:.148,e_03:.151,r_19:.155})[id]||.164
+  const gain=Math.min(.854/peak,1.7,Math.pow(target/rms,.84))
+  for(let j=0;j<data.length;j++)voice[pos+j]=data[j]*gain
+  for(let j=0;j<q.env.length;j++)if(q.env[j]>.12){
+   const bin=Math.floor(pos/400)+j
+   for(let d=-8;d<=26;d++)if(bin+d>=0){
+    const depth=d<0?1+d/8:1-d/26
+    duck[bin+d]=Math.max(duck[bin+d],depth)
+   }
+  }
+ }
+ const start=k=>cues[k].start,end=k=>cues[k].end
+ const point=(k,u)=>start(k)+(end(k)-start(k))*u
+ function spot(name,at,volume,from=0,max=20,fade=.012){
+  const buf=bank[name],src=sec(from),pos=sec(at),len=Math.min(buf.length-src,sec(max),n-pos)
+  if(pos<0||len<=0)throw Error('Effect timing '+name)
+  let peak=.001
+  for(let i=0;i<len;i++)peak=Math.max(peak,Math.abs(buf[src+i]))
+  const g=volume/peak,edge=Math.min(len/2,sec(fade))
+  for(let i=0;i<len;i++)fx[pos+i]+=g*buf[src+i]*Math.min(1,i/edge,(len-i)/edge)
+ }
+ // Room tone changes with location. Crossfade the tails of the rain loop.
+ function rain(a,b,level){
+  for(let t=a;t<b-.15;t+=bank.rain.length/hz-1.4)
+   spot('rain',t,level,0,b-t,1.4)
+ }
+ rain(.01,end('h_07'),.036)
+ rain(end('h_10')+1.2,start('k_01'),.031)
+ rain(start('k_02'),start('f_03'),.033)
+ rain(start('b_09'),end('v_18'),.028)
+ rain(start('v_19'),start('h_10b'),.024)
+ rain(start('r_03'),point('r_12',.48),.025)
+ rain(point('r_12',.48),start('r_16')+.7,.073)
+ rain(start('r_16'),end('r_23'),.029)
+ spot('morning',start('e_07'),.028,5.4,8,.65)
+ spot('steps',start('h_06')-.18,.052,0,end('h_06')-start('h_06'))
+ for(const k of ['t_11','v_25'])spot('morning',start(k)-.15,.048,5.4,5.9,.58)
+ for(const k of ['k_05'])spot('cup',point(k,.69)-.88,.15)
+ spot('plates',start('k_04')+.12,.088)
+ spot('plates',start('v_07')+.15,.073)
+ spot('heartbeat',end('f_02')+.08,.132)
+ spot('heartbeat',end('f_02')+.87,.107)
+ spot('steps',point('r_12',.42),.095)
+ spot('steps',start('r_16')-1.25,.105)
+ spot('plates',point('r_21',.21),.086)
+ spot('china',point('r_21',.9)-.82,.105)
+ spot('china',end('v_26')-.74,.082)
+ // Small grains hitting the counter and water on the dishes.
+ let seed=73
+ const noise=()=>((seed=Math.imul(seed,1664525)+1013904223>>>0)/4294967296)*2-1
+ for(let i=0;i<9;i++){
+  const at=sec(point('k_03',.48)+.08+.044*i+.021*noise())
+  const w=.31+noise()*.093
+  for(let j=0;j<1000;j++)fx[at+j]+=(noise()*.018+.027*Math.sin(j*w))*Math.exp(-j/102)
+ }
+ for(const k of ['v_07','r_21']){
+  const pos=sec(start(k)+.2),len=sec(end(k)-start(k)-.06)
+  let prev=0,low=0
+  for(let j=0;j<len;j++){
+   const x=noise()
+   prev=.58*prev+.42*x;low=.96*low+.04*prev
+   fx[pos+j]+=(prev-low)*.033*Math.min(1,j/4800,(len-j)/8400)*(.86+.14*Math.cos(j*.001))
+  }
+ }
+ for(let i=0;i<n;i++){
+  const k=(i/400)|0,x=(i%400)/400
+  const attenuation=1-.62*(duck[k]*(1-x)+duck[k+1]*x)
+  fx[i]=Math.max(-.123,Math.min(.123,fx[i]*attenuation))
+ }
+ dialogue=voice;bed=fx
+}
+function makeTrack(level){
+ const n=dialogue.length
+ const raw=new ArrayBuffer(44+n*2), view=new DataView(raw)
+ function tag(p,s){for(let j=0;j<s.length;j++)view.setUint8(p+j,s.charCodeAt(j))}
+ tag(0,'RIFF');tag(8,'WAVEfmt ');tag(36,'data')
+ for(const [a,b] of [[4,n*2+36],[16,16],[24,hz],[28,hz*2],[40,n*2]])view.setUint32(a,b,true)
+ for(const [a,b] of [[20,1],[22,1],[32,2],[34,16]])view.setUint16(a,b,true)
+
+ const pcm=new Int16Array(raw,44)
+ for(let j=0;j<n;j++)pcm[j]=Math.round(32767*(dialogue[j]+level*bed[j]))
+ return new Blob([raw],{type:'audio/wav'})
+}
+function show(force=false){
+ const t=audio.currentTime
+ if(!ready||(!force&&Math.floor(t*30/audio.playbackRate)===Math.floor(last*30/audio.playbackRate)))return
+ last=t
+ $('screen').innerHTML=episodeFrame(t,cues)
+ $('seek').value=t
+ const fmt=v=>Math.floor(v/60)+':'+String(Math.floor(v%60)).padStart(2,'0')
+ $('time').textContent=fmt(t/audio.playbackRate)+' / '+fmt(Number($('seek').max)/audio.playbackRate)
+ $('caption').textContent=captions?(Object.values(cues).find(c=>t>=c.start&&t<c.end)?.line||''):''
+}
+function loop(){show();if(!audio.paused)raf=requestAnimationFrame(loop)}
+function toggle(){if(ready){if(audio.paused)audio.play().catch(fail);else audio.pause()}}
+function jump(t){if(ready){audio.currentTime=t;show(true);audio.play().catch(fail)}}
+function fail(e){$('caption').textContent='Playback error • '+e.message}
+$('play').onclick=$('screen').onclick=toggle
+$('seek').oninput=e=>{if(ready){audio.currentTime=+e.target.value;show(true)}}
+$('rate').onchange=()=>{audio.playbackRate=+$('rate').value;show(true)}
+$('helpLine').onclick=()=>jump(cues.e_06?.start||0)
+let restoreTime=0,resume=false
+$('mix').onchange=()=>{
+ if(!ready)return
+ const old=audio.src
+ restoreTime=audio.currentTime;resume=!audio.paused
+ audio.pause();ready=false
+ audio.src=URL.createObjectURL(makeTrack(Number($('mix').value)))
+ URL.revokeObjectURL(old)
+}
+$('question').onclick=()=>jump(cues.r_16?.start||0)
+$('story').onclick=()=>jump(cues.k_01?.start||0)
+$('cc').onclick=()=>{captions=!captions;$('cc').textContent='Malayalam captions '+(captions?'on':'off');show(true)}
+$('full').onclick=()=>document.fullscreenElement?document.exitFullscreen():$('film').requestFullscreen()
+audio.onplay=()=>{$('play').textContent='Pause';cancelAnimationFrame(raf);loop()}
+audio.onpause=()=>{$('play').textContent='Play';cancelAnimationFrame(raf);show(true)}
+audio.onerror=()=>fail(new Error('Audio unavailable'))
+audio.onloadedmetadata=()=>{ready=true;audio.preservesPitch=true;audio.playbackRate=+$('rate').value;$('seek').max=audio.duration;$('play').textContent='Play';$('play').disabled=false;audio.currentTime=restoreTime;show(true);if(resume)audio.play().catch(fail)}
+const chapters=[['h_01','01   The question'],['k_01','02   The promise'],['t_11','03   The next morning'],['k_02','04   The argument at 8:30'],['v_19','05   Ten minutes later'],['r_03','06   Asking for a pause'],['r_16','07   The conversation at nine'],['v_25','08   The following morning']]
+$('chapters').onchange=e=>{if(ready&&e.target.value)jump(cues[e.target.value].start);e.target.value=''}
+document.addEventListener('keydown',e=>{
+ if(!ready||e.target.matches('input,button,select'))return
+ if(e.code==='Space'){e.preventDefault();toggle()}
+ if(e.code==='ArrowLeft'||e.code==='ArrowRight'){e.preventDefault();audio.currentTime=Math.max(0,audio.currentTime+(e.code==='ArrowLeft'?-5:5)*audio.playbackRate);show(true)}
+})
+async function init(){
+ await document.fonts.load('900 42px KnitterML','മനസ്സ്').catch(()=>{})
+ const ctx=new OfflineAudioContext(1,1,hz),clips=[]
+ for(const [id,line,mp3] of takes){
+  const buf=await ctx.decodeAudioData(Uint8Array.from(atob(mp3),v=>v.charCodeAt(0)).buffer)
+  clips.push([id,line,buf.getChannelData(0)])
+  if(clips.length%8===0)$('play').textContent=Math.round(100*clips.length/takes.length)+'%'
+ }
+ for(const [name,mp3] of Object.entries(samples)){
+  const b=await ctx.decodeAudioData(Uint8Array.from(atob(mp3),v=>v.charCodeAt(0)).buffer)
+  bank[name]=b.getChannelData(0)
+ }
+ timeline(clips)
+ $('mix').value='1'
+ audio.src=URL.createObjectURL(makeTrack(1))
+ for(const [key,name] of chapters)$('chapters').add(new Option(name,key))
+}
+init().catch(fail)
+</script></html>
