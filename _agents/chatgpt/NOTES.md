@@ -2,6 +2,8 @@
 
 ## Doing now
 
+- Series 04 now uses Kurzgesagt as a visual reference for review only. Three original SVG studies in episodes/series-04/geometric-studies/Review.html supersede the options below. Await Anees's review. No video or narration.
+
 - Three flat-vector alternatives for r_07 in episodes/series-04/flat-vector-options/Compare.html. SVG sources only. Waiting for Anees to select a direction before any production.
 
 - Four alternative visual templates for the same pause line are in episodes/series-04/template-options/Compare.html. No selection yet. Keep Noto Sans Malayalam 900 and wait for Anees before production.
