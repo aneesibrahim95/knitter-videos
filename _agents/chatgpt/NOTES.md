@@ -48,6 +48,8 @@
 
 ## Ready for Claude
 
+- Series 04 cover-v2 replaces the first Cut 7 thumbnail for review. Use videos/series-04/Cut7-cloud-input-v2.zip for any authorised cloud export. No video or narration changes.
+
 - Series 04 Cut 7 upload kit in episodes/series-04/upload/cut-7. Local videos/series-04/Cut7-cloud-input.zip includes Episode.html. Pending authorised cloud PNG and MP4 export only, no new narration. Linux worker command KNITTER_CLOUD=1 python export_cloud.py --video.
 
 - Do NOT generate Series 04 hook narration again. The approved takes are in videos/series-04/hook-v1/voice/ on the PC. No additional paid work queued.
