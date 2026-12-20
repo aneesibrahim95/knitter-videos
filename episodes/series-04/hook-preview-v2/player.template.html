@@ -1,0 +1,112 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Knitter · Series 04 · Opening</title>
+<style>@font-face{font-family:KnitterML;font-weight:900;src:url(data:font/woff2;base64,/*FONT*/) format("woff2")}
+*{box-sizing:border-box}body{margin:0;background:#100e21;color:#fff4dc;font:16px system-ui}main{margin:2vh auto;width:min(96vw,1260px,145vh)}header,footer,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:12px;color:#b8b4d7;font-weight:600;font-size:13px;letter-spacing:1px}header strong{color:#ffcb70}#screen{aspect-ratio:16/9;width:100%;background:#251c4a;overflow:hidden;border-radius:12px;position:relative;cursor:pointer}svg{width:100%;height:100%;display:block}button,select{font:inherit;cursor:pointer;color:inherit;border:1px solid #504866;background:#221e3b;padding:8px 15px;border-radius:22px}#play{min-width:90px;background:#69efce;color:#18132d;border:none;font-weight:700}button:hover{border-color:#69efce}#seek{flex:1;min-width:90px;accent-color:#69efce}#time{font-variant-numeric:tabular-nums;font-size:14px}nav{margin:14px 0}footer{font-size:14px}#caption{margin:12px auto;text-align:center;font:600 20px/1.6 "Noto Sans Malayalam",sans-serif}#film:fullscreen{background:black;display:grid;align-content:center}#film:fullscreen #screen{max-height:88vh;width:min(100vw,156vh);margin:auto}#film:fullscreen nav{padding:0 3vw}button:disabled{opacity:.5}
+</style>
+<main><header><strong>KNITTER &nbsp; / &nbsp; 04</strong>OPENING 02 &nbsp; · &nbsp; AMAL SURESH</header>
+<section id="film"><div id="screen"></div><nav>
+<button id="play" disabled>Loading</button><input aria-label="Position" id="seek" type="range" min="0" max="1" step=".01" value="0">
+<span id="time"></span><select aria-label="Playback speed" id="rate"><option value="1">1× recorded</option><option value="1.25" selected>1.25× channel</option></select>
+<button id="full">Full screen</button></nav></section>
+<footer><button id="mix">Voice only</button><button id="opening">From start</button><button id="question">Replay Meera’s question</button><button id="cc">Malayalam captions off</button></footer>
+<p id="caption" lang="ml"></p><audio id="track" preload="auto"></audio></main>
+<script>
+/*RIG*/
+const samples=/*SAMPLES*/,bank={}
+const takes=/*TAKES*/
+const $=id=>document.getElementById(id),audio=$('track'),cues={},hz=44100
+let voiceMode=false,tracks=[]
+let captions=false,ready=false,last=-1,raf=0
+function levels(data){
+ const a=[]
+ for(let i=0;i<data.length;i+=735){
+  let sum=0
+  for(let j=i;j<i+735&&j<data.length;j++)sum+=data[j]*data[j]
+  a.push(Math.sqrt(sum/735))
+ }
+ const ref=a.slice().sort((x,y)=>x-y)[Math.floor(a.length*.93)]||1
+ const amp=a.map(v=>Math.pow(Math.min(1,Math.max(0,(v/ref-.045)*1.2)),.68))
+ return amp.map((v,i)=>((amp[i-1]||0)+v+(amp[i+1]||0))/3)
+}
+function timeline(clips,fx){
+ const gap={h_01:2,h_04:1,h_07:2,h_10:2,h_12:1,h_14:1,h_15:1,h_17:1}
+ let n=0
+ for(const [key,line,data] of clips){
+  cues[key]={line,start:n/hz,end:(n+data.length)/hz,env:levels(data)}
+  n+=data.length+Math.round((gap[key]||.6)*hz*1.25)
+ }
+ const raw=new ArrayBuffer(44+n*2), view=new DataView(raw)
+ function tag(p,s){for(let j=0;j<s.length;j++)view.setUint8(p+j,s.charCodeAt(j))}
+ tag(0,'RIFF');tag(8,'WAVEfmt ');tag(36,'data')
+ for(const [a,b] of [[4,n*2+36],[16,16],[24,hz],[28,hz*2],[40,n*2]])view.setUint32(a,b,true)
+ for(const [a,b] of [[20,1],[22,1],[32,2],[34,16]])view.setUint16(a,b,true)
+ const pcm=new Int16Array(raw,44)
+ const mix=new Float32Array(n)
+ function spot(sample,start,stop,vol){
+  const data=bank[sample],len=Math.min(data.length,Math.floor((stop-start)*hz)),offset=Math.floor(start*hz)
+  if(!fx||len<=0)return
+  for(let j=0;j<len&&offset+j<n;j++)mix[offset+j]+=data[j]*vol*Math.min(1,j/12000,(len-j)/16000)
+ }
+ for(const [a,b] of [[0,cues.h_07.end],[cues.h_10.end+1.5,n/hz]]){
+  for(let s=a;s<b;s+=Math.max(.5,bank.rain.length/hz-.32))spot('rain',s,b,.036)
+ }
+ spot('steps',cues.h_06.start-.18,cues.h_06.end,.052)
+ for(const [id,,data] of clips){
+  const offset=Math.round(cues[id].start*hz)
+  let peak=.001,sum=0
+  for(const v of data){peak=Math.max(peak,Math.abs(v));sum+=v*v}
+  const gain=Math.min(.86/peak,1.7,Math.pow((id==='h_01'?.181:id==='h_10'?.148:.164)/Math.sqrt(sum/data.length),.84))
+  for(let j=0;j<data.length;j++)mix[offset+j]=data[j]*gain+.58*mix[offset+j]
+ }
+ for(let j=0;j<n;j++)pcm[j]=Math.round(Math.max(-1,Math.min(1,mix[j]))*32767)
+ return raw
+}
+function show(force=false){
+ const t=audio.currentTime
+ if(!ready||(!force&&Math.abs(t-last)<1/24))return
+ last=t
+ $('screen').innerHTML=frame(t,cues)
+ $('seek').value=t
+ const fmt=v=>Math.floor(v/60)+':'+String(Math.floor(v%60)).padStart(2,'0')
+ $('time').textContent=fmt(t/audio.playbackRate)+' / '+fmt(Number($('seek').max)/audio.playbackRate)
+ $('caption').textContent=captions?(Object.values(cues).find(c=>t>=c.start&&t<c.end)?.line||''):''
+}
+function loop(){show();if(!audio.paused)raf=requestAnimationFrame(loop)}
+function toggle(){if(ready){if(audio.paused)audio.play().catch(fail);else audio.pause()}}
+function jump(t){if(ready){audio.currentTime=t;show(true);audio.play().catch(fail)}}
+function fail(e){$('caption').textContent='Playback error • '+e.message}
+$('play').onclick=$('screen').onclick=toggle
+$('seek').oninput=e=>{if(ready){audio.currentTime=+e.target.value;show(true)}}
+$('rate').onchange=()=>{audio.playbackRate=+$('rate').value;show(true)}
+$('opening').onclick=()=>jump(0)
+$('question').onclick=()=>jump(cues.h_07?.start||0)
+$('cc').onclick=()=>{captions=!captions;$('cc').textContent='Malayalam captions '+(captions?'on':'off');show(true)}
+$('full').onclick=()=>document.fullscreenElement?document.exitFullscreen():$('film').requestFullscreen()
+audio.onseeked=()=>show(true)
+audio.onplay=()=>{$('play').textContent='Pause';cancelAnimationFrame(raf);loop()}
+audio.onpause=()=>{$('play').textContent='Play';cancelAnimationFrame(raf);show(true)}
+audio.onerror=()=>fail(new Error('Audio unavailable'))
+audio.onloadedmetadata=()=>{ready=true;audio.preservesPitch=true;audio.playbackRate=+$('rate').value;$('seek').max=audio.duration;$('play').textContent='Play';$('play').disabled=false;show(true)}
+async function init(){
+ const ctx=new OfflineAudioContext(1,1,hz),clips=[]
+ for(const [id,line,mp3] of takes){
+  const buf=await ctx.decodeAudioData(Uint8Array.from(atob(mp3),v=>v.charCodeAt(0)).buffer)
+  clips.push([id,line,buf.getChannelData(0)])
+ }
+ for(const [id,data] of Object.entries(samples)){
+  const buf=await ctx.decodeAudioData(Uint8Array.from(atob(data),v=>v.charCodeAt(0)).buffer)
+  bank[id]=buf.getChannelData(0)
+ }
+ tracks=[true,false].map(fx=>URL.createObjectURL(new Blob([timeline(clips,fx)],{type:'audio/wav'})))
+ audio.src=tracks[0]
+ $('mix').onclick=()=>{
+  if(!ready)return
+  const pos=audio.currentTime, resume=!audio.paused
+  ready=false;voiceMode=!voiceMode
+  $('mix').textContent=voiceMode?'Restore scene sound':'Voice only'
+  audio.addEventListener('loadedmetadata',()=>{audio.currentTime=pos;show(true);if(resume)audio.play().catch(fail)},{once:true})
+  audio.src=tracks[+voiceMode]
+ }
+}
+init().catch(fail)
+</script></html>

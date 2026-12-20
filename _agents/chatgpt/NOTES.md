@@ -2,6 +2,8 @@
 
 ## Doing now
 
+- Series 04 hook-preview-v2 packaged at videos/series-04/hook-v2/Opening.html. Revised kitchen and adult proportions, reused 14 takes, scene sound toggle. No new voice spend or video render.
+
 - Series 04 kitchen-continuity-v2/Review.html compares the simpler set and revised adult proportions with v1. Four static SVG proposals only. No changes to the cut or audio.
 
 - Series 04 kitchen-continuity-v1/Review.html compares Cut 2.1 with four proposed static kitchen frames. Same striped glasses throughout, plates from morning, separate evening tumbler. No episode edits or new audio.
