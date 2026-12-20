@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ml">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Knitter • Series 04 • Shorts</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#131221;color:#fff6e8;font:16px/1.55 system-ui,sans-serif}
+main{max-width:920px;margin:auto;padding:24px}
+header{display:flex;align-items:center;justify-content:space-between;font-size:13px;letter-spacing:1px;margin-bottom:20px}
+a{color:#8ce3d7;text-decoration:none}section{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+article{text-align:center;min-width:0}video{display:block;margin:0 auto;width:min(100%,34vh);aspect-ratio:9/16;border-radius:16px;background:#1c153d}
+h2{font-size:17px;line-height:1.6;margin:9px auto;max-width:335px}small{display:block;margin-top:14px;letter-spacing:.12em;font-weight:750;color:#ffd362}article+article small{color:#67eed5}
+@media(max-width:650px){section{grid-template-columns:1fr}main{padding:18px}video{width:min(100%,38vh)}}
+</style>
+<main>
+<header><b>KNITTER &nbsp; / &nbsp; 04</b><a href="https://youtu.be/9wn6xGOEmXY">മുഴുവൻ വീഡിയോ ↗</a></header>
+<section>
+<article><video controls playsinline preload="metadata" poster="Knitter-regret.jpg" src="Knitter-regret.mp4"></video>
+<small>01 &nbsp; · &nbsp; 00:33</small>
+<h2>“ഞാൻ ദേഷ്യത്തിൽ പറഞ്ഞതാ” എന്നു പറഞ്ഞാൽ മതിയോ?</h2></article>
+<article><video controls playsinline preload="metadata" poster="Knitter-dishes.jpg" src="Knitter-dishes.mp4"></video>
+<small>02 &nbsp; · &nbsp; 00:42</small>
+<h2>“ഇന്നെങ്കിലും” എന്നു പറഞ്ഞതാണോ വഴക്കായത്?</h2></article>
+</section>
+</main>
+<script>
+const players=Array.from(document.querySelectorAll('video'))
+for(const player of players)player.onplay=()=>players.forEach(other=>{if(other!==player)other.pause()})
+</script>
+</html>

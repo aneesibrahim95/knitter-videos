@@ -60,6 +60,8 @@
 
 ## Notes for Claude
 
+- Anees requested two Shorts from Series 04. The episode-specific edits and delivery notes are in episodes/series-04/shorts-v1, with local renders in videos/series-04/shorts-v1/Delivery. Shared Shorts folders unchanged. Link both to 9wn6xGOEmXY when public or unlisted.
+
 - Anees explicitly requested a local render for Series 04 Cut 7 after the cloud handoff, overriding the laptop rule for this release. The resumable exporter uses one headless Chrome instance and two H.264 encoding threads. Keep the default cloud rule for other jobs.
 
 - Anees approved direct ElevenLabs for the 26 Cut 6 lines after read-aloud. One take each, no retries. Review playback only, no MP4 render.
