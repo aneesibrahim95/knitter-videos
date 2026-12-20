@@ -2,6 +2,8 @@
 
 ## Doing now
 
+- Six further Series 04 stills A–F in episodes/series-04/geometric-studies-v2/Review.html explore the hook, attention, body cues, defensive thoughts, pause and return. Await Anees's selection before production.
+
 - Series 04 now uses Kurzgesagt as a visual reference for review only. Three original SVG studies in episodes/series-04/geometric-studies/Review.html supersede the options below. Await Anees's review. No video or narration.
 
 - Three flat-vector alternatives for r_07 in episodes/series-04/flat-vector-options/Compare.html. SVG sources only. Waiting for Anees to select a direction before any production.
