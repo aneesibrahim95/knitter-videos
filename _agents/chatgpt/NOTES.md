@@ -2,6 +2,8 @@
 
 ## Doing now
 
+- Series 04 kitchen-continuity-v2/Review.html compares the simpler set and revised adult proportions with v1. Four static SVG proposals only. No changes to the cut or audio.
+
 - Series 04 kitchen-continuity-v1/Review.html compares Cut 2.1 with four proposed static kitchen frames. Same striped glasses throughout, plates from morning, separate evening tumbler. No episode edits or new audio.
 
 - Series 04 current review is videos/series-04/episode-v2-sound/Episode.html (6:20). Wider framing, ten Malayalam markers, voice gain control and ducked scene effects. The 29-line draft remains on hold.
