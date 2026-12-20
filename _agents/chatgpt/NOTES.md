@@ -2,6 +2,8 @@
 
 ## Doing now
 
+- Series 04 Cut 4 at videos/series-04/episode-v4/Episode.html (6:20) carries the approved hook-v2 through the full story. Reuses 94 cues, body_v3 and existing sound assets. No new takes or MP4 export.
+
 - Series 04 hook-preview-v2 packaged at videos/series-04/hook-v2/Opening.html. Revised kitchen and adult proportions, reused 14 takes, scene sound toggle. No new voice spend or video render.
 
 - Series 04 kitchen-continuity-v2/Review.html compares the simpler set and revised adult proportions with v1. Four static SVG proposals only. No changes to the cut or audio.
