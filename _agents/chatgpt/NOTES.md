@@ -2,6 +2,8 @@
 
 ## Doing now
 
+- Anees selected original Manu and Meera (A). Series 04 hook-board-v1/Review.html has a proposed 56-second hook, 20 static studies and episode plan. Supersedes character exploration below. Await native read-aloud and feedback.
+
 - Same-scene character selection in episodes/series-04/character-comparison/Compare.html. A is the original kitchen pair, B–F change only the portraits. Manu and Meera can be selected independently. Await Anees's choice.
 
 - Six further Series 04 stills A–F in episodes/series-04/geometric-studies-v2/Review.html explore the hook, attention, body cues, defensive thoughts, pause and return. Await Anees's selection before production.
@@ -19,6 +21,8 @@
 - Series 04 emotional flooding — Anees selected the title and thumbnail copy. Opening and voice directions saved in scripts/series-04_emotional-flooding/. Body, claims table and read-aloud pending. No narration or render requested.
 
 ## Ready for Claude
+
+- Still review only if requested by Anees. Use hook-board-v1/Review.html for the sequence of SVGs. No narration, video, paid work or old exporters.
 
 - Nothing queued for Series 04. Do not run either preview exporter.
 
