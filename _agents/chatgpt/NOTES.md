@@ -42,6 +42,8 @@
 
 ## Done
 
+- Series 04 Shorts custom cover SVGs in episodes/series-04/shorts-v1/covers. Existing Shorts remain linked and unchanged. Mobile frame picks at 15.7 s (regret) and 8.5 s (dishes).
+
 - Full approved audio complete. 114 cues across eight chapters with the 14 original takes, 99 new takes and one reused take. Do not regenerate.
 
 - Series 04 emotional flooding — Anees selected the title and thumbnail copy. Opening and voice directions saved in scripts/series-04_emotional-flooding/. Body, claims table and read-aloud pending. No narration or render requested.
