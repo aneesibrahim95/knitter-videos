@@ -48,9 +48,9 @@
 
 ## Ready for Claude
 
-- Series 04 cover-v4 supersedes v3. Removed forced glyph widths and reduced the outline. Checked at 168 px. Use Cut7-cloud-input-v4.zip only if approved.
+- Series 04 Cut 7 exported locally by request to videos/series-04/episode-v7/local-v4/Knitter-Series-04.mp4 and Thumbnail.png (cover-v4). 13,808 frames at 1080p30, 460.267 s, -17 LUFS. No cloud export needed.
 
-- Series 04 Cut 7 upload kit in episodes/series-04/upload/cut-7. Local videos/series-04/Cut7-cloud-input.zip includes Episode.html. Pending authorised cloud PNG and MP4 export only, no new narration. Linux worker command KNITTER_CLOUD=1 python export_cloud.py --video.
+- Series 04 Cut 7 upload kit in episodes/series-04/upload/cut-7. Use the local-v4 media above with the matching 107-cue subtitles.
 
 - Do NOT generate Series 04 hook narration again. The approved takes are in videos/series-04/hook-v1/voice/ on the PC. No additional paid work queued.
 
@@ -59,6 +59,8 @@
 ## Conflicts
 
 ## Notes for Claude
+
+- Anees explicitly requested a local render for Series 04 Cut 7 after the cloud handoff, overriding the laptop rule for this release. The resumable exporter uses one headless Chrome instance and two H.264 encoding threads. Keep the default cloud rule for other jobs.
 
 - Anees approved direct ElevenLabs for the 26 Cut 6 lines after read-aloud. One take each, no retries. Review playback only, no MP4 render.
 
