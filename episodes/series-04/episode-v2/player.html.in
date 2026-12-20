@@ -1,0 +1,105 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Knitter · പറയരുതെന്ന് അറിയാം. എന്നിട്ടും എന്തുകൊണ്ട് പറയുന്നു?</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#100e21;color:#fff4dc;font:16px system-ui}main{margin:2vh auto;width:min(96vw,1260px,133vh)}header,footer,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:12px;color:#b8b4d7;font-weight:600;font-size:13px;letter-spacing:1px}header span{letter-spacing:0;font-size:16px}header strong{color:#ffcb70}#screen{aspect-ratio:16/9;width:100%;background:#251c4a;overflow:hidden;border-radius:12px;position:relative;cursor:pointer}svg{width:100%;height:100%;display:block}button,select{font:inherit;cursor:pointer;color:inherit;border:1px solid #504866;background:#221e3b;padding:8px 15px;border-radius:22px}#play{min-width:90px;background:#69efce;color:#18132d;border:none;font-weight:700}button:hover{border-color:#69efce}#seek{flex:1;min-width:90px;accent-color:#69efce}#time{font-variant-numeric:tabular-nums;font-size:14px}nav{margin:14px 0}footer{font-size:14px}#caption{margin:12px auto;text-align:center;font:600 20px/1.6 "Noto Sans Malayalam",sans-serif}#film:fullscreen{background:black;display:grid;align-content:center}#film:fullscreen #screen{max-height:82vh;width:min(100vw,144vh);margin:auto}#film:fullscreen nav{padding:0 3vw}button:disabled{opacity:.5}
+</style>
+<main><header><strong>KNITTER &nbsp; / &nbsp; 04 &nbsp; · &nbsp; CUT 2</strong><span lang="ml">പറയരുതെന്ന് അറിയാം. എന്നിട്ടും എന്തുകൊണ്ട് പറയുന്നു?</span></header>
+<section id="film"><div id="screen"></div><nav>
+<button id="play" disabled>Loading</button><input aria-label="Position" id="seek" type="range" min="0" max="1" step=".01" value="0">
+<span id="time"></span><select aria-label="Playback speed" id="rate"><option value="1">1× recorded</option><option value="1.25" selected>1.25× channel</option></select>
+<button id="full">Full screen</button></nav><p id="caption" lang="ml"></p></section>
+<footer><select id="chapters" aria-label="Chapters"><option value="">Jump to chapter</option></select><button id="opening">From start</button><button id="story">Skip hook</button><button id="question">Replay the conversation at nine</button><button id="cc">Malayalam captions off</button></footer>
+<audio id="track" preload="auto"></audio></main>
+<script>
+/*RIG*/
+const takes=/*TAKES*/
+const $=id=>document.getElementById(id),audio=$('track'),cues={},hz=24000
+let captions=false,ready=false,last=-1,raf=0
+function levels(data){
+ const a=[]
+ for(let i=0;i<data.length;i+=400){
+  let sum=0
+  for(let j=i;j<i+400&&j<data.length;j++)sum+=data[j]*data[j]
+  a.push(Math.sqrt(sum/400))
+ }
+ const ref=a.slice().sort((x,y)=>x-y)[Math.floor(a.length*.93)]||1
+ const amp=a.map(v=>Math.pow(Math.min(1,Math.max(0,(v/ref-.045)*1.2)),.68))
+ return amp.map((v,i)=>((amp[i-1]||0)+v+(amp[i+1]||0))/3)
+}
+function timeline(clips){
+ const gap=/*GAPS*/
+ let n=0
+ for(const [key,line,data] of clips){
+  cues[key]={line,start:n/hz,end:(n+data.length)/hz,env:levels(data)}
+  n+=data.length+Math.round((gap[key]||.6)*hz*1.25)
+ }
+ const raw=new ArrayBuffer(44+n*2), view=new DataView(raw)
+ function tag(p,s){for(let j=0;j<s.length;j++)view.setUint8(p+j,s.charCodeAt(j))}
+ tag(0,'RIFF');tag(8,'WAVEfmt ');tag(36,'data')
+ for(const [a,b] of [[4,n*2+36],[16,16],[24,hz],[28,hz*2],[40,n*2]])view.setUint32(a,b,true)
+ for(const [a,b] of [[20,1],[22,1],[32,2],[34,16]])view.setUint16(a,b,true)
+ const pcm=new Int16Array(raw,44)
+ let l=0,seed=24
+ for(let j=0;j<n;j++){
+  l=l*.87+(((seed=Math.imul(1664525,seed)+1013904223>>>0)/4294967296)-.5)*.13
+  pcm[j]=Math.round(l*660*Math.min(1,j/3000,(n-j)/24000))
+ }
+ for(const [id,,data] of clips){
+  const offset=Math.round(cues[id].start*hz)
+  for(let j=0;j<data.length;j++)pcm[offset+j]=Math.round(data[j]*31000)+pcm[offset+j]
+ }
+ // Match the two sink contacts to the last phase of the descending hand.
+ for(const key of ['k_05','r_01']){
+  const c=cues[key],offset=Math.round((c.start+(c.end-c.start)*.69)*hz)
+  for(let j=0;j<hz*.47;j++){
+   const t=j/hz, ring=Math.sin(5920*t)+.55*Math.sin(10370*t)+.27*Math.sin(14400*t)
+   pcm[offset+j]=Math.max(-32760,Math.min(32760,pcm[offset+j]+Math.round(1860*ring*Math.exp(-13*t))))
+  }
+ }
+ return raw
+}
+function show(force=false){
+ const t=audio.currentTime
+ if(!ready||(!force&&Math.floor(t*30/audio.playbackRate)===Math.floor(last*30/audio.playbackRate)))return
+ last=t
+ $('screen').innerHTML=episodeFrame(t,cues)
+ $('seek').value=t
+ const fmt=v=>Math.floor(v/60)+':'+String(Math.floor(v%60)).padStart(2,'0')
+ $('time').textContent=fmt(t/audio.playbackRate)+' / '+fmt(Number($('seek').max)/audio.playbackRate)
+ $('caption').textContent=captions?(Object.values(cues).find(c=>t>=c.start&&t<c.end)?.line||''):''
+}
+function loop(){show();if(!audio.paused)raf=requestAnimationFrame(loop)}
+function toggle(){if(ready){if(audio.paused)audio.play().catch(fail);else audio.pause()}}
+function jump(t){if(ready){audio.currentTime=t;show(true);audio.play().catch(fail)}}
+function fail(e){$('caption').textContent='Playback error • '+e.message}
+$('play').onclick=$('screen').onclick=toggle
+$('seek').oninput=e=>{if(ready){audio.currentTime=+e.target.value;show(true)}}
+$('rate').onchange=()=>{audio.playbackRate=+$('rate').value;show(true)}
+$('opening').onclick=()=>jump(0)
+$('question').onclick=()=>jump(cues.r_16?.start||0)
+$('story').onclick=()=>jump(cues.k_01?.start||0)
+$('cc').onclick=()=>{captions=!captions;$('cc').textContent='Malayalam captions '+(captions?'on':'off');show(true)}
+$('full').onclick=()=>document.fullscreenElement?document.exitFullscreen():$('film').requestFullscreen()
+audio.onplay=()=>{$('play').textContent='Pause';cancelAnimationFrame(raf);loop()}
+audio.onpause=()=>{$('play').textContent='Play';cancelAnimationFrame(raf);show(true)}
+audio.onerror=()=>fail(new Error('Audio unavailable'))
+audio.onloadedmetadata=()=>{ready=true;audio.preservesPitch=true;audio.playbackRate=+$('rate').value;$('seek').max=audio.duration;$('play').textContent='Play';$('play').disabled=false;show(true)}
+const chapters=[['h_01','01   The question'],['k_01','02   He said yes'],['v_04','03   Last night’s promise'],['f_08','04   Waiting to reply'],['b_09','05   What Manu heard'],['r_01','06   The same glass'],['r_16','07   At nine'],['e_01','08   The apology']]
+$('chapters').onchange=e=>{if(ready&&e.target.value)jump(cues[e.target.value].start);e.target.value=''}
+document.addEventListener('keydown',e=>{
+ if(!ready||e.target.matches('input,button,select'))return
+ if(e.code==='Space'){e.preventDefault();toggle()}
+ if(e.code==='ArrowLeft'||e.code==='ArrowRight'){e.preventDefault();audio.currentTime=Math.max(0,audio.currentTime+(e.code==='ArrowLeft'?-5:5)*audio.playbackRate);show(true)}
+})
+async function init(){
+ const ctx=new OfflineAudioContext(1,1,hz),clips=[]
+ for(const [id,line,mp3] of takes){
+  const buf=await ctx.decodeAudioData(Uint8Array.from(atob(mp3),v=>v.charCodeAt(0)).buffer)
+  clips.push([id,line,buf.getChannelData(0)])
+  if(clips.length%8===0)$('play').textContent=Math.round(100*clips.length/takes.length)+'%'
+ }
+ audio.src=URL.createObjectURL(new Blob([timeline(clips)],{type:'audio/wav'}))
+ for(const [key,name] of chapters)$('chapters').add(new Option(name,key))
+}
+init().catch(fail)
+</script></html>

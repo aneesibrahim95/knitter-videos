@@ -2,6 +2,8 @@
 
 ## Doing now
 
+- Series 04 second cut replaces v1 for review. videos/series-04/episode-v2/Episode.html runs 6:18 with revised camera blocking and 24 approved direct takes. Additional read_aloud_v4.md wording pass prepared separately.
+
 - Series 04 complete offline episode ready for review in videos/series-04/episode-v1/Episode.html with Malayalam.srt. Supersedes earlier holds and visual trials below. No MP4 export or upload.
 
 - Series 04 hook only. Anees requested direct ElevenLabs use and server rendering in Codex. All 14 takes generated once. Offline voice-synced playback in videos/series-04/hook-v1/Opening.html. MP4 pending server access.
@@ -35,6 +37,8 @@
 ## Conflicts
 
 ## Notes for Claude
+
+- Anees requested less study detail and more specific spoken dialogue. The v3 body is recorded. Never regenerate the hook or existing lines.
 
 - Anees confirmed the body read-aloud and extended direct ElevenLabs approval to Series 04 v2. The full episode is now assembled. Keep the laptop render ban. No more paid work queued.
 
