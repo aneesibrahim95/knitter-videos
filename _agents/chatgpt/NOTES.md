@@ -2,7 +2,7 @@
 
 ## Doing now
 
-- Series 04 is paused for Anees's decision on the six static frames in episodes/series-04/review-stills/Compare.html. No animation, export, narration or additional production. Both earlier designs are rejected.
+- Series 04 awaits Anees's decision on episodes/series-04/still-review-02/Review.html. Stills only. Retain General 06 typography (Noto Sans Malayalam 900 for emphasis), silhouette lighting and colour continuity. Create original settings and shot compositions for each story. The earlier room and split-screen copies are superseded.
 
 ## Done
 
