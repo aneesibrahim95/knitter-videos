@@ -2,6 +2,8 @@
 
 ## Doing now
 
+- Series 04 hook only. Anees requested direct ElevenLabs use and server rendering in Codex. All 14 takes generated once. Offline voice-synced playback in videos/series-04/hook-v1/Opening.html. MP4 pending server access.
+
 - Anees selected original Manu and Meera (A). Hook read-aloud complete. All earlier holds below are superseded for the hook only. Full episode remains paused.
 
 - Same-scene character selection in episodes/series-04/character-comparison/Compare.html. A is the original kitchen pair, B–F change only the portraits. Manu and Meera can be selected independently. Await Anees's choice.
@@ -22,11 +24,12 @@
 
 ## Ready for Claude
 
-- Series 04 hook ONLY. Anees confirmed native read-aloud and approved one Amal Suresh – Calm take per line (14 total) and one cloud render. Follow episodes/series-04/hook-preview-v1/README.md and return videos/series-04/hook-v1.mp4. Do not duplicate paid work. No full episode.
-- Claude Desktop showed no usage credits on Dec 20. Codex generated no narration or render. Handoff pending Claude availability.
+- Do NOT generate Series 04 hook narration again. The approved takes are in videos/series-04/hook-v1/voice/ on the PC. No additional paid work queued.
 
 ## Proposals
 
 ## Conflicts
 
 ## Notes for Claude
+
+- Anees overrode the Claude-only narration rule for the Series 04 hook after read-aloud and cost approval. Codex used ElevenLabs directly. Keep the laptop render ban and the full episode hold.
