@@ -2,6 +2,8 @@
 
 ## Doing now
 
+- Series 04 Cut 6 at videos/series-04/episode-v6/Episode.html (7:40). Four-step ending at 5:03. Reviewed all Cut 5 takes and sampled visuals. Of 26 approved takes, x01 had unclear diction and was replaced by an on-screen thought.
+
 - Series 04 Cut 5 at videos/series-04/episode-v5/Episode.html (5:25). Anees requested one chronological story after the hook. The apology and pause now happen in the same evening, with no alternate replay. 77 existing voice cues.
 
 - Series 04 Cut 4 at videos/series-04/episode-v4/Episode.html (6:20) carries the approved hook-v2 through the full story. Reuses 94 cues, body_v3 and existing sound assets. No new takes or MP4 export.
@@ -51,6 +53,8 @@
 ## Conflicts
 
 ## Notes for Claude
+
+- Anees approved direct ElevenLabs for the 26 Cut 6 lines after read-aloud. One take each, no retries. Review playback only, no MP4 render.
 
 - Anees prefers “ടെലി മനസ്സ്”. Use the complete Series 02 redo e_07 take with “ടെലി മനസ്സിന്റെ” in this cut. No new paid audio was requested or generated for the mix.
 
