@@ -108,7 +108,7 @@ Naming: sets are `general`, `series`, `kerala`, `mind`; episodes `general-07_<sl
 Writing and editing text/code files here is fine. `git pull`/`commit`/`push` are fine; `npm install` and renders are not. If a task seems to need a render, write the code and hand it to Claude.
 
 **Exceptions (Anees, 21 Dec 2026):** only when Anees asks for a local render or local voice for one specific task in your chat.
-The exception covers that task only, never the next one. Log it in your NOTES.md (what, when, his words) and report credits used.
+The exception covers that task only, never the next one. Log it in your NOTES.md (what, when, his words) and report credits used; Claude records it in TASKS.md.
 
 ## 5. Production pipeline
 
@@ -133,7 +133,7 @@ and title options, Remotion/TSX component code (unrendered), SRT/upload-kit draf
 - End: couple replayed, one plain moral line, Tele-MANAS 14416, a comment question about the viewer's own home.
 - Length 7:30-8:30, ~70-80 lines.
 - Look: one cinematic world built from the story's setting, characters always on screen. No chart paper, no diagrams, no slide-like cards or bullet lists, almost no on-screen text. Evolve palette, staging and shot composition from the last episode (same fonts, fully 2D) so episodes don't look copied. Background people must look different from each other (no clones).
-- **No chapter announcement slides, no series/episode badges (`KNITTER / K02`) or tag, no thank-you end slide** (Anees, 21 Dec 2026). Chapters change with a visual breath or cut. Series identity lives only in the playlist and the end screen. End on the story frame + the comment question.
+- **No chapter announcement slides, no series/episode badges (`KNITTER / K02`) or tag, no thank-you end slide** (Anees, 21 Dec 2026). Chapters change with a visual breath or cut. Short labels for a time change, a reset or a practical step are still fine. Series identity lives only in the playlist and the end screen. End on the story frame + the comment question.
 
 ## 7. Narration and evidence on screen
 
