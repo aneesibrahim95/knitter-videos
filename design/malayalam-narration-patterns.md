@@ -116,3 +116,9 @@ v1: "ഈ നാല് ശീലങ്ങൾ ഒരു ജ്യോത്സ്�
 - [ ] Sentences average 7–10 words; fragments only for lists or punch lines.
 - [ ] Connectors open sentences with no comma after them.
 - [ ] Read it aloud: if Anees would not say it to a friend over tea, rewrite it.
+
+## TTS pronunciation fixes (ElevenLabs eleven_v4, verified by ear)
+
+- `B.Com` / `ബികോം` is read as "became". Write **`ബി കോം`** (space, no dot). Spell other letter-abbreviations the same way, one Malayalam word per letter.
+- More technical fixes (mix, fonts, captions): `design/production-gotchas.md`.
+

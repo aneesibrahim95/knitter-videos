@@ -12,14 +12,16 @@ General = Claude · Series = ChatGPT/Codex · Kerala society explained = Antigra
 
 | # | Task | Owner | Status | Files / folders allowed | Assigned | Updated | Notes |
 |---|------|-------|--------|-------------------------|----------|---------|-------|
-| 2 | Read AGENTS.md; write 3 task proposals for the Kerala set in NOTES.md; commit and push only `_agents/antigravity/` | Antigravity | assigned | _agents/antigravity/ | 2026-12-20 | 2026-12-20 | Smoke test of the shared-folder git workflow |
 | 3 | Read AGENTS.md; write 3 task proposals for the Series set in NOTES.md; commit and push only `_agents/chatgpt/` | ChatGPT | assigned | _agents/chatgpt/ | 2026-12-20 | 2026-12-20 | Smoke test. Use local Codex on this folder, not Codex cloud |
 | 4 | Take over the Series set: S01 and S02 redo (G03/G06 pattern) and S03. Read code and scripts, write state + next steps in NOTES.md | ChatGPT | assigned | scripts/series-*, episodes/series-*, videos/series-* | 2026-12-20 | 2026-12-20 | Handover from Claude. Code: episodes/series-01-redo, series-02-redo (src-extracted/), series-03. S03 is public. No renders or narration: "Ready for Claude" |
-| 5 | Take over the Kerala society set: Kerala 01 (locked houses). Read code and script, write state + next steps in NOTES.md | Antigravity | assigned | scripts/kerala-*, episodes/kerala-*, videos/kerala-* | 2026-12-20 | 2026-12-20 | Handover from Claude. Code: episodes/kerala-01, scripts/kerala-01_locked-houses. Plan: plans/kerala-society-explained-playlist.md. No renders or narration: "Ready for Claude" |
+| 7 | Put Kerala 02 under git: copy the v5 source from `remotion-workspace/src/k02/` (FullK02V5.tsx, fullV5.js, K02Short.tsx, helpers, render scripts) into `episodes/kerala-02/remotion-src/`; commit that plus `scripts/kerala-02_children-leaving/` and `episodes/kerala-02/*.py` in one `kerala-02:` commit | Antigravity | assigned | scripts/kerala-02*, episodes/kerala-02, _agents/antigravity | 2026-12-21 | 2026-12-21 | `remotion-workspace/` is git-ignored, so the only copy of the K02 code is on the laptop. Copy, don't move. v5 SRT is now at `videos/kerala-02/upload/kerala-02_v5_ml.srt` (moved by Claude from series-04/cut-7) |
+| 8 | Kerala 03 (drugs and children, Season 1 #3): research, claims table, Malayalam `script.md` + `narration.tsv` draft for Anees's read-aloud | Antigravity | assigned | scripts/kerala-03*, _agents/antigravity | 2026-12-21 | 2026-12-21 | Proposal 1 in your NOTES.md. No voice, no renders. Read `design/production-gotchas.md`. Rule changes from your K02 handoff are pending Anees's confirmation: follow AGENTS.md as it stands until it changes |
 | 6 | General set, Mind Toolkit, Shorts | Claude | in-progress | scripts/general-*, mind-*, episodes/general-*, mind-*, shorts, videos/ same | 2026-12-20 | 2026-12-20 | Mind Toolkit stays with Claude until Anees assigns it |
 
 ## Done
 
 | # | Task | Owner | Output paths | Finished |
 |---|------|-------|--------------|----------|
+| 2 | Rulebook read + 3 Kerala proposals | Antigravity | _agents/antigravity/NOTES.md | 2026-12-21 |
+| 5 | Kerala 01 handover audit | Antigravity | _agents/antigravity/NOTES.md | 2026-12-21 |
 | 1 | Set up shared repo, shared folder and multi-agent rulebook | Claude | AGENTS.md, TASKS.md, README.md, _agents/ | 2026-12-20 |

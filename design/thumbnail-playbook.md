@@ -118,6 +118,9 @@ Source: `videos/general-03/remotion-src/src/ThumbsV2.tsx`. Series 02 thumb L (`v
 4. Faces are optional: Science 4 Mass uses big text as the image in 14 of 15 popular thumbnails (one coder, low-grade evidence); Eden and 1of10 find faces nearly as common in flops as in hits. A text-as-image variant (5-7 plain words over one simple object or scene) is a valid Test & Compare arm.
 5. When a face is used, do not hand-code SVG faces (rejected as not premium, 14 Dec). Use AI-generated illustration (allowed without disclosure for thumbnails per YouTube Help 14328491; avoid photoreal people), a CC0 base such as Open Peeps, or a commissioned character sheet. Source: /mnt/project-files/research-pack-2026-12-14/REVIEW-2026-12-14.md section 4.
 
+6. Export 4K natively, never by upscaling: render the vector scene at 3x (headless Chrome `--window-size=1280,720 --force-device-scale-factor=3`, Playwright `deviceScaleFactor: 3`, or Remotion `still --scale=3`). Kerala 02 V5D came out crisp at 277 KB.
+7. Embed Noto Sans Malayalam (700/900 woff2) in standalone HTML/SVG thumbnails, or the text falls back to a thin system font. No emoji in stroked text (renders as an empty box). Details: `design/production-gotchas.md`.
+
 ## 4. Checklist before showing Anees
 
 1. Does the first 5 seconds of the video show the same moment and the same question?

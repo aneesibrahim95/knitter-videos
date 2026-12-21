@@ -92,7 +92,7 @@ Isolation comes from **folder ownership** (section 1a), not from branches.
                        upload/ (UPLOAD_KIT.md, .srt, thumbnail .tsx)          [in git]
   videos/<set>-<NN>/   finished videos, voice clips, SFX, thumbnails            [PC only, not in git]
   design/              brand.md, style-profile.md, g03-g06-pattern.md, thumbnail-playbook.md,
-                       malayalam-narration-patterns.md, thumbnail-research/, knitter-channel/
+                       malayalam-narration-patterns.md, production-gotchas.md, thumbnail-research/, knitter-channel/
   skills/              Claude skill texts (malayalam-video-studio, malayalam-youtube-script, ...)
   style-references/    Malayalam script style models
   tools/               silhouette-video-kit, remotion-lambda, delivery-analysis
@@ -112,6 +112,9 @@ Writing and editing text/code files here is fine. `git pull`/`commit`/`push` are
 topic (from `plans\`) → research + claims table → Malayalam script → design questions to Anees → **native read-aloud by Anees**
 → narration (Claude, ElevenLabs) → Remotion animation timed to the clips (Claude renders in cloud) → captions (.srt) →
 thumbnail + upload kit → Anees uploads to Knitter.
+
+**Technical gotchas:** read `design\production-gotchas.md` before building audio, captions, Shorts or thumbnails (verified fixes for
+Malayalam fonts, ffmpeg limiter, pronunciation, 4K exports).
 
 Good jobs for Antigravity/ChatGPT: research and fact-checking with sources, script drafts, claims tables, thumbnail concepts
 and title options, Remotion/TSX component code (unrendered), SRT/upload-kit drafts, analytics write-ups.
@@ -170,4 +173,4 @@ and title options, Remotion/TSX component code (unrendered), SRT/upload-kit draf
 - `plans/30-episode-evidence-series.md` is an unused duplicate and is deliberately not in the repo.
 
 ---
-Last updated: 20 Dec 2026 (Claude), one shared folder on main
+Last updated: 21 Dec 2026 (Claude): added production-gotchas pointer. Kerala 02 rule changes pending Anees's confirmation.
