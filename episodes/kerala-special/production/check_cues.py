@@ -10,7 +10,7 @@ ORDER = "hsmdwe"
 COUNTS = (5, 10, 7, 14, 14, 4)
 IDS = [f"{c}_{i:02}" for c, n in zip(ORDER, COUNTS) for i in range(1, n+1)]
 SPELLING = {
-    "h_03": ("Instagram", "ഇൻസ്റ്റഗ്രാം"),
+    "h_03": ("Instagram-ൽ", "ഇൻസ്റ്റഗ്രാമിൽ"),
     "s_08": ("UPSC", "യു പി എസ് സി"),
     "m_06": ("WhatsApp", "വാട്സ്ആപ്പ്"),
     "d_06": ("pluralistic ignorance", "പ്ലൂറലിസ്റ്റിക് ഇഗ്നറൻസ്")
