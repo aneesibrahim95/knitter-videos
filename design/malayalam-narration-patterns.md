@@ -46,6 +46,8 @@ What it means for us:
 3. **The pause comes before the connector, not after it.** The words most often heard right after a pause are അതായത്, പക്ഷേ, എന്നാൽ, അങ്ങനെ, അതുകൊണ്ട്, അപ്പൊ, ഈ / ആ. So start a sentence or clip with the connector and do not put a comma after it ("പക്ഷേ അതുകൊണ്ട്...", not "പക്ഷേ, അതുകൊണ്ട്...").
 4. **Runs end on a finite verb**: ആണ്, ഉണ്ട്, കഴിയും, ആയിരിക്കും, വിളിക്കുന്നത്, നോക്കാം. End sentences on the verb; don't trail a phrase after it.
 5. Our rate is already right. Amal at 1.25x with these gaps lands near S4M's ~105–110 words per minute overall.
+6. **Kerala set (21 Dec 2026):** chapter-level takes at 1.10x speech-only with contrast holds (0.40–0.85 s, ~4 earned holds up to 1.55 s), measured from a long-form Malayalam storytelling reference (median pause 0.33 s, P90 0.80 s). Details in AGENTS.md §9.
+7. **English where Kerala says it in English**, in narration and on screen: `Zero Income Test`, not `പൂജ്യം വരുമാന ടെസ്റ്റ്`.
 
 ## The patterns, with real lines
 
