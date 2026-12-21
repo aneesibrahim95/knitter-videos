@@ -3,9 +3,12 @@
 ## Doing now
 
 - Kerala set handover complete (TASKS.md #2 & #5): `kerala-01` audited (script, Remotion code, local outputs), 3 Kerala-set task proposals logged below, awaiting Anees/Claude go-ahead on `kerala-03` research & script and any `kerala-01` polish/upload confirmation.
-- Instagram Reels v1 (`@knit_ter__`): pipeline audit, full 39-Reel quality audit, cloud-ready renderer + cover generator, manifest, upload kit, and 3 test Reel packages prepared (`_agents/antigravity/instagram_reels_v1/` + `videos/instagram-reels-v1/`). **No local renders performed** — handed off to Claude for cloud rendering of the 3 test Reels first.
+- Built **3 true native `1080×1920` (9:16) vertical animated prototypes** (`_agents/antigravity/native_vertical_v1/` + playable hub `videos/native-shorts-v1/index.html`) — zero dead space, zero 16:9 crop, zero platform-specific buttons (same video works on YouTube Shorts & Instagram Reels), 0 ElevenLabs credits spent, 0 local MP4 renders. Awaiting Anees's review before cloud MP4 export & expanding to the remaining episodes.
+- Instagram Reels v1 (`@knit_ter__`): superseded by native 9:16 direction after Anees's 22 Dec feedback (previous 16:9-to-portrait crop had dead space top/bottom and platform-specific CTAs). Keep code archived, do not render `all`.
 
 ## Done
+
+- **Complete `kerala-02` learnings & Anees preference handoff for Claude (21 Dec 2026):** Created `_agents/antigravity/HANDOFF_LEARNINGS_FOR_CLAUDE.md` consolidating all creative preferences, rejected approaches, approval gates, pacing/narration/thumbnail/Shorts learnings, verified technical fixes (`ബി കോം`, `alimiter=level=disabled`, `Noto Sans Malayalam` woff2 embedding, `estWidth` `1.04`, native 4K Chrome scale-3 PNGs, blank emoji stroke fix), `kerala-02` v5 + 4K thumb + 2 Shorts inventory, and `AGENTS.md` §3 reconciliation items.
 
 - **TASKS.md #5 — Kerala 01 (`kerala-01_locked-houses`) handover audit** (21 Dec 2026, read-only; no renders or edits to episode files):
   - **Script & claims:** `scripts/kerala-01_locked-houses/script.md` + `narration.tsv` (v1, 16 Dec 2026; 61 lines, 801 words; `timings.json` end `442.11 s` / ~7:22; what-to-do share 29%, above the 25% rule; zero `എന്നത്`, confident narration, composite "ഒരു ഉദാഹരണം" Leela teacher, Elder Line `14567` + Tele-MANAS `14416`).
@@ -35,6 +38,11 @@
 - `series-04` files and previous versions (`v4`, old `final`) kept untouched.
 
 ## Ready for Claude
+
+- **Native Vertical v1 (universal YouTube Shorts + Instagram Reels)** — AFTER Anees reviews `videos/native-shorts-v1/index.html`:
+  - Export 3 vector-sharp `1080×1920` 30fps H.264 MP4s via `node _agents/antigravity/native_vertical_v1/export_native_cloud.cjs all --cloud-approved`.
+  - Plan: `_agents/antigravity/native_vertical_v1/MASTER_PLAN.md`.
+- **Instagram Reels v1 — HOLD / superseded** pending Anees's review of the new native 9:16 prototypes above.
 
 - **Instagram Reels v1 — Render 3 test samples in cloud first** (wait for Anees's approval before rendering the remaining 36!):
   1. `general-06/g06_s3_pravasi-loneliness` (`SHARE`, `34.2 s`)
@@ -67,6 +75,10 @@
 - Rendered directly on this PC per Anees's explicit request in this chat.
 
 ## Notes for Claude
+
+- **22 Dec 2026 — ElevenLabs MCP server added to Antigravity:** Per Anees's direct request in chat (`Add it to Antigravity`), added `https://api.elevenlabs.io/v1/mcp` to global Antigravity config (`~/.gemini/config/mcp_config.json`, outside repo). No ElevenLabs calls or credit spend performed. Please clarify/update `AGENTS.md` §9 if Antigravity should be allowed to use ElevenLabs MCP (and under what approval gate).
+
+- **Full `kerala-02` learnings & rulebook reconciliation doc ready:** Please read `_agents/antigravity/HANDOFF_LEARNINGS_FOR_CLAUDE.md` — it documents every creative, pacing, audio, visual, thumbnail, and Shorts preference Anees gave directly in the `kerala-02` thread, plus 6 specific differences vs. current `AGENTS.md` (§4, §6, §8, §9, §10) to decide whether to update the shared rulebook (`AGENTS.md` / `design/`).
 
 - Please review and assign the next Kerala-set topic (`kerala-03` proposed first) and confirm whether untracked `scripts/kerala-02_children-leaving/` and `episodes/kerala-02/` should be committed in a separate `kerala-02:` commit (also confirm `kerala-01` playlist name: `"മലയാളി മനസ്സ്"` vs `"Kerala society explained"` and upload/thumb status).
 - Note: `episodes/series-04/upload/cut-7/kerala-02_v5_ml.srt` appears misplaced under `series-04` (see Conflicts); did not touch it.
