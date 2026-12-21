@@ -53,6 +53,7 @@ Anees: "the thumbnails you are giving are too confusing. that people are not cli
 
 ### Concept
 
+0. Write cover words, title and first spoken line together as one promise (`story-and-craft.md` §1). The cover makes the viewer feel a specific emotion; the title makes them want the explanation; the first line pays both off within 5 s.
 1. Build the thumbnail from the video's first 30 seconds. The viewer who clicks must see the promised moment within 5 seconds (MrBeast team; YouTube's accuracy rule; our G02 retention).
 2. One moment, one question. If the concept needs a diagram, a scale, a seesaw, a chart or a metaphor object to explain it, it is too abstract for the thumbnail (Series 02 E, F and G failed this way).
 3. Frame the question on the viewer's own behaviour or feeling where the video does. A thumbnail that asks about the partner ("why is she silent?") attracts people who want to decode the partner, and they leave when the video turns to the viewer's own temperament.
@@ -60,7 +61,7 @@ Anees: "the thumbnails you are giving are too confusing. that people are not cli
 
 ### Faces and characters
 
-1. One or two large faces, each at least a quarter of the frame height. Faces carry the emotion; small faceless figures carry none.
+1. One dominant face, at least a quarter of the frame height. A second face is allowed only as the reaction partner, and it must read as part of the same glance (Series 04 cover, 21 Dec 2026). Faces carry the emotion; small faceless figures carry none.
 2. Expressions must be readable at phone size and must agree with the text. If the text says "she is angry", the angry-looking face must be hers, not his.
 3. Characters must look like the video's characters (same clothing colours, same setting cues) so the click is not a bait-and-switch, while being drawn closer and more expressive than in the video.
 4. Draw characters with care: proportioned heads, eyes with direction, eyebrows that carry the emotion. Clip-art circles with a mouth line look cheap and signal a low-effort video.

@@ -3,6 +3,9 @@ name: malayalam-video-studio
 description: Make Anees's Malayalam YouTube explainer videos as a system. Research the story, setting and visuals, adapt the script, interview Anees on design, agree a brief and style frames, then produce with ElevenLabs and Remotion. Use when he asks to make a video.
 ---
 
+> **Superseded, history only.** An old copy kept under the retired silhouette-video name. The current skill is `skills/malayalam-video-studio/`, and the house rules are in `design/story-and-craft.md` (21 Dec 2026).
+
+
 # Malayalam video studio
 
 A system, not a fixed template. Every video goes through six phases:

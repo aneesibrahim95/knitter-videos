@@ -117,7 +117,12 @@ v1: "ഈ നാല് ശീലങ്ങൾ ഒരു ജ്യോത്സ്�
 - [ ] At least one "-ആറില്ലേ?" or "നമ്മൾ" relatable line per section.
 - [ ] Sentences average 7–10 words; fragments only for lists or punch lines.
 - [ ] Connectors open sentences with no comma after them.
-- [ ] Read it aloud: if Anees would not say it to a friend over tea, rewrite it.
+- [ ] Every line is labelled narration, dialogue (whose), thought or "heard as" in the production notes, never in the TTS text (Series 04, 21 Dec 2026).
+- [ ] Where a pronoun could point to two people or two days, the person or time is named again.
+- [ ] No line only announces that a question is interesting; the question does the work.
+- [ ] Advice is something a person can notice, say or do: `കുറച്ച് സമയം എടുക്കൂ` → `ഇപ്പോ എട്ടര കഴിഞ്ഞു. ഒമ്പത് മണിക്ക് ഞാൻ വരാം. അപ്പോ സംസാരിച്ചാലോ?`
+- [ ] Spoken form differs from display form where needed (written Tele-MANAS, spoken `ടെലി മനസ്സ്`); both are in the cue ledger.
+- [ ] Read it aloud: if Anees would not say it to a friend over tea, rewrite it. Read dialogue as the person in the room: if it sounds like a counsellor lecturing mid-argument, simplify.
 
 ## TTS pronunciation fixes (ElevenLabs eleven_v4, verified by ear)
 

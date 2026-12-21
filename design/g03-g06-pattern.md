@@ -1,3 +1,5 @@
+> **Superseded as the house pattern on 21 Dec 2026 by `story-and-craft.md`.** Kept as evidence: what G03 and G06 did and how they performed. Do not apply the rules below directly.
+
 # The G03 / G06 pattern (what the two well-performing videos share)
 
 Written 16 Dec 2026 for the Series 01 and 02 redo. Source: G03 and G06 narration, design_research, upload kits; Series 01 v2 and Series 02 narration for contrast.

@@ -96,7 +96,7 @@ Follow `malayalam-narration-patterns.md`. In addition:
 ## 10. Packaging and Shorts
 
 1. The thumbnail follows `thumbnail-playbook.md`: one lived moment, one dominant emotional face (a second face only as the smaller reaction partner), 2 to 5 everyday words, a test at 168 px, and a new composition every episode.
-2. The number of Test & Compare versions is set in AGENTS.md §10 and the playbook. Two approved versions currently differ, and Anees will pick one (21 Dec 2026). Either way, every version must be honest to the video and built to the playbook.
+2. Publish one primary thumbnail. Add at most one Test & Compare challenger, which must differ in the idea, and only once the video gets enough impressions for a result. Never a split-screen. (Anees, 21 Dec 2026)
 3. Make at most two Shorts per episode. Each asks a different question that the full episode answers, has a selectable cover frame, and links the episode as its Related video.
 
 ## Change log
