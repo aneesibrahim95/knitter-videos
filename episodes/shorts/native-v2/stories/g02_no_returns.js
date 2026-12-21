@@ -73,7 +73,7 @@
       return r(0, 0, 1080, 1920, grad('#b98a7a', '#5f3f5c')) + rep(9, cell) + low(.5, '#1c0f2c');
     }
     // 8. The uncle has put the paper down
-    return cam(mix(1.1, 1.24, S(t, b, b + 3)), 470, 850, street(t) + bench() + person(t, { look: reena, x: 800, y: 640, k: 1.4, flip: 1, legs: 'stand', mood: 'soft', gaze: .3, seed: 1, near: { x: 60, y: 318, pose: 'rest' }, heldNear: at(20, -40, .9, rolled(0, 0, '#2f8fb0', 8)) }) +
+    return cam(mix(1.1, 1.24, S(t, b, b + 3)), mix(500, 470, S(t, b, b + 3)), 850, street(t) + bench() + person(t, { look: reena, x: 800, y: 640, k: 1.4, flip: 1, legs: 'stand', mood: 'soft', gaze: .3, seed: 1, near: { x: 60, y: 318, pose: 'rest' }, heldNear: at(20, -40, .9, rolled(0, 0, '#2f8fb0', 8)) }) +
       person(t, { look: uncle, x: 340, y: 740, k: 1.52, legs: 'sit', mood: 'regret', gaze: .35, tilt: 3, near: { x: 96, y: 312, pose: 'rest' }, far: { x: 120, y: 318, pose: 'rest' }, heldFar: rot(80, 0, 0, paper()) })) + low(.42, '#3a1a2c');
   });
 })();
