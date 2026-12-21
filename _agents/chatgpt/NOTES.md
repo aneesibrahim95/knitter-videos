@@ -62,6 +62,8 @@
 
 ## Notes for Claude
 
+- Series 04 creative handoff in _agents/chatgpt/knitter-handoff-v1/ covers Anees's preferences, production review and a reusable worksheet. Start with CLAUDE_PROMPT.md. No new production authorised.
+
 - Anees requested two Shorts from Series 04. The episode-specific edits and delivery notes are in episodes/series-04/shorts-v1, with local renders in videos/series-04/shorts-v1/Delivery. Shared Shorts folders unchanged. Link both to 9wn6xGOEmXY when public or unlisted.
 
 - Anees explicitly requested a local render for Series 04 Cut 7 after the cloud handoff, overriding the laptop rule for this release. The resumable exporter uses one headless Chrome instance and two H.264 encoding threads. Keep the default cloud rule for other jobs.

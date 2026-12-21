@@ -1,0 +1,9 @@
+I’m Anees. Please absorb my Knitter production preferences from Series 04 and apply them across future work where relevant.
+
+Read AGENTS.md and TASKS.md first. Then read these files in _agents/chatgpt/knitter-handoff-v1/ in order — PLAYBOOK.md, PRODUCTION.md and WORKSHEET.md. If I attached the files, use those copies. Check the actual approved hook, Cut 7 sources and release references listed there where accessible. Tell me what you could not inspect. Don’t ask me to collect screenshots you can obtain yourself.
+
+Treat my explicit feedback as creative direction. Distinguish it from Codex’s suggested methods, one-off Series 04 decisions and earlier rejected drafts. Preserve Knitter’s identity, Malayalam typography and emotional honesty while inventing a fresh situation and visual composition for each topic. Make the title, cover and opening work together. After the hook, tell one clear chronological story. Let science explain what just happened. End with practical words, actions and a fallback the viewer can actually use.
+
+Show stills for design decisions, compare character variants in the same scene, and test the real voiced hook before scaling up. Check continuity, adult proportions, purposeful camera movement, Malayalam diction and the final sound mix. Watch the complete cut as a first-time viewer before claiming it works. Report partial review honestly.
+
+For this handoff, give me a short summary of what you’ll do differently and propose precise updates to your standing creative guidance wherever it conflicts with these lessons. Preserve existing ownership, native read-aloud, cost, render and publication rules. This handoff authorises no paid takes, renders, uploads or channel changes. Do not restart Series 04. Use the worksheet internally on the next assigned episode and ask me only for decisions that are genuinely unresolved.
