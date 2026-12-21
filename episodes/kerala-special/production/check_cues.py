@@ -8,7 +8,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ORDER = "hsmdwe"
 COUNTS = (5, 10, 7, 14, 14, 4)
-IDS = [f"{c}_{i:02}" for c, n in zip(ORDER, COUNTS) for i in range(1, n+1)]
+IDS = [f"{c}_{i:02}" for c, n in zip(ORDER, COUNTS) for i in range(1, n+1)
+       if (c, i) not in {("d", 5), ("w", 9)}]
 SPELLING = {
     "h_03": ("Instagram-ൽ", "ഇൻസ്റ്റഗ്രാമിൽ"),
     "s_08": ("UPSC", "യു പി എസ് സി"),
@@ -27,7 +28,7 @@ def main():
     args = parser.parse_args()
     with args.file.open(encoding="utf-8-sig", newline="") as stream:
         rows = list(csv.DictReader(stream, delimiter="\t"))
-    source = (HERE.parent / "remotion-src/public/StoryStrip_v7.html").read_text(encoding="utf-8")
+    source = (HERE.parent / "remotion-src/public/StoryStrip_v8.html").read_text(encoding="utf-8")
     boards = json.loads(source.split('type="application/json">',1)[1].split('</script>',1)[0])["shots"]
     require([r["id"] for r in rows] == [b["id"] for b in boards] == IDS, "Unexpected order or missing cues")
     end = 0
@@ -45,6 +46,8 @@ def main():
             require(takes.setdefault(cid[0], row["take"]) == row["take"], f"{cid} inconsistent chapter take")
             start, stop = float(row["start_s"]), float(row["end_s"])
             require(end <= start < stop <= args.voice_duration, f"{cid} invalid voice bounds")
+            require((start, stop) == (board["start_s"], board["end_s"]), f"{cid} strip time mismatch")
+            require(board["startFrame"] == round(start * 30), f"{cid} picture start mismatch")
             end = stop
     for c in ORDER:
         chapter = "\n".join(row["spoken"] for row in rows if row["chapter"] == c)
@@ -53,7 +56,7 @@ def main():
         require(math.isfinite(args.voice_duration) and len(set(takes.values())) == 6, "Expected six distinct chapter takes")
         print(f"Voice bounds checked. Planned picture length at 30 fps = {math.ceil((args.voice_duration+13)*30)} frames")
     else:
-        print("54 rows match the approved strip. No voice timing verified.")
+        print("52 rows match the approved strip. No voice timing verified.")
 
 if __name__ == "__main__":
     main()

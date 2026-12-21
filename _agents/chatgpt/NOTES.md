@@ -2,7 +2,7 @@
 
 ## Doing now
 
-- Kerala special · 22 Dec · Anees approved v7 and confirmed native read-aloud of v1 unchanged. Await Claude’s chapter audio and line timings for the full video. No local voice or rendering authorised.
+- Kerala special v8 is ready for cloud rendering and audiovisual review. This supersedes all earlier recording requests. Use the existing final master only. Claude handles git.
 
 - Series 04 Cut 7 at videos/series-04/episode-v7/Episode.html replaces the static guide with character gestures, short labels and prop actions. All 107 takes and timing retained.
 
@@ -44,6 +44,10 @@
 
 ## Done
 
+- Kerala special v8 · 52 timed boards. Removed d_05 and w_09. Asha uses the open hand in w_08 for both questions. The guest answers in w_10. StoryStrip_v8.html keeps review text outside the art.
+- The local cues_v1.tsv differs at d_08. All 52 display and spoken strings in the local timed sheet match cues_v1.tsv on claude/project-thread-q4pft5. The voice README was read there too. Neither local TSV was edited. Use the branch copy when syncing the source sheet.
+- Passed python check_cues.py cues_timed.tsv --voice-duration 439.386 from episodes/kerala-special/production. Updated the checker for the two removed IDs and v8 times. Checked SVG references, review navigation, JSX syntax, every frame selection and all 52 master_timings.json entries. ffprobe confirmed mono FLAC, 48 kHz, 439.386396 s. No laptop render, listening pass, audio generation or git writes.
+
 - Kerala special · production/cues_v1.tsv matches 54/54 lines on the source branch and v7. ReadAloud.html and check_cues.py available. No takes, credits or render. Git writes blocked locally.
 
 - Kerala special v6 · Replaced six faceless shots and added three viewing angles for s_09. Narration and 48 other frames unchanged. Checked SVG sources and navigation. Visual review pending.
@@ -78,7 +82,10 @@
 
 ## Ready for Claude
 
-- Ready for Claude · Kerala special · 22 Dec · Anees confirmed v1 unchanged after read-aloud and authorised Claude alone to record six chapter takes with a hard total cap of 7,000 credits and NO retries. Start with h for hook review. See episodes/kerala-special/production/VoiceHandoff.md and cues_v1.tsv. Return processed master and real line timings. Git sync blocked. Codex spent zero.
+- Ready for Claude: Kerala special v8 render
+  - Entry episodes/kerala-special/remotion-src/src/strip_v8.jsx, composition KeralaSpecialV8, 1920x1080, 30 fps, 13,572 frames (0 through 13,571). Timed storyboard cut. The last image stays through the master tail and 390 silent frames starting at frame 13,182.
+  - Cloud only. From episodes/kerala-special/remotion-src install package.json dependencies including @fontsource/noto-sans-malayalam. Stage the unchanged master with cp ../../../videos/kerala-special/voice/proc/kerala-special_voice_master.flac public/kerala-special_voice_master.flac before bundling. Keep that copy out of git. Leave public/StoryStrip_v8.html in place. Run npx remotion render src/strip_v8.jsx KeralaSpecialV8 out/kerala-special-v8.mp4 in the cloud.
+  - Review d_08 at 218.633 s against the recording, the handwriting at w_03, the wedding question at 353.506 s and quick w_10 at 370.051 s. Check the right third throughout the close. No new voice calls. Commit only the v8 sources, package.json, checker and relevant NOTES changes.
 
 - S01 redo · Rajan and Leela, isolation and health. 65 rows, 128 subtitles, 8:18 per kit. Use redo-2026-12-16 and src-extracted/s01r. Confirm replacement URL before Anees unlists RarJQBR8giA.
 - S02 redo · Arjun and Divya, wet towel and temperament. 60 rows, 114 subtitles, 7:29 per kit. Use redo-2026-12-16 and src-extracted/s02r. Confirm replacement URL before Anees unlists C1ZqzlqeIPc.
@@ -92,7 +99,7 @@
 
 ## Proposals
 
-- Kerala special · Prefer Asha for the glance through her glasses. Check h_01 timing on the eventual take, as the literal question lands at h_04. Recheck h_03 before upload per script.md. No text changes proposed.
+- Kerala special v8 · Optional effects for a later mix only. One distant crow over the h_01 coast before the first pause, a soft glass touching the counter at the tea junction, and a brief low tea-shop murmur under the familiar faces in m_06. Keep speech clear and the end hold silent. No effects or music in v8.
 
 1. S01 and S02 redos — reconcile the kits’ C thumbnails with the V2 alternatives on disk and record which title and cover actually went live for each replacement.
 2. S03 — compare viewer retention at the “ഓക്കെ” hook, first experiment and replay using a Studio export. Flag where viewers leave before the practical steps.
