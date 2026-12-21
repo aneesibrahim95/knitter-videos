@@ -1,21 +1,26 @@
 # Channel style profile
 
-> **Brand layer first:** read `/mnt/project-files/design/brand.md` before any phase. Its constants (Amal Suresh voice, evidence-first sources, story-led structure, craft signature) and its **quality bar** apply to EVERY video, whatever the visual direction. The per-video design interview only varies things *inside* that layer. Do not ask the brand questions again once brand.md is approved.
+> **Brand layer first:** read `/mnt/project-files/design/brand.md` before any phase. Its constants (voice, typeface, recognisable Kerala moment, readable faces, off-screen evidence, practical help, no music) and the **quality bar** in `quality-control.md` apply to EVERY video, whatever the visual direction. The per-video design interview only varies things *inside* that layer. Do not ask the brand questions again once brand.md is approved.
 
 This is the living record of Anees's design choices. The `malayalam-video-studio` skill reads it before the design interview and appends to it after each video. It holds **defaults, not rules**: Anees can change any of them for any video.
 
-## Current defaults (last updated 30 Nov 2026)
+## Current defaults (last updated 21 Dec 2026)
+
+House story and craft rules: `story-and-craft.md`.
 
 | Area | Default | Status |
 |---|---|---|
 | Voice | ElevenLabs Amal Suresh – Calm (`9vXHtvwThRIkqqC4GqoK`), eleven_v4, ml | Chosen by Anees, 30 Nov 2026 |
 | Visual language | Designed per script. Cinemagic is the starting reference only: "inspired but not the same" (Anees, 30 Nov 2026). Each brief states how the video departs from it. | Per video |
 | Characters, accent colour, verdict devices | Designed per script | Per video (Anees, 30 Nov 2026) |
-| Data | Data inside the scene, teal = men, amber = women, figures to scale | From the General 01 screenplay rules |
+| Characters | Expressive, readable faces at adult proportions whenever emotion carries the story; faceless silhouettes only when it doesn't | Anees, Series 04, 21 Dec 2026 |
+| Data | Only when verified and it fits; inside the scene, never on cards | Series 04 / Kerala 02, 21 Dec 2026 |
+| On-screen text | Short labels for time changes, resets and steps only; Noto Sans Malayalam 900; no slides, badges or series tag | Anees, 21 Dec 2026 |
+| Camera | Stable blocking; each cut reveals something; action before camera move | Series 04, 21 Dec 2026 |
 | Source tags | None on screen; sources in the YouTube description | Anees, 10 Dec 2026 (confident narration rule) |
 | Captions | YouTube SRT, not burned in | Default |
 | Opener / ident | None (Anees, 30 Nov 2026) | Fixed |
-| Music | Synthesised pad placeholder; a real track is preferred | Ask |
+| Music | None. Voice-first mix with motivated sound effects | Anees, 4 Dec 2026, confirmed in Series 04 |
 | Greeting and sign-off line | None (Anees, 30 Nov 2026) | Fixed |
 
 ## Things Anees has said he dislikes
@@ -23,10 +28,17 @@ This is the living record of Anees's design choices. The `malayalam-video-studio
 - Robotic TTS (Sarvam Bulbul, 29 Nov 2026).
 - A fixed, unchangeable signature imposed without asking him (30 Nov 2026).
 - Copying the reference (Cinemagic) instead of improvising on it (30 Nov 2026).
+- "Copy paste": recreating a past episode's room, split screen or layout, or only recolouring it. Also a look that "came from a different YouTube channel" (Series 04, Dec 2026).
+- Adults drawn with child-like proportions; cluttered sets; a new decorative prop in every shot (Series 04 kitchen v1).
+- Multiple timelines, alternate outcomes and unexplained returns (Series 04 Cut 1).
+- A story that ends without practical help (Series 04 Cut 5), and a practical guide where nobody does anything (Cut 6).
+- Formal study interruptions in the middle of an emotional exchange, and vague, generic advice (Series 04 Cuts 2-4).
 - Dull, muted, low-contrast colouring (General 01 style frames, 30 Nov 2026). Use saturated, high-contrast palettes: rich sky gradients, near-black silhouettes, one strong warm light.
 
 ## Per-video design log
 Add one entry per video, newest first: date, video, chosen direction, every answer that differed from the defaults, and Anees's feedback after review.
+
+- **20-21 Dec 2026, Series 04 (emotional flooding), made by Codex:** composite couple Manu & Meera; one rainy evening in a Kerala kitchen at 8:30, told in order after a dialogue hook ("നിന്നെ കല്യാണം കഴിച്ചതാണ്..."); **clean geometric vector world** (Kurzgesagt used only as a reference for clarity), expressive faces (original pair A chosen from six in the same scene), adult proportions, simple kitchen, prop ledger (striped glasses, tea vessel); pill labels for time and steps; Amal for all voices at 1.25x; no music; rain, sink and steps. Cut 7, 7:40, public (youtu.be/9wn6xGOEmXY); cover "എന്നെ കെട്ടിയത് തെറ്റായോ?" with two faces; two Shorts (Regret, Dishes). Took 7 cuts; lessons are in `story-and-craft.md` and `_agents/chatgpt/knitter-handoff-v1/`. **Not a template.** Feedback: approved; retention not yet read.
 
 - **15 Dec 2026, General 06 (pravasi marriage):** design questions asked with recommended defaults; Anees didn't answer, so the defaults were used. Composite couple Faisal (Dubai, 6-man room) & Sajna (Malappuram); new look **"Two time zones"**: a permanent split screen, Dubai room in cool blue (bunk beds, AC, tower lights) against a Kerala verandah in warm amber (tiled roof, palms, bulb), with both clocks shown. The split merges on leave, cracks in the hook, and goes dark when the call ends. Faceless rim-lit figures (G05 Figure), word slabs, no source tags; Amal 1.25x, no music, SFX (AC room, airport, video-call ring, suitcase, glass crack). Thumbnails are photo-real Gemini scenes with text added in the cloud. Feedback: pending.
 

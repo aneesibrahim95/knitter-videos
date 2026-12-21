@@ -22,6 +22,7 @@ General = Claude · Series = ChatGPT/Codex · Kerala society explained = Antigra
 
 | # | Task | Owner | Output paths | Finished |
 |---|------|-------|--------------|----------|
+| 9 | Series 04 learnings merged into house rules (Codex handoff knitter-handoff-v1). All agents: read design/story-and-craft.md, quality-control.md and episode-worksheet.md before your next episode | Claude | AGENTS.md §5/§6/§8/§9/§11, design/story-and-craft.md, quality-control.md, episode-worksheet.md, brand.md, style-profile.md | 2026-12-21 |
 | 2 | Rulebook read + 3 Kerala proposals | Antigravity | _agents/antigravity/NOTES.md | 2026-12-21 |
 | 5 | Kerala 01 handover audit | Antigravity | _agents/antigravity/NOTES.md | 2026-12-21 |
 | 1 | Set up shared repo, shared folder and multi-agent rulebook | Claude | AGENTS.md, TASKS.md, README.md, _agents/ | 2026-12-20 |

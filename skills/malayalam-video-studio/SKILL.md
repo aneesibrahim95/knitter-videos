@@ -1,224 +1,129 @@
 ---
 name: "malayalam-video-studio"
-description: "Make Anees's Malayalam YouTube explainer videos as a system: research story, setting and visuals, adapt the script, interview Anees on design, agree a brief and style frames, then produce with ElevenLabs and Remotion."
+description: "Make Anees's Malayalam Knitter explainer videos: research, promise, script and read-aloud, look stills, story strip, voiced hook, full build in Remotion with ElevenLabs, first-time-viewer QC and release."
 ---
 
-# Malayalam video studio
+# Malayalam video studio (Knitter)
 
-A system, not a fixed template. Every video goes through six phases:
+Every episode is a new story with a new visual idea, built on a fixed identity. The rules live in the repo, so read them first, every time:
 
-1. **Research**: story, setting and visual approach.
-2. **Script adaptation**: rework the script so it plays as a story on screen.
-3. **Design interview**: Anees decides.
-4. **Design brief and style frames**: approve before building.
-5. **Production.**
-6. **Review and learn.**
+- `AGENTS.md`: ownership, git, costs, the laptop rule, voice settings, thumbnails.
+- `design/story-and-craft.md`: what to make (promise, one story in order, science at the "why", repair, viewer guide, faces, camera, sound).
+- `design/quality-control.md`: how a cut is judged. Includes Anees's full first-time watch.
+- `design/episode-worksheet.md`: copy it to `scripts/<ep>/worksheet.md` and keep it current.
+- `design/brand.md`, `design/style-profile.md` (defaults, dislikes, design log), `design/thumbnail-playbook.md`, `design/malayalam-narration-patterns.md`, `design/production-gotchas.md`.
 
-Never skip phases 1–4, even when a "house style" exists. The house style is only a set of defaults. Anees owns the design.
+Past episodes (G03 ink-wash, G06 two time zones, S04 geometric kitchen) are examples. **Never reuse one as a template.** Reusing one, or recolouring an old layout, counts as copying.
 
-Inputs: an approved script from the `malayalam-youtube-script` skill (`scripts/<set>-<NN>_<slug>/script*.md`, latest version). Read these first:
-- `/mnt/project-files/design/style-profile.md`: current defaults, dislikes, and the per-video design log.
-- The kit at `/mnt/project-files/tools/silhouette-video-kit/`, with its README. The PC copy is in `Desktop\Youtube project\tools\`.
+## The decision ladder
 
-## Phase 1. Research (Claude does this before asking anything)
+Each step needs Anees's approval before the next one starts. Ask only about choices that are still open, give one recommendation with reasons, and show pictures rather than descriptions. A direction he has chosen stays chosen unless he changes it or a real defect appears.
 
-The goal is to arrive at the interview with informed options, not blank questions. Write `scripts/<set>-<NN>_<slug>/design_research.md`. Keep it to about two pages.
+### 1. Research and references (before asking anything)
 
-1. **Story and setting research.** What world and story should carry this topic? Find:
-   - Real Kerala and Malayali context for the topic: places, customs, eras, institutions, everyday scenes (a matrimony bureau, a Gulf departure at Kochi airport, a joint family home, a family court corridor, a campus).
-   - Real, documented cases or news events that can serve as a hook. Cite them, and use only what is publicly reported, without naming private individuals.
-   - Historical background that explains why things are as they are.
-   - 2–3 **story frames** that could carry the whole video. For example:
-     - follow one composite character through the problem
-     - a then-vs-now journey across generations
-     - a mystery with clues, where each chapter adds evidence
-     - a day in the life
-     - a myth put on trial
-     - one object (a wedding sari, a letter, a phone) that travels through the story
-   - For each frame: why it fits, which claims it can carry, and the risk (e.g. a composite could be mistaken for a real person).
+Write `scripts/<ep>/design_research.md`, about two pages:
+- Real Kerala context for the topic: places, customs, everyday scenes, publicly reported cases. Never name private individuals.
+- The lived moment and 2-3 candidate story frames, each with why it fits, which claims it can carry, and its risk.
+- 3-5 comparable videos, studied yourself. Use Anees's Chrome, because YouTube is blocked from the cloud. For each, record the first spoken line, what the cover promises, when the promise is paid, how the first explanation arrives, and what the characters do meanwhile. Separate public views from CTR and retention. Never call a design a proven winner on taste.
+- Three qualities to keep, and three compositions or devices to avoid repeating, checked against the design log.
+- Feasibility: what can be drawn in code and what cannot. No image generators and no Gemini.
 
-2. **Script anatomy.**
-   - The emotional arc: where tension, surprise, sadness and relief sit.
-   - The 3–6 key numbers or claims that need a visual.
-   - Candidate metaphors.
-   - Places, people types and time periods that must be shown.
-   - Sensitive content (divorce, abuse, mental health): faces and identifiable people may be inappropriate there.
-3. **Reference scan.**
-   - Find 3–5 well-performing videos on the same topic or format, both Malayalam and English. Use the person's Chrome; YouTube is blocked from the cloud.
-   - For each, note: views and age, length, visual technique, how the hook works in the first 30 s, how numbers are shown, music and pacing, and what feels weak.
-   - Record the evidence: channel, view count, date.
-   - Never claim a tool or technique without evidence such as a description, credits or the channel's own statements. Say when something is an inference.
-4. **Technique options.**
-   - From the scan and the kit, list 2–3 **design directions** that fit this script. Each is one line of style plus one line of why it suits this topic.
-   - Mix and vary across videos. Look at the design log so the channel doesn't repeat itself.
-   - Options include, but are not limited to:
-     - silhouette parallax (current default)
-     - paper-cut layered collage
-     - ink-wash or line-art on textured paper
-     - flat-colour characters with simple faces
-     - isometric miniature-world Kerala
-     - infographic-led with bold typography
-     - documentary-style map and archive look
-     - mixed media (illustration with real photo textures the user supplies)
-     - "the narrator's notebook" hand-drawn reveal
-5. **Evidence check.** Apply the attention and learning rules (below) to each direction, and flag anything that would break them.
-6. **Feasibility.**
-   - For each direction, say plainly what Claude can draw and animate in Remotion code, and what needs external assets.
-   - External assets include AI images, an illustrator, the user's photos, or a licensed music track. Give the cost and who must buy or download them. Claude never buys or downloads; the user does.
+### 2. The promise
 
-## Phase 2. Script adaptation (Claude may rewrite; Anees approves)
+Fill in the worksheet's five entries: cover words and expression, title, first spoken line, what changes in the room, and the question that carries the body. The first line pays off the cover and title within 5 s and works with the screen off. Recommend one. If Anees asks for options, vary the emotional premise, not the colours.
 
-Anees allows changes to the script to make the video more gripping. Work on a copy, `script_vN+1.md` (never overwrite the approved one), and follow the `malayalam-youtube-script` skill's style rules: Science 4 Mass register, spoken Kerala Malayalam, Manglish for technical terms.
+### 3. Script and read-aloud
 
-Allowed:
-- Restructure around the chosen story frame.
-- Write a stronger cold open from a concrete scene or a real reported event.
-- Add a composite character or a recurring setting.
-- Open and close curiosity loops per chapter.
-- Turn abstract lines into scenes.
-- Cut lines that have no visual or story job.
-- Add short scene-setting narration.
-- Shorten for pace.
+Use the `malayalam-youtube-script` skill. Keep the script chronological, label every line by type, and include a claims table. **Anees's native read-aloud is mandatory before any voice is generated.** Show changed lines together with their neighbours.
 
-Not allowed:
-- Changing what a claim says.
-- Adding numbers without a source.
-- Presenting a composite or dramatised scene as a real person or event. Say "ഒരു ഉദാഹരണം" or "imagine…" on screen or in narration.
-- Dropping the honesty and limits sections.
-- Copying lines from reference videos.
+When adapting an existing script, work on a copy (`script_vN+1.md`, plus `CHANGES_vN+1.md` with the before and after of key lines).
+- **Allowed:** restructure around the story, write a stronger cold open, add a composite character, turn abstract lines into scenes, cut lines with no story job, shorten for pace.
+- **Not allowed:** changing what a claim says, adding unsourced numbers, presenting a composite as a real person ("ഒരു ഉദാഹരണം"), or copying lines from reference videos.
 
-Update the claims table: every new or moved claim keeps its source and VERIFY/DATED tags. New facts found in Phase 1 enter only with a source.
+### 4. Look (stills only)
 
-Write `CHANGES_vN+1.md`: each change and why (hook, clarity, story, pace), with the before and after of key lines. Anees approves the script together with the design brief in Phase 4. A human read-aloud of the new lines is still required before voice generation.
+- Show 2-3 clearly different treatments of the same story moment, at the same scale.
+- Show character variants in one fixed scene, with setting, camera, light, action and type held constant. Change only the portraits or proportions being judged.
+- Check adult proportions with a full standing view beside a counter, a door and the partner.
+- Draw everything in code: SVG, Remotion TSX or canvas. Render the stills in the cloud, never on the laptop.
 
-## Phase 3. Design interview (Anees decides)
+### 5. Story strip
 
-Ask in **one message**, at most 11 numbered questions. Each question has:
-- options drawn from the research
-- a recommended option with a one-line reason
-- the current default from the style profile
+Make one still per key time, place, emotional turn, guide step and the ending. Give each its narration line and timecode. This catches confusion before any money is spent. Start the continuity ledger here.
 
-Anees can answer briefly ("1b, 2 default, 3: …") or say "defaults" to accept every recommendation. Use a `request_decision` card only for the single biggest choice: the story frame plus visual direction. Ask follow-ups only where an answer is ambiguous.
+### 6. Voiced hook (paid)
 
-Question bank. Pick the ones that matter for this video. Skip any the style profile already settles, unless the research suggests changing it.
+Get Anees's cost approval for the exact text first. Build the hook with the real voice, timing, animation and scene sound. A silent board does not prove emotional delivery.
 
-1. **Story frame and script changes**: which researched story frame (or none), and whether he accepts the proposed script changes, with a link to `CHANGES_vN+1.md` and the 3 biggest changes summarised.
-2. **Visual direction**: which of the 2–3 researched directions, or a mix.
-3. **Feel**: calm and reflective, urgent and investigative, warm and hopeful, or playful. This drives palette, music and camera speed.
-4. **Characters**:
-   - faceless silhouettes
-   - simple faces
-   - objects and symbols only, no people
-   - an on-screen narrator figure
-   - Anees himself on camera for intro and outro
-5. **Colour**: suggested palette families for this topic, or one he names.
-6. **Data style**:
-   - people-as-units in the scene
-   - objects (houses, boats, coins)
-   - clean infographic moments
-   - number-only typographic hits
-   Also: keep or change the teal/amber gender coding.
-7. **Recurring channel elements**:
-   - opener or ident (idea options, e.g. nilavilakku lamp, a book opening, a Kerala map, his own voice line)
-   - greeting
-   - sign-off line
-   - lower-third or source-tag style
-8. **Text on screen**: minimal (numbers and places), or more (key terms, questions). Burned captions or YouTube SRT.
-9. **Sound**:
-   - voice tone (Amal Suresh calm, or a different read style or voice)
-   - music mood and source: synth placeholder, or a track he downloads
-   - ambience on or off
-10. **Pace and length**: target minutes, cold-open length, chapter count.
-11. **Anything to include or avoid**: references he likes, his photos or footage, sensitive points.
+### 7. Full build (paid)
 
-Record every answer in the design log of `style-profile.md`. When Anees says a choice should become permanent, move it into the defaults table.
+Carry the approved hook's proportions, acting, lighting and rhythm through the middle and the ending.
 
-## Phase 4. Design brief and style frames (approval gate)
+**Voice** (cloud ElevenLabs connector, the default path):
+- Run `account_get_usage` first and report the credits left.
+- `creative_create_flow` once. Then, per sentence, `creative_generate_speech` with the Amal Suresh voice (`9vXHtvwThRIkqqC4GqoK`, confirm it via `creative_list_voices`), `eleven_v4`, `{"language_code":"ml"}`, `generations_count` 1 and the `flow_id`.
+- Poll `creative_get_flow_run_status`. **Never re-call generate to retry**, because it charges again.
+- Download through `fallback_download_url`.
+- If the cloud connector is unavailable, fall back to the laptop over Remote Control (`tools/silhouette-video-kit/pc/tts_elevenlabs.py`). This is TTS only, never a render.
 
-1. Write `design_brief.md`: chosen story frame, chosen direction, palette, characters, data style, recurring elements, sound, pace, and the shot list (one row per narration sentence: scene type, palette, camera, data visual, on-screen text ≤5 words, transition, sound cue, gap).
-2. Render **2–3 style frames**, full-quality stills of real moments from this script in the chosen direction. Attach them. A 10-second moving test is better when the direction is new to the channel.
-3. Ask for approval of the adapted script and the frames together, or for changes. Do not generate the voice or start full production until both are approved.
+**Assemble:**
+- Trim the leading and trailing silence of each clip, then apply `atempo=1.25`.
+- Pauses go only between clips: 0.6 s normally, 1.0 s after a question or a reveal, 1.8 s at a chapter turn. Adjust by ear.
+- Never cut a clip at its internal pauses.
+- The Kerala set uses its own chapter-take trial (AGENTS.md §9).
 
-## Phase 5. Production
+**Cue ledger:** id, speaker or line type, display line, spoken form, take, cost, approval, and whether it was heard in the mix. Reuse approved takes wherever the wording fits.
 
-**Voice.**
-- `api.elevenlabs.io` is blocked from the cloud. Start Remote Control on `C:\Users\anees\Desktop\Youtube project`.
-- Have it run `py tools\silhouette-video-kit\pc\tts_elevenlabs.py <narration.tsv> <out>`.
-  - `narration.tsv` is `s01<TAB>text`, one sentence per line, with numbers written as spoken Malayalam words.
-  - The key comes from the user env `ELEVENLABS_API_KEY`. Never print it.
-- Cost: about 0.37 credits per character on eleven_v4. A 10-minute script is about 8–9 k of the 40 k monthly credits. Report what's left.
-- Stop Remote Control, then `device_stage_files` the clips.
-- **Anees must listen for mispronunciations** before animation timing is final. Regenerate only the bad lines with `--only s07,s12`. Fix a word by respelling it in the TSV.
+**Build:**
+- Remotion 4.0.547.
+- Derive all timing from the clip timings. Never hard-code seconds.
+- Start from stable blocking. Each cut reveals a reaction, a detail, a new time or a changed relationship. Give people purposeful actions before moving the camera.
+- Labels only for a time change, a reset or a step, in Noto Sans Malayalam 900, never squeezed.
+- Keep the continuity ledger current.
 
-**Assemble.**
-- `cloud/assemble_voice.py` gives `voice.wav` and `timings.json`.
-- Set the gap before each sentence: 0.3 s default, 0.5 before a reveal, 0.8–1.2 before a chapter.
-- Compute all cuts and events from `timings.json`, never hard-coded seconds.
+**Mix:**
+- No music.
+- Low room tone, plus only motivated effects (generated with the ElevenLabs connector or the kit's `sfx_elevenlabs.py`).
+- Voice about -16 LUFS, true peak at or below -1.5 dBTP.
+- Follow the limiter note in `production-gotchas.md`.
 
-**Build.**
-- Use Remotion 4.0.547. Copy the kit and run `npm ci`. Use `ExampleColdOpen.tsx` as the pattern: depth `Layer`, `Glow`, `Haze`, `BigNumber`, `LocationTag`, `Fade`, and the `setTiming(props)` approach.
-- `art.tsx` is the motif library: people, palms, grass, hills, clouds, birds, hall, pandal, Kerala house, vallam, water, rain, stars, nilavilakku, phone glow, bus.
-- A new direction needs new primitives. Build them as reusable components and test them on the Gallery composition.
-- Save new motifs back to the kit so the library grows.
-- Use seeded `random()` only.
+**Render:** in the cloud only, using Remotion Lambda or the cloud box with `/opt/pw-browsers` chrome-headless-shell. Settings: `--codec=h264 --crf=22`. Deliver the master plus the SRT to `videos/<ep>/` on the PC.
 
-**Music and mix.**
-- Use the track Anees supplied, or `cloud/music_pad.py` (moods: tension, reflective, hopeful, night) as a placeholder.
-- `cloud/mix.sh` sets voice −16 LUFS and music about −29 LUFS ducked.
+### 8. QC, then release, then Shorts
 
-**QA.**
-- Render a contact sheet at every sentence start + 1 s, and check:
-  - text is legible
-  - nothing clipped
-  - no figure blobs
-  - counters end on the exact sourced number
-  - a source tag is on every number
-  - the brief is followed
-  - the variety rules below hold
-- Check with `ffprobe` that video and audio durations match.
-- Claude cannot hear audio. Say so.
+- Run `design/quality-control.md`. You do the picture-only review, compare the final mix against the cue ledger with speech-to-text (`creative_transcribe_audio`), and run the technical checks. **Anees does the full first-time watch and the listening.** You cannot hear audio, so say so.
+- Never write "flows well" or "works" before his watch.
+- Keep a review log in `scripts/<ep>/review_log.md`.
+- Release: final MP4, thumbnail (from the playbook: one primary, plus at most one Test & Compare challenger, never a split-screen), Malayalam-first title, description, chapters from the final timing, SRT, pinned comment and end screen. Uploading, publishing, pinning, replacing and deleting each need Anees's authority.
+- Shorts: at most two, each a different question that the episode answers, with a cover-worthy frame and Related video set to the episode.
 
-**Render.**
-- `--codec=h264 --crf=22 --concurrency=4` with `/opt/pw-browsers` chrome-headless-shell.
-- Delivery copy: CRF 25, AAC 160k, `+faststart`, under 25 MB per file for `device_commit_files`. Split if needed.
-- Save to `/mnt/project-files/videos/<set>-<NN>/` and the PC's `Desktop\Youtube project\videos\<set>-<NN>\`, with the SRT.
+## Review and learn
 
-## Phase 6. Review and learn
+- After Anees watches, ask two things: what to fix in this video, and what should change for future ones.
+- Log his answers in the design log in `style-profile.md`.
+- Send rule changes to `story-and-craft.md` through a pull request. Separate permanent preferences from one-episode decisions.
+- Read the 7-day retention, and record observed data separately from hypotheses.
 
-- After Anees watches it, ask two things: what to fix in this video, and what should change for future videos.
-- Apply fixes. Log his feedback in `style-profile.md`, under dislikes or as new defaults.
-- The next interview should be shorter because the profile has learned.
+## Attention and learning evidence
 
-## Attention and learning rules (evidence-graded)
-
-**Strong evidence** (Mayer 2023, APA chapter, median d from meta-analyses):
-- **Temporal contiguity, d = 1.31.** The visual appears as the word is spoken. Key numbers land within ±0.3 s.
-- **Coherence, d = 0.86.** Cut irrelevant decoration and facts.
+**Strong** (Mayer 2023, APA chapter, median d from meta-analyses):
+- **Temporal contiguity, d = 1.31.** Show the visual as the word is spoken.
+- **Coherence, d = 0.86.** Cut decoration and facts that don't serve the story.
 - **Signaling, d = 0.70.** Highlight the one thing that matters.
 - **Personalization, d = 1.00.** Use a conversational register.
 - **Voice, d = 0.74.** A human-sounding voice beats a robotic one.
-- **Redundancy, d = 0.10.** Little gain from text that repeats narration.
+- **Redundancy, d = 0.10.** Little is gained from labels that repeat the narration.
 
-**Moderate evidence:**
-- Guo, Kim & Rubin 2014 (6.9 M edX sessions): shorter videos and informal delivery hold attention. MOOC context, not YouTube.
-- Loewenstein's information-gap theory: open a specific question the viewer can name, then close it.
+**Moderate:**
+- Guo, Kim & Rubin 2014: informal delivery and no padding hold attention. This is from MOOCs, not YouTube.
+- Information gap: open a specific question the viewer can name, then close it.
 
-**Weak evidence** (creator lore; test against our own retention graphs):
-- The strongest concrete scene goes in the first 30 s.
-- Change the visual every 4–8 s.
-- Put a pattern interrupt every 60–90 s: palette change, silence beat, direct question, or a new scene type.
+**Weak** (creator lore, so test it against our retention): the strongest concrete scene goes in the first 30 s. The old rules about changing the visual every 4-8 s, a camera event every 10 s, and a pattern interrupt every 60-90 s are **retired**. Stable blocking with purposeful action worked better (Series 04).
 
-**Variety rules** (any direction):
-- One idea per shot, 3–8 s.
-- No shot over 10 s without a camera event.
-- No scene type or palette twice in a row.
-- At least 8 distinct scene types per 10 minutes.
-- The big pull-back reveal at most 3 times.
+## Honest limits
 
-## Honest limits (say them when they matter)
-
-- Claude-drawn art is code-built vector, clean but simpler than a studio illustrator's. Characters can walk and sway, not act. Detailed faces and expressions need external illustration.
-- No real people's likenesses, and no news footage (copyright).
-- The synth music is a placeholder.
-- Render time is about 2 minutes per 30 s.
-- ElevenLabs Malayalam can mispronounce names, so a human listen is required.
+- No real people's likenesses and no news footage.
+- Art drawn in code is clean vector. Faces can act through eyes, brows, mouth, hands and posture, but it is simpler than a studio illustrator's work.
+- AI agents cannot hear audio. The listening is Anees's.
+- ElevenLabs Malayalam can mispronounce names, numbers and abbreviations. Keep the spoken form separate from the display form, and listen in context.
+- Credits are limited (starter plan). Plan takes so that a fix stays cheap.
