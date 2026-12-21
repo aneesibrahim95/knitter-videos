@@ -36,6 +36,10 @@ Fill in the worksheet's five entries: cover words and expression, title, first s
 
 Use the `malayalam-youtube-script` skill. Keep the script chronological, label every line by type, and include a claims table. **Anees's native read-aloud is mandatory before any voice is generated.** Show changed lines together with their neighbours.
 
+When adapting an existing script, work on a copy (`script_vN+1.md`, plus `CHANGES_vN+1.md` with the before and after of key lines).
+- **Allowed:** restructure around the story, write a stronger cold open, add a composite character, turn abstract lines into scenes, cut lines with no story job, shorten for pace.
+- **Not allowed:** changing what a claim says, adding unsourced numbers, presenting a composite as a real person ("ഒരു ഉദാഹരണം"), or copying lines from reference videos.
+
 ### 4. Look (stills only)
 
 - Show 2-3 clearly different treatments of the same story moment, at the same scale.
@@ -100,8 +104,25 @@ Carry the approved hook's proportions, acting, lighting and rhythm through the m
 - Send rule changes to `story-and-craft.md` through a pull request. Separate permanent preferences from one-episode decisions.
 - Read the 7-day retention, and record observed data separately from hypotheses.
 
+## Attention and learning evidence
+
+**Strong** (Mayer 2023, APA chapter, median d from meta-analyses):
+- **Temporal contiguity, d = 1.31.** Show the visual as the word is spoken.
+- **Coherence, d = 0.86.** Cut decoration and facts that don't serve the story.
+- **Signaling, d = 0.70.** Highlight the one thing that matters.
+- **Personalization, d = 1.00.** Use a conversational register.
+- **Voice, d = 0.74.** A human-sounding voice beats a robotic one.
+- **Redundancy, d = 0.10.** Little is gained from labels that repeat the narration.
+
+**Moderate:**
+- Guo, Kim & Rubin 2014: informal delivery and no padding hold attention. This is from MOOCs, not YouTube.
+- Information gap: open a specific question the viewer can name, then close it.
+
+**Weak** (creator lore, so test it against our retention): the strongest concrete scene goes in the first 30 s. The old rules about changing the visual every 4-8 s, a camera event every 10 s, and a pattern interrupt every 60-90 s are **retired**. Stable blocking with purposeful action worked better (Series 04).
+
 ## Honest limits
 
+- No real people's likenesses and no news footage.
 - Art drawn in code is clean vector. Faces can act through eyes, brows, mouth, hands and posture, but it is simpler than a studio illustrator's work.
 - AI agents cannot hear audio. The listening is Anees's.
 - ElevenLabs Malayalam can mispronounce names, numbers and abbreviations. Keep the spoken form separate from the display form, and listen in context.

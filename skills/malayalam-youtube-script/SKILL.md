@@ -32,6 +32,24 @@ Topics in the sample: motors and generators, India's 3-stage nuclear programme, 
 4. **Kerala context.** S4M anchors abstract topics in local reality: Idukki and Mullaperiyar dams, KSEB-style generators, Kerala scam calls, seeing a psychiatrist being taboo "നമ്മുടെ നാട്ടിൽ". Swap US examples for Kerala ones and say when a finding comes only from Western samples.
 5. **Respect the viewer's intelligence.** S4M never talks down, never mocks, never says "if you believe X, leave". Correct misconceptions by explaining, not by ridicule.
 
+## What Science 4 Mass does well (measured, 28 videos)
+
+Use these for explaining. Do not copy the structure: S4M runs 11 to 25 minutes, opens with a greeting and closes with a signature line.
+
+| Feature | Science 4 Mass | Note for Knitter |
+|---|---|---|
+| Pace | about 111 spoken words per minute | Knitter runs Amal at 1.25x |
+| നമ്മൾ / നമുക്ക് | 7.3 / 4.0 per 1,000 words | Same |
+| നിങ്ങൾ | 1.4 per 1,000 words | Mainly in the hook and the closing question |
+| ഞാൻ | 0.8 per 1,000 words | Same |
+| അതായത് | 4.5 per 1,000 words | Use sparingly |
+| പക്ഷേ + എന്നാൽ | 7.5 per 1,000 words | Contrast turns |
+| കേട്ടോ, slang, sarcasm | none | None |
+
+**How S4M explains a concept:** the term, then a plain definition, then one everyday analogy, then the consequence. For example: dopamine is what makes a monkey climb to the highest branch for a second mango, and seeing a psychiatrist is like seeing a doctor for sugar. To head off confusion, it voices what the viewer is probably thinking: "...എന്നായിരിക്കും പലരും ഇപ്പോൾ ചിന്തിക്കുന്നത്. അവിടെയാണ് നമ്മുടെ ധാരണകൾ തെറ്റാവുന്നത്." To avoid overclaiming, it adds nuance: "ഒരു പരിധിവരെ ഈ ധാരണ ശരിയാണ്. എന്നാൽ..."
+
+**A useful hook pattern:** everyday feelings, then the reveal. "അടുത്ത സുഹൃത്തിന്റെ കൂടെ സമയം ചെലവഴിക്കുമ്പോൾ ഒരു സന്തോഷം തോന്നാറില്ലേ?... ഇതിനൊക്കെ കാരണം തലച്ചോറും ചിന്തകളും മാത്രമാണെന്ന് വിചാരിച്ചാൽ നമുക്ക് തെറ്റി." In Knitter, the hook should be a concrete moment inside a Kerala home rather than a general feeling.
+
 ## Language rules
 
 **Register.** Clean, standard spoken Malayalam: the language of a good teacher, not of a news bulletin and not of street slang. Full grammatical sentences. No കേട്ടോ, no slang, no sarcasm. Use Malayalam science words where they exist and are understood (പ്രതിരോധശേഷി, രാസവസ്തുക്കൾ, പ്രചോദനം, താരാപഥം, അണുവായുധം).
