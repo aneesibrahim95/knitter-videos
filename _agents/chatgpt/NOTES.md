@@ -2,6 +2,8 @@
 
 ## Doing now
 
+- Kerala special · 22 Dec · Anees approved v7 and confirmed native read-aloud of v1 unchanged. Await Claude’s chapter audio and line timings for the full video. No local voice or rendering authorised.
+
 - Series 04 Cut 7 at videos/series-04/episode-v7/Episode.html replaces the static guide with character gestures, short labels and prop actions. All 107 takes and timing retained.
 
 - Series 04 Cut 6 at videos/series-04/episode-v6/Episode.html (7:40). Four-step ending at 5:03. Reviewed all Cut 5 takes and sampled visuals. Of 26 approved takes, x01 had unclear diction and was replaced by an on-screen thought.
@@ -42,6 +44,32 @@
 
 ## Done
 
+- Kerala special · production/cues_v1.tsv matches 54/54 lines on the source branch and v7. ReadAloud.html and check_cues.py available. No takes, credits or render. Git writes blocked locally.
+
+- Kerala special v6 · Replaced six faceless shots and added three viewing angles for s_09. Narration and 48 other frames unchanged. Checked SVG sources and navigation. Visual review pending.
+
+- Kerala special v5 · Anees requested varied anonymity. Side silhouettes, hands and viewpoint shots replace ten rear views. Only s_05 retains one. Narration unchanged.
+
+- Kerala special v4 · Anees confirmed anonymity. Reworked the 11 shared scenes with everyday clothes and other people. Opens on all 54. SVGs, controls and unchanged narration checked. No local render.
+
+- Kerala special v3 · Added an anonymous, upbeat young man seen from behind in 11 ground-level frames. Checked SVG structure, review filters and all 54 unchanged narration lines. No visual render.
+
+- Kerala special v2 · Anees requested no coconut-tree climbing scenes. Replaced h_01, h_03 and e_02. Verified 54 SVG sources, unchanged narration and 51 unchanged boards. No visual render.
+
+- Kerala special · 54 static storyboards in episodes/kerala-special/remotion-src/public/StoryStrip_v1.html with v1 cue text. Checked distinct SVG sources, references, JSX, chapters and navigation. No local render or visual QC.
+
+- Kerala special v5 · Added six palettes (5–10) and pair comparison. JSX and 363 selector combinations checked without rendering. Git writes still blocked.
+
+- Kerala special v4 · Four palettes for each v3 reader, with original colours available for comparison. Checked 18 selector states, SVG references and JSX syntax. No visual review or local rendering.
+
+- Kerala special v3 · Three original fictional adult readers and four new watchers at one locked junction. No likeness, narration or render.
+
+- Kerala special v2 · Rebuilt the junction using Series 04 Cut 7 geometric proportions and expressions. The two views vary how closely the watchers surround the reader.
+
+- Kerala special 4a–b · worksheet and three same-scale junction looks. Compared all 54 read-aloud lines against TSV on claude/project-thread-q4pft5. JSX syntax, SVG references and selector logic checked. No visual QC yet.
+
+- 2026-12-21 · Tasks #3 and #4. Reviewed Series 01–03 scripts, shot lists, playback code and kits. All 235 narration rows match the PC copies and have timing entries. Final MP4s present. No playback or Studio verification.
+
 - Series 04 Shorts custom cover SVGs in episodes/series-04/shorts-v1/covers. Existing Shorts remain linked and unchanged. Mobile frame picks at 15.7 s (regret) and 8.5 s (dishes).
 
 - Full approved audio complete. 114 cues across eight chapters with the 14 original takes, 99 new takes and one reused take. Do not regenerate.
@@ -49,6 +77,12 @@
 - Series 04 emotional flooding — Anees selected the title and thumbnail copy. Opening and voice directions saved in scripts/series-04_emotional-flooding/. Body, claims table and read-aloud pending. No narration or render requested.
 
 ## Ready for Claude
+
+- Ready for Claude · Kerala special · 22 Dec · Anees confirmed v1 unchanged after read-aloud and authorised Claude alone to record six chapter takes with a hard total cap of 7,000 credits and NO retries. Start with h for hook review. See episodes/kerala-special/production/VoiceHandoff.md and cues_v1.tsv. Return processed master and real line timings. Git sync blocked. Codex spent zero.
+
+- S01 redo · Rajan and Leela, isolation and health. 65 rows, 128 subtitles, 8:18 per kit. Use redo-2026-12-16 and src-extracted/s01r. Confirm replacement URL before Anees unlists RarJQBR8giA.
+- S02 redo · Arjun and Divya, wet towel and temperament. 60 rows, 114 subtitles, 7:29 per kit. Use redo-2026-12-16 and src-extracted/s02r. Confirm replacement URL before Anees unlists C1ZqzlqeIPc.
+- S03 · Public per task board. Sneha and Rahul, rejection sensitivity. 110 rows, 171 subtitles, 10:05. Source in remotion-src/src. Check the 9:50–10:05 end screen for S04 once available. No production requested for S01–03.
 
 - Series 04 Cut 7 exported locally by request to videos/series-04/episode-v7/local-v4/Knitter-Series-04.mp4 and Thumbnail.png (cover-v4). 13,808 frames at 1080p30, 460.267 s, -17 LUFS. No cloud export needed.
 
@@ -58,9 +92,27 @@
 
 ## Proposals
 
+- Kerala special · Prefer Asha for the glance through her glasses. Check h_01 timing on the eventual take, as the literal question lands at h_04. Recheck h_03 before upload per script.md. No text changes proposed.
+
+1. S01 and S02 redos — reconcile the kits’ C thumbnails with the V2 alternatives on disk and record which title and cover actually went live for each replacement.
+2. S03 — compare viewer retention at the “ഓക്കെ” hook, first experiment and replay using a Studio export. Flag where viewers leave before the practical steps.
+3. S05 — prepare a claims table on shame, guilt and apologies for the planned episode. Check whether the evidence supports causation before choosing the hook.
+
 ## Conflicts
 
+- Kerala special · Local .git denies FETCH_HEAD and index.lock. Pull, fetch and staging blocked. Current rules/design read on GitHub main, script v1 read from Claude’s branch. Sync only episodes/kerala-special and these new NOTES entries. Preserve unrelated pre-existing NOTES edits.
+
+- 2026-12-21 · #3 Git smoke test blocked. This session has read-only access to .git and cannot create index.lock. Handover saved locally. Commit and sync only this NOTES.md from a writable session.
+
+- Found an unrelated untracked kerala-02_v5_ml.srt under episodes/series-04/upload/cut-7. Left untouched and excluded from the commit. Confirm ownership before packaging.
+
 ## Notes for Claude
+
+- Anees requested a change of character style and a different cast from S04. The v3 reader is a fictional bystander, separate from the biographical subject.
+
+- Anees wants the same Kurzgesagt-inspired geometric style as Series 04 for this special. Keep the new setting and framing. No local render permission.
+
+- 21 Dec · Anees directly assigned Codex this Kerala special through the look gate, worksheet under episodes/kerala-special. He authorised reading local K02 code. Script merge remains Claude’s. No laptop or voice exception.
 
 - Series 04 creative handoff in _agents/chatgpt/knitter-handoff-v1/ covers Anees's preferences, production review and a reusable worksheet. Start with CLAUDE_PROMPT.md. No new production authorised.
 

@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Varkala · Colour studies</title>
+<style>
+*{box-sizing:border-box}body{background:#15191c;color:#faf5e7;font:15px system-ui;margin:auto;padding:18px 3vw;max-width:1600px}
+header,nav,.legend,footer{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header,.legend,footer{justify-content:space-between}h1{font-size:21px;margin:0;font-weight:600}
+button{font:inherit;cursor:pointer;color:inherit;background:transparent;border:1px solid #555c5d;padding:7px 15px;border-radius:22px}
+button[aria-pressed=true]{color:#15201f;background:#f2e7cd;border-color:transparent}button:focus-visible,button:hover{outline:2px solid #76d4c3;outline-offset:2px}
+#tones{margin:14px 0}select{font:inherit;padding:6px;border-radius:7px;border:1px solid #60696f;background:#232b30;color:#fff}label{font-size:14px;color:#cfcabf}main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+main.single{grid-template-columns:1fr;max-width:min(100%,132vh);margin:auto}
+.card{padding:0;border:0;text-align:left;border-radius:8px;overflow:hidden;background:#22292d;display:block;width:100%}
+svg{display:block;width:100%;height:auto}.legend{padding:10px 13px}small{display:block;color:#bac2c3;margin-top:2px}
+i{display:inline-block;width:22px;height:22px}footer{color:#bbc1bd;margin-top:16px;font-size:13px}
+@media(max-width:760px){main{grid-template-columns:1fr}button{padding:6px 11px}header{gap:12px}i{width:15px;height:15px}}
+</style>
+<header><h1>Varkala junction · 7 AM</h1><nav id="people" aria-label="Reader"><button>Asha</button><button>Ravi</button><button>Nila</button></nav></header>
+<nav id="tones" aria-label="View"><button>Six new colours</button><button>All ten</button><button>Compare two</button><button>Original</button>
+<label>Left <select id="left"><option value="1">1 · Arabian Sea</option><option value="2">2 · Laterite</option><option value="3">3 · Blue hour</option><option value="4">4 · Palm grove</option><option value="5">5 · Kasavu</option><option value="6">6 · Hibiscus</option><option value="7">7 · Cobalt coast</option><option value="8">8 · Monsoon</option><option value="9">9 · Jacaranda</option><option value="10">10 · Copper dawn</option><option value="0">Original</option></select></label><label>Right <select id="right"><option value="1">1 · Arabian Sea</option><option value="2">2 · Laterite</option><option value="3">3 · Blue hour</option><option value="4">4 · Palm grove</option><option value="5">5 · Kasavu</option><option value="6">6 · Hibiscus</option><option value="7">7 · Cobalt coast</option><option value="8">8 · Monsoon</option><option value="9">9 · Jacaranda</option><option value="10">10 · Copper dawn</option><option value="0">Original</option></select></label></nav>
+<main aria-live="polite"></main>
+<footer>Pick a scene to enlarge it. Pick it again to return.<span>A/B/C reader · Esc back</span></footer>
+<template id="source">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-look="A" data-palette="1" role="img" aria-label="A reader pauses with a book at a tea shop as neighbours look over">
+<style>
+svg[data-palette="5"]{--p-sky:#babdb8;--p-mid:#ece3ce;--p-air:#fff6dc;--p-foam:#accac4;--p-sea:#597d82;--p-sand:#ead9ae;--p-lane:#c4ae85;--p-tile:#a47143;--p-light:#d5a24f;--p-wood:#614c37;--p-leaf:#333c38;--p-mist:#82857b;--p-dusk:#515954;--p-deep:#252d2d;--p-jacket:#f9eac5;--p-fold:#b59454;--p-linen:#fff9df;--p-trim:#bd9452;--p-scarf:#555d53;--p-scarfShade:#292f2b;--p-blouse:#e1ba68;--p-book:#aa392d;--p-spine:#702b23;--p-gold:#f1bf46;--p-skin:#c77c52;--p-cheek:#aa573f;--p-shadow:#814337;--p-hair:#211f22;--p-curl:#47433e;--p-silver:#9e9b90;--p-glass:#9a968a;--p-tab:#f7d274}
+svg[data-palette="6"]{--p-sky:#b9799d;--p-mid:#f0abc0;--p-air:#ffe2c8;--p-foam:#a4e1d7;--p-sea:#418e92;--p-sand:#f9c7a8;--p-lane:#e69c88;--p-tile:#b23c63;--p-light:#e96673;--p-wood:#772b48;--p-leaf:#422349;--p-mist:#926788;--p-dusk:#613760;--p-deep:#321c39;--p-jacket:#35cab3;--p-fold:#116867;--p-linen:#fde6cb;--p-trim:#c88775;--p-scarf:#b53864;--p-scarfShade:#772550;--p-blouse:#68cbbb;--p-book:#df355b;--p-spine:#822149;--p-gold:#ffc760;--p-skin:#d7855b;--p-cheek:#b35b47;--p-shadow:#8e4238;--p-hair:#291a2c;--p-curl:#58334e;--p-silver:#ad8792;--p-glass:#b9949e;--p-tab:#74edd3}
+svg[data-palette="7"]{--p-sky:#498ada;--p-mid:#9acff0;--p-air:#fff1cd;--p-foam:#58d5e8;--p-sea:#1465af;--p-sand:#ffe4af;--p-lane:#e4b079;--p-tile:#f57531;--p-light:#ffaa4e;--p-wood:#a84230;--p-leaf:#163c6e;--p-mist:#557fa8;--p-dusk:#2c5789;--p-deep:#102a52;--p-jacket:#ff8a3d;--p-fold:#c04829;--p-linen:#fff9ee;--p-trim:#95bed3;--p-scarf:#2660ad;--p-scarfShade:#162f6d;--p-blouse:#ffa84a;--p-book:#1268c4;--p-spine:#122d67;--p-gold:#ffc142;--p-skin:#d7824d;--p-cheek:#b75c3c;--p-shadow:#893e32;--p-hair:#162037;--p-curl:#354663;--p-silver:#8b9cae;--p-glass:#749ebb;--p-tab:#ff9b33}
+svg[data-palette="8"]{--p-sky:#607783;--p-mid:#a2b7bf;--p-air:#dbe2d8;--p-foam:#92c1c0;--p-sea:#446e7b;--p-sand:#c9bbb0;--p-lane:#918e8a;--p-tile:#886562;--p-light:#b18a74;--p-wood:#674642;--p-leaf:#183d43;--p-mist:#668085;--p-dusk:#36565e;--p-deep:#172f39;--p-jacket:#73ac9b;--p-fold:#32635d;--p-linen:#e0e1cd;--p-trim:#99ab99;--p-scarf:#527771;--p-scarfShade:#2d474b;--p-blouse:#bc8262;--p-book:#f2b531;--p-spine:#a46619;--p-gold:#efbb49;--p-skin:#cc8053;--p-cheek:#aa563f;--p-shadow:#813c32;--p-hair:#19232b;--p-curl:#3f5158;--p-silver:#98a4a5;--p-glass:#7f9898;--p-tab:#175b61}
+svg[data-palette="9"]{--p-sky:#9682ce;--p-mid:#cebce7;--p-air:#fde3ce;--p-foam:#bbe1cd;--p-sea:#5999a3;--p-sand:#f1c7b2;--p-lane:#cb9da2;--p-tile:#995181;--p-light:#c2799e;--p-wood:#613d66;--p-leaf:#38315c;--p-mist:#85729d;--p-dusk:#574775;--p-deep:#30254e;--p-jacket:#c8dc7f;--p-fold:#6a843f;--p-linen:#f7eedb;--p-trim:#b4ac7e;--p-scarf:#995395;--p-scarfShade:#5d346d;--p-blouse:#d5da8d;--p-book:#b63c69;--p-spine:#752047;--p-gold:#f9ce6c;--p-skin:#d48154;--p-cheek:#b45940;--p-shadow:#883b35;--p-hair:#241b37;--p-curl:#4a395e;--p-silver:#a498b3;--p-glass:#9588af;--p-tab:#d8ee8b}
+svg[data-palette="10"]{--p-sky:#cb7545;--p-mid:#f9ac5f;--p-air:#ffe6ac;--p-foam:#82c4bc;--p-sea:#267e81;--p-sand:#f9c480;--p-lane:#c37b45;--p-tile:#9c432a;--p-light:#dd7137;--p-wood:#6b3122;--p-leaf:#412e28;--p-mist:#996348;--p-dusk:#653f32;--p-deep:#34241f;--p-jacket:#21b5b0;--p-fold:#0b6268;--p-linen:#fff2cc;--p-trim:#d79c5b;--p-scarf:#0e8686;--p-scarfShade:#184d51;--p-blouse:#f1ae5e;--p-book:#04a5aa;--p-spine:#075957;--p-gold:#ffc45a;--p-skin:#c77646;--p-cheek:#a85133;--p-shadow:#7d3828;--p-hair:#261d1e;--p-curl:#513330;--p-silver:#9f8776;--p-glass:#a7805b;--p-tab:#ffd271}
+svg[data-palette="1"]{--p-sky:#78bfc7;--p-mid:#bce1ce;--p-air:#ffe7b5;--p-foam:#91e5d2;--p-sea:#30899b;--p-sand:#f7cd91;--p-lane:#d99866;--p-tile:#bd5842;--p-light:#f88b51;--p-wood:#853f35;--p-leaf:#184f52;--p-mist:#648d87;--p-dusk:#316168;--p-deep:#153440;--p-jacket:#48c1ab;--p-fold:#126964;--p-linen:#fff0c6;--p-trim:#c28b55;--p-scarf:#b55c46;--p-scarfShade:#743747;--p-blouse:#e8ad52;--p-book:#dc493b;--p-spine:#833638;--p-gold:#f3bd50;--p-skin:#d98754;--p-cheek:#b76040;--p-shadow:#924333;--p-hair:#232039;--p-curl:#52405a;--p-silver:#948b9a;--p-glass:#759e98;--p-tab:#ffd569}
+svg[data-palette="2"]{--p-sky:#d37c62;--p-mid:#f9b675;--p-air:#ffe0a2;--p-foam:#93cfc1;--p-sea:#357982;--p-sand:#ffcd7d;--p-lane:#d98352;--p-tile:#a6392a;--p-light:#ea6a35;--p-wood:#712e2a;--p-leaf:#31443e;--p-mist:#9d705d;--p-dusk:#71433f;--p-deep:#392333;--p-jacket:#f5b743;--p-fold:#b65a20;--p-linen:#fde8b2;--p-trim:#b76a32;--p-scarf:#457981;--p-scarfShade:#1a4251;--p-blouse:#f1ae47;--p-book:#177c82;--p-spine:#124655;--p-gold:#ffce69;--p-skin:#cb7546;--p-cheek:#ae5135;--p-shadow:#80372e;--p-hair:#301e29;--p-curl:#583444;--p-silver:#9e807a;--p-glass:#b9855e;--p-tab:#f7da83}
+svg[data-palette="3"]{--p-sky:#545799;--p-mid:#999dce;--p-air:#ffc5a0;--p-foam:#8ed5dc;--p-sea:#3975ac;--p-sand:#e5b8a7;--p-lane:#b77e80;--p-tile:#ab5365;--p-light:#e98765;--p-wood:#70394d;--p-leaf:#25345e;--p-mist:#686e9b;--p-dusk:#414779;--p-deep:#1b2246;--p-jacket:#ffad64;--p-fold:#c24c3e;--p-linen:#d6e6ed;--p-trim:#819abc;--p-scarf:#9182c9;--p-scarfShade:#514287;--p-blouse:#e79964;--p-book:#28b9ae;--p-spine:#125872;--p-gold:#ffd584;--p-skin:#df875b;--p-cheek:#b05d4c;--p-shadow:#894241;--p-hair:#211d3d;--p-curl:#514375;--p-silver:#9a9ac3;--p-glass:#8988b6;--p-tab:#ffd482}
+svg[data-palette="4"]{--p-sky:#9db99a;--p-mid:#d6d8a1;--p-air:#ffe6a0;--p-foam:#a4d8b6;--p-sea:#4e9484;--p-sand:#e9cf8e;--p-lane:#c5945b;--p-tile:#a3563a;--p-light:#d68541;--p-wood:#74412c;--p-leaf:#28493b;--p-mist:#748966;--p-dusk:#425e48;--p-deep:#1d362f;--p-jacket:#dc7660;--p-fold:#953c37;--p-linen:#fbf0cd;--p-trim:#c39553;--p-scarf:#468e80;--p-scarfShade:#24554e;--p-blouse:#f0b744;--p-book:#e59d22;--p-spine:#945318;--p-gold:#ffd06a;--p-skin:#c87a49;--p-cheek:#9f5135;--p-shadow:#74382a;--p-hair:#27242a;--p-curl:#51423e;--p-silver:#968e7b;--p-glass:#97a986;--p-tab:#2b6a57}
+
+[data-look] .a,[data-look] .b,[data-look] .c{display:none}
+[data-look="A"] .a,[data-look="B"] .b,[data-look="C"] .c{display:inline}
+[data-look="A"]{--skin:var(--p-skin,#e5794e);--dark:var(--p-shadow,#ae4945);--sleeve:url(#cloth);--trim:var(--p-jacket,#98f0ce)}
+[data-look="B"]{--skin:var(--p-skin,#e57a4c);--dark:var(--p-shadow,#ac4942);--sleeve:var(--p-linen,#ffe1a1);--trim:var(--p-trim,#eeac77)}
+[data-look="C"]{--skin:var(--p-skin,#f3965a);--dark:var(--p-shadow,#b85049);--sleeve:var(--p-blouse,#ef7547);--trim:var(--p-gold,#ffcc6f)}
+</style>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="var(--p-sky,#7065d9)"/><stop offset=".47" stop-color="var(--p-mid,#ff92a2)"/><stop offset="1" stop-color="var(--p-air,#ffdc83)"/></linearGradient>
+<linearGradient id="sea" x2="0" y2="1"><stop stop-color="var(--p-foam,#66edcf)"/><stop offset="1" stop-color="var(--p-sea,#208cba)"/></linearGradient>
+<linearGradient id="sari" x2=".2" y2="1"><stop stop-color="#ff6980"/><stop offset="1" stop-color="#cb2668"/></linearGradient>
+<linearGradient id="lane" x2="0" y2="1"><stop stop-color="var(--p-sand,#ffcc75)"/><stop offset="1" stop-color="var(--p-lane,#ff8560)"/></linearGradient>
+<linearGradient id="shade" x2="0" y2="1"><stop stop-color="var(--p-dusk,#554293)"/><stop offset="1" stop-color="var(--p-deep,#271951)"/></linearGradient>
+<linearGradient id="cloth" x2=".32" y2="1"><stop stop-color="var(--p-jacket,#50e8ce)"/><stop offset="1" stop-color="var(--p-fold,#087ca1)"/></linearGradient>
+<path id="leaf" d="M0 0Q42 -92 143 -49Q109 -52 87 -37L84 -46L79 -35L63 -30L61 -41L54 -25Q29 -20 0 0"/>
+<g id="palm">
+<path d="M0 0Q-50 100 -23 370H-2Q-40 130 0 0"/>
+<use href="#leaf" transform="rotate(-116)"/><use href="#leaf" transform="rotate(-78)"/><use href="#leaf" transform="rotate(-36)"/><use href="#leaf"/><use href="#leaf" transform="rotate(44)"/><use href="#leaf" transform="rotate(88)"/><use href="#leaf" transform="rotate(138)"/>
+<circle r="14"/>
+</g>
+<g id="tea">
+<path fill="var(--p-foam,#a4f6dd)" d="M0 0H58L51 82Q50 88 44 88H14Q8 88 7 82Z"/>
+<path fill="#e65c3f" d="M5 13H53L47 78H11Z"/><path fill="#983251" d="M5 13H27L28 78H11Z"/>
+<rect width="50" height="10" rx="5" x="4" y="7" fill="#ffcf77"/><path d="M43 23L40 61" stroke="#fff3b5" stroke-width="6" stroke-linecap="round"/>
+</g>
+</defs>
+<!-- West-facing street. The warm sky reflects light from behind the shop. -->
+<path fill="url(#sky)" d="M0 0H1280V358H0Z"/>
+<g fill="var(--p-air,#ffe6a2)" opacity=".65">
+<rect x="566" y="118" width="255" height="16" rx="8"/><rect x="702" y="103" width="89" height="24" rx="12"/>
+<rect x="846" y="202" width="358" height="14" rx="7"/><rect x="879" y="188" width="133" height="21" rx="11"/>
+<rect x="487" y="288" width="238" height="11" rx="6"/>
+</g>
+<path d="M636 198q15 -4 25 9q7 -16 24 -17M695 169q11 -3 18 6q5 -11 15 -12" fill="none" stroke="var(--p-leaf,#55317b)" stroke-width="6" stroke-linecap="round"/>
+<path fill="url(#sea)" d="M0 352H1280V486H0Z"/>
+<path stroke="#fffbbe" stroke-width="6" stroke-linecap="round" d="M522 352H950M635 371H747M785 382H811M694 402H769M611 420H672"/>
+<path fill="var(--p-tile,#dc5060)" d="M1280 286L939 322L862 348L854 377L807 398L803 423H1280Z"/>
+<path fill="var(--p-light,#ff9558)" d="M862 348L910 340L885 392L820 406L854 377Z"/>
+<path fill="var(--p-mist,#714185)" d="M1280 297L948 314L845 348L907 344L1078 333Z"/>
+<g fill="var(--p-mist,#60529a)"><use href="#palm" transform="translate(869 282) scale(.17)"/><use href="#palm" transform="translate(907 244) scale(.24)"/><use href="#palm" transform="translate(947 269) scale(.16)"/></g>
+<path fill="url(#lane)" d="M0 425L764 425L1280 484V720H0Z"/>
+<path fill="var(--p-sand,#ffdf88)" d="M50 720L777 435L819 439L322 720Z"/>
+<path fill="var(--p-tile,#f46661)" d="M1280 466L863 433L744 445L956 474L753 507L1280 632Z"/>
+<g fill="var(--p-leaf,#41317a)"><use href="#palm" transform="translate(1012 109) rotate(11) scale(.96)"/><use href="#palm" transform="translate(1194 147) rotate(-13) scale(.8)"/></g>
+<g fill="var(--p-leaf,#23648c)"><circle cx="896" cy="413" r="35"/><circle cx="957" cy="399" r="55"/><rect x="855" y="413" width="250" height="33" rx="16"/></g>
+<path fill="var(--p-sand,#ffe699)" d="M1007 315H1280V467L1007 444Z"/>
+<path fill="var(--p-lane,#ed8354)" d="M1007 317H1280V402L1007 350Z"/>
+<path fill="var(--p-leaf,#5a377b)" d="M1063 355H1119V454H1063ZM1167 354H1244V423H1167Z"/>
+<path fill="var(--p-tile,#ff634e)" d="M961 327L1062 234H1280V327Z"/>
+<path stroke="var(--p-light,#ff9f50)" stroke-width="9" d="M1099 239L1010 323M1151 239L1062 323M1203 239L1114 323M1255 239L1166 323M1307 239L1218 323"/>
+<rect x="949" y="318" width="366" height="17" rx="8" fill="var(--p-wood,#863052)"/>
+<!-- Tea stall, parallel bands and grouped props -->
+<rect width="240" height="720" fill="var(--p-deep,#281a54)"/>
+<path fill="var(--p-dusk,#493286)" d="M0 169L203 123V452H0Z"/>
+<path fill="var(--p-deep,#282054)" d="M0 191L202 145V222L0 271Z"/>
+<rect x="212" y="44" width="42" height="535" fill="var(--p-wood,#923753)"/><rect x="241" y="52" width="13" height="506" fill="var(--p-light,#ff9952)"/>
+<path fill="var(--p-dusk,#442674)" d="M0 0H610L0 167Z"/>
+<path fill="var(--p-tile,#f64a63)" d="M0 83L335 0H511L0 135Z"/>
+<path fill="var(--p-gold,#ffbc52)" d="M0 135L511 0H570L0 151Z"/>
+<g fill="var(--p-glass,#9868bb)"><rect x="16" y="259" width="75" height="106" rx="17"/><rect x="109" y="284" width="72" height="81" rx="16"/></g>
+<g fill="#f59953"><rect x="24" y="286" width="59" height="68" rx="9"/><rect x="116" y="309" width="58" height="45" rx="8"/></g>
+<g fill="#ffda7a"><rect x="21" y="252" width="65" height="16" rx="7"/><rect x="114" y="277" width="61" height="16" rx="7"/><circle cx="40" cy="307" r="11"/><circle cx="67" cy="332" r="13"/><circle cx="143" cy="329" r="13"/></g>
+<rect y="362" width="218" height="19" rx="7" fill="var(--p-deep,#201742)"/>
+<path fill="var(--p-wood,#a54c62)" d="M0 515L330 470L351 536L0 597Z"/>
+<path fill="var(--p-deep,#352066)" d="M0 576L350 518V720H0Z"/><path fill="var(--p-light,#f88853)" d="M0 576L350 518V531L0 591Z"/>
+<ellipse cx="155" cy="528" rx="76" ry="12" fill="var(--p-wood,#71305c)"/><use href="#tea" x="137" y="439"/>
+<path d="M151 418C175 401 130 395 154 379M178 422Q196 413 180 400" fill="none" stroke="#fce4b4" stroke-width="6" stroke-linecap="round" opacity=".68"/>
+<!-- Watchers: a neighbour with a plait, a tall man with spectacles, a short-haired
+     customer and a man with a receding hairline. Keep the reader's eyeline open. -->
+<g fill="var(--p-mist,#75599e)">
+<path d="M806 720L831 477Q834 453 860 444L859 423Q840 421 841 399L832 395L841 380C841 338 905 340 906 384L897 412L884 421V443Q921 451 924 497L938 720Z"/>
+<path d="M895 370Q924 393 911 409Q930 422 915 435Q930 452 916 467L900 448L891 400Z"/>
+<path d="M1040 720L1058 424Q1060 390 1107 377V350Q1081 348 1083 314L1072 306L1085 291Q1085 245 1133 248Q1189 251 1171 320L1152 348V376Q1203 388 1205 428L1226 720Z"/>
+</g>
+<g fill="none" stroke="var(--p-dusk,#574983)" stroke-width="7"><circle cx="1095" cy="298" r="15"/><path d="M1110 296L1154 292"/></g>
+<g fill="url(#shade)">
+<path d="M888 720L896 535Q900 480 953 469L951 438Q922 441 917 411L904 402L917 383Q906 346 928 341Q934 319 958 325Q976 308 993 327Q1030 326 1029 356Q1048 374 1023 404L1001 428V466Q1075 478 1075 539L1081 720Z"/>
+<path d="M1098 720L1119 514Q1126 470 1187 449L1184 414Q1147 412 1145 381L1128 371L1143 344Q1141 275 1210 275Q1293 273 1281 385L1253 414V445L1300 470V720Z"/>
+</g>
+<path d="M1171 308Q1232 259 1275 333L1254 373L1231 357L1220 314Z" fill="var(--p-mist,#7462a4)"/>
+<path d="M1187 445L1211 477L1251 445L1267 461L1223 512L1209 485L1185 497L1171 455Z" fill="var(--p-mist,#7768ac)"/>
+<path d="M889 720Q895 659 984 632V598Q950 598 944 552L926 541L945 514C951 445 1067 435 1089 502Q1102 553 1063 589L1065 626Q1168 648 1176 720Z" fill="var(--p-deep,#312353)"/>
+<path d="M990 488Q1035 452 1082 496Q1116 528 1081 574L1067 566L1054 521Z" fill="var(--p-dusk,#51417e)"/>
+<!-- All portraits use the same baseline and book hinge. -->
+<g transform="translate(429 214)" stroke-linecap="round" stroke-linejoin="round">
+<g class="a">
+<!-- Asha: cloud of cropped curls, two transparent round lenses and short jacket -->
+<path fill="var(--p-fold,#166482)" d="M-205 530L-176 258Q-163 174 -73 150L-30 130H57L139 165Q195 187 217 299L250 518Z"/>
+<path fill="url(#cloth)" d="M-171 506L-173 246Q-169 176 -50 142L8 200L71 139Q151 161 175 221L188 506Z"/>
+<path fill="var(--p-shadow,#a5464b)" d="M-42 64H49L56 143L18 207L-53 152Z"/>
+<path fill="var(--p-cheek,#d4654d)" d="M-46 99L52 130L56 146L20 190L-46 145Z"/>
+<path fill="var(--p-linen,#fde289)" d="M-62 147L19 202L67 147L95 509H-68Z"/>
+<path fill="var(--p-fold,#118096)" d="M-64 135L-118 176L-91 199L-116 221L-32 352L-17 194ZM70 137L116 170L100 193L128 198L88 303L49 181Z"/>
+<g fill="var(--p-hair,#281e52)">
+<circle cx="-74" cy="-47" r="78"/><circle cx="-102" cy="8" r="62"/><circle cx="-78" cy="69" r="56"/><circle cx="-29" cy="83" r="45"/><circle cx="-8" cy="-93" r="78"/><circle cx="66" cy="-87" r="59"/><circle cx="97" cy="-43" r="43"/>
+</g>
+<path fill="var(--p-cheek,#c65748)" d="M-71 -4Q-61 -111 38 -105Q108 -96 106 -6L121 21L107 30Q105 109 39 112Q-49 116 -71 -4Z"/>
+<path fill="var(--p-skin,#f28754)" d="M-36 -61Q38 -141 95 -67Q109 -52 106 -6L121 21L107 30Q101 92 55 101Q-15 89 -21 31Z"/>
+<g fill="var(--p-hair,#281e52)"><circle cx="-43" cy="-54" r="44"/><circle cx="7" cy="-86" r="39"/><circle cx="55" cy="-97" r="32"/><circle cx="-67" cy="-23" r="35"/></g>
+<path d="M-133 -41Q-151 -94 -83 -109Q-75 -145 -26 -141M-109 32Q-137 35 -127 67" fill="none" stroke="var(--p-curl,#543785)" stroke-width="14"/>
+<circle cx="-61" cy="20" r="26" fill="var(--p-skin,#ed8257)"/><path d="M-71 20Q-66 9 -54 19" stroke="#b64645" stroke-width="7" fill="none"/>
+<circle cx="-65" cy="51" r="13" fill="none" stroke="var(--p-gold,#ffda6c)" stroke-width="7"/>
+<path d="M-3 -32L31 -42M74 -40L98 -31" stroke="var(--p-hair,#281e52)" stroke-width="8"/>
+<g fill="#fff2cd"><ellipse cx="21" cy="2" rx="17" ry="14"/><ellipse cx="88" cy="1" rx="14" ry="13"/></g>
+<g fill="var(--p-hair,#26194c)"><ellipse cx="30" cy="3" rx="8" ry="11"/><ellipse cx="95" cy="3" rx="7" ry="10"/></g>
+<g fill="none" stroke="var(--p-hair,#302151)" stroke-width="7"><circle cx="16" cy="3" r="34"/><ellipse cx="86" cy="2" rx="26" ry="32"/><path d="M-58 4L-18 0M50 0Q55 -6 60 0"/></g>
+<path d="M50 23L60 32L49 34M-2 52H11" stroke="#d25848" stroke-width="6" fill="none"/>
+<path d="M34 66Q52 57 69 64" stroke="#602037" stroke-width="6" fill="none"/>
+</g>
+<g class="b">
+<!-- Ravi: an older reader with a broad square jaw, silver waves and a cotton shirt -->
+<path d="M-232 522L-220 282Q-217 191 -126 164L-50 130H66L164 174Q221 201 237 286L255 522Z" fill="var(--p-trim,#ce805e)"/>
+<path d="M-195 519L-201 264Q-194 189 -72 143L14 222L73 145Q170 160 195 258L200 519Z" fill="var(--p-linen,#ffe1a1)"/>
+<path d="M-59 49V145L20 224L66 144L58 70Z" fill="var(--p-shadow,#ae4b44)"/>
+<path d="M-70 124L-110 159L-48 251L16 216L71 246L103 156L67 125L18 212Z" fill="var(--p-linen,#fff2c3)"/>
+<path d="M18 220V509M86 264H177" stroke="var(--p-trim,#dfa573)" stroke-width="7"/>
+<circle cx="33" cy="252" r="6" fill="#994953"/>
+<path d="M-94 -32Q-97 -130 20 -128Q104 -126 111 -45L109 -14L132 16Q134 25 110 28L107 76Q103 115 65 118H-8Q-77 112 -80 50Z" fill="var(--p-cheek,#bb5842)"/>
+<path d="M-42 -73Q-7 -116 70 -96Q109 -84 111 -45L109 -14L132 16Q134 25 110 28L107 76Q102 109 73 109H43Q-20 97 -29 43Z" fill="var(--p-skin,#ed8652)"/>
+<path d="M-99 21Q-155 -63 -91 -116Q-55 -157 -3 -145Q65 -182 121 -123Q125 -72 61 -78L-19 -82L-51 -49L-58 20Z" fill="var(--p-silver,#9087ad)"/>
+<path d="M-118 -62C-100 -144 -48 -127 -3 -145Q70 -186 121 -123Q97 -104 40 -105Q-60 -122 -118 -62Z" fill="#fff0c7"/>
+<path d="M-120 -21Q-104 -56 -68 -59L-81 16Z" fill="var(--p-curl,#54416c)"/>
+<circle cx="-74" cy="17" r="25" fill="var(--p-skin,#db714e)"/>
+<path d="M-82 15L-71 10L-65 24M1 -55L58 -57" stroke="#b85941" stroke-width="6" fill="none"/>
+<path d="M-9 -19L30 -33M72 -31L102 -24" stroke="var(--p-curl,#493455)" stroke-width="12"/>
+<path d="M-4 4Q18 -10 41 1Q19 25 -4 4M72 2Q89 -9 105 2Q90 20 72 2" fill="#fff3c7"/>
+<path d="M29 1V8M96 1V7" stroke="var(--p-hair,#251e48)" stroke-width="13"/>
+<path d="M54 4L68 24L53 27M3 20L21 24" stroke="#c85a41" stroke-width="6" fill="none"/>
+<path d="M33 64L85 62" stroke="#652944" stroke-width="7"/>
+<path d="M-2 66Q12 30 54 35Q90 29 110 62Q83 64 55 51Q27 66 -2 66Z" fill="var(--p-hair,#473251)"/>
+<path d="M9 55L27 46M82 45L95 52" stroke="var(--p-silver,#9f8297)" stroke-width="5"/>
+</g>
+<g class="c">
+<!-- Nila: a pointed scarf, long face and a more direct gaze -->
+<path fill="var(--p-scarfShade,#452466)" d="M-218 512L-198 268Q-189 183 -108 152L-64 126H71L162 164Q237 195 250 512Z"/>
+<path fill="var(--p-blouse,#f57948)" d="M-141 512L-166 238L-79 144L136 163L185 512Z"/>
+<path fill="var(--p-scarfShade,#612672)" d="M-171 230Q-122 151 -121 -6Q-120 -158 17 -158Q139 -156 135 -7Q130 120 177 204L92 307Z"/>
+<path fill="var(--p-scarf,#9f3885)" d="M-159 199Q-99 89 -109 -18Q-100 -153 19 -158Q115 -150 122 -54L69 122L155 191L75 265Z"/>
+<path fill="var(--p-scarf,#df577b)" d="M-109 -20Q-91 -155 21 -158Q96 -157 115 -90Q64 -128 -4 -85L-30 83L-91 158Z"/>
+<path fill="var(--p-shadow,#aa4845)" d="M-63 -22Q-51 -101 41 -105Q108 -94 108 -19L124 13L108 20L99 65Q88 108 49 119Q-39 96 -63 -22Z"/>
+<path fill="var(--p-skin,#fa9e62)" d="M-32 -53Q23 -118 88 -79Q109 -64 108 -19L124 13L108 20L99 65Q89 104 54 111Q-14 83 -32 -53Z"/>
+<path fill="var(--p-hair,#332055)" d="M-76 -8Q-64 -128 54 -115Q98 -110 106 -64Q82 -89 67 -92Q40 -65 -29 -49L-38 8Z"/>
+<path d="M-3 -26Q23 -39 42 -32M76 -34L99 -25" fill="none" stroke="var(--p-hair,#482049)" stroke-width="8"/>
+<path d="M-6 -4Q17 -16 42 0Q20 22 -6 -4M72 0Q88 -15 104 -4Q91 18 72 0" fill="#fff4d3"/>
+<path d="M-8 -7Q17 -16 41 -1M73 -1Q90 -13 105 -6" fill="none" stroke="var(--p-hair,#31204c)" stroke-width="6"/>
+<path d="M28 -4V4M95 -5V2" stroke="var(--p-hair,#281a47)" stroke-width="13"/>
+<path d="M57 4L69 24L56 27M-4 26H13" stroke="#dd664e" stroke-width="6" fill="none"/>
+<path d="M37 57Q54 51 77 55Q58 71 37 57" fill="#b63959"/>
+<path d="M-73 -38Q-48 108 121 147L153 200Q-67 150 -73 -38Z" fill="var(--p-scarf,#bb4284)"/>
+<path d="M-73 -38Q-98 110 122 181L71 232Q-19 171 -153 185Q-72 104 -73 -38Z" fill="var(--p-scarfShade,#7a3086)"/>
+<path d="M-77 57Q-57 143 87 192" stroke="var(--p-scarf,#f4838b)" stroke-width="8" fill="none"/>
+<circle cx="-51" cy="108" r="11" fill="var(--p-gold,#ffcf61)"/><circle cx="-51" cy="108" r="5" fill="#fff2c9"/>
+</g>
+<!-- Near arm bends around the same spine in each version. -->
+<path d="M-159 303L-164 427Q-164 473 -107 464L90 404" fill="none" stroke="var(--skin)" stroke-width="70"/>
+<path d="M-208 363L-211 273Q-207 175 -124 176Q-83 186 -89 273L-100 371Z" fill="var(--sleeve)"/>
+<path d="M-209 344L-98 352" stroke="var(--trim)" stroke-width="19"/>
+<path d="M173 302L205 431L282 376" stroke="var(--dark)" stroke-width="62" fill="none"/>
+<g transform="translate(22 -24) rotate(-7 160 360)">
+<path d="M39 312Q99 297 157 345Q221 298 314 310L287 442L158 484L59 442Z" fill="#fff3c5"/>
+<path d="M28 321L158 356L322 318L299 461L157 503L48 459Z" fill="var(--p-spine,#9b2551)"/>
+<path d="M28 321L158 356L157 503L48 459Z" fill="var(--p-book,#ee4c48)"/>
+<path d="M158 358L157 501" stroke="var(--p-spine,#672153)" stroke-width="10"/>
+<path d="M46 341L141 367M179 368L301 339" stroke="var(--p-gold,#ffbd64)" stroke-width="5"/>
+<path d="M191 347L197 330L218 323L211 343L203 338Z" fill="var(--p-tab,#47dcc9)"/>
+<path d="M73 414L84 374M77 408L116 394M84 423L122 410M90 439L120 427" fill="none" stroke="var(--skin)" stroke-width="16"/>
+<path d="M52 446L91 416" stroke="var(--skin)" stroke-width="44"/>
+<path d="M302 399L319 385M297 416L316 401M292 432L311 418" stroke="var(--skin)" fill="none" stroke-width="16"/>
+</g></g>
+</svg>
+</template>
+<script>
+const palettes=[['Original','Series 04 colours',['#7065d9','#ffdc83','#41317a','#50e8ce','#ee4c48']],...[["Arabian Sea","Sea glass, deep teal and warm clay",["#78bfc7","#ffe7b5","#184f52","#48c1ab","#dc493b"]],["Laterite","Brick red, turmeric and petrol blue",["#d37c62","#ffe0a2","#31443e","#f5b743","#177c82"]],["Blue hour","Periwinkle, cool blue and apricot",["#545799","#ffc5a0","#25345e","#ffad64","#28b9ae"]],["Palm grove","Sage, forest green and ripe mango",["#9db99a","#ffe6a0","#28493b","#dc7660","#e59d22"]],["Kasavu","Ivory, antique gold and charcoal",["#babdb8","#fff6dc","#333c38","#f9eac5","#aa392d"]],["Hibiscus","Rose, aubergine and sea green",["#b9799d","#ffe2c8","#422349","#35cab3","#df355b"]],["Cobalt coast","Clear blue, tangerine and chalk white",["#498ada","#fff1cd","#163c6e","#ff8a3d","#1268c4"]],["Monsoon","Slate, eucalyptus and a yellow book",["#607783","#dbe2d8","#183d43","#73ac9b","#f2b531"]],["Jacaranda","Lilac, mulberry and pistachio",["#9682ce","#fde3ce","#38315c","#c8dc7f","#b63c69"]],["Copper dawn","Burnt orange, espresso and turquoise",["#cb7545","#ffe6ac","#412e28","#21b5b0","#04a5aa"]]]];
+const main=document.querySelector('main'), source=document.querySelector('#source').innerHTML;
+const people=[...document.querySelectorAll('#people button')],tones=[...document.querySelectorAll('#tones button')];
+const left=document.querySelector('#left'),right=document.querySelector('#right');
+left.value='5';right.value='7';
+let reader=0,mode=0,zoom=null;
+function card(n,index){
+ const uid="v"+n+"x"+index+"-";
+ const [name,desc,swatches]=palettes[n];
+ const svg=source.replace('data-look="A"','data-look="'+'ABC'[reader]+'"').replace('data-palette="1"','data-palette="'+n+'"')
+  .replace(/id="([^"]+)"/g,'id="'+uid+'$1"').replace(/(url\(#|href="#)/g,'$1'+uid);
+ return '<button class="card" data-id="'+n+'">'+svg+'<span class="legend"><span><b>'+(n?n+' · ':'')+name+'</b><small>'+desc+'</small></span><span>'+swatches.map(c=>'<i style="background:'+c+'"></i>').join('')+'</span></span></button>';
+}
+function update(){
+ people.forEach((b,i)=>b.setAttribute('aria-pressed',String(reader===i)));
+ tones.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===mode)));
+ const ids=[[5,6,7,8,9,10],[5,6,7,8,9,10,1,2,3,4],[Number(left.value),Number(right.value)],[0]][mode];
+ const shown=zoom===null?ids:[zoom];
+ main.className=shown.length===1?'single':'';
+ main.innerHTML=shown.map(card).join('');
+}
+function view(i){mode=i;zoom=null;update()}
+people.forEach((b,i)=>b.onclick=()=>{reader=i;update()});
+tones.forEach((b,i)=>b.onclick=()=>view(i));
+left.onchange=right.onchange=()=>view(2);
+main.onclick=e=>{
+ const b=e.target.closest('.card');
+ if(!b)return;
+ if(mode===3){view(0);return}
+ zoom=zoom===null?Number(b.dataset.id):null;
+ update();
+ if(main.scrollIntoView)main.scrollIntoView({block:'nearest'});
+};
+document.addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.metaKey||e.altKey||e.target.tagName==='SELECT')return;
+ if(e.key==='Escape'){if(zoom===null)mode=0;zoom=null}
+ else if(/^[abc]$/i.test(e.key))reader='ABC'.indexOf(e.key.toUpperCase());
+ else return;
+ update();
+});
+update();
+</script></html>
