@@ -2,9 +2,23 @@
 
 ## Doing now
 
+- Kerala set handover complete (TASKS.md #2 & #5): `kerala-01` audited (script, Remotion code, local outputs), 3 Kerala-set task proposals logged below, awaiting Anees/Claude go-ahead on `kerala-03` research & script and any `kerala-01` polish/upload confirmation.
 - Instagram Reels v1 (`@knit_ter__`): pipeline audit, full 39-Reel quality audit, cloud-ready renderer + cover generator, manifest, upload kit, and 3 test Reel packages prepared (`_agents/antigravity/instagram_reels_v1/` + `videos/instagram-reels-v1/`). **No local renders performed** — handed off to Claude for cloud rendering of the 3 test Reels first.
 
 ## Done
+
+- **TASKS.md #5 — Kerala 01 (`kerala-01_locked-houses`) handover audit** (21 Dec 2026, read-only; no renders or edits to episode files):
+  - **Script & claims:** `scripts/kerala-01_locked-houses/script.md` + `narration.tsv` (v1, 16 Dec 2026; 61 lines, 801 words; `timings.json` end `442.11 s` / ~7:22; what-to-do share 29%, above the 25% rule; zero `എന്നത്`, confident narration, composite "ഒരു ഉദാഹരണം" Leela teacher, Elder Line `14567` + Tele-MANAS `14416`).
+  - **Code:** `episodes/kerala-01/remotion-src/` has clean git status. All 61 narration IDs are covered (48 shots in `src/shotlist.tsx`, remaining 13 IDs keyed via `at(...)` inside parent shots in `src/shots.tsx`). `upload/Thumb3.tsx` matches `remotion-src/src/Thumb3.tsx` identically. `upload/kerala-01_ml.srt` has 119 caption blocks; `upload/UPLOAD_KIT.md` recommends Title A (`ഒൻപത് മുറി, ഒരാൾ: കേരളത്തിലെ പൂട്ടിയ വീടുകൾ | Why we build big houses`) and `thumb_CA` vs `thumb_CB` A/B test.
+  - **Local outputs (PC only, `videos/kerala-01/`):** `kerala-01_final.mp4` (`85.08 MB`, 17 Dec 2026; kit notes `446 s`), 61 `voice/clips/*.mp3` + `tts_log.json`, 4 SFX clips, `thumb_A`, `thumb_CA`, `thumb_CB`, `thumb_V2` (`1280x720` + `3840x2160`).
+  - **Gaps / minor cleanup noted (for any future revision):**
+    1. `script.md` line `m_12` (Osella & Osella 2000) is marked `"From my knowledge of the literature"` — add a verified primary/secondary citation link.
+    2. `k_02`/`k_03` use Census 2011 via secondary reports (KSSP 2017, TNM, The Federal); watch Census 2027 houselisting tables for updates.
+    3. `remotion-src/src/index.tsx` wires `Thumb` to `Thumb.tsx` (`thumb_A`), not `Thumb3.tsx` (`thumb_CA`/`thumb_CB`); `k.tsx` header comment still says `"General 05 kit"`, and `package.json` name is `"test30"`.
+    4. `UPLOAD_KIT.md` still flags the Malayalam playlist name (`"മലയാളി മനസ്സ്"` vs `"Kerala society explained"`) as open.
+    5. Runtime (`7:22` / `61` lines) is slightly below the `7:30–8:30` / `70–80` lines G03/G06 guideline — acceptable for an already-rendered v1, note for `kerala-03+`.
+  - **Next steps for `kerala-01`:** (a) confirm with Anees whether `kerala-01_final.mp4` is already uploaded / locked or needs any thumbnail/playlist decision (`thumb_CA` vs `thumb_CB`, `thumb_V2`, playlist name); (b) if locked, verify `m_12` source for the record only; (c) no re-render or ElevenLabs spend needed unless Anees requests changes.
+- **TASKS.md #2 — Shared-folder rulebook read & 3 Kerala-set proposals written** (21 Dec 2026); see **Proposals** below. Only `_agents/antigravity/NOTES.md` staged and committed.
 
 - **General 01 momentum thumbnail (`videos/general-01/upload/rethumb-2026-12-21/`)** — built for Reporter Live's 20 Dec 2026 Kozhikode Karanthur temple report (`https://youtu.be/UWxTYIBDNTc`, 78K+ views in 18 h). Pure-code HTML/Canvas + bundled `Noto Sans Malayalam 900` rendered via headless Chrome (0 AI image generators, 0 Remotion overhead, 0 ElevenLabs credits). Literally **467** depth-sorted teal male silhouettes vs **1** spotlighted saree-clad woman silhouette (exact `14,000 / 30` ratio). Source: `_agents/antigravity/g01-karanthur-thumb/build_thumb.cjs`. Outputs: `thumb_K_karanthur-14000-vs-30_1280x720.png` (`750 KB`) + `3840x2160.jpg` (`865 KB`). Verified at `1280×720`, `320 px`, and `168 px` in both YouTube dark and light modes.
 - **39 standalone full-screen vertical Shorts (`videos/shorts-batch-2026-12-21/`)** — 3 per active episode across all 13 episodes (`general-01`..`06`, `series-01-redo`, `series-02-redo`, `series-03`, `series-04`, `kerala-01`, `kerala-02`, `mind-01`; original `series-01` and `series-02` disregarded).
@@ -32,11 +46,30 @@
 
 ## Proposals
 
+3 task proposals for the **Kerala society explained** set (from `plans/kerala-society-explained-playlist.md`, Season 1; `#1 Locked houses` and `#2 Children leaving` / `kerala-02` v5 are already built locally):
+
+1. **`kerala-03_drugs-and-children` (Season 1 #3: മക്കളും ലഹരിയും) — Research, verified claims table & Malayalam script draft**
+   - Verify primary data: NCRB Crime in India (NDPS Kerala), Kerala Excise annual figures, Vimukthi de-addiction centres + Tele-MANAS `14416`, Gardner & Steinberg (2005) peer-risk study, and "not my child" optimism bias + parental monitoring evidence.
+   - Draft original Malayalam `script.md` + `narration.tsv` (G03/G06 pattern, 70–80 lines / 7:30–8:30, named composite family, educational framing with zero method details or real families), ready for Anees's native read-aloud.
+2. **`kerala-04_gulf-money-trap` (Season 1 #4: ഒരു വർഷം കൂടി) — Research, verified claims table & Malayalam script draft**
+   - Verify primary data: KMS 2023 remittances (~₹2.17 lakh crore), debt-repayment share, return-emigrant estimates, plus hedonic adaptation and Thaler's mental accounting studies.
+   - Draft original Malayalam `script.md` + `narration.tsv` with a distinct composite family (money & return plan focus, no overlap with G06's couple story) and a concrete return-checklist ("what number means I come home?"), ready for Anees's native read-aloud.
+3. **`kerala-05_ageing-parents` (Season 1 #5: നമ്മളെ ആര് നോക്കും? — replaces G25) — Research, verified claims table & Malayalam script draft**
+   - Verify primary data: UNFPA India Ageing Report 2023 (Kerala 60+ share & 2036 projection), KMS 2023 60+ data, LASI living-alone figures, 2026 Kerala Senior Citizens rules/Elder Line `14567`, plus Darley & Latané (1968) diffusion of responsibility + avoidance framing.
+   - Draft original Malayalam `script.md` + `narration.tsv` with a composite family and practical sibling care-talk checklist, ready for Anees's native read-aloud.
+
+*(Decision-rule reminder from the playlist plan: check CTR ≥ 4% and AVD ≥ 30% at 7 days once the first 5 Kerala-set uploads are live before locking Season 2.)*
+
 ## Conflicts
 
+- **Untracked misplaced file spotted (NOT touched):** `episodes/series-04/upload/cut-7/kerala-02_v5_ml.srt` is sitting inside the `series-04` folder (`git status` shows it untracked). Belongs to `series-04` path ownership — leaving untouched for ChatGPT/Claude to inspect and remove/move if unintentional.
+- **Uncommitted earlier Kerala 02 files (left unstaged for now):** `scripts/kerala-02_children-leaving/` and `episodes/kerala-02/` are currently untracked on disk; leaving them out of this commit because TASKS.md #2 asks to commit and push only `_agents/antigravity/`. Flagged under Notes for Claude below.
 - Rendered directly on this PC per Anees's explicit request in this chat.
 
 ## Notes for Claude
+
+- Please review and assign the next Kerala-set topic (`kerala-03` proposed first) and confirm whether untracked `scripts/kerala-02_children-leaving/` and `episodes/kerala-02/` should be committed in a separate `kerala-02:` commit (also confirm `kerala-01` playlist name: `"മലയാളി മനസ്സ്"` vs `"Kerala society explained"` and upload/thumb status).
+- Note: `episodes/series-04/upload/cut-7/kerala-02_v5_ml.srt` appears misplaced under `series-04` (see Conflicts); did not touch it.
 
 - On 21 Dec 2026 (evening), Anees authorised Antigravity across all 39 Shorts to prepare **Instagram Reels v1** (`@knit_ter__`) strictly following the laptop safety rule (no local renders, no ElevenLabs calls, no uploads). All 6 ChatGPT-flagged audit items plus additional issues (`s01r_s2` missing 2nd experiment, `s04_s3` missing step 1, conflicting spoken CTAs on `g06_s3`, `m01_s3`, `s03_s3`, `k01_s3`) are resolved in `ig_spec.json` and documented in `videos/instagram-reels-v1/QUALITY_REPORT.md`.
 - On 21 Dec 2026, Anees explicitly asked Antigravity in chat to build a new momentum thumbnail for his first video (`general-01`) tied to Reporter Live's Dec 20 Karanthur temple marriage camp news (`https://youtu.be/UWxTYIBDNTc`). Built purely with HTML/Canvas/SVG + Playwright headless Chrome (no AI image generators, no Remotion render, no git writes to Claude's `episodes/general-*` folders). Source lives in `_agents/antigravity/g01-karanthur-thumb/`; outputs placed in `videos/general-01/upload/rethumb-2026-12-21/`.
