@@ -92,7 +92,7 @@ Isolation comes from **folder ownership** (section 1a), not from branches.
                        upload/ (UPLOAD_KIT.md, .srt, thumbnail .tsx)          [in git]
   videos/<set>-<NN>/   finished videos, voice clips, SFX, thumbnails            [PC only, not in git]
   design/              brand.md, style-profile.md, g03-g06-pattern.md, thumbnail-playbook.md,
-                       malayalam-narration-patterns.md, thumbnail-research/, knitter-channel/
+                       malayalam-narration-patterns.md, production-gotchas.md, thumbnail-research/, knitter-channel/
   skills/              Claude skill texts (malayalam-video-studio, malayalam-youtube-script, ...)
   style-references/    Malayalam script style models
   tools/               silhouette-video-kit, remotion-lambda, delivery-analysis
@@ -104,8 +104,11 @@ Naming: sets are `general`, `series`, `kerala`, `mind`; episodes `general-07_<sl
 ## 4. The laptop rule (hard rule)
 
 **Never render on this laptop.** No Remotion renders, no stills, no thumbnails renders, no ffmpeg batch encodes, no
-`npm install` of big projects, no long jobs. It crashes (16 GB RAM, thin laptop). All renders run in the cloud (Claude).
+`npm install` of big projects, no long jobs. It crashes (16 GB RAM, thin laptop; G02 was lost at 91%). All renders run in the cloud (Claude).
 Writing and editing text/code files here is fine. `git pull`/`commit`/`push` are fine; `npm install` and renders are not. If a task seems to need a render, write the code and hand it to Claude.
+
+**Exceptions (Anees, 21 Dec 2026):** only when Anees asks for a local render or local voice for one specific task in your chat.
+The exception covers that task only, never the next one. Log it in your NOTES.md (what, when, his words) and report credits used; Claude records it in TASKS.md.
 
 ## 5. Production pipeline
 
@@ -113,20 +116,24 @@ topic (from `plans\`) → research + claims table → Malayalam script → desig
 → narration (Claude, ElevenLabs) → Remotion animation timed to the clips (Claude renders in cloud) → captions (.srt) →
 thumbnail + upload kit → Anees uploads to Knitter.
 
+**Technical gotchas:** read `design\production-gotchas.md` before building audio, captions, Shorts or thumbnails (verified fixes for
+Malayalam fonts, ffmpeg limiter, pronunciation, 4K exports).
+
 Good jobs for Antigravity/ChatGPT: research and fact-checking with sources, script drafts, claims tables, thumbnail concepts
 and title options, Remotion/TSX component code (unrendered), SRT/upload-kit drafts, analytics write-ups.
 
 ## 6. Video pattern (standing rule: copy the G03/G06 pattern; full detail in `design\g03-g06-pattern.md`)
 
-- First 5 s: a moment from a Kerala home the viewer has lived, asked as a question to them ("...ഇല്ലേ?"). Then one surprising research line, then a three-question promise. No series talk in the hook.
+- **Order: emotion first, then data and science, then solutions** (Anees, Kerala 02, 21 Dec 2026). Opening on dry numbers right after the hook lost viewers; make them feel the story first.
+- First 5 s: a moment from a Kerala home the viewer has lived, asked as a question to them ("...ഇല്ലേ?"). Then a three-question promise. No series talk in the hook. A research line in the hook is optional, not required.
 - One named composite couple/person, introduced by ~1:15, in every chapter, replayed at the end with the advice applied.
 - Science explains what happened to the couple. 3-6 studies, said simply, almost no researcher names.
-- A Kerala number early (chapter 2) for scale.
+- The Kerala number for scale comes after the named person's story has landed, not before it.
 - 3-4 practical steps, each shown on the couple.
 - End: couple replayed, one plain moral line, Tele-MANAS 14416, a comment question about the viewer's own home.
 - Length 7:30-8:30, ~70-80 lines.
-- Look: one cinematic world built from the story's setting, characters always on screen, night/lamp light. No chart paper, no diagrams, almost no on-screen text.
-- Series identity: only a silent 1-2 s tag after the hook, the playlist and the end screen.
+- Look: one cinematic world built from the story's setting, characters always on screen. No chart paper, no diagrams, no slide-like cards or bullet lists, almost no on-screen text. Evolve palette, staging and shot composition from the last episode (same fonts, fully 2D) so episodes don't look copied. Background people must look different from each other (no clones).
+- **No chapter announcement slides, no series/episode badges (`KNITTER / K02`) or tag, no thank-you end slide** (Anees, 21 Dec 2026). Chapters change with a visual breath or cut. Short labels for a time change, a reset or a practical step are still fine. Series identity lives only in the playlist and the end screen. End on the story frame + the comment question.
 
 ## 7. Narration and evidence on screen
 
@@ -137,7 +144,7 @@ and title options, Remotion/TSX component code (unrendered), SRT/upload-kit draf
 
 - **Original Malayalam writing, never a translation** of the English transcripts or of any other channel.
 - Primary model: **Science 4 Mass** (calm, clear, evidence-led). Hooks only from JBI Tv / Aadhil Unais; sentence construction only from Sharique.
-- Spoken Kerala register; Manglish for English/clinical terms where people actually say them in English.
+- Spoken Kerala register; Manglish for English/clinical terms where people actually say them in English. This holds **in narration and on screen**: keep the English a Kerala viewer would say or expect (`Zero Income Test`, `B.Com`, `FULL PRICE` / `DISCOUNT`, `California`) instead of literal Malayalam coinages (`പൂജ്യം വരുമാന ടെസ്റ്റ്` was rejected, 21 Dec 2026).
 - Follow `design\malayalam-narration-patterns.md` exactly. Key points: general truths in -ും / -ആറുണ്ട് (not -ുന്നു); verbs, not -ൽ verb-nouns; no എന്നത്; no comma asides; show first, then "ഇതിനെയാണ് X എന്ന് വിളിക്കുന്നത്"; അഥവാ at most ~2 per video; more നമ്മൾ and -ആറില്ലേ?; sentences 7-12 words; connector opens the sentence.
 - No greeting and no fixed sign-off unless Anees chooses one.
 - Format: `narration.tsv` (one line per row: id, text) + `script.md` with a claims table (claim, source, link, status).
@@ -147,15 +154,21 @@ and title options, Remotion/TSX component code (unrendered), SRT/upload-kit draf
 
 - Narrator: **ElevenLabs "Amal Suresh - Calm"**, model `eleven_v4`, language `ml`.
 - **ElevenLabs credits are shared and limited (starter plan). Only Claude generates narration, and only after Anees approves. Antigravity/ChatGPT: never call ElevenLabs.**
-- One clip per sentence. Speech sped to **1.25x** (ffmpeg atempo, pitch kept). Pauses between clips: 0.6 s normal, 1.0 s after a question and around reveals, 1.8 s at chapter starts.
-- **Never cut a clip at its internal pauses and re-join it** ("sounds awful"). Pauses only between clips.
+- **General, Series, Mind Toolkit (default):** one clip per sentence. Speech sped to **1.25x** (ffmpeg atempo, pitch kept). Pauses between clips: 0.6 s normal, 1.0 s after a question and around reveals, 1.8 s at chapter starts.
+- **Kerala set (Anees approved, 21 Dec 2026; trial until Kerala 02's 7-day retention is compared with G03/G06):** one cohesive take per chapter
+  (`eleven_v4`, stability 0.50, similarity_boost 0.80, one direction tag for the whole video, e.g. `[warm, deeply empathetic Malayalam storyteller, natural conversational pace]`),
+  so the tone doesn't jump between clips. Speed **speech only** to **1.10x**; rebuild the pauses as contrast holds: 0.40-0.55 s for momentum, 0.65-0.85 s for normal beats,
+  and only ~4 earned holds of 1.20-1.55 s. Reference: `episodes/kerala-02/build_v5_audio.py`. Cost: a one-word fix re-voices a whole chapter, so lock the text before voicing.
+- **Cutting a take at its internal pauses:** only the chapter-take method above, which cuts at detected silences and adds short fades. Never hard-cut mid-phrase or without fades ("sounds awful", 18 Dec).
 - **No background music.** Scene-matched sound effects are fine (ambience about -32 LUFS, one-shots about -24 LUFS, voice about -15 LUFS).
 
 ## 10. Images, thumbnails, titles
 
 - **No Gemini and no AI image generators** for scene art or thumbnails. Draw with code: SVG / Remotion TSX / HTML-canvas.
 - Every thumbnail follows `design\thumbnail-playbook.md`: one lived moment + one big emotional face + 2-5 everyday Malayalam words; no abstract metaphors or poetry; give the situation, not only the feeling; high contrast; must read at 168 px wide. Explainer look, not drama look. Anees rejected neon/bright looks and repeated face+text formats. He wants clickbait-style hooks tried, but honest to the video.
-- Make ONE strong, research-led thumbnail rather than three weak variants.
+- **Look like the video:** draw thumbnails from the episode's own 2D art (pure 2D video = pure 2D thumbnail). Strong in-video frames make good candidates.
+- **Text never blocks the picture:** no chunky pill boxes over faces or key props. Borderless heavy-outlined Noto Sans Malayalam 900 over a soft dark bottom fade; lift characters above the text zone; keep the bottom-right duration badge clear; check at 168 px in dark and light mode.
+- **Test & Compare (Anees, 21 Dec 2026):** prepare 2-3 strong versions that differ in the idea, not cosmetics, and run them in YouTube Test & Compare. Split-screen versions break the one-second rule, so at most one split arm, tested against a single-moment arm; the test result decides.
 - Titles: **Malayalam first** (the English part gets cut on mobile), naming the moment or the surprising claim, matching the thumbnail. State the thumbnail's question in the video's first 5 s.
 
 ## 11. Working with Anees
@@ -170,4 +183,4 @@ and title options, Remotion/TSX component code (unrendered), SRT/upload-kit draf
 - `plans/30-episode-evidence-series.md` is an unused duplicate and is deliberately not in the repo.
 
 ---
-Last updated: 20 Dec 2026 (Claude), one shared folder on main
+Last updated: 21 Dec 2026 (Claude): Kerala 02 learnings merged as Anees approved (§4 exceptions, §6 order + no slides/badges, §8 English words, §9 Kerala audio, §10 thumbnails); production-gotchas pointer.

@@ -46,7 +46,7 @@ Anees: "the thumbnails you are giving are too confusing. that people are not cli
 
 1. **One subject.** One face or one object carries the frame. A second element is allowed only if it is the thing the subject reacts to, and it is read as part of the same glance.
 2. **One emotion.** The subject's face shows a single, strong, nameable feeling.
-3. **One idea.** No split-screen comparisons, no before/after, no metaphor symbols (glasses, seesaws, clouds, tangles, scales, alarms).
+3. **One idea.** No before/after, no metaphor symbols (glasses, seesaws, clouds, tangles, scales, alarms). Split-screen comparisons fail this test by default; since 21 Dec 2026 one split version may run as a Test & Compare arm against a single-moment version, and the result decides.
 4. **Words that state the problem.** 3 to 6 plain Malayalam words that say what the video is about in the viewer's terms (e.g. "നിസ്സാര കാര്യം, വലിയ ദേഷ്യം?"). A wordless image (thumb J: angry face + "ok" bubble) confused Anees on 13 Dec 2026; Malayalam niche winners also lead with big text naming the problem.
 5. **One-second test at 168 px.** Shrink to 168 px wide, look for one second, and say what it shows. If the answer needs "and" or "but", simplify.
 6. **Complement the title.** The title states the question; the thumbnail shows the concrete moment or feeling behind it. Neither repeats the other.
@@ -118,6 +118,9 @@ Source: `videos/general-03/remotion-src/src/ThumbsV2.tsx`. Series 02 thumb L (`v
 4. Faces are optional: Science 4 Mass uses big text as the image in 14 of 15 popular thumbnails (one coder, low-grade evidence); Eden and 1of10 find faces nearly as common in flops as in hits. A text-as-image variant (5-7 plain words over one simple object or scene) is a valid Test & Compare arm.
 5. When a face is used, do not hand-code SVG faces (rejected as not premium, 14 Dec). Use AI-generated illustration (allowed without disclosure for thumbnails per YouTube Help 14328491; avoid photoreal people), a CC0 base such as Open Peeps, or a commissioned character sheet. Source: /mnt/project-files/research-pack-2026-12-14/REVIEW-2026-12-14.md section 4.
 
+6. Export 4K natively, never by upscaling: render the vector scene at 3x (headless Chrome `--window-size=1280,720 --force-device-scale-factor=3`, Playwright `deviceScaleFactor: 3`, or Remotion `still --scale=3`). Kerala 02 V5D came out crisp at 277 KB.
+7. Embed Noto Sans Malayalam (700/900 woff2) in standalone HTML/SVG thumbnails, or the text falls back to a thin system font. No emoji in stroked text (renders as an empty box). Details: `design/production-gotchas.md`.
+
 ## 4. Checklist before showing Anees
 
 1. Does the first 5 seconds of the video show the same moment and the same question?
@@ -128,7 +131,9 @@ Source: `videos/general-03/remotion-src/src/ThumbsV2.tsx`. Series 02 thumb L (`v
 6. Is there exactly one focal point?
 7. Is the duration corner clear and the badge small?
 8. Is it rendered in the cloud (never on the laptop) at 1280x720 PNG plus 3840x2160 JPG?
-9. After publishing: add the other variant to Test & Compare, keep the title fixed during the test, read the result after it ends.
+9. After publishing: run 2-3 versions that differ in the idea in Test & Compare (Anees, 21 Dec 2026), keep the title fixed during the test, read the result after it ends.
+10. Pure-2D video = pure-2D thumbnail drawn from the episode's art ("The thumbnail should look like from the video", Kerala 02).
+11. Text is borderless, heavy-outlined Noto Sans Malayalam 900 over a soft dark bottom fade, never a chunky box over faces or key props ("the text is blocking the thumbnail view", Kerala 02).
 
 ## 5. Niche examples (YouTube, collected 13 Dec 2026)
 

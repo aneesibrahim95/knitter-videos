@@ -21,10 +21,10 @@ Evidence on performance: Anees's read of Studio (16 Dec) plus one snapshot (G03 
 1. Open on a moment from a Kerala home that the viewer has lived or seen, asked as a question to them ("...ഇല്ലേ?" / "...ആറില്ലേ?") in the first 5 s. Then one surprising line from the research, then a three-question promise. No series talk before or inside the hook.
 2. One named composite couple ("ഒരു ഉദാഹരണം പറയാം"), introduced by 1:15, appears in every chapter, and is replayed at the end with the advice applied.
 3. Science comes in as the explanation of what happened to the couple, not as a lecture. 3-6 studies, said simply, almost no researcher names, no grades, one short honest limit at most.
-4. A Kerala number early (chapter 2) to show scale.
+4. A Kerala number for scale, after the couple's story has landed (updated 21 Dec 2026: emotion first, then data and science, then solutions).
 5. 3-4 practical steps, each shown on the couple.
 6. End: couple replayed, one plain moral line, helpline (Tele-MANAS 14416), a comment question about the viewer's own home.
 7. 7:30-8:30 long, ~70-80 lines, natural sentence rules (design/malayalam-narration-patterns.md).
 8. Look: one cinematic world built from the story's setting, characters always on screen, night/lamp light; no chart paper, no diagrams, almost no on-screen text.
 9. Title: Malayalam, names the topic or the surprising claim; thumbnail: one lived moment + emotional face + 2-5 everyday words (thumbnail playbook).
-10. Series identity stays only as a silent 1-2 s tag after the hook, the playlist and the end screen.
+10. Series identity only in the playlist and end screen. No tag, badge, chapter slide or thank-you slide (Anees, 21 Dec 2026).
