@@ -1,0 +1,566 @@
+{
+  "themes": {
+    "general-01": {
+      "label": "DATA EXPLAINER",
+      "bg": "#0b1e26",
+      "bgRgb": "11,30,38",
+      "accent": "#ffd166",
+      "accent2": "#48cae4",
+      "text": "#ffffff",
+      "ctaText": "#0b1e26"
+    },
+    "general-02": {
+      "label": "MARRIAGE SCIENCE",
+      "bg": "#211712",
+      "bgRgb": "33,23,18",
+      "accent": "#f4a261",
+      "accent2": "#52b788",
+      "text": "#fffaf3",
+      "ctaText": "#211712"
+    },
+    "general-03": {
+      "label": "RELATIONSHIPS",
+      "bg": "#0c1628",
+      "bgRgb": "12,22,40",
+      "accent": "#f5b841",
+      "accent2": "#6ca6cd",
+      "text": "#ffffff",
+      "ctaText": "#0c1628"
+    },
+    "general-04": {
+      "label": "FAMILY PSYCHOLOGY",
+      "bg": "#0d161d",
+      "bgRgb": "13,22,29",
+      "accent": "#ff9f43",
+      "accent2": "#2dd4bf",
+      "text": "#ffffff",
+      "ctaText": "#0d161d"
+    },
+    "general-05": {
+      "label": "FOUR HORSEMEN",
+      "bg": "#15142d",
+      "bgRgb": "21,20,45",
+      "accent": "#ffe066",
+      "accent2": "#c4f135",
+      "text": "#ffffff",
+      "ctaText": "#15142d"
+    },
+    "general-06": {
+      "label": "PRAVASI LIFE",
+      "bg": "#0b1526",
+      "bgRgb": "11,21,38",
+      "accent": "#ffae42",
+      "accent2": "#55d6ff",
+      "text": "#ffffff",
+      "ctaText": "#0b1526"
+    },
+    "series-01-redo": {
+      "label": "RELATIONSHIP SCIENCE",
+      "bg": "#14100d",
+      "bgRgb": "20,16,13",
+      "accent": "#fbbf24",
+      "accent2": "#f87171",
+      "text": "#ffffff",
+      "ctaText": "#14100d"
+    },
+    "series-02-redo": {
+      "label": "PERSONALITY SCIENCE",
+      "bg": "#0a1715",
+      "bgRgb": "10,23,21",
+      "accent": "#34d399",
+      "accent2": "#fb7185",
+      "text": "#ffffff",
+      "ctaText": "#0a1715"
+    },
+    "series-03": {
+      "label": "MIND & SIGNALS",
+      "bg": "#ddd8cc",
+      "bgRgb": "221,216,204",
+      "accent": "#0f766e",
+      "accent2": "#d97706",
+      "text": "#1f2937",
+      "ctaText": "#ffffff",
+      "light": true,
+      "grid": true
+    },
+    "series-04": {
+      "label": "EMOTIONS",
+      "bg": "#1c153d",
+      "bgRgb": "28,21,61",
+      "accent": "#ffd362",
+      "accent2": "#67eed5",
+      "text": "#fffcf2",
+      "ctaText": "#1c153d"
+    },
+    "kerala-01": {
+      "label": "KERALA SOCIETY",
+      "bg": "#0b1322",
+      "bgRgb": "11,19,34",
+      "accent": "#f6b756",
+      "accent2": "#5eead4",
+      "text": "#ffffff",
+      "ctaText": "#0b1322"
+    },
+    "kerala-02": {
+      "label": "KERALA MIGRATION",
+      "bg": "#0f172a",
+      "bgRgb": "15,23,42",
+      "accent": "#fbbf24",
+      "accent2": "#38bdf8",
+      "text": "#ffffff",
+      "ctaText": "#0f172a"
+    },
+    "mind-01": {
+      "label": "MIND TOOLKIT",
+      "bg": "#0d1226",
+      "bgRgb": "13,18,38",
+      "accent": "#fbbf24",
+      "accent2": "#fb7185",
+      "text": "#ffffff",
+      "ctaText": "#0d1226"
+    }
+  },
+  "shorts": [
+    {
+      "id": "g01_s1_queue-paradox",
+      "ep": "general-01",
+      "num": 1,
+      "goal": "watch",
+      "hookTitle": "സ്ത്രീകൾ കൂടുതൽ. എന്നിട്ടും പെണ്ണില്ല!",
+      "ctaText": "കണക്കുകൾക്കുള്ളിലെ സത്യം • മുഴുവൻ വീഡിയോ",
+      "ytTitle": "കേരളത്തിൽ സ്ത്രീകൾ കൂടുതൽ, എന്നിട്ടും പെണ്ണ് കിട്ടാത്തതെന്ത്? #shorts",
+      "ranges": [[8, 9], [17, 19], [26, 35]],
+      "crops": {"8-9": {"mode": "tall", "zoom": 1.15}, "17-19": {"mode": "tall", "zoom": 1.1}, "26-35": {"mode": "tall", "zoom": 1.05}}
+    },
+    {
+      "id": "g01_s2_marriage-squeeze",
+      "ep": "general-01",
+      "num": 2,
+      "goal": "subscribe",
+      "hookTitle": "1000 വരന്മാർക്ക് 870 വധുക്കൾ!",
+      "ctaText": "ഡാറ്റാ എക്സ്പ്ലെയിനറുകൾക്ക് Subscribe • Knitter",
+      "ytTitle": "കല്യാണം നടക്കാത്തത് ആരുടെ കുറ്റം? വെറും ഗണിതമാണ്! #shorts",
+      "ranges": [[76, 77], [85, 95]],
+      "crops": {"76-77": {"mode": "tall", "zoom": 1.08}, "85-95": {"mode": "tall", "zoom": 1.02}}
+    },
+    {
+      "id": "g01_s3_census-myth",
+      "ep": "general-01",
+      "num": 3,
+      "goal": "comment",
+      "hookTitle": "1084 സ്ത്രീകൾ എന്ന കണക്ക് തെറ്റാണോ?",
+      "ctaText": "നിങ്ങളുടെ നാട്ടിൽ എങ്ങനെ? കമന്റിൽ പറയൂ",
+      "ytTitle": "സെൻസസ് കണക്കിൽ വിട്ടുപോയ 22 ലക്ഷം മലയാളികൾ! #shorts",
+      "ranges": [[58, 68]],
+      "crops": {"58-68": {"mode": "tall", "zoom": 1.02}}
+    },
+
+    {
+      "id": "g02_s1_viral-50-couples",
+      "ep": "general-02",
+      "num": 1,
+      "goal": "watch",
+      "hookTitle": "ആ വൈറൽ പഠനത്തിൽ വെറും 50 പേർ!",
+      "ctaText": "പച്ച വാതിലോ ചുവപ്പോ? മുഴുവൻ വീഡിയോ",
+      "ytTitle": "\"അറേഞ്ച്ഡ് മാരേജിൽ സ്നേഹം കൂടും\" — ആ പഠനത്തിന്റെ സത്യം! #shorts",
+      "ranges": [[13, 14], [19, 22], [55, 58], [63, 64]],
+      "crops": {"13-14": {"mode": "tall", "zoom": 1.05}, "19-22": {"mode": "tall", "zoom": 1.08}, "55-58": {"mode": "tall", "zoom": 1.05}, "63-64": {"mode": "tall", "zoom": 1.05}}
+    },
+    {
+      "id": "g02_s2_no-return-shop",
+      "ep": "general-02",
+      "num": 2,
+      "goal": "subscribe",
+      "hookTitle": "ഡിവോഴ്സ് കുറവ് = സന്തോഷം കൂടുതലോ?",
+      "ctaText": "ഇതുപോലുള്ള പഠനങ്ങൾക്കായി Subscribe • Knitter",
+      "ytTitle": "ഇന്ത്യയിൽ ഡിവോഴ്സ് കുറവായിരിക്കുന്നതിന്റെ മറ്റൊരു മുഖം #shorts",
+      "ranges": [[121, 122], [126, 136], [144, 146]],
+      "crops": {"121-122": {"mode": "tall", "zoom": 1.05}, "126-136": {"mode": "tall", "zoom": 1.08}, "144-146": {"mode": "tall", "zoom": 1.05}}
+    },
+    {
+      "id": "g02_s3_two-types-of-love",
+      "ep": "general-02",
+      "num": 3,
+      "goal": "comment",
+      "hookTitle": "കല്യാണം കഴിഞ്ഞാൽ സ്നേഹം കുറയുമോ?",
+      "ctaText": "നിങ്ങളുടേത് അറേഞ്ച്ഡോ ലവ്വോ? കമന്റിൽ പറയൂ",
+      "ytTitle": "സ്നേഹം രണ്ടുതരമാണ് — ഏതാണ് നിലനിൽക്കുന്നത്? #shorts",
+      "ranges": [[80, 90], [180, 183]],
+      "crops": {"80-90": {"mode": "stack"}, "180-183": {"mode": "tall", "zoom": 1.05}}
+    },
+
+    {
+      "id": "g03_s1_silent-dinner",
+      "ep": "general-03",
+      "num": 1,
+      "goal": "watch",
+      "hookTitle": "ഡിവോഴ്സിന്റെ ആദ്യ ലക്ഷണം വഴക്കല്ല",
+      "ctaText": "എപ്പോൾ തിരിച്ചുപിടിക്കാം? മുഴുവൻ വീഡിയോ",
+      "ytTitle": "വഴക്കില്ലാത്ത വീട്ടിലും ഡിവോഴ്സ് വരുന്നതെങ്ങനെ? #shorts",
+      "ranges": [[1, 2], [3, 13]],
+      "crops": {"1-2": {"mode": "tall", "zoom": 1.04}, "3-13": {"mode": "full", "cx": 0.48}}
+    },
+    {
+      "id": "g03_s2_stress-spillover",
+      "ep": "general-03",
+      "num": 2,
+      "goal": "subscribe",
+      "hookTitle": "പ്രശ്നം ഓഫീസിൽ. മുറിവ് വീട്ടിൽ.",
+      "ctaText": "ബന്ധങ്ങളുടെ ശാസ്ത്രത്തിന് Subscribe • Knitter",
+      "ytTitle": "ഓഫീസ് ദേഷ്യം വീട്ടിലെ വഴക്കായി മാറുന്നത് ഇങ്ങനെയാണ് #shorts",
+      "ranges": [[85, 98]],
+      "crops": {"85-98": {"mode": "tall", "zoom": 1.15}}
+    },
+    {
+      "id": "g03_s3_for-the-kids",
+      "ep": "general-03",
+      "num": 3,
+      "goal": "comment",
+      "hookTitle": "\"കുട്ടികളെ ഓർത്ത് സഹിക്ക്\" — സത്യമെന്ത്?",
+      "ctaText": "നിങ്ങളുടെ അഭിപ്രായം കമന്റിൽ പറയൂ",
+      "ytTitle": "\"കുട്ടികളെ ഓർത്ത് സഹിക്ക്\" എന്ന് പഠനങ്ങൾ പറയുന്നുണ്ടോ? #shorts",
+      "ranges": [[107, 122]],
+      "crops": {"107-122": {"mode": "tall", "zoom": 1.02}}
+    },
+
+    {
+      "id": "g04_s1_stuck-in-middle",
+      "ep": "general-04",
+      "num": 1,
+      "goal": "watch",
+      "hookTitle": "അമ്മയോ ഭാര്യയോ? ആരുടെ ഭാഗം?",
+      "ctaText": "ശരിയായ ഉത്തരം • മുഴുവൻ വീഡിയോ",
+      "ytTitle": "അമ്മയും ഭാര്യയും തമ്മിൽ വഴക്ക്: ഭർത്താവ് ആരുടെ കൂടെ നിൽക്കണം? #shorts",
+      "ranges": [[1, 9]],
+      "crops": {"1-9": {"mode": "tall", "zoom": 1.12}}
+    },
+    {
+      "id": "g04_s2_postman-trap",
+      "ep": "general-04",
+      "num": 2,
+      "goal": "subscribe",
+      "hookTitle": "ഭർത്താവ് 'പോസ്റ്റ്മാൻ' ആയാൽ…",
+      "ctaText": "കൂടുതൽ വീഡിയോകൾക്ക് ചാനൽ സന്ദർശിക്കൂ • Knitter",
+      "ytTitle": "അമ്മയുടെ പരാതി ഭാര്യയോട് പറയരുത്! ട്രയാംഗുലേഷൻ എന്നാൽ എന്ത്? #shorts",
+      "ranges": [[25, 33], [84, 87]],
+      "crops": {"25-33": {"mode": "tall", "zoom": 1.15}, "84-87": {"mode": "tall", "zoom": 1.10}}
+    },
+    {
+      "id": "g04_s3_same-fear",
+      "ep": "general-04",
+      "num": 3,
+      "goal": "comment",
+      "hookTitle": "രണ്ടുപേർക്കും ഒരൊറ്റ പേടിയാണ്!",
+      "ctaText": "നിങ്ങളുടെ വീട്ടിൽ ഇത് എങ്ങനെയാണ്? കമന്റിൽ പറയൂ",
+      "ytTitle": "അമ്മയും ഭാര്യയും ഒരേപോലെ പേടിക്കുന്നത് എന്താണ്? #shorts",
+      "ranges": [[35, 40], [92, 95]],
+      "crops": {"35-40": {"mode": "tall", "zoom": 1.10}, "92-95": {"mode": "tall", "zoom": 1.10}}
+    },
+
+    {
+      "id": "g05_s1_four-habits",
+      "ep": "general-05",
+      "num": 1,
+      "goal": "watch",
+      "hookTitle": "ഈ 4 ശീലങ്ങൾ ബന്ധം തകർക്കും!",
+      "ctaText": "4 മറുമരുന്നുകളും അറിയാൻ • മുഴുവൻ വീഡിയോ",
+      "ytTitle": "വഴക്കല്ല പ്രശ്നം — ഈ 4 ശീലങ്ങൾ വീട്ടിലുണ്ടോ? #shorts",
+      "ranges": [[1, 7], [34, 34], [53, 53], [56, 56], [64, 64]],
+      "crops": {"1-7": {"mode": "tall", "zoom": 1.12}, "34-34": {"mode": "tall", "zoom": 1.10}, "53-53": {"mode": "tall", "zoom": 1.10}, "56-56": {"mode": "tall", "zoom": 1.10}, "64-64": {"mode": "tall", "zoom": 1.10}}
+    },
+    {
+      "id": "g05_s2_stonewalling-secret",
+      "ep": "general-05",
+      "num": 2,
+      "goal": "subscribe",
+      "hookTitle": "മിണ്ടാതിരിക്കുന്നത് 'കൂൾ' ആണോ?",
+      "ctaText": "ഇത്തരം സയൻസ് വീഡിയോകൾക്ക് Subscribe • Knitter",
+      "ytTitle": "വഴക്കിനിടയിൽ മിണ്ടാതിരിക്കുന്നവരുടെ ഉള്ളിൽ സംഭവിക്കുന്നത്! #shorts",
+      "ranges": [[64, 74]],
+      "crops": {"64-74": {"mode": "full", "cx": 0.50}}
+    },
+    {
+      "id": "g05_s3_94-percent-myth",
+      "ep": "general-05",
+      "num": 3,
+      "goal": "comment",
+      "hookTitle": "94% പ്രവചനം: സത്യമെന്താണ്?",
+      "ctaText": "നിങ്ങളുടെ വീട്ടിൽ ഇതിൽ ഏതാണ്? (1-4) കമന്റ് ചെയ്യൂ",
+      "ytTitle": "ഡിവോഴ്സ് 94% കൃത്യമായി പ്രവചിക്കാമെന്നത് സത്യമോ? #shorts",
+      "ranges": [[100, 108], [146, 147]],
+      "crops": {"100-108": {"mode": "tall", "zoom": 1.10}, "146-147": {"mode": "tall", "zoom": 1.05}}
+    },
+
+    {
+      "id": "g06_s1_leave-week-fight",
+      "ep": "general-06",
+      "num": 1,
+      "goal": "watch",
+      "hookTitle": "ലീവിന് വന്നാൽ ഒരാഴ്ചയിൽ വഴക്ക്!",
+      "ctaText": "ദൂരബന്ധം കാത്തുസൂക്ഷിക്കാൻ • മുഴുവൻ വീഡിയോ",
+      "ytTitle": "ഗൾഫിൽ നിന്ന് ലീവിന് വന്നാൽ വഴക്ക് തുടങ്ങുന്നത് എന്തുകൊണ്ട്? #shorts",
+      "ranges": [[1, 7], [62, 68]],
+      "crops": {"1-7": {"mode": "tall", "zoom": 1.10}, "62-68": {"mode": "tall", "zoom": 1.15}}
+    },
+    {
+      "id": "g06_s2_idealization-expiry",
+      "ep": "general-06",
+      "num": 2,
+      "goal": "subscribe",
+      "hookTitle": "ഫോൺ സ്നേഹത്തിന് ഒരു എക്സ്പയറി ഡേറ്റ്!",
+      "ctaText": "മനസ്സിന്റെ രഹസ്യങ്ങൾക്ക് Subscribe • Knitter",
+      "ytTitle": "വീഡിയോ കോളിൽ ഇത്ര സ്നേഹം, നേരിൽ കണ്ടാൽ വഴക്ക്! #shorts",
+      "ranges": [[38, 45], [59, 60]],
+      "crops": {"38-45": {"mode": "stack"}, "59-60": {"mode": "tall", "zoom": 1.10}}
+    },
+    {
+      "id": "g06_s3_pravasi-loneliness",
+      "ep": "general-06",
+      "num": 3,
+      "goal": "comment",
+      "hookTitle": "പ്രവാസി = പണം അയക്കുന്ന ആളല്ല",
+      "ctaText": "ലീവിന് വരുമ്പോൾ എന്ത് സംഭവിക്കാറ്? കമന്റിൽ പറയൂ",
+      "ytTitle": "ഗൾഫ് ഭാര്യയും പ്രവാസിയും ഒളിപ്പിക്കുന്ന ആ ഒറ്റപ്പെടൽ #shorts",
+      "ranges": [[88, 97], [131, 132]],
+      "crops": {"88-97": {"mode": "tall", "zoom": 1.12}, "131-132": {"mode": "tall", "zoom": 1.10}}
+    },
+
+    {
+      "id": "s01r_s1_lab-report-normal",
+      "ep": "series-01-redo",
+      "num": 1,
+      "goal": "watch",
+      "hookTitle": "റിപ്പോർട്ടിൽ എല്ലാം നോർമൽ. പക്ഷേ…",
+      "ctaText": "ഏകാന്തതയും ആരോഗ്യവും • മുഴുവൻ വീഡിയോ",
+      "ytTitle": "മക്കൾ വിദേശത്ത്, വീട്ടിൽ രണ്ടുപേർ: ലാബിൽ അളക്കാത്ത ആ അപകടം #shorts",
+      "ranges": [[1, 8]],
+      "crops": {"1-8": {"mode": "tall", "zoom": 1.18}}
+    },
+    {
+      "id": "s01r_s2_three-experiments",
+      "ep": "series-01-redo",
+      "num": 2,
+      "goal": "subscribe",
+      "hookTitle": "വഴക്കിട്ടാൽ മുറിവുണങ്ങാൻ 2 ദിവസം വൈകും!",
+      "ctaText": "ബന്ധങ്ങളുടെ ശാസ്ത്രം കാണാൻ ചാനൽ നോക്കൂ • Knitter",
+      "ytTitle": "ഒരു കൈ പിടിച്ചാൽ ബ്രെയിൻ ശാന്തമാകും! അത്ഭുത പഠനങ്ങൾ #shorts",
+      "ranges": [[56, 62], [71, 76]],
+      "crops": {"56-62": {"mode": "tall", "zoom": 1.18}, "71-76": {"mode": "tall", "zoom": 1.15}}
+    },
+    {
+      "id": "s01r_s3_alone-together",
+      "ep": "series-01-redo",
+      "num": 3,
+      "goal": "comment",
+      "hookTitle": "\"ഭക്ഷണം കഴിച്ചോ?\" എന്നതിന് പകരം…",
+      "ctaText": "അവസാനമായി മനസ്സ് തുറന്നത് ആരോട്? കമന്റിൽ പറയൂ",
+      "ytTitle": "വീഡിയോ കോളിൽ ചോദിക്കേണ്ട ഒരു പുതിയ ചോദ്യം #shorts",
+      "ranges": [[88, 92], [106, 110], [127, 128]],
+      "crops": {"88-92": {"mode": "tall", "zoom": 1.05}, "106-110": {"mode": "tall", "zoom": 1.10}, "127-128": {"mode": "tall", "zoom": 1.08}}
+    },
+
+    {
+      "id": "s02r_s1_wet-towel",
+      "ep": "series-02-redo",
+      "num": 1,
+      "goal": "watch",
+      "hookTitle": "ആ വഴക്ക് തോർത്തിന്റെ പേരിലല്ല!",
+      "ctaText": "ഉള്ളിലെ അലാറം അറിയാൻ • മുഴുവൻ വീഡിയോ",
+      "ytTitle": "കട്ടിലിൽ നനഞ്ഞ തോർത്ത്: ചെറിയ കാര്യം വലിയ വഴക്കാകുന്നതെന്ത്? #shorts",
+      "ranges": [[1, 8]],
+      "crops": {"1-8": {"mode": "tall", "zoom": 1.10}}
+    },
+    {
+      "id": "s02r_s2_smoke-alarm",
+      "ep": "series-02-redo",
+      "num": 2,
+      "goal": "subscribe",
+      "hookTitle": "സ്വഭാവപ്പൊരുത്തം വെറും 1% മാത്രം!",
+      "ctaText": "സൈക്കോളജി എക്സ്പ്ലെയിനറുകൾക്ക് Subscribe • Knitter",
+      "ytTitle": "സ്വഭാവപ്പൊരുത്തം നോക്കി കല്യാണം കഴിക്കുന്നവരോട് പഠനം പറയുന്നത്! #shorts",
+      "ranges": [[12, 20], [44, 47]],
+      "crops": {"12-20": {"mode": "tall", "zoom": 1.10}, "44-47": {"mode": "tall", "zoom": 1.12}}
+    },
+    {
+      "id": "s02r_s3_magic-sentence",
+      "ep": "series-02-redo",
+      "num": 3,
+      "goal": "comment",
+      "hookTitle": "ദേഷ്യം മാറാൻ ഒരു വാചകം മതി",
+      "ctaText": "ചെറിയ കാര്യം വലിയ വഴക്കായിട്ടുണ്ടോ? കമന്റിൽ പറയൂ",
+      "ytTitle": "ഈ ഒരു സ്വഭാവം ജനിക്കുമ്പോഴേ ഉറച്ചുപോയതാണോ? #shorts",
+      "ranges": [[80, 87], [91, 92], [113, 114]],
+      "crops": {"80-87": {"mode": "tall", "zoom": 1.08}, "91-92": {"mode": "tall", "zoom": 1.08}, "113-114": {"mode": "tall", "zoom": 1.05}}
+    },
+
+    {
+      "id": "s03_s1_just-ok",
+      "ep": "series-03",
+      "num": 1,
+      "goal": "watch",
+      "hookTitle": "മറുപടി വെറും 'ഓക്കെ' — ദേഷ്യമാണോ?",
+      "ctaText": "ഈ പേടിയെ മാറ്റിയെടുക്കാൻ • മുഴുവൻ വീഡിയോ",
+      "ytTitle": "നീണ്ട മെസ്സേജിന് വെറും 'ഓക്കെ' കിട്ടുമ്പോൾ മനസ്സിൽ സംഭവിക്കുന്നത്! #shorts",
+      "ranges": [[1, 10]],
+      "crops": {"1-10": {"mode": "tall", "zoom": 1.04}}
+    },
+    {
+      "id": "s03_s2_cyberball",
+      "ep": "series-03",
+      "num": 2,
+      "goal": "subscribe",
+      "hookTitle": "കമ്പ്യൂട്ടർ മാറ്റിനിർത്തിയാലും വേദനിക്കും!",
+      "ctaText": "കൂടുതൽ മനഃശാസ്ത്ര വീഡിയോകൾക്ക് Subscribe • Knitter",
+      "ytTitle": "62 രാജ്യങ്ങളിൽ നടത്തിയ ആ ചെറിയ ബോൾ കളി! #shorts",
+      "ranges": [[64, 76]],
+      "crops": {"64-76": {"mode": "tall", "zoom": 1.05}}
+    },
+    {
+      "id": "s03_s3_three-reasons",
+      "ep": "series-03",
+      "num": 3,
+      "goal": "comment",
+      "hookTitle": "ആ മെസ്സേജിന് പിന്നിലെ 3 കാരണങ്ങൾ",
+      "ctaText": "ചെയ്തുനോക്കിയിട്ട് കമന്റിൽ പറയൂ!",
+      "ytTitle": "'ഓക്കെ' കണ്ടാൽ റിയാക്ട് ചെയ്യുന്നതിന് മുമ്പ് ഇത് ചെയ്യൂ #shorts",
+      "ranges": [[119, 128], [168, 168]],
+      "crops": {"119-128": {"mode": "tall", "zoom": 1.08}, "168-168": {"mode": "tall", "zoom": 1.05}}
+    },
+
+    {
+      "id": "s04_s1_worst-sentence",
+      "ep": "series-04",
+      "num": 1,
+      "goal": "watch",
+      "hookTitle": "\"ഞാൻ ദേഷ്യത്തിൽ പറഞ്ഞതാ\" — മതിയോ?",
+      "ctaText": "പറയും മുമ്പ് എങ്ങനെ നിർത്താം? മുഴുവൻ വീഡിയോ",
+      "ytTitle": "പറയരുതെന്ന് അറിയാം, എന്നിട്ടും ദേഷ്യത്തിൽ പറഞ്ഞുപോകുന്നത് എന്തുകൊണ്ട്? #shorts",
+      "ranges": [[1, 10], [14, 14]],
+      "crops": {"1-10": {"mode": "full", "cx": 0.34}, "14-14": {"mode": "tall", "zoom": 1.10}}
+    },
+    {
+      "id": "s04_s2_flooding-body",
+      "ep": "series-04",
+      "num": 2,
+      "goal": "subscribe",
+      "hookTitle": "'ഇന്നെങ്കിലും' — ഒറ്റ വാക്ക് മതി!",
+      "ctaText": "ബന്ധങ്ങളുടെ ശാസ്ത്രത്തിന് Subscribe • Knitter",
+      "ytTitle": "ദേഷ്യം വരുമ്പോൾ ബ്രെയിനിന് സംഭവിക്കുന്നത് (Emotional Flooding) #shorts",
+      "ranges": [[24, 28], [35, 42]],
+      "crops": {"24-28": {"mode": "stack"}, "35-42": {"mode": "stack"}}
+    },
+    {
+      "id": "s04_s3_pause-time",
+      "ep": "series-04",
+      "num": 3,
+      "goal": "comment",
+      "hookTitle": "ഇടവേള ചോദിക്കുമ്പോൾ പറയേണ്ട ഒരൊറ്റ കാര്യം",
+      "ctaText": "നിങ്ങളുടെ വീട്ടിലെ ആ വാക്ക് എന്തായിരിക്കും? കമന്റ്!",
+      "ytTitle": "വഴക്കിനിടയിൽ മിണ്ടാതെ ഇറങ്ങിപ്പോകരുത് — പകരം ഇങ്ങനെ പറയൂ #shorts",
+      "ranges": [[83, 88], [91, 91], [106, 107]],
+      "crops": {"83-88": {"mode": "stack"}, "91-91": {"mode": "tall", "zoom": 1.10}, "106-107": {"mode": "stack"}}
+    },
+
+    {
+      "id": "k01_s1_locked-houses",
+      "ep": "kerala-01",
+      "num": 1,
+      "goal": "watch",
+      "hookTitle": "12 ലക്ഷം വീടുകൾ. ആരുമില്ല!",
+      "ctaText": "വലിയ വീടിന്റെ മനഃശാസ്ത്രം • മുഴുവൻ വീഡിയോ",
+      "ytTitle": "ഒൻപത് മുറി, ഒരാൾ: കേരളത്തിലെ പൂട്ടിയ വീടുകളുടെ സത്യം #shorts",
+      "ranges": [[1, 6], [11, 14], [31, 33]],
+      "crops": {"1-6": {"mode": "full", "cx": 0.50}, "11-14": {"mode": "tall", "zoom": 1.08}, "31-33": {"mode": "tall", "zoom": 1.12}}
+    },
+    {
+      "id": "k01_s2_harvard-dorms",
+      "ep": "kerala-01",
+      "num": 2,
+      "goal": "subscribe",
+      "hookTitle": "വലിയ വീട് സന്തോഷം തരില്ല!",
+      "ctaText": "കേരള സമൂഹം എക്സ്പ്ലെയിനറുകൾക്ക് Subscribe • Knitter",
+      "ytTitle": "ഹാർവാർഡ് ഹോസ്റ്റൽ പഠനം: വലിയ വീടുകൾ നമ്മളെ പറ്റിക്കുന്നത് എങ്ങനെ? #shorts",
+      "ranges": [[38, 47], [51, 55]],
+      "crops": {"38-47": {"mode": "tall", "zoom": 1.08}, "51-55": {"mode": "tall", "zoom": 1.08}}
+    },
+    {
+      "id": "k01_s3_ten-year-test",
+      "ep": "kerala-01",
+      "num": 3,
+      "goal": "comment",
+      "hookTitle": "വീട് പണിയാൻ ഒരു 10 വർഷ ടെസ്റ്റ്!",
+      "ctaText": "നിങ്ങളുടെ വീട്ടിൽ ഒഴിഞ്ഞ മുറിയുണ്ടോ? കമന്റിൽ പറയൂ",
+      "ytTitle": "വീടിന്റെ പ്ലാൻ വരയ്ക്കും മുമ്പ് ഈ ഒരു ടെസ്റ്റ് ചെയ്യൂ! #shorts",
+      "ranges": [[63, 65], [82, 86], [118, 119]],
+      "crops": {"63-65": {"mode": "tall", "zoom": 1.08}, "82-86": {"mode": "tall", "zoom": 1.05}, "118-119": {"mode": "tall", "zoom": 1.08}}
+    },
+
+    {
+      "id": "k02_s1_2am-call",
+      "ep": "kerala-02",
+      "num": 1,
+      "goal": "watch",
+      "hookTitle": "രാത്രി 2 മണി. 30 ലക്ഷം ലോൺ.",
+      "ctaText": "ഒപ്പിടും മുമ്പ് ചോദിക്കേണ്ട ചോദ്യം • മുഴുവൻ വീഡിയോ",
+      "ytTitle": "രാത്രി 2 മണി, \"അച്ഛാ ജോലി പോയി\" — 30 ലക്ഷത്തിന്റെ ലോൺ #shorts",
+      "ranges": [[1, 15]],
+      "crops": {"1-15": {"mode": "tall", "zoom": 1.15}}
+    },
+    {
+      "id": "k02_s2_california-illusion",
+      "ep": "kerala-02",
+      "num": 2,
+      "goal": "subscribe",
+      "hookTitle": "വിദേശത്തെ ഫോട്ടോയിൽ കാണാത്തത്!",
+      "ctaText": "കൂടുതൽ കേരള വീഡിയോകൾക്ക് ചാനൽ സന്ദർശിക്കൂ • Knitter",
+      "ytTitle": "കാലിഫോർണിയ vs മിഡ്‌വെസ്റ്റ്: വിദേശത്തേക്ക് പോയാൽ സന്തോഷം കൂടുമോ? #shorts",
+      "ranges": [[65, 74]],
+      "crops": {"65-74": {"mode": "tall", "zoom": 1.08}}
+    },
+    {
+      "id": "k02_s3_sunk-cost",
+      "ep": "kerala-02",
+      "num": 3,
+      "goal": "comment",
+      "hookTitle": "മടങ്ങാൻ വയ്യാത്തതിന്റെ സൈക്കോളജി!",
+      "ctaText": "നിങ്ങളുടെ നാട്ടിൽ ലോൺ എടുത്ത് പോയവരോ? കമന്റ്!",
+      "ytTitle": "ഒരു നാടക ടിക്കറ്റ് പരീക്ഷണം: 30 ലക്ഷം ലോണിന്റെ മനഃശാസ്ത്രം #shorts",
+      "ranges": [[79, 87], [118, 120]],
+      "crops": {"79-87": {"mode": "tall", "zoom": 1.06}, "118-120": {"mode": "tall", "zoom": 1.10}}
+    },
+
+    {
+      "id": "m01_s1_lights-off",
+      "ep": "mind-01",
+      "num": 1,
+      "goal": "watch",
+      "hookTitle": "രാത്രി ലൈറ്റ് ഓഫ് ചെയ്യുമ്പോഴോ?",
+      "ctaText": "ഓവർതിങ്കിംഗ് നിർത്താൻ 'വറി ടൈം' • മുഴുവൻ വീഡിയോ",
+      "ytTitle": "രാത്രി കിടന്നാൽ മാത്രം ചിന്തകൾ ഓടിവരുന്നതെന്തുകൊണ്ട്? #shorts",
+      "ranges": [[1, 8]],
+      "crops": {"1-8": {"mode": "tall", "zoom": 1.10}}
+    },
+    {
+      "id": "m01_s2_dont-think-trap",
+      "ep": "mind-01",
+      "num": 2,
+      "goal": "subscribe",
+      "hookTitle": "\"ചിന്തിക്കരുത്\" എന്ന് പറഞ്ഞാൽ…",
+      "ctaText": "മൈൻഡ് ടൂൾകിറ്റ് വീഡിയോകൾക്ക് Subscribe • Knitter",
+      "ytTitle": "ഓവർതിങ്കിംഗ് നിർത്താൻ ശ്രമിക്കുന്തോറും അത് കൂടുന്നത് എന്തുകൊണ്ട്? #shorts",
+      "ranges": [[33, 43], [49, 52]],
+      "crops": {"33-43": {"mode": "tall", "zoom": 1.08}, "49-52": {"mode": "tall", "zoom": 1.08}}
+    },
+    {
+      "id": "m01_s3_worry-time-steps",
+      "ep": "mind-01",
+      "num": 3,
+      "goal": "comment",
+      "hookTitle": "രാത്രി ചിന്തയ്ക്ക് 3-സ്റ്റെപ്പ് ട്രിക്ക്!",
+      "ctaText": "നിങ്ങൾ വട്ടമിട്ട കാര്യം ഏതായിരുന്നു? കമന്റിൽ പറയൂ",
+      "ytTitle": "ഉറക്കം വരുന്നില്ലേ? 5 മിനിറ്റ് 'വറി ടൈം' പരീക്ഷിക്കൂ! #shorts",
+      "ranges": [[63, 65], [69, 76], [107, 108]],
+      "crops": {"63-65": {"mode": "tall", "zoom": 1.05}, "69-76": {"mode": "tall", "zoom": 1.05}, "107-108": {"mode": "tall", "zoom": 1.08}}
+    }
+  ]
+}
