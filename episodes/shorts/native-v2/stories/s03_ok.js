@@ -12,10 +12,10 @@
   // The chat, filling the frame
   function chat(t, { shots, msg, reply, scroll = 0 }) {
     const lines = ['കസിന്റെ കല്യാണത്തിന് ഉടുക്കാൻ', 'ഇതിൽ ഏതാണ് നല്ലത്?', 'നിനക്ക് ഏതാണ് ഇഷ്ടമായത്?'];
-    return r(0, 0, 1080, 1920, grad('#ffe9dd', '#f7c6c0')) + rep(16, i => o((i * 271) % 1080, (i * 389) % 1900, 26, '#f9d6cd')) + r(0, 0, 1080, 230, '#c94367') + clip('<circle cx="180" cy="160" r="50"/>', o(180, 160, 50, '#dff0ff') + at(180, 160, .4, front(t, rahul, 'soft'))) + text(256, 178, 'രാഹുൽ', 52, '#fff', { anchor: 'start' }) +
+    return r(0, 0, 1080, 1920, grad('#ffe9dd', '#f7c6c0')) + rep(16, i => o((i * 271) % 1080, (i * 389) % 1900, 26, '#f9d6cd')) + g('translate(0 84)', r(0, -90, 1080, 320, '#c94367') + clip('<circle cx="180" cy="160" r="50"/>', o(180, 160, 50, '#dff0ff') + at(180, 160, .4, front(t, rahul, 'soft'))) + text(256, 178, 'രാഹുൽ', 52, '#fff', { anchor: 'start' }) +
       g(`translate(0 ${-scroll})`, r(150, 300, 770, 400, '#fffaf2', 40) + rep(3, i => op(shots(i), saree(290 + i * 245, 500 + 24 * (1 - shots(i)), 1.08, i))) +
-        op(msg, r(230, 730, 690, 300, '#ffd9c9', 40) + lines.map((l, i) => text(268, 812 + i * 82, l, 44, '#5a2338', { anchor: 'start', w: 700, max: 610 })).join('')) +
-        op(reply, at(210, 1130, .7 + .3 * reply, r(-100, -56, 250, 112, '#ffffff', 38) + text(25, 18, OK, 54, INK))));
+        op(msg, r(230, 730, 690, 300, '#ffd9c9', 40) + lines.map((l, i) => text(268, 812 + i * 82, l, 37, '#5a2338', { anchor: 'start', w: 700, max: 610 })).join('')) +
+        op(reply, at(210, 1130, .7 + .3 * reply, r(-100, -56, 250, 112, '#ffffff', 38) + text(25, 18, OK, 54, INK)))));
   }
   const office = (t, eve = 0) => r(0, 0, 1080, 1920, grad(eve ? '#5b3b78' : '#cfeaf2', eve ? '#e27d6a' : '#8fc3da')) + windowBox(110, 270, 760, 470, r(110, 270, 760, 470, eve ? grad('#6a4a9a', '#ff9d7a') : grad('#8fd3f0', '#e8f8ff')) + (eve ? o(640, 640, 74, '#ffe0a0') : o(740, 380, 52, '#fffbe0')) + rep(7, i => r(110 + i * 112, 520 + ((i * 83) % 130), 96, 300, eve ? (i % 2 ? '#4a3270' : '#5a3b80') : (i % 2 ? '#6aa7c6' : '#7fb8d2')) + (eve ? rep(4, j => r(128 + i * 112 + (j % 2) * 36, 560 + ((i * 83) % 130) + Math.floor(j / 2) * 50, 18, 24, '#ffd98f')) : '')), eve ? '#3a2558' : '#3f6f8c', 2);
   const desk = (c1, c2) => r(0, 1190, 1080, 730, grad(c1, c2)) + r(0, 1190, 1080, 20, '#fff0dc');
@@ -23,7 +23,7 @@
   K.mount(DATA, (t, c, lip) => {
     const on = id => t >= c[id].start - .02 && t < c[id].end + .02;
     // 1. A long message; two syllables back
-    if (t < c.s_07.start - .2) return chat(t, { shots: i => S(t, -.3 + i * .25, .1 + i * .25), msg: S(t, .75, 1.15), reply: S(t, 3.05, 3.3), scroll: 60 * S(t, 2.8, 3.3) }) + (t > 3.3 ? op(.5 * S(t, 3.6, 4.6), r(0, 0, 1080, 960, '#5a2338')) : '') + low(.3, '#c94367');
+    if (t < c.s_07.start - .2) return chat(t, { shots: i => S(t, -.3 + i * .25, .1 + i * .25), msg: S(t, .75, 1.15), reply: S(t, 3.05, 3.3), scroll: 60 * S(t, 2.8, 3.3) }) + (t > 3.3 ? op(.5 * S(t, 3.6, 4.6), r(0, 0, 1080, 1070, '#5a2338')) : '') + low(.3, '#c94367');
     // 2. Opens it again, and again
     if (t < c.s_08.start - .1) {
       const a = c.s_07.start, u = (t - a) / .82, lit = (u % 1) < .68, n = Math.floor(clamp(u, 0, 2.9));

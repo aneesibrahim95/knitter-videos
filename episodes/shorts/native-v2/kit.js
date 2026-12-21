@@ -220,6 +220,14 @@
   const bust = (t, x, y, k, L, m, a = {}) => at(x, y, k, p('-205 470Q-214 210 -60 160H60Q214 210 205 470Z', L.top[0]) + p('-205 470Q-214 210 -160 188Q-150 330 -150 470Z', L.shade) + p('-60 160Q0 226 60 160', L.trim, 13) + (L.drape ? p('-150 184L-60 160Q20 300 196 380L200 470H90Q-60 380 -150 184Z', L.drape) + p('-60 160Q20 300 196 380', L.trim, 9) : '') + rot(a.tilt || 0, 0, 110, front(t, L, m, a)));
   // A small child asleep against a shoulder (origin = child's cheek).
   const child = (x, y, k, { top = '#ffd166', skin = '#f0a070', hair = '#2a1b33', sick = 0 } = {}) => at(x, y, k, p('-34 30Q-66 60 -58 190Q0 220 52 186Q62 70 30 34Z', top) + p('-40 178Q-44 250 -30 286M22 178Q28 250 20 286', skin, 30) + r(-52, -62, 104, 108, skin, 50) + p('-56 6Q-76 -80 0 -84Q74 -80 54 -4Q40 -44 0 -46Q-36 -42 -56 6Z', hair) + o(-46, -68, 19, hair) + r(-62, -62, 20, 10, '#ff5876', 5) + p('-26 4q9 8 18 0M12 4q9 8 18 0', INK, 5) + p(sick ? '-8 28q9 -7 18 0' : '-8 24q9 8 18 0', '#a3294b', 5) + e(-28, 20, 11, 7, sick ? '#ff5a4a' : '#ff8a6a') + e(32, 20, 11, 7, sick ? '#ff5a4a' : '#ff8a6a') + p('-40 90Q10 120 44 84', skin, 24));
+  // A child of about eight, front view (origin = face centre). l / rt = hand targets, held = drawn in the right hand.
+  const kid = (t, x, y, k, L, m, a = {}) => {
+    const l = a.l || [-92, 300], q = a.rt || [92, 300], step = a.walk ? Math.sin(t * 9) * 16 : 0;
+    const limb = (sx, h) => p(`${sx} 168Q${(sx + h[0]) / 2 + Math.sign(sx) * 22} ${(168 + h[1]) / 2} ${h[0]} ${h[1]}`, L.skin, 27) + p(`${sx} 168L${mix(sx, h[0], .34) + Math.sign(sx) * 10} ${mix(168, h[1], .34)}`, L.top[1], 42) + o(h[0], h[1], 18, L.skin);
+    const legs = a.sit ? p('-62 330H62V396H-62Z', L.legs) + p('-40 390V452M40 390V452', L.skin, 32) + r(-68, 446, 50, 24, INK, 11) + r(18, 446, 50, 24, INK, 11)
+      : p(`-36 400V${n(520 - Math.max(0, step))}M36 400V${n(520 - Math.max(0, -step))}`, L.skin, 34) + p('-70 330H70L74 432H8L0 390L-8 432H-74Z', L.legs) + r(-64, n(512 - Math.max(0, step)), 54, 26, INK, 12) + r(10, n(512 - Math.max(0, -step)), 54, 26, INK, 12);
+    return at(x, y + (a.walk ? Math.abs(step) * -.3 : 1.4 * Math.sin(t * 2.3)), k, legs + p('-66 142Q0 118 66 142L76 350H-76Z', grad(...L.top)) + p('-26 134Q0 160 26 134', L.trim, 9) + (a.behind || '') + limb(-62, l) + rot(a.tilt || 0, 0, 110, at(0, 8, .94, front(t, L, m, a))) + (a.held ? at(q[0], q[1], 1, a.held) : '') + limb(62, q));
+  };
   const door = (x, y, w, h, c, { open = 0, inside = '#1b1540', frame = '#2c1f4a' } = {}) => r(x - 20, y - 20, w + 40, h + 20, frame, 8) + r(x, y, w, h, inside) + p(`${x} ${y}L${x + w * (1 - open * .82)} ${y + open * 46}V${y + h - open * 26}L${x} ${y + h}Z`, c) + (open < .9 ? o(x + w * (1 - open * .82) - 26 * (1 - open * .7), y + h * .54, 11, '#ffca55') : '');
 
   // ---- props and places --------------------------------------------------
@@ -283,5 +291,5 @@
     window.KNITTER = { duration: data.duration, frame, ready: false, caps: data.caps, cues };
     document.fonts.load('900 40px KnitterML', 'അA1').then(() => document.fonts.ready).then(() => { frame(0); window.KNITTER.ready = true; });
   }
-  window.K = { clamp, ease, S, hump, mix, rnd, INK, g, at, flip, rot, op, r, e, o, p, rep, grad, glow, clip, width, text, chip, bubble, LOOKS, person, front, bust, child, door, clock, palm, rain, stars, moon, windowBox, sofa, phone, cup, bulb, shadeAll, low, cam, hand, mount, CX };
+  window.K = { n, clamp, ease, S, hump, mix, rnd, INK, g, at, flip, rot, op, r, e, o, p, rep, grad, glow, clip, width, text, chip, bubble, LOOKS, person, front, bust, child, kid, door, clock, palm, rain, stars, moon, windowBox, sofa, phone, cup, bulb, shadeAll, low, cam, hand, mount, CX };
 })();

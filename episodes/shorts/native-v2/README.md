@@ -16,8 +16,15 @@ vertical frame; nothing is cropped from a 16:9 episode. No platform wording, han
 | `s02_wet_towel` | Arjun traces his anger back to the office | Series 02 redo |
 | `s03_ok` | Sneha reads one "OK" all afternoon | Series 03 |
 | `k01_empty_rooms` | Leela teacher lights four empty bedrooms | Kerala 01 |
+| `g02_two_doors` | One forwarded message lands in two neighbouring houses | General 02 |
+| `g02_no_returns` | The umbrella shop that takes nothing back | General 02 |
+| `g06_leave_week` | Three questions in the second week of leave | General 06 |
+| `m01_two_am` | At 1:45 every worry is a door onto more doors | Mind Toolkit 01 |
+| `g04_same_fear` | Mother and wife share one fear | General 04 |
+| `g03_for_the_child` | "Bear it for the children", from the child's height | General 03 |
 
-General 01 is left out until its wrong lines are fixed.
+General 01 is left out until its wrong lines are fixed. Kerala 02 is left out because its narration exists only as
+chapter-long takes, and takes are never cut. General 05 captions follow `episodes/general-05/narration_final.tsv`.
 
 ## Files
 
@@ -33,6 +40,7 @@ General 01 is left out until its wrong lines are fixed.
 ```
 VOICE_ROOT=<copy of the PC videos folder> OUT=<dir> python3 build_audio.py [id ...]
 node render.cjs still <id> <dir> 1,5,9 guide     # guide shows x 70-920, y 220-1480
+node render.cjs check <id>                       # text outside the safe zone
 node render.cjs video <id> <OUT>
 python3 make_srt.py <OUT>/srt
 ```

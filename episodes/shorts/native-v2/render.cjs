@@ -1,5 +1,5 @@
 // Cloud-only: build a self-contained page per story, then grab stills or the full 1080x1920 30 fps MP4.
-// node render.cjs still <id> <outDir> t1,t2,... [guide]   |   node render.cjs video <id> <OUT>  (OUT/audio/<id>.m4a must exist)
+// node render.cjs still <id> <outDir> t1,t2,... [guide]   |   node render.cjs check <id>   |   node render.cjs video <id> <OUT>  (OUT/audio/<id>.m4a must exist)
 if (process.platform === 'win32') { console.error('Laptop rule: renders run in the cloud only.'); process.exit(2); }
 const fs = require('fs'), path = require('path'), { spawn, execFileSync } = require('child_process'), { once } = require('events');
 const { chromium } = require('playwright');
@@ -23,6 +23,22 @@ async function open(browser, id) {
     const pg = await open(browser, id), dur = await pg.evaluate(() => KNITTER.duration);
     const ts = /^every/.test(times) ? Array.from({ length: Math.floor(dur / +times.slice(5)) + 1 }, (_, i) => +(i * +times.slice(5) + .3).toFixed(2)).filter(t => t < dur) : times.split(',').map(Number);
     for (const t of ts) { await pg.evaluate(([t, g]) => KNITTER.frame(t, true, g), [t, !!guide]); await pg.screenshot({ path: path.join(out, `${id}_${t.toFixed(2).padStart(6, '0')}.jpg`), type: 'jpeg', quality: 88 }); }
+  } else if (mode === 'check') {
+    // Every 0.2 s: any readable text outside the shared YouTube + Instagram safe zone (x 70-920, y 220-1480)?
+    const pg = await open(browser, id);
+    const bad = await pg.evaluate(() => {
+      const out = {};
+      for (let t = 0; t < KNITTER.duration; t += .2) {
+        KNITTER.frame(t);
+        for (const el of document.querySelectorAll('#stage text')) {
+          const b = el.getBoundingClientRect(); let a = 1;
+          for (let q = el; q && q.id !== 'stage'; q = q.parentNode) a *= +(q.getAttribute('opacity') || 1);
+          if (a > .5 && (b.left < 70 || b.right > 920 || b.top < 215 || b.bottom > 1485)) out[el.textContent] = out[el.textContent] || `t=${t.toFixed(1)} x ${b.left | 0}-${b.right | 0} y ${b.top | 0}-${b.bottom | 0}`;
+        }
+      }
+      return out;
+    });
+    console.log(id, Object.keys(bad).length ? JSON.stringify(bad, null, 1) : 'text inside safe zone');
   } else {
     const pg0 = await open(browser, id), dur = await pg0.evaluate(() => KNITTER.duration), total = Math.floor(dur * 30), W = +process.env.WORKERS || 4;
     await pg0.close(); fs.mkdirSync(path.join(out, 'mp4'), { recursive: true });
