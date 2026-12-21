@@ -168,7 +168,7 @@ and title options, Remotion/TSX component code (unrendered), SRT/upload-kit draf
 - Every thumbnail follows `design\thumbnail-playbook.md`: one lived moment + one big emotional face + 2-5 everyday Malayalam words; no abstract metaphors or poetry; give the situation, not only the feeling; high contrast; must read at 168 px wide. Explainer look, not drama look. Anees rejected neon/bright looks and repeated face+text formats. He wants clickbait-style hooks tried, but honest to the video.
 - **Look like the video:** draw thumbnails from the episode's own 2D art (pure 2D video = pure 2D thumbnail). Strong in-video frames make good candidates.
 - **Text never blocks the picture:** no chunky pill boxes over faces or key props. Borderless heavy-outlined Noto Sans Malayalam 900 over a soft dark bottom fade; lift characters above the text zone; keep the bottom-right duration badge clear; check at 168 px in dark and light mode.
-- **Test & Compare (Anees, 21 Dec 2026):** prepare 2-3 strong versions that differ in the idea, not cosmetics, and run them in YouTube Test & Compare. Split-screen versions break the one-second rule, so at most one split arm, tested against a single-moment arm; the test result decides.
+- **Test & Compare (Anees, 21 Dec 2026):** one primary thumbnail per the playbook, plus at most one challenger that differs in the idea (not cosmetics), run in YouTube Test & Compare once impressions allow. **No split-screen thumbnails.**
 - Titles: **Malayalam first** (the English part gets cut on mobile), naming the moment or the surprising claim, matching the thumbnail. State the thumbnail's question in the video's first 5 s.
 
 ## 11. Working with Anees
