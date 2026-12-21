@@ -17,9 +17,9 @@
     const on = id => t >= c[id].start - .02 && t < c[id].end + .02;
     // 1. The eye-roll, the little laugh, the line
     if (t < c.k3_03.start - .15) {
-      const roll = hump(t, .15, 1.35, .3), jab = S(t, 2.9, 3.3), hurt = S(t, 4.1, 4.8);
+      const roll = hump(t, .15, 1.35, .3), jab = S(t, 2.65, 3), hurt = S(t, 4.1, 4.8);
       return cam(1.04, 520, 870, feast(t) + person(t, { look: priya, x: 815, y: 800, k: 1.85, flip: 1, mood: hurt > .4 ? 'hurt' : t < 1.5 ? 'soft' : 'worry', gaze: .1 + .5 * hurt, seed: 1 }) +
-        person(t, { look: suresh, x: 320, y: 730, k: 2.05, mood: t > 1.4 && t < 2.8 ? 'laugh' : 'happy', gaze: -.55 * roll - .1, tilt: -8 * roll + (t > 1.4 && t < 2.8 ? 2 * Math.sin(t * 16) : 0), lip: t > 2.8 ? lip(t) : 0, near: { x: mix(20, 134, jab), y: mix(330, 172, jab), pose: 'open', turn: -20 } }) + table(1260)) + low(.42, '#3a0c1c');
+        person(t, { look: suresh, x: 320, y: 730, k: 2.05, mood: t > 1.4 && t < 2.6 ? 'laugh' : 'happy', gaze: -.55 * roll - .1, tilt: -8 * roll + (t > 1.4 && t < 2.8 ? 2 * Math.sin(t * 16) : 0), lip: t > 2.6 ? lip(t) : 0, near: { x: mix(20, 134, jab), y: mix(330, 172, jab), pose: 'open', turn: -20 } }) + table(1260)) + low(.42, '#3a0c1c');
     }
     // 2. Its name
     if (t < c.k3_04.start - .15) {
@@ -30,7 +30,7 @@
     }
     // 3. Everyone laughs. She does too, for one second.
     if (t < c.k3_05.start - .15) {
-      const a = c.k3_04.start, fall = S(t, a + 6, a + 6.8), big = t > a + 5.2;
+      const a = c.k3_04.start, fall = S(t, a + 6.4, a + 7.1), big = t > a + 5.9;
       if (big) return cam(1.5, 690, 860, feast(t, .25 * fall) + person(t, { look: cousin, x: 330, y: 690, k: 1.3, mood: 'laugh', tilt: 3 * Math.sin(t * 14) }) + person(t, { look: priya, x: 690, y: 760, k: 1.5, flip: 1, mood: fall > .5 ? 'hurt' : 'happy', gaze: .6 * fall, tear: S(t, a + 7, a + 8) * .6 }) + table(1190)) + low(.42, '#3a0c1c');
       const L = i => ({ mood: 'laugh', tilt: 4 * Math.sin(t * 13 + i * 2), lean: 2 * Math.sin(t * 6.5 + i) });
       const line = S(t, a + .2, a + .7);
@@ -45,13 +45,13 @@
     }
     // 5. A complaint is about a spilt glass. Contempt is about her.
     if (t < c.a_07.start - .3) {
-      const a = c.k3_07.start, sw = a + 3.1, fade = S(t, sw + .5, sw + 2.6);
-      if (t < sw) { const tip = S(t, a + .9, a + 1.3); return feast(t, .1) + person(t, { look: suresh, x: 300, y: 580, k: 1.55, mood: 'defend', gaze: .4, near: { x: 146, y: 290, pose: 'point', turn: 20 } }) + person(t, { look: priya, x: 800, y: 590, k: 1.5, flip: 1, mood: 'worry', gaze: .4, seed: 1 }) + table(1080) + g('translate(0 -100)', e(590, 1262, 150 * tip, 30 * tip, '#7cc7e8') + rot(84 * tip, 540, 1226, p('496 1130H584L572 1232H508Z', '#dff4ff') + p('500 1160H580L572 1232H508Z', '#7cc7e8')) + op(tip, `<ellipse cx="575" cy="1245" rx="215" ry="82" fill="none" stroke="${gold}" stroke-width="11"/>`)) + low(.36, '#3a0c1c'); }
+      const a = c.k3_07.start, sw = a + 2.15, fade = S(t, sw + .5, sw + 2.6);
+      if (t < sw) { const tip = S(t, a + .5, a + .9); return feast(t, .1) + person(t, { look: suresh, x: 300, y: 580, k: 1.55, mood: 'defend', gaze: .4, near: { x: 146, y: 290, pose: 'point', turn: 20 } }) + person(t, { look: priya, x: 800, y: 590, k: 1.5, flip: 1, mood: 'worry', gaze: .4, seed: 1 }) + table(1080) + g('translate(0 -100)', e(590, 1262, 150 * tip, 30 * tip, '#7cc7e8') + rot(84 * tip, 540, 1226, p('496 1130H584L572 1232H508Z', '#dff4ff') + p('500 1160H580L572 1232H508Z', '#7cc7e8')) + op(tip, `<ellipse cx="575" cy="1245" rx="215" ry="82" fill="none" stroke="${gold}" stroke-width="11"/>`)) + low(.36, '#3a0c1c'); }
       return r(0, 0, 1080, 1920, grad('#2a0c22', '#5a1a30')) + glow(495, 760, 700, '#e8603c', .3 * (1 - fade)) + op(mix(1, .16, fade), at(495, 720, mix(2.3, 2, fade), person(t, { look: priya, x: 0, y: 0, k: 1, flip: 1, mood: 'sad', gaze: .3 + .4 * fade }))) + op(fade, `<g fill="none" stroke="#e9a2a0" stroke-width="7" stroke-dasharray="22 20" opacity=".7"><path d="M330 740Q300 540 495 530Q690 540 670 740Q660 860 600 900Q760 930 760 1090L740 1500H250L240 1090Q240 930 400 900Q330 850 330 740Z"/></g>`) + low(.45, '#1a0616');
     }
     // 6. The antidote is small and daily: he notices, and says it
     if (t < c.a_08.start - .2) {
-      const a = c.a_07.start, i = t < a + 4.1 ? 0 : t < a + 6.9 ? 1 : 2, z = [a, a + 4.1, a + 6.9][i], say = S(t, z + .8, z + 1.2);
+      const a = c.a_07.start, i = t < a + 3.65 ? 0 : t < a + 6.5 ? 1 : 2, z = [a, a + 3.65, a + 6.5][i], say = S(t, z + .8, z + 1.2);
       const bg = [['#ffd99a', '#f09a6a'], ['#8fd0c4', '#e8c27a'], ['#3b3f78', '#a5577a']][i];
       const lab = ['രാവിലെ', 'ഉച്ചയ്ക്ക്', 'രാത്രി'][i];
       const prop = [cup(0, 0, 1.5, '#fffdf2', t), at(0, 0, 1, r(-62, -84, 124, 88, '#c5cbdc', 14) + r(-62, -62, 124, 9, '#7f86a3') + p('-26 -84V-104H26V-84', '#7f86a3', 9)), at(0, 0, 1, rot(-5, 0, 0, r(-90, -58, 180, 36, '#e8603c', 10) + r(-90, -24, 180, 36, '#fff3dd', 10)))][i];
