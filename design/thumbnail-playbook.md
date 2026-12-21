@@ -46,13 +46,14 @@ Anees: "the thumbnails you are giving are too confusing. that people are not cli
 
 1. **One subject.** One face or one object carries the frame. A second element is allowed only if it is the thing the subject reacts to, and it is read as part of the same glance.
 2. **One emotion.** The subject's face shows a single, strong, nameable feeling.
-3. **One idea.** No split-screen comparisons, no before/after, no metaphor symbols (glasses, seesaws, clouds, tangles, scales, alarms).
+3. **One idea.** No before/after, no metaphor symbols (glasses, seesaws, clouds, tangles, scales, alarms). No split-screen comparisons (confirmed by Anees, 21 Dec 2026).
 4. **Words that state the problem.** 3 to 6 plain Malayalam words that say what the video is about in the viewer's terms (e.g. "നിസ്സാര കാര്യം, വലിയ ദേഷ്യം?"). A wordless image (thumb J: angry face + "ok" bubble) confused Anees on 13 Dec 2026; Malayalam niche winners also lead with big text naming the problem.
 5. **One-second test at 168 px.** Shrink to 168 px wide, look for one second, and say what it shows. If the answer needs "and" or "but", simplify.
 6. **Complement the title.** The title states the question; the thumbnail shows the concrete moment or feeling behind it. Neither repeats the other.
 
 ### Concept
 
+0. Write cover words, title and first spoken line together as one promise (`story-and-craft.md` §1). The cover makes the viewer feel a specific emotion; the title makes them want the explanation; the first line pays both off within 5 s.
 1. Build the thumbnail from the video's first 30 seconds. The viewer who clicks must see the promised moment within 5 seconds (MrBeast team; YouTube's accuracy rule; our G02 retention).
 2. One moment, one question. If the concept needs a diagram, a scale, a seesaw, a chart or a metaphor object to explain it, it is too abstract for the thumbnail (Series 02 E, F and G failed this way).
 3. Frame the question on the viewer's own behaviour or feeling where the video does. A thumbnail that asks about the partner ("why is she silent?") attracts people who want to decode the partner, and they leave when the video turns to the viewer's own temperament.
@@ -60,7 +61,7 @@ Anees: "the thumbnails you are giving are too confusing. that people are not cli
 
 ### Faces and characters
 
-1. One or two large faces, each at least a quarter of the frame height. Faces carry the emotion; small faceless figures carry none.
+1. One dominant face, at least a quarter of the frame height. A second face is allowed only as the reaction partner, and it must read as part of the same glance (Series 04 cover, 21 Dec 2026). Faces carry the emotion; small faceless figures carry none.
 2. Expressions must be readable at phone size and must agree with the text. If the text says "she is angry", the angry-looking face must be hers, not his.
 3. Characters must look like the video's characters (same clothing colours, same setting cues) so the click is not a bait-and-switch, while being drawn closer and more expressive than in the video.
 4. Draw characters with care: proportioned heads, eyes with direction, eyebrows that carry the emotion. Clip-art circles with a mouth line look cheap and signal a low-effort video.
@@ -118,6 +119,9 @@ Source: `videos/general-03/remotion-src/src/ThumbsV2.tsx`. Series 02 thumb L (`v
 4. Faces are optional: Science 4 Mass uses big text as the image in 14 of 15 popular thumbnails (one coder, low-grade evidence); Eden and 1of10 find faces nearly as common in flops as in hits. A text-as-image variant (5-7 plain words over one simple object or scene) is a valid Test & Compare arm.
 5. When a face is used, do not hand-code SVG faces (rejected as not premium, 14 Dec). Use AI-generated illustration (allowed without disclosure for thumbnails per YouTube Help 14328491; avoid photoreal people), a CC0 base such as Open Peeps, or a commissioned character sheet. Source: /mnt/project-files/research-pack-2026-12-14/REVIEW-2026-12-14.md section 4.
 
+6. Export 4K natively, never by upscaling: render the vector scene at 3x (headless Chrome `--window-size=1280,720 --force-device-scale-factor=3`, Playwright `deviceScaleFactor: 3`, or Remotion `still --scale=3`). Kerala 02 V5D came out crisp at 277 KB.
+7. Embed Noto Sans Malayalam (700/900 woff2) in standalone HTML/SVG thumbnails, or the text falls back to a thin system font. No emoji in stroked text (renders as an empty box). Details: `design/production-gotchas.md`.
+
 ## 4. Checklist before showing Anees
 
 1. Does the first 5 seconds of the video show the same moment and the same question?
@@ -128,7 +132,9 @@ Source: `videos/general-03/remotion-src/src/ThumbsV2.tsx`. Series 02 thumb L (`v
 6. Is there exactly one focal point?
 7. Is the duration corner clear and the badge small?
 8. Is it rendered in the cloud (never on the laptop) at 1280x720 PNG plus 3840x2160 JPG?
-9. After publishing: add the other variant to Test & Compare, keep the title fixed during the test, read the result after it ends.
+9. After publishing: run the primary against at most one challenger that differs in the idea in Test & Compare (Anees, 21 Dec 2026), keep the title fixed during the test, read the result after it ends.
+10. Pure-2D video = pure-2D thumbnail drawn from the episode's art ("The thumbnail should look like from the video", Kerala 02).
+11. Text is borderless, heavy-outlined Noto Sans Malayalam 900 over a soft dark bottom fade, never a chunky box over faces or key props ("the text is blocking the thumbnail view", Kerala 02).
 
 ## 5. Niche examples (YouTube, collected 13 Dec 2026)
 

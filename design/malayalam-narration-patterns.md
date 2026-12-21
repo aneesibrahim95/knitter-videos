@@ -46,6 +46,8 @@ What it means for us:
 3. **The pause comes before the connector, not after it.** The words most often heard right after a pause are അതായത്, പക്ഷേ, എന്നാൽ, അങ്ങനെ, അതുകൊണ്ട്, അപ്പൊ, ഈ / ആ. So start a sentence or clip with the connector and do not put a comma after it ("പക്ഷേ അതുകൊണ്ട്...", not "പക്ഷേ, അതുകൊണ്ട്...").
 4. **Runs end on a finite verb**: ആണ്, ഉണ്ട്, കഴിയും, ആയിരിക്കും, വിളിക്കുന്നത്, നോക്കാം. End sentences on the verb; don't trail a phrase after it.
 5. Our rate is already right. Amal at 1.25x with these gaps lands near S4M's ~105–110 words per minute overall.
+6. **Kerala set (21 Dec 2026):** chapter-level takes at 1.10x speech-only with contrast holds (0.40–0.85 s, ~4 earned holds up to 1.55 s), measured from a long-form Malayalam storytelling reference (median pause 0.33 s, P90 0.80 s). Details in AGENTS.md §9.
+7. **English where Kerala says it in English**, in narration and on screen: `Zero Income Test`, not `പൂജ്യം വരുമാന ടെസ്റ്റ്`.
 
 ## The patterns, with real lines
 
@@ -115,4 +117,15 @@ v1: "ഈ നാല് ശീലങ്ങൾ ഒരു ജ്യോത്സ്�
 - [ ] At least one "-ആറില്ലേ?" or "നമ്മൾ" relatable line per section.
 - [ ] Sentences average 7–10 words; fragments only for lists or punch lines.
 - [ ] Connectors open sentences with no comma after them.
-- [ ] Read it aloud: if Anees would not say it to a friend over tea, rewrite it.
+- [ ] Every line is labelled narration, dialogue (whose), thought or "heard as" in the production notes, never in the TTS text (Series 04, 21 Dec 2026).
+- [ ] Where a pronoun could point to two people or two days, the person or time is named again.
+- [ ] No line only announces that a question is interesting; the question does the work.
+- [ ] Advice is something a person can notice, say or do: `കുറച്ച് സമയം എടുക്കൂ` → `ഇപ്പോ എട്ടര കഴിഞ്ഞു. ഒമ്പത് മണിക്ക് ഞാൻ വരാം. അപ്പോ സംസാരിച്ചാലോ?`
+- [ ] Spoken form differs from display form where needed (written Tele-MANAS, spoken `ടെലി മനസ്സ്`); both are in the cue ledger.
+- [ ] Read it aloud: if Anees would not say it to a friend over tea, rewrite it. Read dialogue as the person in the room: if it sounds like a counsellor lecturing mid-argument, simplify.
+
+## TTS pronunciation fixes (ElevenLabs eleven_v4, verified by ear)
+
+- `B.Com` / `ബികോം` is read as "became". Write **`ബി കോം`** (space, no dot). Spell other letter-abbreviations the same way, one Malayalam word per letter.
+- More technical fixes (mix, fonts, captions): `design/production-gotchas.md`.
+

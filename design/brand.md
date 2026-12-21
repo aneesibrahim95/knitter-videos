@@ -1,40 +1,42 @@
-# Channel brand layer (constant in every video)
+# Knitter identity: what stays the same, what changes
 
-**Status: approved by Anees, 30 Nov 2026.** He chose a minimal brand:
-- no channel name or logo yet
-- no ident
-- no fixed greeting or sign-off
-- no fixed accent colour
-- verdict stamps and similar devices only when the script calls for them
+**Status:** approved by Anees on 30 Nov 2026 (minimal brand) and revised on 21 Dec 2026 after Series 04. The revision was approved by Anees on the decision card "Update as recommended".
 
-So the brand is carried by **voice, craft and quality**, not by fixed graphic elements. Everything not listed below is designed per video from the script (see `style-profile.md` and the `malayalam-video-studio` skill).
+Knitter has no logo in the videos, no ident, no greeting, no sign-off and no fixed accent colour. Viewers recognise it by its voice, its way of telling a story and its craft, not by graphic devices.
 
-## What stays the same in every video
+## Constant in every episode
 
-1. **Voice:** ElevenLabs Amal Suresh – Calm (`9vXHtvwThRIkqqC4GqoK`), eleven_v4, Malayalam.
-2. **Evidence-first presentation:** every number on screen carries a source. How the tag looks is designed per video, but it is always readable and always present. Unverified claims are said to be unverified.
-3. **Story-led structure:** a concrete cold open, open questions that get answered, and an honest ending about what is known and unknown. The form of each is designed per video.
-4. **Craft signature:**
-   - illustrated, animated scenes rather than slides
-   - the camera is never static for more than 2 s
-   - layered depth
-   - data shown inside the scene, not on cards
-   - one considered colour palette per scene
-   - a film-like finish (grain and vignette)
-5. **Quality bar** (every video must pass before delivery):
-   - Anees has listened to every line; no mispronounced names.
-   - Voice at −16 LUFS, true peak ≤ −1.5 dB; music ducked about 13 dB under the voice.
-   - Every on-screen number lands within ±0.3 s of when it is spoken.
-   - No unreadable text, clipping, or figure blobs (checked on a contact sheet).
-   - No shot runs over 10 s without a camera event.
-   - No news-channel footage. No real private individuals.
-   - 1080p H.264, with the SRT uploaded as captions.
+1. **Voice:** ElevenLabs Amal Suresh – Calm (`9vXHtvwThRIkqqC4GqoK`), `eleven_v4`, Malayalam. Speed and pause rules are in AGENTS.md §9.
+2. **Typeface:** Noto Sans Malayalam 900 for emphasis, never squeezed.
+3. **A Kerala home the viewer recognises.** Every episode opens on a moment the viewer has lived.
+4. **Emotional honesty.** Both people have motives the viewer can understand. Nothing is staged as melodrama. Physiology explains behaviour but never excuses harm.
+5. **Readable faces and bodies** carry the emotion at phone size, at adult proportions.
+6. **Evidence behind every claim, kept off screen.** Narration is confident and plain. Sources go in the claims table and the description. No on-screen source tags or evidence grades (10 Dec 2026).
+7. **Practical help.** Every episode ends with words and actions the viewer can use at home, plus a fallback.
+8. **No music.** The mix is voice-first, with motivated sound only.
+9. **Original art drawn in code.** No image generators and no stock footage.
 
-## Designed per video, from the script
-Ident (none by default), greeting and sign-off (none), accent colour, palettes, characters, art style, verdict or myth devices, chapter cards, data style, music.
+## Designed fresh for every episode
+
+The setting, art treatment, palette, characters, compositions, visual devices, labels and thumbnail composition.
+Past treatments: chart-paper (S01, S02), ink-wash backwater (G03), cutaway house (G04), two time zones (G06), geometric vector kitchen (S04).
+**These are examples, not templates.** Reusing one, or changing only the colour of an old layout, counts as copying. Anees rejected this in Series 04 as "copy paste".
+
+## Quality bar
+
+Every video must pass `quality-control.md` before delivery, including Anees's full first-time watch. The minimum technical standard:
+
+- Voice at about -16 LUFS integrated, true peak at or below -1.5 dBTP, with no clipping or pumping.
+- On-screen numbers and labels land with the spoken words and are held long enough to read.
+- No unreadable or squeezed text, nothing clipped, and no figure blobs.
+- No news footage and no real private individuals.
+- 1080p H.264, with the Malayalam SRT uploaded as captions.
 
 ## Honest note
-Without a name, logo, ident or recurring line, viewers will recognise the channel more slowly. Recognition will come mainly from the voice, the quality and the evidence-first storytelling. Any fixed element can be added here later when Anees wants it.
+
+Without a name card or recurring line, recognition builds slowly. It comes from the voice, the story quality and the practical payoff. Anees can add a fixed element here at any time.
 
 ## Change log
-- 30 Nov 2026: Anees answered the brand questions: no name or logo yet, no ident, devices and colours per script, no greeting or sign-off, no exclusions. Brand reduced to voice, evidence-first, story-led, craft signature and quality bar.
+
+- 21 Dec 2026: rewrite after Series 04. Removed rules that had gone stale: music ducking, on-screen source tags, "camera never static for more than 2 s", "no shot over 10 s without a camera event", and the mandatory grain and vignette. Added typeface, readable faces, practical help and the quality-control link.
+- 30 Nov 2026: Anees answered the brand questions. No name or logo yet, no ident, devices and colours per script, no greeting or sign-off.
