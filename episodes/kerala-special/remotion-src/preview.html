@@ -1,0 +1,51 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Kerala special motion preview</title>
+<!-- Watch the acting in a browser without rendering. From this folder: py -m http.server 8080
+     then open http://localhost:8080/preview.html (add ?shot=h_04 to start on one shot). -->
+<style>
+body{margin:0;background:#222;color:#fff;font:16px sans-serif}
+#stage{width:100vw;aspect-ratio:16/9;max-height:88vh}
+#bar{display:flex;gap:12px;padding:8px;align-items:center}
+#time{flex:1}
+</style>
+<div id="stage"></div>
+<div id="bar"><button id="play">Play / pause</button><input id="time" type="range" min="0" step="0.0333" value="0"><span id="label"></span></div>
+<audio id="voice"></audio>
+<script type="module">
+import {hook as acting} from './src/acting_hook.js';
+const $ = id => document.getElementById(id), fps = 30, voice = $('voice');
+// The simple Python server can't seek inside a file, so load the whole voice first.
+const audio = await fetch('public/kerala-special_voice_master.flac');
+if (audio.ok) {
+  voice.src = URL.createObjectURL(await audio.blob());
+  await new Promise(done => { voice.onloadedmetadata = voice.onerror = done; });
+}
+const page = new DOMParser().parseFromString(await (await fetch('public/StoryStrip_v8.html')).text(), 'text/html');
+const {dict, shots} = JSON.parse(page.querySelector('#boards').textContent);
+const last = shots[shots.length - 1];
+$('time').max = last.startFrame / fps + (last.end_s - last.start_s) + 13;
+let current, pose, T = 0, playing = false, previous;
+function draw() {
+  const shot = shots.filter(s => s.startFrame <= T * fps + .01).pop() ?? shots[0];
+  if (shot !== current) {
+    current = shot;
+    $('stage').innerHTML = shot.body.map(i => dict[i]).join('\n').replace('<svg ', '<svg width="100%" height="100%" ');
+    pose = acting[shot.id]?.($('stage').querySelector('svg'));
+  }
+  pose?.(T - shot.startFrame / fps, T);
+  $('time').value = T;
+  $('label').textContent = `${shot.id}  ${T.toFixed(2)} s${pose ? '' : '  (not animated yet)'}`;
+}
+function seek(t) { T = t; voice.currentTime = t; draw(); }
+function tick(now) {
+  if (playing) { T = voice.paused ? T + (now - previous) / 1000 : voice.currentTime; draw(); }
+  previous = now;
+  requestAnimationFrame(tick);
+}
+$('play').onclick = () => { playing = !playing; playing ? voice.play().catch(() => {}) : voice.pause(); };
+$('time').oninput = e => seek(+e.target.value);
+const wanted = shots.find(s => s.id === new URLSearchParams(location.search).get('shot'));
+seek((wanted ?? shots[0]).startFrame / fps);
+requestAnimationFrame(tick);
+</script>
