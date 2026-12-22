@@ -1,13 +1,7 @@
 {
   "batch": "instagram-reels-v1",
-  "status": "awaiting_cloud_render_of_3_test_samples",
-  "completed": [],
-  "pendingTestSamples": [
-    "g06_s3_pravasi-loneliness",
-    "m01_s3_worry-time-steps",
-    "s04_s3_pause-time"
-  ],
-  "pendingRemaining": [
+  "status": "all_39_rendered_cloud_2026-12-21",
+  "completed": [
     "g01_s1_queue-paradox",
     "g01_s2_marriage-squeeze",
     "g01_s3_census-myth",
@@ -25,6 +19,7 @@
     "g05_s3_94-percent-myth",
     "g06_s1_leave-week-fight",
     "g06_s2_idealization-expiry",
+    "g06_s3_pravasi-loneliness",
     "s01r_s1_lab-report-normal",
     "s01r_s2_three-experiments",
     "s01r_s3_alone-together",
@@ -36,6 +31,7 @@
     "s03_s3_three-reasons",
     "s04_s1_worst-sentence",
     "s04_s2_flooding-body",
+    "s04_s3_pause-time",
     "k01_s1_locked-houses",
     "k01_s2_harvard-dorms",
     "k01_s3_ten-year-test",
@@ -43,7 +39,10 @@
     "k02_s2_california-illusion",
     "k02_s3_sunk-cost",
     "m01_s1_lights-off",
-    "m01_s2_dont-think-trap"
+    "m01_s2_dont-think-trap",
+    "m01_s3_worry-time-steps"
   ],
+  "pendingTestSamples": [],
+  "pendingRemaining": [],
   "notes": "Do not render locally (laptop rule). Claude renders the 3 test samples in cloud first; remaining 36 wait for Anees's explicit approval."
 }

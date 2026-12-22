@@ -127,6 +127,8 @@ def render_reel(r):
     for i, ch in enumerate(r["chunks"]):
         cs = max(0.0, ch["start"] - 0.04)
         ce = min(cta_s - 0.02, ch["end"] + 0.12) if ch["end"] > cta_s - 0.08 else ch["end"] + 0.12
+        if i + 1 < len(r["chunks"]):  # never show two captions at once (next caption appears at next start - 0.04)
+            ce = min(ce, r["chunks"][i + 1]["start"] - 0.05)
         if ce <= cs + 0.05:
             continue
         fc.append(f"[{prev}][{3+i}:v]overlay=0:0:enable='between(t,{cs:.3f},{ce:.3f})'[vc{i}]")
