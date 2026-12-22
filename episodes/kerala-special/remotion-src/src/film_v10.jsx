@@ -2,6 +2,7 @@
 import React, {useEffect, useLayoutEffect, useRef, useState} from 'react';
 import {AbsoluteFill, Composition, Html5Audio, registerRoot, staticFile, useCurrentFrame, useDelayRender} from 'remotion';
 import '@fontsource/noto-sans-malayalam/malayalam-900.css';
+import '@fontsource/noto-sans-malayalam/latin-900.css';
 import {hook, hookArt} from './acting_hook.js';
 import {loadArt, shell} from './cast.js';
 import {scenes} from './scenes.js';
@@ -11,7 +12,8 @@ let strip;
 async function read() {
   const doc = new DOMParser().parseFromString(await (await fetch(staticFile('StoryStrip_v8.html'))).text(), 'text/html');
   const {dict, shots} = JSON.parse(doc.querySelector('#boards').textContent);
-  await document.fonts.load('900 43px "Noto Sans Malayalam"', String.fromCharCode(0xd15));
+  // Both subsets must be in before any card measures its text.
+  await Promise.all(['A1?', String.fromCharCode(0xd15)].map(c => document.fonts.load('900 43px "Noto Sans Malayalam"', c)));
   const art = hookArt(dict, shots);
   loadArt(dict, shots);
   return shots.map(s => {
@@ -30,7 +32,7 @@ function Shot({shot, frame}) {
     box.current.innerHTML = shot.html;
     pose.current = shot.mount(box.current.querySelector('svg'));
   }, [shot]);
-  useLayoutEffect(() => pose.current((frame - shot.startFrame) / fps, frame / fps), [frame, shot]);
+  useLayoutEffect(() => { pose.current((frame - shot.startFrame) / fps, frame / fps); }, [frame, shot]);
   return <AbsoluteFill ref={box} />;
 }
 

@@ -393,7 +393,7 @@ function crowd(parent, {x = 155, y = 15, s = 1, left = false} = {}) {
   return Object.assign((t, p = {}) => {
     const f = (k, d) => p[k] === undefined ? d : at(t, p[k]);
     const [dx, dy, ds] = f('move', [0, 0, 1]), k = s * ds;
-    set(g, 'transform', `translate(${r(left ? 1280 - x + dx + 1040 * (k - s) : x + dx - 1040 * (k - s))} ${r(y + dy + 720 * (s - k))}) scale(${left ? -r(k) : r(k)} ${r(k)})`);
+    set(g, 'transform', `translate(${r(left ? 1280 - x + dx + 1040 * (k - s) : x + dx - 1040 * (k - s))} ${r(y + dy + 720 * (s - k))}) scale(${(left ? -k : k).toFixed(5)} ${k.toFixed(5)})`); // rounding harder than this makes slow pushes judder
     set(g, 'opacity', r(f('show', 1)));
     pose(range(0, 4).map(i => {
       const w = p.each?.(i, t) ?? {};

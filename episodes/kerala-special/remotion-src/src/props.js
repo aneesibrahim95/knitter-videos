@@ -21,7 +21,7 @@ export function clock(parent, x, y, s = 1) {
 
 // A hand reaching into a table-top shot from the right or, mirrored, from the left.
 export function reach(parent, {left = false, pen = false} = {}) {
-  const g = kit.add(parent, `<path d="M660 420L240 90L96 0" stroke="${SKIN}" stroke-width="88" fill="none"/>${pen
+  const g = kit.add(parent, `<path d="M1290 915L240 90L96 0" stroke="${SKIN}" stroke-width="88" fill="none"/>${pen
     ? `<g transform="scale(1.02)"><path d="M0 0L32 -18L18 -30Z" fill="${INK}"/><path d="M27 -26L168 -166" stroke="${NAVY}" stroke-width="22"/><path d="M125 -123L137 -135" stroke="#ffcc79" stroke-width="25"/></g><path d="M127 22L58 -40L38 -30M92 14L46 -4" stroke="${SKIN}" stroke-width="30" fill="none"/>`
     : `<path d="M112 14L14 -8" stroke="${SKIN}" stroke-width="31" fill="none"/><path d="M118 -8L54 -58M104 26L46 22" stroke="${SKIN}" stroke-width="33" fill="none"/>`}`);
   return (x, y, turn = 0) => set(g, 'transform', `translate(${r(x)} ${r(y)}) scale(${left ? -1 : 1} 1) rotate(${r(turn)})`);

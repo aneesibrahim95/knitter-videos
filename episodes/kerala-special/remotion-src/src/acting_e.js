@@ -44,7 +44,7 @@ export const e = {
       const grab = key(t, [[2.3, 0], [2.95, 1]]), off = key(t, [[3.15, 0], [4.1, 1]]);
       const gx = 1090 + 420 * off * off, gy = 520 + 200 * off * off;
       row.forEach((n, i) => set(n, 'transform', i < 2 ? `translate(${650 + i * 220} 520) rotate(${[-5, 3][i] + (t > 3.1 ? .8 * wave(t, .6, i) * Math.exp(3.1 - t) : 0)}) scale(1.12)` : `translate(${gx} ${gy}) rotate(${6 + 26 * off}) scale(1.12)`));
-      hand(lerp(1420, gx + 40, grab), lerp(860, gy + 44, grab), 0); show(hand.node ?? row[0], true);
+      hand(lerp(1420, gx + 40, grab), lerp(860, gy + 44, grab), 0);
       a(t, {look: [[.3, [12, 5]], [1.9, [12, 5]], [2.5, [14, 3]], [3.8, [14, 3]], [4.2, [5, 0]]], nod: [[.4, 5], [1.4, 0], [2.4, 4], [3.4, 6], [4.2, -3]], headX: 5 * wave(t, 1.1) * key(t, [[1.3, 0], [1.5, 1], [2.2, 1], [2.4, 0]]), brow: [[.6, 'worry'], [2, 'worry'], [3.2, 'up'], [4.2, 'rest']], lips: [[2.8, 'flat'], [3.9, 'smile']], y: [[3.2, 8], [4.3, -7]]});
       v.cam(640, 360, 1);
     };

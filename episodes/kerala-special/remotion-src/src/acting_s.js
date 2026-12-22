@@ -59,7 +59,7 @@ export const s = {
       go.cam(640, 360, 1);
     };
     // Corona: the shop shutters, the street empties, a different mask goes on.
-    const shut = S.view('street', {from: 5.3}), sh = shut.add(kit.range(0, 17).map(i => `<rect y="${i * 30}" width="262" height="27" fill="${i % 2 ? '#6f97a8' : '#7fa8b8'}"/>`).join('') + `<rect y="536" width="262" height="16" fill="${NAVY}"/>`);
+    const shut = S.view('street', {from: 5.3}), sh = shut.add(`<rect width="262" height="540" fill="#557d8e"/>` + kit.range(0, 17).map(i => `<rect y="${i * 30}" width="262" height="27" fill="${i % 2 ? '#6f97a8' : '#7fa8b8'}"/>`).join('') + `<rect y="536" width="262" height="16" fill="${NAVY}"/>`);
     const h = shut.person('young', {x: 610, y: 236}), sm = add(h.head, P.surgical);
     shut.play = t => {
       set(sh, 'transform', `translate(0 ${lerp(-520, 0, key(t, [[5.3, .1], [6.05, 1]]))})`);
