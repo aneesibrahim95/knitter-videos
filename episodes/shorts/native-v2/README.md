@@ -22,6 +22,24 @@ vertical frame; nothing is cropped from a 16:9 episode. No platform wording, han
 | `m01_two_am` | At 1:45 every worry is a door onto more doors | Mind Toolkit 01 |
 | `g04_same_fear` | Mother and wife share one fear | General 04 |
 | `g03_for_the_child` | "Bear it for the children", from the child's height | General 03 |
+| `s04_one_word` | "At least today": he hears an accusation, she means a broken promise | Series 04 |
+| `s04_real_sorry` | "I was angry" is an explanation, not yet an apology | Series 04 |
+| `s04_five_seconds` | The noise game: a five-second wait turns the volume down | Series 04 |
+| `g05_the_wall` | Silence after a fight is a wall; a return time makes it a break | General 05 |
+| `g05_always_never` | Two words turn a complaint into a verdict on a person | General 05 |
+| `g05_ninety_four` | Where the "94% divorce prediction" really came from | General 05 |
+| `g04_one_sentence` | The son says it: love and the limit in one sentence | General 04 |
+| `g04_who_moves` | Who used to move house after a wedding, and who does now | General 04 |
+| `g06_new_bride` | Faisal remembers the bride he left seven years ago | General 06 |
+| `g06_one_more_year` | "One more year" on two clocks | General 06 |
+| `k01_who_sleeps` | Anoop counted rooms, not who would sleep in them | Kerala 01 |
+| `k01_hostel_lottery` | The hostel draw: the building did not decide happiness | Kerala 01 |
+| `s01_missing_line` | The line missing from Rajan's health report | Series 01 redo |
+| `s01_at_eighty` | What at fifty predicted a healthy eighty | Series 01 redo |
+| `s02_porutham` | Matching temperaments explain under one per cent | Series 02 redo |
+| `s03_ball` | The online ball game where nobody throws to you | Series 03 |
+| `g03_one_boat` | One couple, one boat: hull, weather, rowing | General 03 |
+| `g03_headline` | "30,000 divorces" counts petitions, not divorces | General 03 |
 
 General 01 is left out until its wrong lines are fixed. Kerala 02 is left out because its narration exists only as
 chapter-long takes, and takes are never cut. General 05 captions follow `episodes/general-05/narration_final.tsv`.
@@ -31,6 +49,7 @@ chapter-long takes, and takes are never cut. General 05 captions follow `episode
 - `stories.json`: which approved Amal takes each story uses, the pauses and the caption phrases.
 - `build_audio.py`: joins whole takes (1.25x, never cut inside a take) and writes `data/<id>.json`. Uses no ElevenLabs credits.
 - `kit.js`: characters, expressions, lip sync, props, captions, safe-zone guide.
+- `cast.js`: looks and set pieces shared by the second batch (everything after `g03_for_the_child`).
 - `stories/<id>.js`: the scenes, drawn as a pure function of time.
 - `render.cjs`: stills and MP4. Refuses to run on Windows, because renders are cloud only.
 - `make_srt.py`: subtitle files from the caption times.

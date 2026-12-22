@@ -8,7 +8,7 @@ const ML = 'U+0D00-0D7F,U+200C-200D,U+25CC', LA = 'U+0000-00FF,U+2000-206F,U+20B
 const face = (s, w, u) => `@font-face{font-family:KnitterML;font-weight:${w};unicode-range:${u};src:url(data:font/woff2;base64,${b64(`noto-sans-malayalam-${s}-${w}-normal.woff2`)})}`;
 const page = id => `<!doctype html><meta charset="utf-8"><style>${face('malayalam', 900, ML)}${face('latin', 900, LA)}${face('malayalam', 700, ML)}${face('latin', 700, LA)}*{margin:0}body{width:1080px;height:1920px;overflow:hidden;background:#000}svg{display:block}</style>
 <svg id="stage" viewBox="0 0 1080 1920" width="1080" height="1920" xmlns="http://www.w3.org/2000/svg"></svg>
-<script>${fs.readFileSync(path.join(B, 'kit.js'), 'utf8')}</script><script>const DATA=${fs.readFileSync(path.join(B, 'data', id + '.json'), 'utf8')}</script><script>${fs.readFileSync(path.join(B, 'stories', id + '.js'), 'utf8')}</script>`;
+<script>${fs.readFileSync(path.join(B, 'kit.js'), 'utf8')}</script><script>${fs.readFileSync(path.join(B, 'cast.js'), 'utf8')}</script><script>const DATA=${fs.readFileSync(path.join(B, 'data', id + '.json'), 'utf8')}</script><script>${fs.readFileSync(path.join(B, 'stories', id + '.js'), 'utf8')}</script>`;
 async function open(browser, id) {
   const pg = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
   pg.on('pageerror', e => { console.error('PAGE ERROR', id, e.message); process.exitCode = 1; });

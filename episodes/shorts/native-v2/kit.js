@@ -183,7 +183,7 @@
     const hd = at(0, 0, L.wear === 'saree' ? .59 : .61, rot((a.gaze || 0) * 12 + (a.tilt || 0), 0, 110, head(L, a.mood || 'listen', t, a)));
     const farArm = a.far === null ? '' : arm(L, 'far', far, a.heldFar);
     const nearArm = a.near === null ? '' : arm(L, 'near', near, a.heldNear);
-    const fig = rot(a.lean || 0, 0, 385, (a.farFront ? '' : farArm) + (a.legs === 'stand' ? legs : '') + torso + neck + dress + hd + (a.legs === 'sit' ? legs : '') + (a.farFront ? farArm : '') + (a.lap || '') + nearArm);
+    const fig = rot(a.lean || 0, 0, 385, (a.farFront ? '' : farArm) + (a.legs === 'stand' ? legs : a.legs ? '' : p('-94 376H102L112 900H-104Z', L.legs || L.top[1])) + torso + neck + dress + hd + (a.legs === 'sit' ? legs : '') + (a.farFront ? farArm : '') + (a.lap || '') + nearArm);
     return (a.flip ? flip : at)(a.x, a.y + breathe * (a.k || 1), a.k || 1, fig);
   }
 
