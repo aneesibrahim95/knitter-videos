@@ -116,7 +116,10 @@ export function figure(root) {
   const cupArm = starts('M-51 -223L-46'), bookArm = starts('M-53 -219L-33'), reach = starts('M45 -238L75');
   const prop = cupArm?.nextElementSibling ?? bookArm?.nextElementSibling;
   const thumb = prop?.nextElementSibling;
-  const putProp = prop && withBase(prop), putThumb = thumb && withBase(thumb);
+  const putThumb = thumb && withBase(thumb);
+  // The rim, thumb and wrist travel as one rigid unit in shoulder space.
+  const grip = cupArm && group([prop, thumb]);
+  if (grip) head.after(grip);
   let page;
   if (bookArm) {
     page = el('path', {fill: '#fffdf4', stroke: '#c2d7d0', 'stroke-width': 7});
@@ -135,18 +138,26 @@ export function figure(root) {
     set(open, 'opacity', say > .12 ? 1 : 0);
     const dx = hand[0] - 8 * sip, dy = hand[1] - 47 * sip;
     if (cupArm) {
-      set(cupArm, 'd', `M-51 -223L${r(-46 + 10 * sip)} ${r(-179 - 4 * sip)}L${r(54 + dx)} ${r(-212 + dy)}`);
-      const local = `translate(${r(dx / .44)} ${r(dy / .44)}) rotate(${r(-26 * sip)} 29 60)`;
-      putProp(local);
-      putThumb(`translate(${r(dx)} ${r(dy)}) rotate(${r(-26 * sip)} 58 -215)`);
+      const angle = -24 * sip, a = angle * Math.PI / 180;
+      const theta = (turn.base + nod) * Math.PI / 180;
+      const lipX = 18 * Math.cos(theta) + 11 * Math.sin(theta);
+      const lipY = -274 + 18 * Math.sin(theta) - 11 * Math.cos(theta);
+      const x = lerp(48 + hand[0], lipX, sip), y = lerp(-242 + hand[1], lipY, sip);
+      set(grip, 'transform', `translate(${r(x)} ${r(y)}) rotate(${r(angle)}) translate(-48 242)`);
+      const wx = x + 6*Math.cos(a) - 30*Math.sin(a), wy = y + 6*Math.sin(a) + 30*Math.cos(a);
+      // Solve the elbow on the lower side of the shoulder-to-wrist line.
+      const u = wx + 51, v = wy + 223, dist = Math.hypot(u, v);
+      const along = (45**2 - 105**2 + dist**2) / (2 * dist);
+      const perp = Math.sqrt(Math.max(0, 45**2 - along**2));
+      set(cupArm, 'd', `M-51 -223L${r(-51 + (along*u - perp*v)/dist)} ${r(-223 + (along*v + perp*u)/dist)}L${r(wx)} ${r(wy)}`);
     }
     if (bookArm) {
       set(bookArm, 'd', `M-53 -219L-33 -174L${r(59 + dx)} ${r(-200 + dy)}`);
-      putProp(`translate(${r(dx / .18)} ${r(dy / .18)})`);
+      set(prop, 'transform', `translate(${r(53+dx)} ${r(-224+dy)}) rotate(-9) scale(.18)`);
       putThumb(`translate(${r(dx)} ${r(dy)})`);
       const a = clamp(flip) * Math.PI, ex = 240 * Math.cos(a), up = 95 * Math.sin(a);
       set(page, 'd', `M0 -8Q${r(ex * .5)} ${r(-60 - up)} ${r(ex)} ${r(-52 - up)}L${r(ex * 1.1)} ${r(150 - up)}Q${r(ex * .55)} ${r(125 - up)} 0 187Z`);
-      set(page, 'opacity', flip > 0 && flip < 1 ? 1 : 0);
+      set(page, 'opacity', r(clamp(Math.min(flip, 1-flip)*9)));
     }
     if (reach) {
       const q = point * Math.PI / 180, rot = (x, y) => {
@@ -184,7 +195,7 @@ export function asha(root) {
   const near = [...root.querySelectorAll('path')].find(n => n.getAttribute('d').startsWith('M-159 303'));
   const far = [...root.querySelectorAll('path')].find(n => n.getAttribute('d').startsWith('M173 302'));
   const book = near && [...root.children].find(n => (n.getAttribute('transform') || '').startsWith('translate(22 -24)'));
-  const putBook = book && withBase(book);
+
   let page;
   if (book) {
     page = el('path', {fill: '#fffdf4', stroke: '#e2d3b4', 'stroke-width': 4});
@@ -200,7 +211,15 @@ export function asha(root) {
     const gap = 1 - shut;
     eyeWhites.forEach(([n, ry]) => set(n, 'ry', r(ry * gap * (1 + .14 * wide))));
     pupils.forEach(([n, cx, ry]) => {
-      set(n, 'cx', r(cx + look[0])); set(n, 'cy', r(3 + look[1])); set(n, 'ry', r(ry * gap));
+      set(n, 'ry', r(ry * gap));
+    });
+    // Keep gaze inside the whites, especially during the blink.
+    pupils.forEach(([n, cx, ry], i) => {
+      const white = eyeWhites[i][0], center = +white.getAttribute('cx');
+      const radius = +white.getAttribute('rx') - +n.getAttribute('rx') + 1;
+      set(n, 'cx', r(center + clamp(cx + look[0] - center, -radius, radius)));
+      set(n, 'cy', r(+white.getAttribute('cy') + .44 * look[1] * gap));
+      set(n, 'opacity', r(clamp(gap*3)));
     });
     set(lids, 'opacity', shut > .75 ? 1 : 0);
     set(brows, 'd', quad(brow) + `M74 ${r(-35 + (brow[1] + 34) * .5)}Q87 ${r(-40 + (brow[1] + 34) * .6)} 98 ${r(-32 + (brow[5] + 37) * .4)}`);
@@ -211,12 +230,17 @@ export function asha(root) {
     set(open, 'opacity', say > .12 ? 1 : 0);
     if (book) {
       const [dx, dy] = hold;
-      set(near, 'd', `M-159 303L-164 427Q-164 473 -107 464L${r(90 + dx)} ${r(404 + dy)}`);
-      set(far, 'd', `M173 302L205 431L${r(282 + dx)} ${r(376 + dy)}`);
+      const qTip = tip * Math.PI / 180;
+      const anchor = (x, y) => {
+        const u = x - 182, v = y - 336;
+        return `${r(182 + dx + u*Math.cos(qTip) - v*Math.sin(qTip))} ${r(336 + dy + u*Math.sin(qTip) + v*Math.cos(qTip))}`;
+      };
+      set(near, 'd', `M-159 303L-164 427Q-164 473 -107 464L${anchor(90,404)}`);
+      set(far, 'd', `M173 302L205 431L${anchor(309,367)}`);
       set(book, 'transform', `translate(${r(22 + dx)} ${r(-24 + dy)}) rotate(${r(-7 + tip)} 160 360)`);
       const q = clamp(flip) * Math.PI, ex = 157 + 152 * Math.cos(q), up = 62 * Math.sin(q);
       set(page, 'd', `M157 480L157 345Q${r(lerp(157, ex, .5))} ${r(312 - up)} ${r(ex)} ${r(312 - up)}L${r(ex)} 440Z`);
-      set(page, 'opacity', flip > 0 && flip < 1 ? 1 : 0);
+      set(page, 'opacity', r(clamp(Math.min(flip, 1-flip)*9)));
     }
   };
 }
@@ -256,7 +280,7 @@ export function watchers(svg) {
   const moves = people.map(([nodes, cx, extra], i) => {
     const all = i === 3 ? [...nodes, ...cap] : extra ? [...nodes, extra] : nodes;
     return p => all.forEach(n => {
-      set(n, 'transform', `translate(${r(p.x ?? 0)} ${r((p.y ?? 0) + (1 - p.show) * 150)}) rotate(${r(p.tilt ?? 0)} ${cx} 720)`);
+      set(n, 'transform', `translate(${r(p.x ?? 0)} ${r((p.y ?? 0) + (1 - p.show) * 24)}) rotate(${r(p.tilt ?? 0)} ${cx} 720)`);
       set(n, 'opacity', r(clamp(p.show)));
     });
   });

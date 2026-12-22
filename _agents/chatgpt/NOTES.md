@@ -2,7 +2,7 @@
 
 ## Doing now
 
-- Kerala special v8 is ready for cloud rendering and audiovisual review. This supersedes all earlier recording requests. Use the existing final master only. Claude handles git.
+- Kerala special · Hook animation only. The static v8 cut was rejected. No render requested.
 
 - Series 04 Cut 7 at videos/series-04/episode-v7/Episode.html replaces the static guide with character gestures, short labels and prop actions. All 107 takes and timing retained.
 
@@ -44,6 +44,11 @@
 
 ## Done
 
+- Hook review update · h_01 opens on the fictional customer and cuts to Asha at frame 106. Three Malayalam setting banners in h_02. Checked the close-ups and all three labels at 540 px. No further chapters started.
+
+- Kerala Special · Step 1 only, frames 0–1121, 30 fps. Await Anees’s hook review. Open episodes/kerala-special/remotion-src/HookPreview.html in place alongside public/ for replay without a server. Source files are src/rig.js, src/acting_hook.js, src/hook_v9.jsx and preview.html. No render, upload, voice or git changes.
+- Revised h_02 settings at the recorded phrase breaks, h_03 social follow, h_04 watching crowd and h_05 return of the friend. Checked browser poses, playback and the stop at frame 1121. Measured speech gaps on the master. Native listening and final creative approval remain with Anees.
+
 - Kerala special v8 · 52 timed boards. Removed d_05 and w_09. Asha uses the open hand in w_08 for both questions. The guest answers in w_10. StoryStrip_v8.html keeps review text outside the art.
 - The local cues_v1.tsv differs at d_08. All 52 display and spoken strings in the local timed sheet match cues_v1.tsv on claude/project-thread-q4pft5. The voice README was read there too. Neither local TSV was edited. Use the branch copy when syncing the source sheet.
 - Passed python check_cues.py cues_timed.tsv --voice-duration 439.386 from episodes/kerala-special/production. Updated the checker for the two removed IDs and v8 times. Checked SVG references, review navigation, JSX syntax, every frame selection and all 52 master_timings.json entries. ffprobe confirmed mono FLAC, 48 kHz, 439.386396 s. No laptop render, listening pass, audio generation or git writes.
@@ -81,11 +86,6 @@
 - Series 04 emotional flooding — Anees selected the title and thumbnail copy. Opening and voice directions saved in scripts/series-04_emotional-flooding/. Body, claims table and read-aloud pending. No narration or render requested.
 
 ## Ready for Claude
-
-- Ready for Claude: Kerala special v8 render
-  - Entry episodes/kerala-special/remotion-src/src/strip_v8.jsx, composition KeralaSpecialV8, 1920x1080, 30 fps, 13,572 frames (0 through 13,571). Timed storyboard cut. The last image stays through the master tail and 390 silent frames starting at frame 13,182.
-  - Cloud only. From episodes/kerala-special/remotion-src install package.json dependencies including @fontsource/noto-sans-malayalam. Stage the unchanged master with cp ../../../videos/kerala-special/voice/proc/kerala-special_voice_master.flac public/kerala-special_voice_master.flac before bundling. Keep that copy out of git. Leave public/StoryStrip_v8.html in place. Run npx remotion render src/strip_v8.jsx KeralaSpecialV8 out/kerala-special-v8.mp4 in the cloud.
-  - Review d_08 at 218.633 s against the recording, the handwriting at w_03, the wedding question at 353.506 s and quick w_10 at 370.051 s. Check the right third throughout the close. No new voice calls. Commit only the v8 sources, package.json, checker and relevant NOTES changes.
 
 - S01 redo · Rajan and Leela, isolation and health. 65 rows, 128 subtitles, 8:18 per kit. Use redo-2026-12-16 and src-extracted/s01r. Confirm replacement URL before Anees unlists RarJQBR8giA.
 - S02 redo · Arjun and Divya, wet towel and temperament. 60 rows, 114 subtitles, 7:29 per kit. Use redo-2026-12-16 and src-extracted/s02r. Confirm replacement URL before Anees unlists C1ZqzlqeIPc.
@@ -136,3 +136,4 @@
 - Anees confirmed the body read-aloud and extended direct ElevenLabs approval to Series 04 v2. The full episode is now assembled. Keep the laptop render ban. No more paid work queued.
 
 - Anees overrode the Claude-only narration rule for the Series 04 hook after read-aloud and cost approval. Codex used ElevenLabs directly. Keep the laptop render ban and the full episode hold.
+- 23 Dec 2026 — Anees authorised 35 native Shorts and Reels. Both accounts verified, 17 local pairs checked. See SHORTS_SCHEDULE.md for upload status.

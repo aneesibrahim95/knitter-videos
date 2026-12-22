@@ -1,21 +1,23 @@
 import React, {useEffect, useLayoutEffect, useRef, useState} from 'react';
 import {AbsoluteFill, Composition, Html5Audio, registerRoot, staticFile, useCurrentFrame, useDelayRender} from 'remotion';
 import '@fontsource/noto-sans-malayalam/malayalam-900.css';
-import {hook} from './acting_hook.js';
+import {hook, hookArt} from './acting_hook.js';
 
 const fps = 30;
 let strip;
 async function read() {
   const doc = new DOMParser().parseFromString(await (await fetch(staticFile('StoryStrip_v8.html'))).text(), 'text/html');
   const {dict, shots} = JSON.parse(doc.querySelector('#boards').textContent);
-  return shots.map(s => ({...s, html: s.body.map(i => dict[i]).join('\n').replace('<svg ', '<svg width="100%" height="100%" ')}));
+  await document.fonts.load('900 43px "Noto Sans Malayalam"',String.fromCharCode(0xd15));
+  const art = hookArt(dict, shots);
+  return shots.slice(0,5).map(s => ({...s, art, html: s.body.map(i => dict[i]).join('\n').replace('<svg ', '<svg width="100%" height="100%" ')}));
 }
 
 function Shot({shot, frame}) {
   const box = useRef(null), pose = useRef(null);
   useLayoutEffect(() => {
     box.current.innerHTML = shot.html;
-    pose.current = hook[shot.id](box.current.querySelector('svg'));
+    pose.current = hook[shot.id](box.current.querySelector('svg'), shot.art);
   }, [shot]);
   useLayoutEffect(() => pose.current((frame - shot.startFrame) / fps, frame / fps), [frame, shot]);
   return <AbsoluteFill ref={box} />;
