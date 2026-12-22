@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Varkala · Junction studies</title>
+<style>
+body{background:#141b20;color:#fff5dc;font:16px system-ui;margin:0 auto;padding:2vw;max-width:1350px}
+header,nav{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+h1{font-size:clamp(18px,2vw,26px);font-weight:550}
+button{font:inherit;background:transparent;color:inherit;border:1px solid #718081;padding:10px 14px;cursor:pointer;border-radius:30px}
+button[aria-pressed=true]{background:#ffdfab;color:#18272b}
+svg{width:100%;display:block;margin:16px auto;max-height:78vh}
+p{color:#ced8d6}
+</style>
+<header><h1>Varkala junction · 7 AM</h1><nav aria-label="Treatment">
+<button aria-pressed="true">A · Salt haze</button><button aria-pressed="false">B · Tile &amp; ink</button><button aria-pressed="false">C · Under the awning</button>
+</nav></header>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-look="A" role="img" aria-label="A woman holds her place in a book and glances at the group beside a coastal tea shop">
+<style>
+svg[data-look]{--sky:#83b9c5;--air:#ffedbd;--surf:#79aeae;--leaf:#386968;--soil:#be7355;--road:#e3b38d;--ink:#302832;--shade:#23444c;--shirt:#237873;--lit:#77ba97;--shadow:#93483e;--skin:#e19664;--edge:#ffcd8b;--haze:.34;--line:0;--soft:url(#mist)}
+svg[data-look="B"]{--sky:#f19765;--air:#ffe5ac;--surf:#a0b7a5;--leaf:#414551;--soil:#b64d38;--road:#e8a668;--ink:#38212c;--shade:#523541;--shirt:#a53b2f;--lit:#f67b42;--skin:#e38b54;--shadow:#984539;--edge:#ffd99c;--haze:.09;--line:3.6;--soft:url(#slight)}
+svg[data-look="C"]{--sky:#95abc7;--air:#ffdcaf;--surf:#6597ad;--leaf:#35536a;--soil:#976071;--road:#c59993;--ink:#1b2037;--shade:#222e4a;--shirt:#425580;--lit:#a398ba;--skin:#d98e71;--shadow:#874457;--edge:#ffe39f;--haze:.17;--line:0;--soft:url(#mist)}
+[data-look] .onlyB,[data-look] .onlyC,[data-look] .onlyA{display:none}
+[data-look="B"] .onlyB,[data-look="C"] .onlyC,[data-look="A"] .onlyA{display:inline}
+.contour{stroke:var(--ink);stroke-width:var(--line);stroke-linejoin:round}
+</style>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="var(--sky)"/><stop offset=".89" stop-color="var(--air)"/></linearGradient>
+<linearGradient id="face" x1=".1" y1=".8" x2="1" y2=".3"><stop stop-color="var(--shadow)"/><stop offset=".64" stop-color="var(--skin)"/><stop offset="1" stop-color="var(--edge)"/></linearGradient>
+<linearGradient id="cloth" x2="1" y2=".35"><stop stop-color="var(--shade)"/><stop offset=".6" stop-color="var(--shirt)"/><stop offset="1" stop-color="var(--lit)"/></linearGradient>
+<linearGradient id="hair" x2=".9" y2=".3"><stop stop-color="var(--ink)"/><stop offset=".73" stop-color="var(--ink)"/><stop offset="1" stop-color="#64403b"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#fffbd6"/><stop offset="1" stop-color="#ffe2ad" stop-opacity="0"/></radialGradient>
+<filter id="mist" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="5"/></filter>
+<filter id="slight"><feGaussianBlur stdDeviation="1.5"/></filter>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0V8" stroke="var(--ink)" stroke-width="2"/></pattern>
+<pattern id="tiles" width="18" height="14" patternUnits="userSpaceOnUse" patternTransform="skewX(-24)"><path d="M0 14V4Q8 -3 16 4V14" fill="var(--soil)" stroke="#763e36" stroke-width="2"/></pattern>
+<path id="frond" d="M0 0Q99 -89 201 20L164 3L172 16L144 -3L152 11L124 -9L128 3L105 -12L107 -2L89 -13L86 -4L74 -12L60 -5L63 -12Q24 -9 0 0"/>
+<g id="palm">
+<path d="M-58 433Q-9 240 -6 -2L6 -2Q10 240 -28 433Z"/>
+<use href="#frond"/><use href="#frond" transform="rotate(37) scale(.88 1)"/><use href="#frond" transform="rotate(73) scale(.63 1)"/>
+<use href="#frond" transform="rotate(-41) scale(.8 1)"/><use href="#frond" transform="scale(-1 1) rotate(15)"/>
+<use href="#frond" transform="scale(-.87 1) rotate(54)"/><use href="#frond" transform="scale(-.8 .85) rotate(-36)"/>
+<circle r="17"/>
+</g>
+<g id="glass"><path d="M0 0H55L47 80H9Z" fill="#ebfff1" opacity=".42"/><path d="M4 14H51L45 74H11Z" fill="#a54e24"/><ellipse cx="27" cy="14" rx="24" ry="5" fill="#ffce85"/><path d="M8 5L15 66M47 25L43 63M10 77H46" fill="none" stroke="#fff8db" opacity=".68" stroke-width="4"/></g>
+</defs>
+<!-- The sea is west. Warm light enters from the street behind us. -->
+<path fill="url(#sky)" d="M0 0H1280V420H0Z"/>
+<circle class="onlyA" cx="762" cy="330" r="325" fill="url(#glow)"/>
+<path fill="var(--air)" opacity=".42" d="M330 94Q443 78 500 89Q586 64 680 99L831 114L502 110ZM870 204Q983 180 1078 190L1280 168V213Z"/>
+<path fill="var(--surf)" d="M0 345H1280V543H0Z"/>
+<path stroke="#fff4c7" stroke-width="3" opacity=".7" d="M580 351H852M693 367H774M797 381H916M742 390H855M640 403H780"/>
+<path fill="var(--soil)" d="M1280 288L1011 321L920 356L893 389L823 406L820 438L1280 480Z"/>
+<path fill="var(--leaf)" d="M1280 276L1182 269L1104 302L1000 311L922 345L902 369L997 349L1280 315Z"/>
+<g fill="var(--leaf)"><use href="#palm" transform="translate(979 254) scale(.19)"/><use href="#palm" transform="translate(1036 219) scale(.23)"/><use href="#palm" transform="translate(940 289) scale(.145)"/></g>
+<path fill="var(--air)" opacity="var(--haze)" d="M0 190H1280V488H0Z"/>
+<path fill="var(--road)" d="M0 406L741 412L1280 464V720H0Z"/>
+<path fill="var(--leaf)" d="M1280 428L823 407L750 421L910 438L799 448L1280 575Z"/>
+<path fill="var(--air)" opacity=".49" d="M0 637L779 434L865 442L356 720H0Z"/>
+<path fill="var(--shade)" opacity=".16" d="M1280 529L683 679L1080 555L600 606L1121 495Z"/>
+<g fill="var(--leaf)"><use href="#palm" transform="translate(952 88) rotate(10) scale(.89)"/><use href="#palm" transform="translate(1210 48) rotate(-11) scale(1.1)"/></g>
+<path fill="#ffebbc" d="M930 172Q894 330 863 429L872 429Z" opacity=".59"/>
+<path fill="#ffdfa4" d="M986 323H1280V465L986 430Z"/>
+<path fill="var(--shade)" d="M1003 342L1280 310V380L1003 355ZM1030 363H1067V433H1030ZM1104 366H1170V417H1104Z"/>
+<path fill="url(#tiles)" d="M957 346L1059 264L1280 226V333Z"/>
+<path stroke="var(--ink)" stroke-width="9" d="M959 346L1280 333"/>
+<path d="M685 151q13 -4 24 6q7 -12 23 -13M743 123q10 -3 16 4q6 -8 17 -9" stroke="var(--shade)" stroke-width="4" fill="none" stroke-linecap="round"/>
+<!-- Shop, cropped at left -->
+<path fill="var(--shade)" d="M0 0H294L264 587H0Z"/>
+<path fill="var(--ink)" d="M0 0H531L352 108L0 191ZM0 199L243 161V494H0Z"/>
+<path fill="var(--soil)" d="M0 105L467 0H558L0 157Z"/>
+<path fill="#e6af6c" d="M0 149L545 0H570L0 161Z"/>
+<path fill="#795040" d="M250 76H292V597H250Z"/><path fill="#edac67" d="M284 86H293V559H284Z"/>
+<path stroke="#89614c" stroke-width="14" d="M0 357H243"/>
+<g opacity=".72" fill="#7d5240" stroke="#ffc588" stroke-width="3">
+<rect x="28" y="240" width="69" height="109" rx="11"/><rect x="116" y="265" width="64" height="84" rx="9"/>
+<path d="M26 246H99M113 272H182M37 264V309M125 283V313"/>
+</g>
+<path fill="#ab6742" d="M0 532L350 495L395 566L0 613Z"/><path fill="var(--ink)" d="M0 602L395 556V720H0Z"/>
+<path stroke="#f3b372" stroke-width="7" d="M0 602L395 556"/>
+<use href="#glass" transform="translate(154 462)"/>
+<path stroke="#fff9de" fill="none" opacity=".35" stroke-width="5" d="M181 451C213 417 149 406 181 379M196 448Q218 430 195 410"/>
+<!-- Individually drawn watchers. The far figures have no facial features. -->
+<g style="filter:var(--soft)">
+<g fill="var(--shade)" opacity=".54">
+<path d="M1140 672L1127 462Q1122 423 1094 405L1072 394L1074 373Q1093 361 1087 324Q1084 281 1043 284Q1002 286 1008 329L996 348L1008 352Q1006 379 1036 376L1033 394Q988 406 983 458L966 672Z"/>
+<path d="M1022 720L999 539Q996 505 956 486L949 466Q972 450 967 410Q965 376 933 374Q897 367 888 409L877 430L888 433Q887 456 914 458L913 477Q864 485 857 545L844 720Z"/>
+</g>
+<path fill="var(--leaf)" d="M1280 720H1054L1060 486Q1065 445 1124 419L1125 394Q1086 395 1092 353L1077 346L1094 319Q1095 245 1169 249Q1233 255 1224 315Q1226 370 1185 393L1191 419Q1263 428 1280 464Z"/>
+<circle fill="var(--leaf)" cx="1220" cy="312" r="33"/>
+<path fill="var(--shade)" d="M919 720L944 616Q955 578 1013 558L1008 536Q977 540 974 503L959 497L973 466Q963 441 985 426Q993 400 1023 408Q1064 392 1085 433Q1113 473 1070 521L1075 548Q1138 561 1156 634L1185 720Z"/>
+<path fill="var(--ink)" d="M1161 720L1169 650Q1176 606 1230 579L1236 548Q1199 546 1199 504L1179 495L1198 464Q1192 400 1250 387L1280 384V720Z"/>
+</g>
+<path class="onlyC" fill="var(--ink)" opacity=".27" d="M0 0H1280V95L0 687ZM1280 362V720H604Z"/>
+<path class="onlyB" fill="url(#hatch)" opacity=".48" d="M0 0H457L0 142ZM0 605L367 565V720H0ZM1004 720L1280 577V720Z"/>
+<!-- Leela, a fictional reader. Eyes turn before the book closes. -->
+<path class="contour" fill="url(#cloth)" d="M297 720L303 566Q304 489 393 465L466 429L549 426Q651 444 670 558L687 720Z"/>
+<path fill="url(#face)" class="contour" d="M448 330L549 361L554 431L586 451Q571 514 501 524Q451 507 416 456L444 435Z"/>
+<path fill="var(--shadow)" d="M445 349L550 393L551 421Q493 427 445 385Z"/>
+<path fill="var(--ink)" d="M471 341Q401 366 380 309Q358 278 373 225Q368 174 431 144Q512 106 579 164Q622 190 617 255L599 290Z"/>
+<path fill="url(#hair)" d="M418 291C371 223 295 265 313 325C318 366 382 376 411 341Z"/>
+<path fill="url(#face)" class="contour" d="M426 276Q415 185 506 174Q588 169 603 229L607 266Q604 282 618 301Q628 313 612 318L607 321L610 338L605 349Q606 387 574 394Q511 395 467 347L455 325Q426 330 419 308Q411 287 426 276Z"/>
+<path fill="url(#hair)" d="M386 273Q369 186 446 156Q546 109 603 196L608 231Q589 204 550 192Q526 236 467 254L451 300L440 279Q428 269 419 287Z"/>
+<path stroke="#b67a56" stroke-width="4" opacity=".48" fill="none" stroke-linecap="round" d="M405 219Q449 160 526 165M418 231Q494 212 529 177M398 254Q428 247 469 229M349 272Q398 275 390 323"/>
+<path d="M427 295Q433 280 445 305L437 312" stroke="var(--shadow)" fill="none" stroke-width="5" stroke-linecap="round"/>
+<circle cx="440" cy="324" r="8" fill="#ffdb80"/><circle cx="442" cy="321" r="3" fill="#fff7ca"/>
+<path fill="var(--shadow)" opacity=".4" d="M473 269Q505 243 544 268L528 292L480 282ZM574 266Q598 247 605 264L601 287L576 282Z"/>
+<g fill="#fff0d5">
+<path d="M483 277Q507 253 540 273Q518 295 483 277Z"/><path d="M575 273Q588 254 604 269Q592 287 575 273Z"/>
+</g>
+<g fill="var(--ink)">
+<ellipse cx="525" cy="274" rx="9" ry="10"/><ellipse cx="596" cy="271" rx="7" ry="9"/>
+<path d="M478 273Q508 249 541 274Q510 260 484 280ZM572 274Q589 249 605 269Q589 259 572 274ZM478 252Q483 236 534 241L536 247Q508 244 478 252ZM575 241Q593 233 604 246L599 247Q589 242 575 248Z"/>
+</g>
+<g fill="#fff9d5"><circle cx="528" cy="271" r="3"/><circle cx="598" cy="268" r="2"/></g>
+<circle cx="559" cy="240" r="5" fill="#a7362e"/>
+<path fill="none" stroke="var(--shadow)" stroke-width="4" stroke-linecap="round" d="M565 276L578 308Q574 315 561 313M493 292Q511 300 524 293"/>
+<path fill="#a14441" d="M537 342L562 335L571 337L580 335L593 342Q565 359 537 342Z"/>
+<path d="M537 342Q564 339 592 342" stroke="#6e3333" fill="none" stroke-width="3"/>
+<path fill="var(--edge)" d="M557 193Q603 201 607 263Q592 209 557 193ZM605 351Q601 400 546 390Q591 388 605 351Z"/>
+<path fill="var(--lit)" d="M388 459L424 439Q455 496 609 564L566 720H441Q460 588 388 459Z"/>
+<path fill="var(--shirt)" d="M395 455Q446 555 540 618L512 720H470Z"/>
+<path fill="none" stroke="#ffd892" stroke-width="6" d="M419 448Q479 528 596 567"/>
+<path fill="url(#cloth)" class="contour" d="M301 646Q290 501 370 487Q447 484 460 615L444 662Z"/>
+<path fill="var(--edge)" d="M302 621L456 608L457 616L302 631Z"/>
+<path class="onlyB" fill="url(#hatch)" opacity=".42" d="M302 613Q303 509 355 496L324 610ZM410 260L470 246L454 281L441 274ZM464 332L529 391L486 370Z"/>
+<g class="onlyC">
+<path fill="#251f42" opacity=".34" d="M307 311Q294 239 372 251Q373 159 460 139Q564 106 607 207L465 252L438 266L430 305L342 357Q315 355 307 311ZM299 594L641 477L592 449L547 430L553 393L452 359L444 432L397 462Q299 483 299 594Z"/>
+<path d="M442 152Q554 104 605 201M610 265L618 300M586 450Q658 475 663 541" stroke="#ffdd93" stroke-width="7" fill="none"/>
+</g>
+<!-- Book, palm under spine, thumb marking the near page -->
+<path fill="url(#face)" d="M304 641L447 628L469 666L577 643L647 676L638 720H329Q305 699 304 641Z"/>
+<g class="contour">
+<path fill="#772f2e" d="M500 548L652 595L804 506L772 673L637 720L525 705Z"/>
+<path fill="#fff3d2" d="M512 534Q589 547 650 584Q698 539 791 498L758 655L638 703L542 685Z"/>
+<path fill="#e8bd89" d="M652 584Q676 579 789 508L762 659L637 710Z"/>
+<path fill="#ad4934" d="M498 550L643 598L803 514L770 674L638 720L526 713Z"/>
+</g>
+<path d="M651 601L637 720M510 565L631 607M663 604L790 536" stroke="#ffbf72" stroke-width="4" fill="none"/>
+<path fill="url(#face)" class="contour" d="M484 690Q511 656 531 644L542 595Q546 581 555 590L559 633L596 616Q610 611 614 624L611 635Q627 639 621 655Q634 665 624 678Q629 693 608 705L572 720H486Z"/>
+<path d="M611 634L577 648M620 655L586 668M622 678L596 688" fill="none" stroke="var(--shadow)" stroke-width="4" stroke-linecap="round"/>
+<path fill="url(#face)" d="M797 589Q815 585 809 609L795 650Q788 688 751 695L720 720H676L709 676L761 655L771 600Q776 583 786 601L784 629Z"/>
+</svg>
+<p id="caption" aria-live="polite"></p>
+<script>
+const choices = document.querySelectorAll('button');
+const captions = ['A · Cool sea mist softens the watchers. The reader stays in warm light.',
+'B · Terracotta, dark contour lines and hatched shadows give the scene a printed texture.',
+'C · A diagonal awning shadow divides the street. A strip of light catches her eyes.'];
+function choose(i){
+ document.querySelector('svg').dataset.look='ABC'[i];
+ choices.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+ document.querySelector('#caption').textContent=captions[i];
+}
+choices.forEach((b,i)=>b.onclick=()=>choose(i));
+document.addEventListener('keydown',e=>{const i='abc'.indexOf(e.key.toLowerCase());if(i>=0)choose(i)});
+choose(0);
+</script></html>
