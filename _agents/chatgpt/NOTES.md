@@ -77,3 +77,4 @@
 - Anees confirmed the body read-aloud and extended direct ElevenLabs approval to Series 04 v2. The full episode is now assembled. Keep the laptop render ban. No more paid work queued.
 
 - Anees overrode the Claude-only narration rule for the Series 04 hook after read-aloud and cost approval. Codex used ElevenLabs directly. Keep the laptop render ban and the full episode hold.
+- 23 Dec 2026 — Anees authorised 35 native Shorts and Reels. Both accounts and 35 file pairs checked. See SHORTS_SCHEDULE.md for status and the s01_missing_line visibility exception.
