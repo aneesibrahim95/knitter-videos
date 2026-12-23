@@ -37,7 +37,7 @@ function maluHead(t,o={}){const s=t.skin,ss=t.skinS,tie='#e4533f',sw=o.sway||0;
  const tail=(x,y,r)=>`<g transform="translate(${x} ${y}) rotate(${r+sw})">${P('M0 0Q-52 -8 -62 44Q-60 84 -34 92Q-36 60 -8 40Q10 20 0 0Z',t.hair)+C(-2,4,13,tie)}</g>`;
  return `<g transform="rotate(${o.nod??-4} 0 100)">${o.boy?'':tail(-84,-86,8)}${o.boy?'':G(82,-100,.82,`<g transform="scale(-1 1)">${tail(0,0,12)}</g>`)}`
  +face(t,{sk:s,ss,look:o.look||[4,-3],lid:o.asleep?1:o.lid??.04,brow:o.brow??0,mouth:o.mouth??2,plain:1,say:o.say,smile:o.smile})+(o.fever?E(14,46,30,16,'#e8483c','opacity=".35"')+E(88,46,12,12,'#e8483c','opacity=".3"'):'')
- +P('M-88 30Q-124 -76 -70 -124Q-14 -160 50 -144Q112 -126 103 -46L92 -62Q80 -52 66 -60Q48 -48 30 -60Q8 -48 -10 -58Q-30 -44 -48 -44L-56 16Z',t.hair)+L('M-68 -84Q-44 -122 6 -128',t.hairH,8)+ear(s,ss)+C(-65,48,5,t.gold)+C(56,-34,5,t.ink)+`</g>`;}
+ +P('M-88 30Q-124 -76 -70 -124Q-14 -160 50 -144Q112 -126 103 -46L92 -62Q80 -52 66 -60Q48 -48 30 -60Q8 -48 -10 -58Q-30 -44 -48 -44L-56 16Z',t.hair)+L('M-68 -84Q-44 -122 6 -128',t.hairH,8)+ear(s,ss)+(o.boy?'':C(-65,48,5,t.gold)+C(56,-34,5,t.ink))+`</g>`;}
 function malu(t,o={}){const s=t.skin,ss=t.skinS;
  return `<g transform="translate(0 36) scale(.8)">`+P('M-126 620Q-118 380 -84 230Q-70 162 -40 154H46Q84 166 96 232Q124 380 132 620Z','#ffc845')+P('M46 154Q84 166 96 232Q124 380 132 620H78Q84 360 46 154Z','#e39a2d')
  +rep(9,i=>C(-90+(i*71)%180,300+(i*47)%280,8,'#fff9ea','opacity=".8"'))+P('M-34 80H44V156Q6 192 -40 156Z',ss)+P('M-62 158Q-40 142 -30 152Q6 186 40 150Q60 146 72 164Q50 210 8 204Q-40 206 -62 158Z','#fff9ea')

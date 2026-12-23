@@ -16,4 +16,4 @@ Build, in order (cloud only). S = `pravasi-02_crying-alone`:
 3. `python sfx.py <voice dir>` writes the effects and the mix; `python ../pravasi-01/captions.py <timings.json> <out.srt> S` writes the captions.
 4. Join frames and `mix.wav` with ffmpeg.
 
-Status: all shots built on estimated timings. No voice recorded yet.
+Status: voice recorded (112 clips, one take each, no tone tags). Raw takes and timings are in the project files, `voice/raw-final`.
