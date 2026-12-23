@@ -1,12 +1,13 @@
 """Malayalam SRT from the narration and its timings.
 
-    python episodes/pravasi-01/captions.py <timings.json> <out.srt>
+    python episodes/pravasi-01/captions.py <timings.json> <out.srt> [script folder]
 """
 import csv, json, re, sys
 from pathlib import Path
 
 q = json.loads(Path(sys.argv[1]).read_text())
-src = Path(__file__).resolve().parents[2] / 'scripts/pravasi-01_empty-daily-call/tts.tsv'
+SCRIPT = sys.argv[3] if len(sys.argv) > 3 else 'pravasi-01_empty-daily-call'
+src = Path(__file__).resolve().parents[2] / 'scripts' / SCRIPT / 'tts.tsv'
 text = {r[0]: re.sub(r'\[[^\]]*\]\s*', '', r[1]).strip() for r in csv.reader(open(src, encoding='utf-8-sig'), delimiter='\t') if r}
 MAX = 48
 

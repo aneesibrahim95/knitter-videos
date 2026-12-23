@@ -1,6 +1,6 @@
 """Trim, speed up and join the raw takes. No audio is generated here.
 
-    python episodes/pravasi-01/voice.py <raw takes dir> <out dir>
+    python episodes/pravasi-01/voice.py <raw takes dir> <out dir> [script folder]
 
 Takes are named by clip id (h_01.mp3, t_05b.mp3). Order and pauses come from cues.csv.
 Writes voice.wav and timings.json (clip id -> [start, end]).
@@ -10,7 +10,8 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 RAW, OUT = Path(sys.argv[1]), Path(sys.argv[2])
-CUES = Path(__file__).resolve().parents[2] / 'scripts/pravasi-01_empty-daily-call/cues.csv'
+SCRIPT = sys.argv[3] if len(sys.argv) > 3 else 'pravasi-01_empty-daily-call'
+CUES = Path(__file__).resolve().parents[2] / 'scripts' / SCRIPT / 'cues.csv'
 TRIM = 'silenceremove=start_periods=1:start_threshold=-45dB'
 LEAD = TAIL = 0.3
 
