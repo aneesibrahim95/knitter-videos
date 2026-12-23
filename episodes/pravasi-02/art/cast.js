@@ -27,15 +27,15 @@ const anjuHush=t=>P('M-208 310Q-202 206 -138 198Q-88 212 -84 300L-58 430Q-60 500
 function vinod(t,o={}){const s=t.sskin,ss=t.sskinS;
  return P('M-214 620V288Q-206 174 -72 152H70Q194 176 206 296V620Z','url(#shirt)')+P('M70 152Q194 176 206 296V620H126Q156 330 70 152Z',t.shirtS)
  +P('M-44 70H58V166Q8 222 -52 166Z',ss)+P('M-86 154L-46 138Q6 214 56 138L90 154L58 236L6 206L-48 238Z',t.collar)+L('M6 208V320',t.shirtS,5)+(o.badge===false?'':R(62,288,70,40,'#fffdf4',6)+R(70,297,54,7,'#e4533f',3)+R(70,311,38,6,'#9fb6c2',3))
- +`<g transform="rotate(${o.nod??4} 0 100)">${face(t,{sk:s,ss,look:o.look||[5,3],lid:o.lid??.28,brow:o.brow??-.6,mouth:o.mouth??-5,man:4,plain:1,say:o.say,smile:o.smile})}`
+ +`<g transform="rotate(${o.nod??4} 0 100)">${face(t,{sk:s,ss,look:o.look||[5,3],lid:o.lid??.28,brow:o.brow??-.6,mouth:o.mouth??-5,man:o.man??4,plain:o.plain??1,say:o.say,smile:o.smile})}`
  +P('M-90 28Q-124 -70 -76 -118Q-20 -162 48 -146Q116 -128 103 -52L88 -84Q40 -78 6 -104Q-14 -66 -48 -52L-56 14Z',t.hair)+L('M-74 -84Q-50 -122 -8 -128M14 -116Q50 -96 84 -100',t.hairH,8)
- +ear(s,ss)+L('M-60 0L0 -3',t.ink,5)+`<rect x="0" y="-19" width="50" height="42" rx="15" fill="#dff4ff" fill-opacity=".16" stroke="${t.ink}" stroke-width="5"/><rect x="62" y="-17" width="37" height="39" rx="13" fill="#dff4ff" fill-opacity=".16" stroke="${t.ink}" stroke-width="5"/>`+L('M50 -1Q56 -6 62 -1',t.ink,5)+`</g>`;}
+ +ear(s,ss)+tears(o.cry||0,o.fall)+(o.cap?P('M-98 -44Q-104 -140 4 -146Q104 -142 104 -62Q30 -84 -98 -44Z',o.cap)+P('M30 -78Q104 -84 138 -52Q84 -58 34 -58Z',o.cap,'opacity=".8"'):'')+(o.glasses===false?'':L('M-60 0L0 -3',t.ink,5)+`<rect x="0" y="-19" width="50" height="42" rx="15" fill="#dff4ff" fill-opacity=".16" stroke="${t.ink}" stroke-width="5"/><rect x="62" y="-17" width="37" height="39" rx="13" fill="#dff4ff" fill-opacity=".16" stroke="${t.ink}" stroke-width="5"/>`+L('M50 -1Q56 -6 62 -1',t.ink,5))+`</g>`;}
 const vinodPhone=(t,d=0)=>armR({...t,skin:t.sskin,skinS:t.sskinS,trim:t.collar,gold:t.ink},d).replaceAll('url(#top)','url(#shirt)');
 
 // Malu, four: big head on a small body, two bobbing ponytails, yellow frock. asleep closes the eyes.
 function maluHead(t,o={}){const s=t.skin,ss=t.skinS,tie='#e4533f',sw=o.sway||0;
  const tail=(x,y,r)=>`<g transform="translate(${x} ${y}) rotate(${r+sw})">${P('M0 0Q-52 -8 -62 44Q-60 84 -34 92Q-36 60 -8 40Q10 20 0 0Z',t.hair)+C(-2,4,13,tie)}</g>`;
- return `<g transform="rotate(${o.nod??-4} 0 100)">${tail(-84,-86,8)}${G(82,-100,.82,`<g transform="scale(-1 1)">${tail(0,0,12)}</g>`)}`
+ return `<g transform="rotate(${o.nod??-4} 0 100)">${o.boy?'':tail(-84,-86,8)}${o.boy?'':G(82,-100,.82,`<g transform="scale(-1 1)">${tail(0,0,12)}</g>`)}`
  +face(t,{sk:s,ss,look:o.look||[4,-3],lid:o.asleep?1:o.lid??.04,brow:o.brow??0,mouth:o.mouth??2,plain:1,say:o.say,smile:o.smile})+(o.fever?E(14,46,30,16,'#e8483c','opacity=".35"')+E(88,46,12,12,'#e8483c','opacity=".3"'):'')
  +P('M-88 30Q-124 -76 -70 -124Q-14 -160 50 -144Q112 -126 103 -46L92 -62Q80 -52 66 -60Q48 -48 30 -60Q8 -48 -10 -58Q-30 -44 -48 -44L-56 16Z',t.hair)+L('M-68 -84Q-44 -122 6 -128',t.hairH,8)+ear(s,ss)+C(-65,48,5,t.gold)+C(56,-34,5,t.ink)+`</g>`;}
 function malu(t,o={}){const s=t.skin,ss=t.skinS;
@@ -64,3 +64,14 @@ function relative(t,o={}){const s='#c4774f',ss='#8f4735',h=t.hair;
  +`<g transform="rotate(${o.nod??-3} 0 100)">${face({...t,lip:'#a82d48'},{sk:s,ss,look:o.look||[7,0],lid:o.lid??.18,brow:o.brow??.7,mouth:o.mouth??8,say:o.say,smile:o.smile})}`
  +P('M-86 44Q-136 -76 -66 -132Q-16 -164 44 -146Q108 -128 102 -48Q82 -86 44 -102Q14 -118 -10 -80Q-40 -60 -50 -20L-58 20Z',h)+L('M-84 -50Q-68 -112 -4 -130M-54 -58Q-36 -92 -6 -104',t.hairH,8)
  +ear(s,ss)+C(-65,48,9,t.gold)+P('M-76 58H-54L-65 82Z',t.gold)+C(58,-54,7,'#c23a3a')+`</g>`;}
+
+// Vinod's father: grey hair and moustache, white shirt. The soldier and the next story's father reuse Vinod's drawing in other clothes.
+const greyT=t=>({...t,hair:'#c5cadd',hairH:'#ffffff',sskin:'#bd764f',sskinS:'#8a4630',shirtS:'#cdd3e2',collar:'#ffffff'});
+const achan=(t,o={})=>vinod(greyT(t),{badge:false,man:1,plain:0,...o}).replaceAll('url(#shirt)','#fffaf0');
+const soldier=(t,o={})=>vinod({...t,shirtS:'#4c5a34',collar:'#8d9c66',sskin:'#b5714a',sskinS:'#844430'},{badge:false,glasses:false,cap:'#5d6d3e',...o}).replaceAll('url(#shirt)','#71824c');
+// A second couple, for the studies: never the people of the story.
+const anjuB=(t,o)=>anju({...t,topS:'#0a6568',trim:'#fff3c4',hair:'#3a2430',hairH:'#6b4a55'},o).replaceAll('url(#top)','#1f9c94');
+const vinodB=(t,o)=>vinod({...t,shirtS:'#a35b1e',collar:'#fff3dc',sskin:'#b5714a',sskinS:'#844430'},{badge:false,glasses:false,man:1,plain:0,...o}).replaceAll('url(#shirt)','#e08a36');
+// Doctor: white coat over blue, stethoscope.
+const doctor=(t,o)=>vinodless(anju({...t,topS:'#ccd6e6',trim:'#59a6d8',hair:'#2a2f4d'},o).replaceAll('url(#top)','#ffffff'));
+const vinodless=s=>s+L('M-52 176Q-50 300 10 330Q66 300 62 176','#33506e',9)+C(10,338,15,'#8fa8c8');
