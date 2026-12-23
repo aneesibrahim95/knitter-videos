@@ -166,6 +166,8 @@ The cue sheet has the same job as the one made for the Shajir video, with a tone
 2. A cue is one short instruction on how the line should land, or what the person is hiding: "Too quick. She has something to say and swallows it." Do not repeat the tone word, and do not describe the picture.
 3. Pauses: leave `pause` empty for the house timing (0.6 s, 1.0 s after a question, 1.8 s at a chapter end). Set it only for a reason: 0.3 to 0.4 s in quick back-and-forth, 1.2 to 1.5 s for the few lines that need silence.
 4. For the lines that carry the story, also name the word to stress and how loud the line is. From the Series 04 hook: "Tight voice, no shouting. Stress `ഏറ്റവും വലിയ തെറ്റ്`." and "Quiet, unsteady, almost afraid of the answer."
+   - **Every line gets one stressed word** (Anees, 23 Dec 2026: ElevenLabs "is sometimes emphasizing the wrong word in the sentence", and moving the stress changes the meaning). Put it in the `stress` column of `script.tsv`; the builder checks that the word is in the line. Pick the new or contrasting fact, the question word, or the word with -ഏ, തന്നെ, മാത്രം, പോലും or -ആണ്. Use `-` for one-word lines and even lists.
+   - Malayalam has no capital letters, so ElevenLabs' usual way to stress a word does not exist here. `tools/voice-cues/stress_check.py` measures which word stands out in a take. It is a rough guide; a native ear decides.
 5. Strong feeling is held in, never acted big. Amal narrates every character and never imitates a real person. Leave a small pause before a real person's quote.
 6. `take`, `cost_credits`, `approval`, `start_s`, `end_s` and `heard_by` stay empty until the voice exists. Never fill them with guesses.
 7. Fill `spoken` only when the voice needs a different spelling from the caption.
