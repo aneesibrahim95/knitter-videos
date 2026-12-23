@@ -1,6 +1,6 @@
 # Pravasi 01 upload kit (Knitter)
 
-Files: `pravasi-01_full_v1.mp4`, captions `pravasi-01_ml.srt`, thumbnail `thumb_H` (awaiting approval). A to G were not chosen.
+Files: `pravasi-01_full_v1.mp4`, captions `pravasi-01_ml.srt`, thumbnail `thumb_H2` (awaiting approval). A to G were not chosen.
 
 ## Title
 വഴക്കില്ല, എന്നിട്ടും പ്രവാസി ദമ്പതികൾ അകന്നുപോകുന്നത് ഇങ്ങനെയാണ്
