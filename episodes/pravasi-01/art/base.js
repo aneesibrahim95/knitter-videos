@@ -18,11 +18,11 @@ function head(t,o){const {sk,ss,look=[3,5],lid=.45,brow=-1,mouth=-8,man,say=0,sm
  const FACE=dot?'M-84 -40Q-84 -122 8 -122Q92 -122 97 -44L98 -6L116 24Q120 38 100 40L97 62Q88 114 36 116Q-26 114 -54 74Q-84 40 -84 -40Z':'M-80 -50Q-78 -122 10 -122Q94 -120 96 -46L97 -4L118 27Q120 37 101 37L99 68Q94 114 44 118Q-14 118 -46 82Q-80 50 -80 -50Z';
  const eye=(x,w,h)=>dot?E(x+look[0]*.6,4+look[1]*.5,w*.36,h*.86,t.ink)+C(x+look[0]*.6+3,0+look[1]*.5,2.6,'#fff')+L(`M${x-w*.7} ${-5+look[1]*.3}Q${x} ${-13+look[1]*.4} ${x+w*.7} ${-4+look[1]*.3}`,t.ink,5)
   :`<clipPath id="e${x}${man?1:0}"><ellipse cx="${x}" cy="2" rx="${w}" ry="${h}"/></clipPath>`+E(x,2,w,h,'#fffaf0')+`<g clip-path="url(#e${x}${man?1:0})">${E(x+look[0],2+look[1],w*.46,h*.72,t.ink)}${C(x+look[0]+3,-1+look[1],2.6,'#fff')}${R(x-w-2,2-h-4,2*w+4,2*h*lid+4,sk)}</g><ellipse cx="${x}" cy="2" rx="${w+.6}" ry="${h+.6}" fill="none" stroke="${sk}" stroke-width="2"/>`+L(`M${x-w-3} ${2-h+2*h*lid+6}Q${x} ${2-h+2*h*lid-9} ${x+w+3} ${2-h+2*h*lid+2}`,t.ink,5.5)+(man?'':L(`M${x-w-3} ${2-h+2*h*lid+2}l-6 3`,t.ink,4));
- const b=brow*7;
+ const b=brow<0?brow*7:brow*2,up=brow>0?brow*8:0; // glad brows lift; they do not tilt inward, which reads as anger
  const id='f'+(man?1:0);return `<clipPath id="${id}"><path d="${FACE}"/></clipPath>`+P(FACE,sk)+P('M-80 -20Q-52 -10 -40 34Q-20 92 60 98L92 92Q78 118 44 118Q-14 118 -46 82Q-82 48 -80 -20Z',ss,`clip-path="url(#${id})"`)
   +E(8,46,17,9,t.blush,'opacity=".75"')+(man?'':E(92,46,8,7,t.blush,'opacity=".6"'))
   +eye(26,19,15)+eye(80,14,14)
-  +L(`M2 ${-26-b*.9}Q20 ${-40-b*.2} 41 ${-34+b*.9}`,t.brow||(man?t.hair:t.ink),man?11:7.5)+L(`M67 ${-34+b*.9}Q83 ${-38-b*.2} 96 ${-25-b*.8}`,t.brow||(man?t.hair:t.ink),man?11:7.5)
+  +`<g transform="translate(0 ${-up})">${L(`M2 ${-26-b*.9}Q20 ${-40-b*.2} 41 ${-34+b*.9}`,t.brow||(man?t.hair:t.ink),man?11:7.5)+L(`M67 ${-34+b*.9}Q83 ${-38-b*.2} 96 ${-25-b*.8}`,t.brow||(man?t.hair:t.ink),man?11:7.5)}</g>`
   +L('M62 8Q74 24 66 32L56 31',ss,5)
   +(say>.1||smile?mouthOpen(t,man,say,smile):plain?L(`M38 ${74-mouth*.3}Q58 ${74+mouth*.5} 78 ${73-mouth*.3}`,'#8d3b34',5):man?P('M34 70L43 58Q53 53 63 55.5Q72 53 81 57L90 68Q76 65 63 65.500Q48 66 34 70Z',t.hair)+P('M46 77Q61 73 77 76Q72 85 61 85Q50 85 46 77Z','#a4553f')+L(`M42 77Q60 ${77+mouth*.45} 80 76`,t.ink,4):P(`M34 70Q48 60 58 65Q68 61 80 69Q58 ${74+mouth*.2} 34 70Z`,t.lip)+P(`M36 71Q58 74 78 70Q62 ${87} 50 84Q42 81 36 71Z`,t.blush)+L(`M31 ${72-mouth*.35}Q36 70 57 71T83 ${71-mouth*.35}`,t.lip,4));}
 // Talking and smiling mouths. The moustache stays put above a man's mouth.

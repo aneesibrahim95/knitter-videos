@@ -13,23 +13,23 @@ const breathe=(T,s,ph=0)=>`<g transform="translate(0 ${1.6*Math.sin(T*1.5+ph)})"
 const phoneLight=(x,y,on)=>on<=0?'':C(x,y,210,'url(#pg)',`opacity="${.42*on}" style="mix-blend-mode:screen"`);
 const scooterKey=(x,y,k,sw=0)=>G(x,y,k,`<g transform="rotate(${sw})">`+`<circle cx="0" cy="0" r="17" fill="none" stroke="#ffd267" stroke-width="6"/>`+P('M-9 14H9V66L0 74L-9 66Z','#c9d3ee')+P('M-15 12Q0 2 15 12V34H-15Z',N.ink)+L('M16 6L46 26','#ffd267',5)+R(38,20,50,30,'#e4533f',9,'transform="rotate(14 60 34)"')+C(54,38,5,'#fff3dc')+C(74,43,5,'#fff3dc')+'</g>');
 
-function sajiShot(T,span,o={}){const t=N,say=talk(T,span),dim=o.dim??1;
- const body=saji(t,{look:key(T,o.look),lid:blinks(T,o.lid??.4,o.blink||[]),brow:o.brow??-.7,mouth:-7,say,nod:key(T,o.nod)});
- return cam(...key(T,o.cam),kuwait(t,G(330,292,.98,breathe(T,body)),G(330,292,.98,armS(t)))+phoneLight(470,560,dim));}
-function reenaShot(T,span,o={}){const t=N,say=span?talk(T,span):0;
- const body=reena(t,{look:key(T,o.look),lid:blinks(T,o.lid??.3,o.blink||[]),brow:key(T,o.brow||[[0,-1]]),mouth:o.mouth??-7,say,nod:key(T,o.nod)});
+function sajiShot(T,span,o={}){const t=o.t||N,say=span?talk(T,span):0,dim=t===N?o.dim??1:0;
+ const body=saji(t,{look:key(T,o.look),lid:blinks(T,o.lid??.4,o.blink||[]),brow:Array.isArray(o.brow)?key(T,o.brow):o.brow??-.7,mouth:o.mouth??-7,smile:o.smile,say,nod:key(T,o.nod)});
+ return cam(...key(T,o.cam),kuwait(t,G(330,292,.98,breathe(T,body)),o.front??G(330,292,.98,armS(t)))+(o.over||'')+phoneLight(470,560,dim));}
+function reenaShot(T,span,o={}){const t=o.t||N,say=span?talk(T,span):0;
+ const body=reena(t,{look:key(T,o.look),lid:blinks(T,o.lid??.3,o.blink||[]),brow:Array.isArray(o.brow)?key(T,o.brow):o.brow??-1,mouth:o.mouth??-7,smile:o.smile,say,nod:key(T,o.nod)});
  const drop=o.drop?key(T,o.drop):0;
- return cam(...key(T,o.cam),home(t,G(500,262,.98,breathe(T,body,1)+armR(t,drop))+scooterKey(1112,546,.6,-80)+(o.over||''))+phoneLight(620,520,o.light?key(T,o.light):1));}
+ return cam(...key(T,o.cam),home(t,G(500,262,.98,breathe(T,body,1)+armR(t,drop))+(o.key===false?'':scooterKey(1112,546,.6,-80))+(o.over||''))+phoneLight(620,520,t===N?(o.light?key(T,o.light):1):0));}
 
-function callScreen(T,a){ // the phone after the call: the clock stops at 01:40
- const t=N,p=cl((T-a)/.5),off=sm(cl((T-a-2.6)/.5));
+function callScreen(T,a,o={}){ // the phone after the call: the clock stops at 01:40. o.time shows a running call instead
+ const t=N,p=o.time?0:cl((T-a)/.5),off=o.time?0:sm(cl((T-a-2.6)/.5));
  return R(0,0,1280,720,'url(#wall)')+C(640,330,520,'url(#pg)',`opacity="${.4*(1-off)}"`)+G(640,360+8*Math.sin(T*.8),lerp(1,1.05,cl((T-a)/3.6)),`<g transform="rotate(-3)">`+R(-190,-330,380,700,t.ink,46)+R(-172,-312,344,664,'#23407c',32)
   +C(0,-150,70,'#e79a5f')+`<clipPath id="av"><circle cx="0" cy="-150" r="66"/></clipPath><g clip-path="url(#av)">${R(-70,-220,140,140,'#cfe9e6')+G(-4,-138,.34,saji(DAY,{smile:1,lid:.2,brow:0,look:[3,0]}))}</g>`
-  +TXT(0,-34,'സജി',42,'#fff3dc')+TXT(0,40,'01:40',62,'#ffd267',`opacity="${T-a<1.6&&Math.sin((T-a)*9)<-.35?.25:1}"`)+TXT(0,92,'കോൾ കഴിഞ്ഞു',25,'#c9d3ee',`opacity="${p}"`)
+  +TXT(0,-34,'സജി',42,'#fff3dc')+TXT(0,40,o.time||'01:40',62,'#ffd267',`opacity="${!o.time&&T-a<1.6&&Math.sin((T-a)*9)<-.35?.25:1}"`)+TXT(0,92,'കോൾ കഴിഞ്ഞു',25,'#c9d3ee',`opacity="${p}"`)
   +C(0,210,46,'#e4533f')+P('M-26 216Q0 196 26 216L22 228L10 224V214Q0 210 -10 214V224L-22 228Z','#fff3dc')
   +R(-172,-312,344,664,'#0b1230',32,`opacity="${off*.93}"`)+'</g>');}
-function photo(T,a){ // the couple on Reena's night table: no quarrel here
- const t=N;return cam(...key(T,[[a,[640,372,1.02]],[a+4.6,[640,350,1.16]]]),R(0,0,1280,720,'url(#wall)')+R(0,590,1280,130,t.wood)+R(0,590,1280,16,t.wood2)
+function photo(T,a,t=N){ // the couple on Reena's night table: no quarrel here
+ return cam(...key(T,[[a,[640,372,1.02]],[a+4.6,[640,350,1.16]]]),R(0,0,1280,720,'url(#wall)')+R(0,590,1280,130,t.wood)+R(0,590,1280,16,t.wood2)
   +C(1090,330,430,'url(#glow)','style="mix-blend-mode:screen"')+R(1090,430,14,130,t.wood2)+R(1046,556,102,34,t.wood2,12)+P('M1040 300H1156L1196 440H1000Z',t.shade)+P('M1120 300H1156L1196 440H1134Z',t.lamp)
   +R(330,120,560,470,t.wood2,14)+R(350,140,520,430,t.wood,8)+`<clipPath id="pf"><rect x="374" y="164" width="472" height="382"/></clipPath><g clip-path="url(#pf)">${R(374,164,472,382,'#bfe9ff')+P('M374 440Q520 380 640 420T846 400V546H374Z','#7fcfae')+palm(790,260,.62,'#0f8583')+G(700,370,.74,`<g transform="scale(-1 1)">${saji(DAY,{smile:1,lid:blinks(T,.12,[]),brow:.3,look:[5,1],nod:7})}</g>`)+G(510,392,.72,reena(DAY,{smile:1,lid:.12,brow:.5,look:[5,-1],nod:5}))}</g>`
   +P('M374 164H560L430 546H374Z','#ffffff','opacity=".12"'));}
@@ -43,10 +43,10 @@ function outside(T,a,end){
 
 function hookFrame(T,q){const e=k=>q[k][1], s=k=>q[k][0], bed='M668 440L612 366L716 420Z';
  if(T<s('h_02')-.35)return sajiShot(T,q.h_01,{look:[[0,[8,7]],[.9,[8,7]],[1.5,[9,0]]],nod:[[0,7],[1.2,4]],blink:[1.75],cam:[[0,[400,330,1.32]],[2.2,[410,330,1.36]]]})+bubble(690,150,'പിന്നെന്താ?',220,N,pop(T,q.h_01),'M720 208L640 268L770 208Z');
- if(T<s('h_03')-.3)return reenaShot(T,q.h_02,{look:[[2,[4,8]],[2.4,[4,8]],[3.3,[7,3]]],nod:[[2,12],[3.6,9]],blink:[2.25,3.45],cam:[[2,[600,330,1.2]],[3.9,[605,330,1.22]]]})+bubble(800,400,'ഒന്നുമില്ല.',214,N,pop(T,q.h_02,.3),'M812 436L728 392L850 412Z');
- if(T<s('h_04')-.4)return sajiShot(T,q.h_03,{look:[[3.7,[-6,3]],[4.6,[-6,3]],[5.1,[7,6]]],nod:[[3.7,1],[5.2,7]],lid:.5,blink:[4.9],cam:[[3.7,[400,330,1.42]],[5.5,[405,330,1.46]]]})+bubble(715,150,'വേറെന്താ?',214,N,pop(T,q.h_03),'M745 208L670 268L795 208Z');
- if(T<s('h_05')-.3)return reenaShot(T,q.h_04,{look:[[5.4,[8,1]],[6.1,[8,1]],[6.9,[4,9]]],brow:[[5.4,-.6],[6.9,-1.3]],nod:[[5.4,6],[7,14]],blink:[5.7,7.2],cam:[[5.4,[590,310,1.42]],[7.6,[590,310,1.52]]]})+bubble(880,430,'ഒന്നുമില്ല.',214,N,pop(T,q.h_04,.35),'M892 466L800 430L930 440Z');
- if(T<e('h_05')+.45)return sajiShot(T,q.h_05,{look:[[7.6,[6,8]],[9.6,[8,9]]],nod:[[7.6,5],[9.8,10]],lid:.52,blink:[7.95,9.3],dim:key(T,[[9.6,1],[9.8,0]]),cam:[[7.6,[400,330,1.32]],[9.9,[400,330,1.26]]]})+bubble(660,150,'എന്നാ ശരി, വെക്കട്ടെ.',410,N,pop(T,q.h_05,.3),'M700 208L640 268L760 208Z');
+ if(T<s('h_03')-.3)return reenaShot(T,q.h_02,{look:[[1.4,[4,8]],[1.7,[4,8]],[2.4,[7,3]]],nod:[[1.4,12],[2.6,9]],blink:[1.55,2.6],cam:[[1.4,[600,330,1.2]],[2.8,[605,330,1.22]]]})+bubble(800,400,'ഒന്നുമില്ല.',214,N,pop(T,q.h_02,.3),'M812 436L728 392L850 412Z');
+ if(T<s('h_04')-.4)return sajiShot(T,q.h_03,{look:[[2.7,[-6,3]],[3.1,[-6,3]],[3.6,[7,6]]],nod:[[2.7,1],[3.7,7]],lid:.5,blink:[3.4],cam:[[2.7,[400,330,1.42]],[4.2,[405,330,1.46]]]})+bubble(715,150,'വേറെന്താ?',214,N,pop(T,q.h_03),'M745 208L670 268L795 208Z');
+ if(T<s('h_05')-.3)return reenaShot(T,q.h_04,{look:[[4.2,[8,1]],[4.7,[8,1]],[5.4,[4,9]]],brow:[[4.2,-.6],[5.4,-1.3]],nod:[[4.2,6],[5.5,14]],blink:[4.4,5.6],cam:[[4.2,[590,310,1.42]],[5.9,[590,310,1.52]]]})+bubble(880,430,'ഒന്നുമില്ല.',214,N,pop(T,q.h_04,.35),'M892 466L800 430L930 440Z');
+ if(T<e('h_05')+.45)return sajiShot(T,q.h_05,{look:[[5.9,[6,8]],[7.4,[8,9]]],nod:[[5.9,5],[7.6,10]],lid:.52,blink:[6.1,7.2],dim:key(T,[[7.45,1],[7.65,0]]),cam:[[5.9,[400,330,1.32]],[7.8,[400,330,1.26]]]})+bubble(660,150,'എന്നാ ശരി, വെക്കട്ടെ.',410,N,pop(T,q.h_05,.3),'M700 208L640 268L760 208Z');
  if(T<s('h_07')-.25)return callScreen(T,e('h_05')+.45);
  if(T<s('h_08')-.25)return photo(T,s('h_07')-.25);
  if(T<s('h_09')-.4){const a=s('h_08')-.25;return reenaShot(T,null,{look:[[a,[4,9]]],nod:[[a,12],[a+4.5,15]],lid:.4,blink:[a+1.2,a+3.4],brow:[[a,-1],[a+4,-1.3]],light:[[a,.8],[a+1.4,.8],[a+1.9,0]],cam:[[a,[640,360,1]],[a+4.7,[590,340,1.24]]]});}
