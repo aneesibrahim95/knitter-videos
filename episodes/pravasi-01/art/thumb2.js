@@ -1,0 +1,22 @@
+// Round 2. C = her side of the bed, the phone on his. D = the lit window and the word she did not mean.
+const lin=(id,a,b,v=1)=>`<linearGradient id="${id}" x2="${v?0:1}" y2="${v}"><stop stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`;
+const pillow=(x,y,w,h,a)=>G(x,y,1,P(`M${-w/2} ${-h/2+34}Q${-w/2-12} ${-h/2-14} ${-w/2+50} ${-h/2}Q0 ${-h/2+22} ${w/2-50} ${-h/2}Q${w/2+12} ${-h/2-14} ${w/2} ${-h/2+34}Q${w/2-20} 0 ${w/2} ${h/2-34}Q${w/2+12} ${h/2+14} ${w/2-50} ${h/2}Q0 ${h/2-22} ${-w/2+50} ${h/2}Q${-w/2-12} ${h/2+14} ${-w/2} ${h/2-34}Q${-w/2+20} 0 ${-w/2} ${-h/2+34}Z`,`url(#${a})`),0);
+const creases=(x,y,c)=>[[-70,-20,-150,-70],[60,30,150,80],[-50,60,-140,110],[70,-50,140,-110]].map(q=>L(`M${x+q[0]} ${y+q[1]}Q${x+(q[0]+q[2])/2} ${y+q[1]} ${x+q[2]} ${y+q[3]}`,c,7,'opacity=".5"')).join('');
+Object.assign(thumbs,{
+ C:()=>`<defs>${lin('sh','#3a62b4','#2a4a94')+lin('p1','#e9efff','#a9bbe6')+lin('p2','#ffffff','#c9d9fb')+lin('bl','#e4533f','#a92f3a')+lin('scr','#ffd9a0','#ff9d6b')}<radialGradient id="cold"><stop stop-color="#dff2ff" stop-opacity=".95"/><stop offset=".45" stop-color="#a9d8ff" stop-opacity=".4"/><stop offset="1" stop-color="#9fd4ff" stop-opacity="0"/></radialGradient><radialGradient id="vg" cx=".62" cy=".42" r=".75"><stop offset=".45" stop-color="#081030" stop-opacity="0"/><stop offset="1" stop-color="#081030" stop-opacity=".62"/></radialGradient><filter id="sf" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="22"/></filter><linearGradient id="cl" x1="1" x2="0"><stop stop-color="#d6efff" stop-opacity=".5"/><stop offset=".6" stop-color="#d6efff" stop-opacity="0"/></linearGradient><clipPath id="ps"><rect x="-122" y="-222" width="244" height="444" rx="30"/></clipPath></defs>`
+  +R(0,0,1280,720,'url(#sh)')+pillow(330,250,600,470,'p1')+creases(150,200,'#8ea4d8')+pillow(955,250,560,450,'p2')+creases(1130,230,'#a9bfe8')
+  +E(965,300,170,235,'#5f7fc4','opacity=".4" filter="url(#sf)"')
+  +G(360,262,1.5,reena(N,{look:[8,3],lid:.42,brow:-1.7,mouth:-13,nod:5}))
+  +C(850,270,430,'url(#cold)','style="mix-blend-mode:screen" opacity=".8"')
+  +`<g transform="translate(945 262) rotate(7) scale(1.02)">${R(-136,-236,272,472,N.ink,42)}<g clip-path="url(#ps)">${R(-122,-222,244,444,'url(#scr)')+C(0,-60,190,'#fff3d0','opacity=".35"')+G(4,-10,.92,flip(saji(DAY,{look:[6,4],lid:.2,brow:.25,mouth:9,nod:5})))}</g>${R(-34,-210,68,13,N.ink,7)}</g>`
+  +P('M-20 740V560Q180 470 400 506T860 560T1300 520V740Z','url(#bl)')+P('M-20 560Q180 470 400 506T860 560T1300 520V552Q1080 590 860 592T400 540T-20 596Z','#ff8a6b')
+  +L('M560 590L742 500',N.skinS,64)+L('M556 580L740 490',N.skin,58)+C(756,482,36,N.skin)+[0,1,2,3].map(i=>L(`M${762+i*3} ${458+i*19}L${818+[0,8,4,-8][i]} ${436+i*21}`,N.skin,18)).join('')+[0,1,2].map(i=>L(`M${776} ${466+i*19}L${812} ${451+i*21}`,N.skinS,3)).join('')
+  +P('M440 640L560 545L610 606L520 700Z',N.top[1])+L('M566 552L608 604',N.trim,13)
+  +R(0,0,1280,720,'url(#vg)')
+  +big(40,676,'6 വർഷമായി ഇങ്ങനെ',fit('6 വർഷമായി ഇങ്ങനെ',1010,150),'#ffd23f'),
+ D:()=>`<defs>${lin('ng','#3a5aa6','#1b2f6c')+lin('wn','#ffe39a','#ffab4d')+lin('rf','#24386f','#16224e')}<radialGradient id="cold2"><stop stop-color="#cfeaff" stop-opacity=".7"/><stop offset="1" stop-color="#9fd4ff" stop-opacity="0"/></radialGradient><radialGradient id="wg"><stop stop-color="#ffc861" stop-opacity=".75"/><stop offset="1" stop-color="#ffc861" stop-opacity="0"/></radialGradient><filter id="dk" color-interpolation-filters="sRGB"><feColorMatrix values=".42 0 0 0 .03  0 .36 0 0 .05  0 0 .4 0 .16  0 0 0 1 0"/></filter><clipPath id="wc"><rect x="350" y="286" width="620" height="434"/></clipPath></defs>`
+  +R(0,0,1280,720,'url(#ng)')+rep(9,j=>L(`M0 ${285+j*52}H1280`,'#16275c',4,'opacity=".6"'))+C(660,470,620,'url(#wg)')
+  +R(326,262,668,500,'#7a3f35',8)+R(350,286,620,434,'url(#wn)')
+  +`<g clip-path="url(#wc)">${R(350,270,150,450,'#ff8a5c','0','opacity=".55"')+R(820,270,150,450,'#ff8a5c',0,'opacity=".55"')+rep(3,i=>L(`M${385+i*42} 270V720M${855+i*42} 270V720`,'#d9643f',6,'opacity=".6"'))}<g filter="url(#dk)">${G(600,488,1.06,reena(N,{look:[7,6],lid:.42,brow:-1.7,mouth:-13,nod:8})+arm(N,0,196,150,phone(N,N.skin,N.skinS)))}</g></g>`+C(760,560,200,'url(#cold2)','style="mix-blend-mode:screen"')
+  +rep(70,i=>L(`M${(i*197)%1330} ${(i*131)%740}l-9 ${30+(i*7)%26}`,'#cfe4ff',3,`opacity="${.25+(i%4)*.12}"`))
+  +big(640,106,'“ഒന്നുമില്ല” എന്ന്',fit('“ഒന്നുമില്ല” എന്ന്',760,118),'#ffffff','middle')+big(640,226,'വെറുതെ പറഞ്ഞതാ',fit('വെറുതെ പറഞ്ഞതാ',900,124),'#ffd23f','middle')});
