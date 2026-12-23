@@ -118,18 +118,20 @@ v1: "ഈ നാല് ശീലങ്ങൾ ഒരു ജ്യോത്സ്�
 - [ ] Sentences average 7–10 words; fragments only for lists or punch lines.
 - [ ] Connectors open sentences with no comma after them.
 - [ ] Every line is labelled narration, dialogue (whose), thought or "heard as" in the production notes, never in the TTS text (Series 04, 21 Dec 2026).
-- [ ] Every spoken line has a tone, and the tone fits what the person feels at that moment (see "Tone directions").
+- [ ] Every spoken line has a tone, and the tone fits what the person feels at that moment and a cue (see "Tone and cues"); `cues.csv` is built.
 - [ ] Where a pronoun could point to two people or two days, the person or time is named again.
 - [ ] No line only announces that a question is interesting; the question does the work.
 - [ ] Advice is something a person can notice, say or do: `കുറച്ച് സമയം എടുക്കൂ` → `ഇപ്പോ എട്ടര കഴിഞ്ഞു. ഒമ്പത് മണിക്ക് ഞാൻ വരാം. അപ്പോ സംസാരിച്ചാലോ?`
 - [ ] Spoken form differs from display form where needed (written Tele-MANAS, spoken `ടെലി മനസ്സ്`); both are in the cue ledger.
 - [ ] Read it aloud: if Anees would not say it to a friend over tea, rewrite it. Read dialogue as the person in the room: if it sounds like a counsellor lecturing mid-argument, simplify.
 
-## Tone directions (Anees, 23 Dec 2026: every script from now on)
+## Tone and cues (Anees, 23 Dec 2026: every script from now on)
+
+### Tone
 
 `eleven_v4` performs English words in square brackets placed right before the text. The tags are not spoken. Source: ElevenLabs' own v4 guide, read 23 Dec 2026. It says nothing about Malayalam, so check the first voiced hook by ear before voicing the rest.
 
-1. Keep a `tone` column in the script (`id, who, tone, text`). Every line of dialogue, thought or example speech has a tone. Narration has one where the feeling changes; `-` means Amal's normal calm voice.
+1. Keep a `tone` column in `script.tsv`. Every line of dialogue, thought or example speech has a tone. Narration has one where the feeling changes; `-` means Amal's normal calm voice.
 2. Name how the line **sounds**, not what the person does: `[tired]`, `[hurt]`, `[playful]`, `[quietly]`. `[smiling]` or `[looking away]` are not performed. Plain words, no hyphens.
 3. One tone, two at most (`[hurt] [softly]`). If the tone turns inside a line, give each sentence its own: `[surprised] നീ ഒറ്റയ്ക്കോ? [concerned] പേടിച്ചില്ലേ?`
 4. We voice one clip per sentence, so a tag does not carry over to the next clip. Repeat it when the feeling continues.
@@ -137,7 +139,17 @@ v1: "ഈ നാല് ശീലങ്ങൾ ഒരു ജ്യോത്സ്�
 6. No `[slowly]` or `[pause]`: speed and gaps are set in the edit. No sound-effect, accent or singing tags. Keep narration mild so it stays one narrator.
 7. Captions use the clean text, never the tags. Tags count as characters, so include them in the credit estimate.
 
-Working example with a build script: `scripts/pravasi-01_empty-daily-call/` (`script.tsv`, `build/build_script.py`).
+### Cues
+
+The cue sheet has the same job as the one made for the Shajir video, with a tone column added. It has one row per voice clip.
+
+1. Every line of dialogue, thought or example speech has a cue. Narration has one where the delivery matters.
+2. A cue is one short instruction on how the line should land, or what the person is hiding: "Too quick. She has something to say and swallows it." Do not repeat the tone word, and do not describe the picture.
+3. Pauses: leave `pause` empty for the house timing (0.6 s, 1.0 s after a question, 1.8 s at a chapter end). Set it only for a reason: 0.3 to 0.4 s in quick back-and-forth, 1.2 to 1.5 s for the few lines that need silence.
+4. `take`, `cost_credits`, `approval`, `start_s`, `end_s` and `heard_by` stay empty until the voice exists. Never fill them with guesses.
+5. Fill `spoken` only when the voice needs a different spelling from the caption.
+
+Build: `python tools/voice-cues/build_cues.py scripts/<folder>`. Worked example: `scripts/pravasi-01_empty-daily-call/`.
 
 ## TTS pronunciation fixes (ElevenLabs eleven_v4, verified by ear)
 

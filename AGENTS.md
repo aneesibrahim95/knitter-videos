@@ -177,8 +177,11 @@ composition and visual treatment.**
   and only ~4 earned holds of 1.20-1.55 s. Reference: `episodes/kerala-02/build_v5_audio.py`. Cost: a one-word fix re-voices a whole chapter, so lock the text before voicing.
 - **Cutting a take at its internal pauses:** only the chapter-take method above, which cuts at detected silences and adds short fades. Never hard-cut mid-phrase or without fades ("sounds awful", 18 Dec).
 - **Display vs spoken spelling:** keep both in the cue ledger. Captions use the official name; the TTS input uses what Anees wants heard (e.g. written Tele-MANAS, spoken ടെലി മനസ്സ്). Confirm by listening in context.
-- **Tone on every spoken line (Anees, 23 Dec 2026, standing rule for every script):** the script itself says how each line is spoken, and that tone goes to ElevenLabs as an audio tag in front of the line,
-  e.g. `[hurt] [softly] അച്ചായൻ ചോദിച്ചില്ലല്ലോ.` Dialogue and thoughts always have one; narration has one where the feeling changes. How to choose them: `design/malayalam-narration-patterns.md`, "Tone directions".
+- **Tone and cues in every script (Anees, 23 Dec 2026, standing rule: "The tone and cues should be there for all scripts"):** every long video and Short, before the read-aloud. Already voiced videos stay as they are.
+  - **Tone** = how a line sounds. It goes to ElevenLabs as an audio tag in front of the line, e.g. `[hurt] [softly] അച്ചായൻ ചോദിച്ചില്ലല്ലോ.` Dialogue and thoughts always have one; narration has one where the feeling changes.
+  - **Cue** = how the line should land, plus the silence after it. It is never spoken and never sent to ElevenLabs.
+  - Write `script.tsv`, then run `python tools/voice-cues/build_cues.py scripts/<folder>`. It makes `cues.csv` (the cue sheet), `tts.tsv` and `narration.tsv`, and stops if a spoken line has no tone or cue. A script without `cues.csv` is not finished.
+  - How to choose tones and write cues: `design/malayalam-narration-patterns.md`, "Tone and cues".
 - All characters are voiced by Amal unless Anees decides otherwise for an episode.
 - **No background music.** Voice-first mix: low room tone for place and time, only motivated effects, nothing loud under emotional lines; a quiet beat may need no effect. Scene-matched sound effects are fine (ambience about -32 LUFS, one-shots about -24 LUFS, voice about -15 LUFS).
 
