@@ -9,7 +9,8 @@
 - **Authorisation:** Anees, 23 Dec 2026, asked for this video. Still open: read-aloud, look, voice spend.
 - **Comparison (G06, Studio, 23 Dec 2026):** 51% still watching at 0:30, about a third at 1:00, with the survey numbers starting at 0:35.
 - **Keep:** a hook from daily life, a named couple, words people can use. **Change:** no numbers until after the family-photo scene, two-way repair, more of the runtime on solutions.
-- **Must not resemble:** G06 split-screen Dubai and Kerala, S04 vector kitchen, G03 ink-wash, G04 cutaway house.
+- **Look direction (Anees, 23 Dec 2026):** take inspiration from the Kerala Special (Shajir) and the husband and wife conflict video (read as Series 04). Same family of clean geometric shapes, with new characters, rooms and compositions. Round 1 (lamp painting, block print) was not chosen.
+- **Must not resemble:** G06 split-screen Dubai and Kerala, G03 ink-wash, G04 cutaway house. Do not reuse the S04 kitchen or the Varkala street.
 
 ## The click and the first minute
 
