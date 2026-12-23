@@ -1,9 +1,9 @@
 # Pravasi 01 upload kit (Knitter)
 
-Files: `pravasi-01_full_v1.mp4`, captions `pravasi-01_ml.srt`, thumbnail `thumb_A` (primary) and `thumb_B` (the only challenger).
+Files: `pravasi-01_full_v1.mp4`, captions `pravasi-01_ml.srt`, thumbnail `thumb_C` (primary) and `thumb_D` (the only challenger). A and B are the first round, not chosen.
 
 ## Title
-ദിവസവും വിളിക്കും, പക്ഷേ സംസാരിക്കാൻ ഒന്നുമില്ല | പ്രവാസി ദാമ്പത്യം
+എന്നും വിളിച്ചിട്ടും പ്രവാസിയുടെ ഭാര്യ പറയാതിരുന്നത് | പ്രവാസി ദാമ്പത്യം
 
 ## Description
 "പിന്നെന്താ?" "ഒന്നുമില്ല." എന്നും ഇങ്ങനെ തീരുന്ന ഫോൺ വിളി നിങ്ങളുടെ വീട്ടിലുമുണ്ടോ? വഴക്കില്ലാതെ തന്നെ രണ്ടുപേർ അകന്നുപോകുന്നത് എങ്ങനെയെന്നും, ഇന്നത്തെ കോളിൽ തന്നെ മാറ്റാവുന്ന നാല് ചെറിയ കാര്യങ്ങളും ഈ വീഡിയോയിൽ കാണാം.
@@ -41,4 +41,4 @@ Files: `pravasi-01_full_v1.mp4`, captions `pravasi-01_ml.srt`, thumbnail `thumb_
 
 ## Settings
 - End screen: 6:45 to 6:53. The last shot holds for 6 seconds after the final word.
-- Thumbnail B goes into Test & Compare only once the video gets enough impressions.
+- Thumbnail D goes into Test & Compare only once the video gets enough impressions.
