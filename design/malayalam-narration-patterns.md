@@ -43,7 +43,7 @@ Plain reading: v1 was built like English. Short "X is Y" sentences, English-styl
 What it means for us:
 1. **They speak in runs of 7–10 words, then a half-second pause.** Our v1 had a sentence (and a 0.6 s clip gap) every 4.8 words. That is the choppy, "slide-like" feel. Fix it in the script: join short sentences so a clip carries 7–12 words; keep the gaps Anees approved (0.6 s normal, 1.0 s before a reveal or after a question, 1.8 s at chapter starts). Those gaps already match S4M's 0.5–0.7 s.
 2. **Long dramatic pauses are rare** (1–7% of pauses). Save the 1.0 s and 1.8 s gaps for real beats.
-3. **The pause comes before the connector, not after it.** The words most often heard right after a pause are അതായത്, പക്ഷേ, എന്നാൽ, അങ്ങനെ, അതുകൊണ്ട്, അപ്പൊ, ഈ / ആ. So start a sentence or clip with the connector and do not put a comma after it ("പക്ഷേ അതുകൊണ്ട്...", not "പക്ഷേ, അതുകൊണ്ട്...").
+3. **The pause comes before the connector, not after it.** The words most often heard right after a pause are അതായത്, പക്ഷേ, എന്നാൽ, അങ്ങനെ, അതുകൊണ്ട്, അപ്പൊ, ഈ / ആ. So start a sentence or clip with the connector and do not put a comma after it by habit ("പക്ഷേ അതുകൊണ്ട്...", not "പക്ഷേ, അതുകൊണ്ട്...").
 4. **Runs end on a finite verb**: ആണ്, ഉണ്ട്, കഴിയും, ആയിരിക്കും, വിളിക്കുന്നത്, നോക്കാം. End sentences on the verb; don't trail a phrase after it.
 5. Our rate is already right. Amal at 1.25x with these gaps lands near S4M's ~105–110 words per minute overall.
 6. **Kerala set (21 Dec 2026):** chapter-level takes at 1.10x speech-only with contrast holds (0.40–0.85 s, ~4 earned holds up to 1.55 s), measured from a long-form Malayalam storytelling reference (median pause 0.33 s, P90 0.80 s). Details in AGENTS.md §9.
@@ -116,14 +116,33 @@ v1: "ഈ നാല് ശീലങ്ങൾ ഒരു ജ്യോത്സ്�
 - [ ] Each term is shown before it is named ("ഇതിനെയാണ് X എന്ന് വിളിക്കുന്നത്") where possible; `അഥവാ` at most twice.
 - [ ] At least one "-ആറില്ലേ?" or "നമ്മൾ" relatable line per section.
 - [ ] Sentences average 7–10 words; fragments only for lists or punch lines.
-- [ ] Connectors open sentences with no comma after them.
+- [ ] Connectors open sentences. A comma after one only where the reader really pauses.
+- [ ] No clipped line that makes the listener guess; pointing words say what they refer to.
 - [ ] Every line is labelled narration, dialogue (whose), thought or "heard as" in the production notes, never in the TTS text (Series 04, 21 Dec 2026).
-- [ ] Every spoken line has a tone, and the tone fits what the person feels at that moment and a cue (see "Tone and cues"); `cues.csv` is built.
+- [ ] Every spoken line has a tone, and the tone fits what the person feels at that moment, and a cue (see "Tone and cues"); `cues.csv` is built.
 - [ ] Where a pronoun could point to two people or two days, the person or time is named again.
 - [ ] No line only announces that a question is interesting; the question does the work.
 - [ ] Advice is something a person can notice, say or do: `കുറച്ച് സമയം എടുക്കൂ` → `ഇപ്പോ എട്ടര കഴിഞ്ഞു. ഒമ്പത് മണിക്ക് ഞാൻ വരാം. അപ്പോ സംസാരിച്ചാലോ?`
 - [ ] Spoken form differs from display form where needed (written Tele-MANAS, spoken `ടെലി മനസ്സ്`); both are in the cue ledger.
 - [ ] Read it aloud: if Anees would not say it to a friend over tea, rewrite it. Read dialogue as the person in the room: if it sounds like a counsellor lecturing mid-argument, simplify.
+
+## What Anees's own edits show (Shajir script, 22 Dec 2026)
+
+Anees rewrote lines of the Shajir script with ChatGPT before the second recording. This is the best evidence we have of the wording they want, but it is one script. Sources: `read-aloud_v1.md` against `cues_v1.tsv` on the Kerala special branch, and the Series 04 handoff in `_agents/chatgpt/knitter-handoff-v1/`.
+
+| What they changed | Before → after |
+|---|---|
+| **Finish the thought.** A clipped instruction became a full, clear one, even though it got longer. | `ആ കൂട്ടത്തെ എണ്ണുക.` → `നമ്മളെപ്പറ്റി മോശമായി കരുതുമെന്ന് നമ്മൾ പേടിക്കുന്ന ആ കൂട്ടത്തിലെ ആളുകളുടെ എണ്ണം ഒന്ന് നോക്കുക.` |
+| **Close a quoted thought inside the sentence.** In narration, do not leave it hanging as a fragment. | `...ഒറ്റ വാചകത്തിൽ പറഞ്ഞു. ഈ നാട്ടുകാർ എന്ത് വിചാരിക്കും.` → `...ഈ നാട്ടുകാർ എന്ത് വിചാരിക്കുമെന്നുള്ള തോന്നൽ.` |
+| **Say what a pointing word refers to.** | `ഈ മുഖംമൂടികളെക്കുറിച്ച് പറഞ്ഞത്.` gained `നമ്മൾ നമ്മളെത്തന്നെ മറച്ചുവെക്കാൻ ഉപയോഗിക്കുന്ന ഈ മുഖംമൂടികളെക്കുറിച്ച്.` |
+| **Link the steps.** | `അവരിൽ കൂടുതൽ പേർ...` → `അതിനുശേഷം അവരിൽ കൂടുതൽ പേർ...` |
+| **Do not overclaim or accuse.** Use `ഒരു പരിധിവരെ`, `പലപ്പോഴും`, `അത്ര`. | `ഒരു തെറ്റായ ഊഹമാണ്` → `നമ്മുടെ ധാരണയാണ്`; `ഒരു വിലയുണ്ട്` → `ഒരു പരിധിവരെ വിലയുണ്ട്` |
+| **Turn the finding towards hope.** | `ആ ഊഹം തിരുത്തിയാൽ ആളുകൾ ചെയ്യുന്നതും മാറും.` → `...ഒപ്റ്റിമിസ്റ്റിക്കായി തിരുത്തിയാൽ, പരിഹരിക്കാവുന്ന പ്രശ്നങ്ങളേ ഉള്ളൂ പലപ്പോഴും നമ്മൾക്ക്.` |
+| **Give the exact words to say.** | `...ഇങ്ങനെ ചോദിച്ചുനോക്കൂ.` → `“ജോലിയൊക്കെ എങ്ങനെ പോകുന്നു? ജോലി ഇഷ്ടപ്പെടുന്നുണ്ടോ?” എന്ന് ചോദിക്കുക.` |
+
+Two older rules change because of this:
+- **Clear beats short.** Aim for one breath, but keep a longer explaining line when cutting it makes the listener guess. Dialogue stays short.
+- **A comma after `അതായത്`, `പക്ഷേ` or `പിന്നെ` is allowed** where the reader really pauses. Anees added these. The measured channels usually run straight on, so it is a choice, not a habit.
 
 ## Tone and cues (Anees, 23 Dec 2026: every script from now on)
 
@@ -146,8 +165,10 @@ The cue sheet has the same job as the one made for the Shajir video, with a tone
 1. Every line of dialogue, thought or example speech has a cue. Narration has one where the delivery matters.
 2. A cue is one short instruction on how the line should land, or what the person is hiding: "Too quick. She has something to say and swallows it." Do not repeat the tone word, and do not describe the picture.
 3. Pauses: leave `pause` empty for the house timing (0.6 s, 1.0 s after a question, 1.8 s at a chapter end). Set it only for a reason: 0.3 to 0.4 s in quick back-and-forth, 1.2 to 1.5 s for the few lines that need silence.
-4. `take`, `cost_credits`, `approval`, `start_s`, `end_s` and `heard_by` stay empty until the voice exists. Never fill them with guesses.
-5. Fill `spoken` only when the voice needs a different spelling from the caption.
+4. For the lines that carry the story, also name the word to stress and how loud the line is. From the Series 04 hook: "Tight voice, no shouting. Stress `ഏറ്റവും വലിയ തെറ്റ്`." and "Quiet, unsteady, almost afraid of the answer."
+5. Strong feeling is held in, never acted big. Amal narrates every character and never imitates a real person. Leave a small pause before a real person's quote.
+6. `take`, `cost_credits`, `approval`, `start_s`, `end_s` and `heard_by` stay empty until the voice exists. Never fill them with guesses.
+7. Fill `spoken` only when the voice needs a different spelling from the caption.
 
 Build: `python tools/voice-cues/build_cues.py scripts/<folder>`. Worked example: `scripts/pravasi-01_empty-daily-call/`.
 
