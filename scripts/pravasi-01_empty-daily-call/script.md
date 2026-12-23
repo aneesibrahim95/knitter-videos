@@ -74,7 +74,7 @@ Reena, Saji, Alan and Biju are composites, not real people.
 | w_05 | N | - | ഒരുമിച്ച് താമസിക്കുന്നവരാണെങ്കിൽ ഇങ്ങനെ തിരയേണ്ട ആവശ്യം അധികം വരാറില്ല. |  |
 | w_06 | N | warmly | റീന വിറച്ചുകൊണ്ട് സ്കൂട്ടർ ഓടിച്ചു വരുന്നത് സജി മുറ്റത്തുനിന്ന് നേരിട്ട് കണ്ടേനെ. | Let us see him watching her from the yard. |
 | w_07 | N | - | പക്ഷേ ഫോണിൽ നമ്മൾ പറഞ്ഞാൽ മാത്രമേ മറ്റേയാൾ അറിയൂ. |  |
-| w_08 | N | serious | ചെറിയ കാര്യങ്ങൾ പറയാതെയാകുമ്പോൾ ബാക്കിയാവുന്നത് പൈസയും മക്കളും അസുഖവും മാത്രമായിരിക്കും. | Count the three slowly: money, children, illness. |
+| w_08 | N | serious | ചെറിയ കാര്യങ്ങൾ പറയാതെയാകുമ്പോൾ ഫോൺ വിളിയിൽ ബാക്കിയാവുന്നത് പൈസയും മക്കളും അസുഖവും മാത്രമായിരിക്കും. | Count the three slowly: money, children, illness. |
 
 ## 5. The family group photo
 
@@ -96,9 +96,8 @@ Reena, Saji, Alan and Biju are composites, not real people.
 | ID | Who | Tone | Line | Cue |
 |---|---|---|---|---|
 | r_01 | N | curious | വഴക്കൊന്നും ഇല്ലല്ലോ, പിന്നെ ഇതിലെന്താ ഇത്ര കാര്യമെന്ന് നമുക്ക് തോന്നാം. | Say the viewer's own doubt out loud. |
-| r_02 | N | - | നൂറ്റി ഇരുപത്തിമൂന്ന് ദമ്പതികളോട് കല്യാണം കഴിഞ്ഞ് ഏഴാം വർഷവും പതിനാറാം വർഷവും സംസാരിച്ച ഒരു പഠനമുണ്ട്. | Plain and even. No drama on the numbers. |
-| r_03 | N | - | ഏഴാം വർഷം ജീവിതം ബോറടിച്ചു തുടങ്ങിയെന്ന് പറഞ്ഞവരെയാണ് അവർ പ്രത്യേകം നോക്കിയത്. |  |
-| r_04 | N | - | പതിനാറാം വർഷമായപ്പോൾ അവർക്ക് ദാമ്പത്യത്തിൽ സംതൃപ്തി താരതമ്യേന കുറവായിരുന്നു. |  |
+| r_02 | N | - | കല്യാണം കഴിഞ്ഞ് ഏഴാം വർഷം ജീവിതം ബോറടിച്ചു തുടങ്ങിയെന്ന് പറഞ്ഞ ദമ്പതികളെ ഒരു പഠനത്തിൽ വർഷങ്ങൾ കഴിഞ്ഞ് വീണ്ടും കണ്ടു. | Plain and even. No drama on the numbers. |
+| r_04 | N | - | പതിനാറാം വർഷമായപ്പോൾ മറ്റുള്ളവരെക്കാൾ സംതൃപ്തി അവർക്ക് കുറവായിരുന്നു. |  |
 | r_05 | N | serious | അതുകൊണ്ട് വഴക്കില്ലാത്തതുകൊണ്ട് മാത്രം എല്ലാം ശരിയാണെന്ന് നമുക്ക് കരുതാൻ പറ്റില്ല. | Careful. This is our reading, not the study's result. |
 
 ## 7. The repair
@@ -116,7 +115,7 @@ Reena, Saji, Alan and Biju are composites, not real people.
 | p_09 | N | softly | ബിജു പോയ കാര്യം അപ്പോഴാണ് സജി ആദ്യമായി പറയുന്നത്. | He finally says it. |
 | p_10 | സജി | sad+quietly | ഒറ്റയ്ക്കിരുന്ന് കഴിക്കാൻ ഒരു സുഖവുമില്ല. | He admits it for the first time. Almost under his breath. Stress ഒറ്റയ്ക്കിരുന്ന്. No sob. |
 | p_11 | റീന | warmly | എന്നാ നാളെ മുതൽ കഴിക്കാനിരിക്കുമ്പോൾ എന്നെ വിളിക്ക്. | Simple and practical love. |
-| p_12 | N | warmly | പിറ്റേന്ന് മുതൽ സജി കഴിക്കാനിരിക്കുമ്പോൾ ഫോൺ വെള്ളക്കുപ്പിയിൽ ചാരി വെക്കും. | Close the story gently. They eat together again. |
+| p_12 | N | warmly | പിറ്റേന്ന് മുതൽ കഴിക്കാനിരിക്കുമ്പോൾ സജി റീനയെ വീഡിയോ കോൾ ചെയ്ത്, ഫോൺ വെള്ളക്കുപ്പിയിൽ ചാരി വെക്കും. | Close the story gently. They eat together again. |
 
 ## 8. For the viewer: four things
 
@@ -134,9 +133,8 @@ Reena, Saji, Alan and Biju are composites, not real people.
 | g_10 | N | - | രണ്ടാമത്തെ കാര്യം, എല്ലാം പറയാൻ രാത്രിയിലെ കോൾ വരെ കാത്തിരിക്കണ്ട. |  |
 | g_11 | N | - | പകൽ ഒരു സാധാരണ ഫോട്ടോയോ പത്ത് സെക്കൻഡിന്റെ ഒരു വോയ്സ് മെസേജോ അയയ്ക്കാം. |  |
 | g_12 | ഉദാഹരണം (റീന) | amused | ദേ, ഇന്നത്തെ മീൻകറി കരിഞ്ഞുപോയി. | A ten-second voice note. Laughing at the burnt curry. |
-| g_13 | N | - | അകലെയുള്ള പങ്കാളിയുമായി ഇടയ്ക്കിടെ മെസേജ് അയയ്ക്കുന്നവർക്ക് ബന്ധത്തിൽ സംതൃപ്തി താരതമ്യേന കൂടുതലാണെന്ന് വിദ്യാർത്ഥികളിലെ ഒരു പഠനത്തിൽ കണ്ടു. |  |
-| g_14 | N | - | എത്ര തവണ വീഡിയോ കോൾ ചെയ്താലും അതിൽ അങ്ങനെയൊരു വ്യത്യാസം കണ്ടതുമില്ല. |  |
-| g_15 | N | - | ജോലിക്കിടയിൽ മറുപടി പറയാൻ സമയമില്ലെങ്കിൽ ഇത്രയും മതി. |  |
+| g_13 | N | - | ഇടയ്ക്കിടെ ഇങ്ങനെ മെസേജ് അയയ്ക്കുന്നവർക്ക് ബന്ധത്തിൽ സംതൃപ്തി താരതമ്യേന കൂടുതലാണെന്ന് അകലെ കഴിയുന്ന വിദ്യാർത്ഥികളിലെ ഒരു പഠനത്തിൽ കണ്ടിട്ടുണ്ട്. |  |
+| g_15 | N | - | ജോലിക്കിടയിൽ മറുപടി പറയാൻ സമയമില്ലെങ്കിൽ ഇത്രയും എഴുതി അയച്ചാൽ മതി. |  |
 | g_16 | ഉദാഹരണം (സജി) | warmly | കണ്ടു, ബാക്കി രാത്രി കേൾക്കണം. | Quick but caring. He is at work. |
 | g_17 | N | - | മൂന്നാമത്തെ കാര്യം, ഒരു സന്തോഷം പറയുമ്പോൾ ആ കൊള്ളാം എന്ന് മാത്രം പറഞ്ഞ് നിർത്തരുത്. |  |
 | g_18 | ഉദാഹരണം (സജി) | surprised/concerned/excited | നീ ഒറ്റയ്ക്കോ? പേടിച്ചില്ലേ? മുഴുവൻ പറ. | Three quick beats: surprise, concern, then "tell me everything". |
@@ -144,8 +142,7 @@ Reena, Saji, Alan and Biju are composites, not real people.
 | g_20 | N | gently | തീരെ ക്ഷീണമാണെങ്കിൽ അത് തുറന്നു പറയാം. |  |
 | g_21 | ഉദാഹരണം (സജി) | tired+warmly | ഇന്ന് ഞാൻ ആകെ തളർന്നു, നാളെ എനിക്കിത് മുഴുവൻ കേൾക്കണം. | Worn out, but the promise is sincere. |
 | g_22 | N | - | നാലാമത്തെ കാര്യം, ആഴ്ചയിൽ ഒരു കോൾ നിങ്ങൾ രണ്ടുപേർക്കും മാത്രമുള്ളതാക്കുക. |  |
-| g_23 | N | - | തിരുവനന്തപുരത്ത് പതിനഞ്ച് പ്രവാസി ഭാര്യമാരോട് സംസാരിച്ച ഒരു ചെറിയ പഠനമുണ്ട്. |  |
-| g_24 | N | sad | കൂട്ടുകുടുംബത്തിലുള്ള ചിലർക്ക് ഭർത്താവിനോട് തനിച്ചൊന്ന് സംസാരിക്കാൻ പോലും പറ്റിയിരുന്നില്ല. | Respectful. These are real women in a real study. |
+| g_24 | N | sad | കൂട്ടുകുടുംബത്തിൽ താമസിക്കുന്ന ചില പ്രവാസി ഭാര്യമാർക്ക് ഭർത്താവിനോട് തനിച്ചൊന്ന് സംസാരിക്കാൻ പോലും പറ്റിയിരുന്നില്ലെന്ന് തിരുവനന്തപുരത്തെ ഒരു ചെറിയ പഠനത്തിൽ കണ്ടു. | Respectful. These are real women in a real study. |
 | g_25 | N | gently | മുറിയിൽ പറ്റില്ലെങ്കിൽ മുറ്റത്തോ ടെറസിലോ നടന്നുകൊണ്ട് സംസാരിക്കാം. |  |
 | g_26 | N | - | ആ കോളിൽ പൈസയുടെ കാര്യവും വീട്ടിലെ പരാതിയും വേണ്ട, അതിന് വേറൊരു സമയം വെക്കാം. |  |
 
@@ -167,13 +164,13 @@ Reena, Saji, Alan and Biju are composites, not real people.
 
 | Lines | What we say | Source | Population and limits | Status |
 |---|---|---|---|---|
-| r_02 to r_04 | Couples who felt in a rut in year 7 were less satisfied in year 16 | Tsapelas, Aron & Orbuch 2009, Psychological Science; [University of Michigan summary](https://news.umich.edu/seven-year-itch-boredom-can-hurt-a-marriage) | 123 couples, Detroit area, USA. Correlational; not migrant couples | Verified from the university summary |
+| r_02, r_04 | Couples who felt in a rut in year 7 were less satisfied in year 16 | Tsapelas, Aron & Orbuch 2009, Psychological Science; [University of Michigan summary](https://news.umich.edu/seven-year-itch-boredom-can-hurt-a-marriage) | 123 couples, Detroit area, USA. Correlational; not migrant couples | Verified from the university summary |
 | r_05 | No fights does not by itself mean all is well | Inference from the row above | Our reading, not a study result | Inference |
 | w_01 to w_08 | A broad question makes you search the whole day, so "nothing" comes out | None | Explanation by reasoning. Never present it as a study | Inference |
 | g_06, g_07 | People who ask follow-up questions are liked more and seem more responsive | Huang et al. 2017, JPSP; [Harvard Kennedy School page](https://www.hks.harvard.edu/centers/cpl/publications/it-doesnt-hurt-ask-question-asking-increases-liking) | Live one-to-one conversations and speed dating, not married couples | Verified from the abstract page |
-| g_13, g_14 | More frequent and responsive texting went with satisfaction in long-distance couples; video-call frequency did not | Holtzman et al. 2021; [PMC8669216](https://pmc.ncbi.nlm.nih.gov/articles/PMC8669216) | 647 Canadian students, 36.5% long-distance. Small, correlational effects (partial r about .20 and .17) | Verified |
+| g_13 | More frequent and responsive texting went with satisfaction in long-distance couples | Holtzman et al. 2021; [PMC8669216](https://pmc.ncbi.nlm.nih.gov/articles/PMC8669216) | 647 Canadian students, 36.5% long-distance. Small, correlational effects (partial r about .20 and .17) | Verified |
 | g_19 | Couples whose partner responds with enthusiasm to good news report more intimacy and daily satisfaction | Gable et al. 2004, JPSP; [PubMed 15301629](https://pubmed.ncbi.nlm.nih.gov/15301629/) | US samples, correlational | Verified from the abstract |
-| g_23, g_24 | Some wives in joint families could not talk to their husband privately | Sai Devi 2024; [IJFMR](https://www.ijfmr.com/papers/2024/1/14279.pdf) | 15 wives, Thiruvananthapuram, snowball sample; 4 of the 10 in joint families. Say "ചിലർക്ക്", never a percentage | Verified |
+| g_24 | Some wives in joint families could not talk to their husband privately | Sai Devi 2024; [IJFMR](https://www.ijfmr.com/papers/2024/1/14279.pdf) | 15 wives, Thiruvananthapuram, snowball sample; 4 of the 10 in joint families. Say "ചിലർക്ക്", never a percentage | Verified |
 | c_01 | 9:30 pm in Kerala is 7:00 pm in Kuwait | UTC+5:30 and UTC+3 | | Verified |
 
 The four steps are drawn from these wider relationship studies. They have not been tested on pravasi couples.
