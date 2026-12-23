@@ -22,7 +22,7 @@ Reena, Saji, Alan and Biju are composites, not real people.
 | h_08 | N | softly | പക്ഷേ ഫോൺ വെച്ചിട്ടും റീന കുറച്ചു നേരം ആ സ്ക്രീനിലേക്ക് തന്നെ നോക്കിയിരുന്നു. | Leave room. She is alone with the dark screen. |
 | h_09 | N | - | ഇന്ന് സജിയോട് ഒരു കാര്യം പറയണമെന്ന് അവൾ രാവിലെ മുതൽ വിചാരിച്ചതാണ്. |  |
 | h_10 | N | softly | എന്നിട്ടും ചോദിച്ചപ്പോൾ അവൾ പറഞ്ഞത് ഒന്നുമില്ലെന്നാണ്. | Let "ഒന്നുമില്ല" echo the call we just heard. |
-| h_11 | N | gently | **നമ്മുടെ** ഫോൺ വിളിയും ചിലപ്പോൾ ഇങ്ങനെ തീരാറില്ലേ? | To the viewer, like a friend. Not an accusation. |
+| h_11 | N | gently | **നമ്മുടെ** വീട്ടിലെ ഫോൺ വിളിയും ചിലപ്പോൾ ഇങ്ങനെയല്ലേ തീരാറ്? | To the viewer, like a friend. Not an accusation. |
 | h_12 | N | curious | ദിവസവും വിളിച്ചിട്ടും പറയാൻ ഒന്നുമില്ലാതെ വരുന്നത് എന്തുകൊണ്ടാ? | The question the whole video answers. |
 
 ## 2. That morning (the single reset)
@@ -39,7 +39,7 @@ Reena, Saji, Alan and Biju are composites, not real people.
 | d_08 | N | determined | പക്ഷേ അന്ന് അവൾ രണ്ടും കൽപ്പിച്ച് സ്കൂട്ടർ സ്റ്റാർട്ട് ചെയ്തു. | She decides. Lift the energy. |
 | d_09 | N | relieved | കൈ വിറയ്ക്കുന്നുണ്ടായിരുന്നു, എന്നാലും മോനെ സമയത്തിന് സ്കൂളിലെത്തിച്ചു. | The fear comes first, then the relief. |
 | d_10 | N | warmly | തിരിച്ചു വരുമ്പോൾ റീനയുടെ മനസ്സിൽ ഒരൊറ്റ കാര്യമേ ഉണ്ടായിരുന്നുള്ളൂ. |  |
-| d_11 | റീന (ചിന്ത) | happy+softly | ഇന്ന് രാത്രി വിളിക്കുമ്പോൾ ഇത് അച്ചായനോട് പറയണം. | Private joy. She is already imagining telling him. |
+| d_11 | റീന (ചിന്ത) | happy+softly | ഇന്ന് രാത്രി വിളിക്കുമ്പോൾ ഇതച്ചായനോട് പറയണം. | Private joy. She is already imagining telling him. |
 | d_12 | N | sad | അതേ ദിവസം കുവൈറ്റിൽ **സജിക്കും** ഒരു സങ്കടമുണ്ടായി. | Mirror of her happy morning. Turn the mood down. |
 | d_13 | N | softly | ആറ് വർഷം ഒരേ മുറിയിൽ കൂടെ താമസിച്ച ബിജു ജോലി നിർത്തി നാട്ടിലേക്ക് പോയി. |  |
 | d_14 | N | quietly | വൈകിട്ട് സജി പണി കഴിഞ്ഞ് വന്നപ്പോൾ അടുത്ത കട്ടിൽ കാലിയാണ്. | Slow look at the empty bed. |
@@ -56,11 +56,11 @@ Reena, Saji, Alan and Biju are composites, not real people.
 | c_05 | റീന | flatly | ഉറങ്ങി. | Same flat answer. The list is finished. |
 | c_06 | N | quietly | അപ്പുറത്തെ മുറിയിൽ അമ്മച്ചി ഉറങ്ങിയിട്ടില്ലെന്ന് റീനയ്ക്കറിയാം. | Lower, as if Ammachi could hear. |
 | c_07 | N | - | പിന്നെയാണ് നമ്മൾ നേരത്തേ കേട്ട ആ ചോദ്യം വന്നത്, വേറെന്താ? |  |
-| c_08 | റീന (ചിന്ത) | doubtful | ഒരു സ്കൂട്ടർ ഓടിച്ചതൊക്കെ **ഇത്ര** വലിയ കാര്യമാണോ? | Talking herself out of it. |
-| c_09 | റീന (ചിന്ത) | concerned | ക്ഷീണിച്ചിരിക്കുന്ന ആളോട് ഇതൊക്കെ എന്തിനാ പറയുന്നത്? | Real care for him, which is why she stays silent. |
+| c_08 | റീന (ചിന്ത) | doubtful | ഒരു സ്കൂട്ടർ ഓടിച്ചത് **അത്ര** വലിയ കാര്യമാണോ? | Talking herself out of it. |
+| c_09 | റീന (ചിന്ത) | concerned | ക്ഷീണിച്ചിരിക്കുന്ന ആളോടിതൊക്കെ എന്തിനാ പറയുന്നത്? | Real care for him, which is why she stays silent. |
 | c_10 | N | - | അങ്ങനെ ആലോചിച്ചിട്ടാണ് റീന ഒന്നുമില്ലെന്ന് പറഞ്ഞത്. |  |
 | c_11 | N | softly | **സജിയും** കാലിയായ ആ കട്ടിലിനെക്കുറിച്ച് ഒന്നും പറഞ്ഞില്ല. | Same weight as Reena's silence. Take no side. |
-| c_12 | സജി (ചിന്ത) | worried+quietly | വെറുതെ എന്തിനാ **അവളെക്കൂടി** വിഷമിപ്പിക്കുന്നത്? | Protecting her. Not hiding out of guilt. |
+| c_12 | സജി (ചിന്ത) | worried+quietly | വെറുതെയെന്തിനാ **അവളെക്കൂടി** വിഷമിപ്പിക്കുന്നത്? | Protecting her. Not hiding out of guilt. |
 | c_13 | N | sad | അങ്ങനെ രണ്ടുപേരുടെയും ആ ദിവസത്തെ ഏറ്റവും വലിയ കാര്യം മറ്റേയാൾ അറിഞ്ഞതേയില്ല. | The heart of the story. Low, held in. Stress മറ്റേയാൾ അറിഞ്ഞതേയില്ല. Leave it alone after this. |
 
 ## 4. Why "ഒന്നുമില്ല" comes out
@@ -84,10 +84,10 @@ Reena, Saji, Alan and Biju are composites, not real people.
 | t_02 | N | - | അങ്ങനെയിരിക്കുമ്പോൾ ഒരു ഞായറാഴ്ച സജിയുടെ പെങ്ങൾ ഫാമിലി ഗ്രൂപ്പിൽ ഒരു ഫോട്ടോ ഇട്ടു. |  |
 | t_03 | N | warmly | റീന സ്കൂട്ടർ ഓടിച്ച് പള്ളിയിലേക്ക് വരുന്ന ഫോട്ടോയായിരുന്നു അത്. | A happy photo. The hurt comes only when he sees it. |
 | t_04 | N | - | സജി അപ്പോൾത്തന്നെ റീനയെ വിളിച്ചു. |  |
-| t_05 | സജി | surprised/hurt | നീ സ്കൂട്ടർ ഓടിച്ചു തുടങ്ങിയോ? എന്നിട്ട് **എന്നോട്** പറഞ്ഞില്ലല്ലോ. | First surprise, then the hurt arrives. |
-| t_06 | റീന | hurt+softly | അച്ചായൻ **ചോദിച്ചില്ലല്ലോ**. | Quiet and true. Stress ചോദിച്ചില്ലല്ലോ lightly. No sarcasm. |
-| t_07 | സജി | defensive | ഞാൻ **എന്നും** ചോദിക്കാറില്ലേ, വേറെന്താന്ന്? | Defending himself, and he believes it. |
-| t_08 | റീന | sad+softly | അത് ഫോൺ വെക്കാൻ **നേരത്തല്ലേ** ചോദിക്കാറ്? | The line to remember. The quietest line in this scene. Stress വെക്കാൻ നേരത്തല്ലേ. No anger. Hold the silence after it. |
+| t_05 | സജി | surprised/hurt | നീ സ്കൂട്ടർ ഓടിച്ചു തുടങ്ങിയോ? **എന്നിട്ടെന്നോടെന്താ** പറയാഞ്ഞത്? | First surprise, then the hurt arrives. |
+| t_06 | റീന | hurt+softly | അതിന് അച്ചായൻ **ഒന്നും** ചോദിച്ചില്ലല്ലോ? | Quiet and true. No sarcasm. |
+| t_07 | സജി | defensive | എല്ലാ **ദിവസവും** ഞാൻ ചോദിക്കാറുള്ളതല്ലേ, വേറെന്താന്ന്? | Defending himself, and he believes it. |
+| t_08 | റീന | sad+softly | അത് ചോദിക്കുന്നത് ഫോൺ **വെക്കാന്നേരത്തല്ലേ**? | The line to remember. The quietest line in this scene. No anger. Hold the silence after it. |
 | t_09 | N | softly | സജിക്ക് അതിനൊരു മറുപടി ഉണ്ടായിരുന്നില്ല. | He has no answer. Leave the gap. |
 | t_10 | N | regretful | സ്വന്തം വീട്ടിലെ ഒരു സന്തോഷം ഏറ്റവും **അവസാനം** അറിഞ്ഞത് താനാണല്ലോ എന്ന് സജി ഓർത്തു. | His regret, not blame. |
 
@@ -108,10 +108,10 @@ Reena, Saji, Alan and Biju are composites, not real people.
 | p_02 | സജി | curious+warmly | ഇന്ന് സ്കൂട്ടറിൽ എവിടെയൊക്കെ പോയി? | New voice from him, a little brighter. Stress എവിടെയൊക്കെ. He really wants to know. |
 | p_03 | N | warmly | റീനയ്ക്ക് ചിരി വന്നു. | A smile you can hear. |
 | p_04 | റീന | amused | മാർക്കറ്റിൽ പോയി, നല്ല തിരക്കിനിടയിൽ വണ്ടി ഓഫായിപ്പോയി. | Laughing at herself while telling it. |
-| p_05 | സജി | surprised+concerned | അയ്യോ, എന്നിട്ട് നീ **എന്ത്** ചെയ്തു? | He leans in and wants the rest. |
+| p_05 | സജി | surprised+concerned | അയ്യോ, എന്നിട്ട് **നീയെന്ത്** ചെയ്തു? | He leans in and wants the rest. |
 | p_06 | N | warmly | അന്ന് അവർ ഇരുപത് മിനിറ്റ് സംസാരിച്ചു. | Pleased for them. Compare with one minute forty. |
 | p_07 | N | - | അതിനിടയിൽ റീന വീഡിയോയിൽ സജിയുടെ പുറകിലേക്ക് നോക്കി. |  |
-| p_08 | റീന | concerned | അച്ചായാ, ആ കട്ടിൽ എന്താ കാലിയായി കിടക്കുന്നത്? | She notices what he never said. |
+| p_08 | റീന | concerned | അച്ചായാ, ആ കട്ടിലെന്താ കാലിയായി കിടക്കുന്നത്? | She notices what he never said. |
 | p_09 | N | softly | ബിജു പോയ കാര്യം അപ്പോഴാണ് സജി ആദ്യമായി പറയുന്നത്. | He finally says it. |
 | p_10 | സജി | sad+quietly | ഒറ്റയ്ക്കിരുന്ന് കഴിക്കാൻ ഒരു സുഖവുമില്ല. | He admits it for the first time. Almost under his breath. Stress ഒറ്റയ്ക്കിരുന്ന്. No sob. |
 | p_11 | റീന | warmly | എന്നാ നാളെ മുതൽ കഴിക്കാനിരിക്കുമ്പോൾ **എന്നെ** വിളിക്ക്. | Simple and practical love. |
@@ -125,7 +125,7 @@ Reena, Saji, Alan and Biju are composites, not real people.
 | g_02 | N | - | ഒന്നാമത്തെ കാര്യം, വേറെന്താ എന്ന് ചോദിക്കുന്നതിന് പകരം ഇന്നത്തെ ഒരു കാര്യം എടുത്തു ചോദിക്കുക. |  |
 | g_03 | ഉദാഹരണം | curious/playful | ഇന്ന് ആരെയൊക്കെയാ കണ്ടത്? ഇന്ന് നിന്നെ ചിരിപ്പിച്ച ഒരു കാര്യം പറ. | Two sample questions a real husband or wife would ask. |
 | g_04 | N | - | മറുപടി കിട്ടിയാൽ അവിടെ നിർത്താതെ അതിനെപ്പറ്റി ഒരു ചോദ്യം കൂടി ചോദിക്കണം. |  |
-| g_05 | ഉദാഹരണം | curious | എന്നിട്ട് എന്തായി? | Short and eager. |
+| g_05 | ഉദാഹരണം | curious | എന്നിട്ടെന്തായി? | Short and eager. |
 | g_06 | N | - | ഇങ്ങനെ തുടർന്ന് ചോദിക്കുന്നവരെ മറ്റുള്ളവർക്ക് കൂടുതൽ ഇഷ്ടപ്പെടാറുണ്ടെന്ന് പഠനങ്ങളിൽ കണ്ടിട്ടുണ്ട്. |  |
 | g_07 | N | - | ഇയാൾ ഞാൻ പറയുന്നത് ശരിക്കും കേൾക്കുന്നുണ്ടെന്ന് അപ്പോൾ മറ്റേയാൾക്ക് തോന്നും. |  |
 | g_08 | N | serious | പക്ഷേ എവിടെ പോയി, ആരുടെ കൂടെ പോയി എന്ന് സംശയിച്ച് ചോദ്യം ചെയ്യുന്നതുപോലെ ആവരുത്. | A real warning. Slow down on the suspicion part. |
