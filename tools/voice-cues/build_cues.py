@@ -6,8 +6,8 @@ Edit only script.tsv in that folder. Columns:
   id     h_01, h_02 ... The letter is the chapter.
   who    N = narration. Otherwise the speaker; "(ചിന്ത)" marks a thought.
   tone   ElevenLabs tone. "+" stacks two, "/" gives each sentence its own, "-" = the narrator's normal calm voice.
-  stress the one word that carries the meaning, spelled as in the text. "/" gives each sentence its own, "-" = even.
-         Optional column, but every new script fills it. It is a direction and a check, never sent to ElevenLabs as is.
+  stress only where stressing another word would change the meaning: the right word, spelled as in the text. Otherwise "-".
+         "/" gives each sentence its own. Optional column. A direction and a check, never sent to ElevenLabs as is.
   pause  seconds of silence after the line. Empty = house timing: 0.6, 1.0 after a question, 1.8 at a chapter end.
          "/" gives each sentence its own.
   cue    how the line should land, for whoever voices, edits or animates it. Never spoken, never sent to ElevenLabs.
