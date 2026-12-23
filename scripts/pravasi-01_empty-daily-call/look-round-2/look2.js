@@ -36,7 +36,7 @@ function reena(t,o={}){const s=t.skin,ss=t.skinS;
  +P('M-46 70H56V160Q8 236 -56 160Z',ss)+P('M-10 100H56V160Q30 200 0 196Z',s,'opacity=".55"')
  +P('M-74 156L-46 150Q6 238 56 150L78 157Q14 278 -74 156Z',t.trim)+L('M-44 158Q6 224 54 156',t.gold,4)+P('M2 196h9v26h-9z',t.gold)
  +rep(3,i=>C(4,262+i*44,6,t.trim))+(t.eyes=='dot'?'':rep(12,i=>C(-170+(i*89)%330,330+(i*53)%260,5,t.trim,'opacity=".7"')))
- +`<g transform="rotate(${o.nod??11} 0 100)">${head(t,{sk:s,ss,look:o.look||[4,7],lid:.36,brow:-1,mouth:-7})}`
+ +`<g transform="rotate(${o.nod??11} 0 100)">${head(t,{sk:s,ss,look:o.look||[4,7],lid:o.lid??.36,brow:o.brow??-1,mouth:o.mouth??-7})}`
  +P('M-98 40Q-130 -84 -60 -132Q-20 -156 30 -146Q104 -132 102 -50Q70 -66 40 -104Q8 -58 -46 -42Q-58 -14 -60 18L-66 60Q-92 66 -98 40Z',t.hair)+L('M-86 -52Q-72 -116 -8 -128M-66 -56Q-40 -96 22 -112',t.hairH,8)
  +E(-62,20,20,25,s)+L('M-70 14Q-58 8 -56 26',ss,5)+C(-64,48,8,t.gold)+L('M-52 -16Q-46 20 -52 44',t.hair,7)+`</g>`
  +rep(7,i=>`<g transform="translate(${-104+i*3-(i>3?(i-3)*3:0)} ${118+i*46}) rotate(${i%2?16:-16})">${E(0,0,34-i*2.2,32,t.hair)}${L('M-16 -12Q0 2 16 -10',t.hairH,5)}</g>`)+R(-112,430,34,14,t.gold,6)+P('M-108 444Q-118 486 -94 506Q-76 480 -84 444Z',t.hair);}
@@ -73,6 +73,27 @@ function kuwait(t){
  +G(330,292,.98,saji(t))
  +R(-20,640,740,90,t.table)+R(-20,640,740,14,t.tableS)
  +E(420,632,112,20,t.pillow2)+E(420,626,112,19,t.pillow)+E(412,617,60,18,'#fffdf4')+E(462,619,28,10,'#c4512f')+C(452,615,4,'#f5b04a')+C(470,618,4,'#f5b04a')+E(384,616,13,6,'#4d9a4f')
- +R(574,508,50,126,'#bfe9ff',14,'opacity=".9"')+R(588,488,24,24,t.sheet,5)+R(574,552,50,40,t.steel,0,'opacity=".7"')
+ +R(574,508,50,126,'#bfe9ff',14,'opacity=".9"')+R(588,488,24,24,'#ff7f5c',5)+R(574,552,50,40,t.steel,0,'opacity=".7"')
  +G(330,292,.98,L('M-150 330L-10 338',t.sskin,56)+P('M-34 311Q14 306 34 326Q44 350 20 364Q-10 370 -34 365Z',t.sskin)+L('M4 338h26M2 352h22',t.sskinS,3.5)+P('M-220 304Q-216 214 -146 206Q-90 216 -84 296L-74 372H-200Q-222 350 -220 304Z','url(#shirt)')+L('M-82 300L-73 370',t.collar,11));}
-const draw=(k,w)=>{document.getElementById('s').innerHTML=defs(T[k])+(w=='home'?home:kuwait)(T[k])};
+// Day = look 2 rooms and light; night = look 1. Clothes and skin stay the same in both, so nobody seems to change between shots.
+const who=['skin','skinS','hair','hairH','top','topS','trim','blush','lip','gold','sskin','sskinS','shirt','shirtS','collar'];
+const DAY={...T[2],...Object.fromEntries(who.map(k=>[k,T[1][k]])),sky:['#4fb4f0','#d8f3ff'],glow:0,moon:'#fff6d8',city:'#5fa3c9',cityL:'#e6f6ff',shirt:['#28b5a6','#12827f']};
+const wheel=(x,y,t)=>C(x,y,50,t.ink)+C(x,y,30,'#dfe9ee')+C(x,y,20,'#9fb6c2')+C(x,y,7,t.ink);
+function scooter(t){const b='#e4533f',d='#b83c3b';
+ return E(170,54,250,14,'#a8613f','opacity=".35"')+wheel(20,0,t)+wheel(330,0,t)
+ +L('M330 0L282 -196',t.ink,14)+P('M284 -40Q300 -92 356 -74Q392 -58 392 -22Q352 -56 300 -20Z',b)
+ +P('M-44 -22Q-52 -104 24 -118H132Q160 -112 162 -52L176 -22H262L250 -168Q252 -196 284 -194L302 -186L312 -20Q308 10 280 10H92Q86 -52 20 -54Q-20 -52 -34 -18Z',b)
+ +P('M-44 -22Q-50 -66 -20 -92Q40 -72 92 10Q86 -52 20 -54Q-20 -52 -34 -18Z',d)+P('M176 -22H262L264 10H150Q170 0 176 -22Z',d)
+ +P('M-8 -118Q-14 -146 20 -148H136Q160 -146 158 -122Q156 -112 140 -112H16Q-4 -112 -8 -118Z',t.ink)
+ +R(-40,-86,20,16,'#ffb53e',5)+L('M282 -196L240 -212',t.ink,11)+L('M288 -200L300 -216',t.ink,8)+C(304,-236,20,t.ink)+C(304,-236,14,'#bfe9ff')+P('M276 -200Q300 -214 320 -190L312 -160L288 -166Z',b)+C(312,-180,11,'#fff3c4')+L('M120 12L104 48',t.ink,8);}
+function yard(t){
+ return R(0,0,1280,720,'url(#sky)')+C(1130,96,46,'#fff3c4')+P('M0 420Q160 330 340 390T700 380V560H0Z','#7fcfae')+P('M0 460Q200 390 420 440T760 430V560H0Z','#0f8583')
+ +palm(96,120,.95,'#075b5a')+palm(236,196,.7,'#0a706b')
+ +R(640,250,640,330,'#fff4dc')+R(640,540,640,40,'#d9775a')+P('M590 262L700 120H1300V262Z','#e4633f')+rep(3,i=>L(`M${612+i*27} ${234-i*35}H1290`,'#b83c3b',5))+R(586,254,710,16,'#8f3d33',6)
+ +R(1040,330,130,214,'#0f8583',4)+R(1056,346,44,182,'#0a6568')+R(1110,346,44,182,'#0a6568')+C(1106,440,6,t.gold)
+ +R(858,336,128,116,'#10486f',4)+R(868,346,108,96,'#58a9de')+rep(3,i=>R(892+i*27,346,6,96,'#10486f'))
+ +R(700,262,24,300,'#fffdf4')+R(692,262,40,14,'#e9b48d')+R(692,540,40,22,'#e9b48d')
+ +R(0,560,1280,160,'#eebd8f')+P('M0 560H1280V580Q640 600 0 584Z','#d99e72')
+ +G(800,626,1.12,scooter(t))
+ +G(400,276,.98,reena(t,{look:[7,2],lid:.16,brow:.6,mouth:20,nod:3})+P('M-214 300Q-206 206 -140 200Q-92 214 -92 296L-84 620H-216Z','url(#top)')+L('M-92 296L-84 620',t.topS,4,'opacity=".6"'));}
+const draw=(k,w)=>{document.getElementById('s').innerHTML=defs(k=='day'?DAY:T[k])+({home,kuwait,yard}[w])(k=='day'?DAY:T[k])};

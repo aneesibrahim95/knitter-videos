@@ -10,6 +10,8 @@
 - **Comparison (G06, Studio, 23 Dec 2026):** 51% still watching at 0:30, about a third at 1:00, with the survey numbers starting at 0:35.
 - **Keep:** a hook from daily life, a named couple, words people can use. **Change:** no numbers until after the family-photo scene, two-way repair, more of the runtime on solutions.
 - **Look direction (Anees, 23 Dec 2026):** take inspiration from the Kerala Special (Shajir) and the husband and wife conflict video (read as Series 04). Same family of clean geometric shapes, with new characters, rooms and compositions. Round 1 (lamp painting, block print) was not chosen.
+- **Look chosen (Anees, 23 Dec 2026):** "Use a combination of 1 and 2. 1 for night time and 2 for day time. But use 2 more often." Day = bright cream rooms (`DAY` in look2.js), night = blue rooms with lamp light. Clothes, skin and props keep the same colours in both.
+- **Day and night split:** night = h_01-10, d_14-15, c_01-13, t_01, p_01-12, g_20-21, g_25-26, e_04-06, e_08. Everything else is day: 64 of 110 lines, about 65% of the narration by length (`look-round-2/daynight.py`).
 - **Must not resemble:** G06 split-screen Dubai and Kerala, G03 ink-wash, G04 cutaway house. Do not reuse the S04 kitchen or the Varkala street.
 
 ## The click and the first minute
