@@ -43,8 +43,8 @@ function reena(t,o={}){const s=t.skin,ss=t.skinS;
  +P('M-98 40Q-130 -84 -60 -132Q-20 -156 30 -146Q104 -132 102 -50Q70 -66 40 -104Q8 -58 -46 -42Q-58 -14 -60 18L-66 60Q-92 66 -98 40Z',t.hair)+L('M-86 -52Q-72 -116 -8 -128M-66 -56Q-40 -96 22 -112',t.hairH,8)
  +E(-62,20,20,25,s)+L('M-70 14Q-58 8 -56 26',ss,5)+C(-64,48,8,t.gold)+L('M-52 -16Q-46 20 -52 44',t.hair,7)+`</g>`
  +rep(7,i=>`<g transform="translate(${-104+i*3-(i>3?(i-3)*3:0)} ${118+i*46}) rotate(${i%2?16:-16})">${E(0,0,34-i*2.2,32,t.hair)}${L('M-16 -12Q0 2 16 -10',t.hairH,5)}</g>`)+R(-112,430,34,14,t.gold,6)+P('M-108 444Q-118 486 -94 506Q-76 480 -84 444Z',t.hair);}
-function armR(t){ // near arm, forearm lifts the phone
- return P('M-214 300Q-206 206 -140 200Q-92 214 -92 296L-84 440Q-80 520 -146 524Q-216 520 -216 440Z','url(#top)')+L('M-206 446Q-148 470 -86 440',t.trim,12)+L('M-146 500L60 392',t.skin,66)+P('M-146 533L60 425L56 408L-146 506Z',t.skinS,'opacity=".55"')+P('M-216 420L-84 420Q-78 528 -146 534Q-216 528 -216 420Z','url(#top)')+L('M-122 526L-88 470',t.trim,12)+R(14,372,16,72,t.gold,7,'transform="rotate(-28 22 408)"')+G(92,366,1,phone(t,t.skin,t.skinS));}
+function armR(t,drop=0){const f=x=>`<g transform="rotate(${drop*13} -146 500) translate(0 ${drop*26})">${x}</g>`; // near arm, forearm lifts the phone; drop lowers it from the elbow
+ return P('M-214 300Q-206 206 -140 200Q-92 214 -92 296L-84 440Q-80 520 -146 524Q-216 520 -216 440Z','url(#top)')+L('M-206 446Q-148 470 -86 440',t.trim,12)+f(L('M-146 500L60 392',t.skin,66)+P('M-146 533L60 425L56 408L-146 506Z',t.skinS,'opacity=".55"'))+P('M-216 420L-84 420Q-78 528 -146 534Q-216 528 -216 420Z','url(#top)')+L('M-122 526L-88 470',t.trim,12)+f(R(14,372,16,72,t.gold,7,'transform="rotate(-28 22 408)"')+G(92,366,1,phone(t,t.skin,t.skinS)));}
 function saji(t,o={}){const s=t.sskin,ss=t.sskinS;
  return P('M-222 620V286Q-214 172 -74 152H72Q200 176 212 296V620Z','url(#shirt)')+P('M72 152Q200 176 212 296V620H130Q160 330 72 152Z',t.shirtS)
  +P('M-46 70H60V166Q10 222 -52 166Z',ss)+P('M-88 154L-46 138Q6 214 58 138L92 154L60 236L8 206L-50 238Z',t.collar)+L('M8 208V330',t.shirtS,5)+C(8,240,5,t.collar)+C(8,280,5,t.collar)
@@ -54,7 +54,8 @@ function saji(t,o={}){const s=t.sskin,ss=t.sskinS;
  +E(-66,20,22,26,s)+L('M-75 14Q-62 8 -60 28',ss,5)+`</g>`;}
 const windowR=(x,y,w,h,t,view)=>R(x-16,y-16,w+32,h+32,t.frame,8)+`<clipPath id="wv"><rect x="${x}" y="${y}" width="${w}" height="${h}"/></clipPath><g clip-path="url(#wv)">${view}</g>`;
 const card=(x,y,s,t,w)=>R(x,y,w,62,t.card,12)+`<text x="${x+w/2}" y="${y+42}" text-anchor="middle" font-family="K" font-weight="900" font-size="31" fill="${t.cardT}">${s}</text>`;
-function home(t){
+// fig replaces the default figures, so a scene can pose its own.
+function home(t,fig){
  return R(0,0,1280,720,'url(#wall)')
  +windowR(830,84,250,290,t,R(830,84,250,290,'url(#sky)')+C(1010,160,34,t.moon)+P('M830 374V300Q910 256 980 300T1080 280V374Z',t.hill)+palm(886,206,.62,t.palm))+R(830,168,250,8,t.frame)+R(830,266,250,8,t.frame)+R(909,84,8,290,t.frame)+R(992,84,8,290,t.frame)+R(800,388,310,20,t.frame,5)
  +G(150,170,1,C(0,0,62,t.ink)+C(0,0,51,t.pillow)+rep(12,i=>R(-2.5,-45,5,9,t.sheet2,2,`transform="rotate(${i*30})"`))+L('M0 0L-29 -8',t.ink,8)+L('M0 0L4 38',t.ink,6)+C(0,0,6,t.sheet2))
@@ -63,9 +64,8 @@ function home(t){
  +P('M-20 470Q-20 420 40 420H640Q700 420 700 470V720H-20Z',t.wood)+P('M20 500Q20 456 60 456H620Q660 456 660 500V720H20Z',t.wood2)
  +P('M60 560Q60 500 130 500H280Q330 500 330 560V660H60Z',t.pillow)+P('M280 500Q330 500 330 560V660H270Q300 560 280 500Z',t.pillow2)
  +P('M0 650Q400 596 1060 660V720H0Z',t.sheet)+P('M560 634Q860 626 1060 660V720H640Q640 670 560 634Z',t.sheet2)
- +G(500,262,.98,reena(t)+armR(t))
- +P('M668 440L612 366L716 420Z',t.card)+card(650,404,'ഒന്നുമില്ല.',t,214);}
-function kuwait(t){
+ +(fig??G(500,262,.98,reena(t)+armR(t))+P('M668 440L612 366L716 420Z',t.card)+card(650,404,'ഒന്നുമില്ല.',t,214));}
+function kuwait(t,fig,front){
  const bed=(x,y,w,empty)=>R(x,y-150,14,290,t.steel,5)+R(x+w-14,y-90,14,230,t.steelS,5)+rep(4,i=>R(x+14,y-130+i*28,w>0?70:0,0,t.steel))+L(`M${x+7} ${y-140}H${x+96}M${x+96} ${y-140}V${y}`,t.steel,12)+rep(3,i=>L(`M${x+30+i*22} ${y-134}V${y}`,t.steelS,6))+R(x,y,w,16,t.steelS,5)+R(x+12,y-46,w-24,48,t.mat,14)+R(x+12,y-16,w-24,18,t.matS,8)+rep(5,i=>L(`M${x+80+i*(w-140)/4} ${y-44}v26`,t.matS,5));
  return R(0,0,1280,720,'url(#wall)')+R(0,560,1280,160,t.floor)
  +windowR(500,70,240,200,t,R(500,70,240,200,'url(#sky)')+rep(6,i=>{const h=[70,110,56,90,128,64][i];return R(500+i*42,270-h,36,h,t.city)+rep(4,j=>R(508+i*42+(j%2)*14,278-h+(j>>1)*22,7,10,t.cityL,1,`opacity="${(i+j)%3?1:.25}"`))})+L('M568 270V92',t.city,8)+C(568,138,19,t.lamp,'opacity=".75"')+C(568,184,12,t.lamp,'opacity=".75"'))+R(616,70,8,200,t.frame)
@@ -73,11 +73,11 @@ function kuwait(t){
  +bed(700,520,560,1)
  +L('M770 330H1010',t.steelS,6)+rep(3,i=>L(`M${806+i*80} 330q0 -16 14 -16M${806+i*80} 330l-26 24h52z`,t.steel,5))
  +C(330,60,460,'url(#glow)','style="mix-blend-mode:screen"')+R(326,0,8,56,t.ink)+P('M282 92Q286 52 330 52T378 92Z',t.ink)+E(330,94,30,9,t.moon)
- +G(330,292,.98,saji(t))
+ +(fig??G(330,292,.98,saji(t)))
  +R(-20,640,740,90,t.table)+R(-20,640,740,14,t.tableS)
  +E(420,632,112,20,t.pillow2)+E(420,626,112,19,t.pillow)+E(412,617,60,18,'#fffdf4')+E(462,619,28,10,'#c4512f')+C(452,615,4,'#f5b04a')+C(470,618,4,'#f5b04a')+E(384,616,13,6,'#4d9a4f')
  +R(574,508,50,126,'#bfe9ff',14,'opacity=".9"')+R(588,488,24,24,'#ff7f5c',5)+R(574,552,50,40,t.steel,0,'opacity=".7"')
- +G(330,292,.98,L('M-150 330L-10 338',t.sskin,56)+P('M-34 311Q14 306 34 326Q44 350 20 364Q-10 370 -34 365Z',t.sskin)+L('M4 338h26M2 352h22',t.sskinS,3.5)+P('M-220 304Q-216 214 -146 206Q-90 216 -84 296L-74 372H-200Q-222 350 -220 304Z','url(#shirt)')+L('M-82 300L-73 370',t.collar,11));}
+ +(front??G(330,292,.98,L('M-150 330L-10 338',t.sskin,56)+P('M-34 311Q14 306 34 326Q44 350 20 364Q-10 370 -34 365Z',t.sskin)+L('M4 338h26M2 352h22',t.sskinS,3.5)+P('M-220 304Q-216 214 -146 206Q-90 216 -84 296L-74 372H-200Q-222 350 -220 304Z','url(#shirt)')+L('M-82 300L-73 370',t.collar,11)));}
 // Day = look 2 rooms and light; night = look 1. Clothes and skin stay the same in both, so nobody seems to change between shots.
 const who=['skin','skinS','hair','hairH','top','topS','trim','blush','lip','gold','sskin','sskinS','shirt','shirtS','collar'];
 const DAY={...T[2],...Object.fromEntries(who.map(k=>[k,T[1][k]])),sky:['#4fb4f0','#d8f3ff'],glow:0,moon:'#fff6d8',city:'#5fa3c9',cityL:'#e6f6ff',shirt:['#28b5a6','#12827f']};
