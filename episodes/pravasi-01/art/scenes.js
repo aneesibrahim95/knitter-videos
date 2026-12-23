@@ -20,7 +20,7 @@ const tired=.46, push=(d,x,y,z,z2)=>[[0,[x,y,z]],[d,[x,y,z2]]];
 
 // Near arm with two joints. (hx,hy) is the hand in the figure's own coordinates; item is drawn in the hand.
 function arm(t,man,hx,hy,item='',o={}){
- const sx=-146,sy=262,A=196,B=196,dx=hx-sx,dy=hy-sy,D0=Math.min(Math.hypot(dx,dy),A+B-2),a=Math.atan2(dy,dx),q=Math.acos(D0/(2*A)),b=o.bend||1,ex=sx+A*Math.cos(a+q*b),ey=sy+A*Math.sin(a+q*b);
+ const sx=-146,sy=262,A=o.len||196,B=A,dx=hx-sx,dy=hy-sy,D0=Math.min(Math.hypot(dx,dy),A+B-2),a=Math.atan2(dy,dx),q=Math.acos(D0/(2*A)),b=o.bend||1,ex=sx+A*Math.cos(a+q*b),ey=sy+A*Math.sin(a+q*b);
  const hX=sx+D0*Math.cos(a),hY=sy+D0*Math.sin(a),f=Math.atan2(hY-ey,hX-ex)*180/Math.PI,sk=o.skin||(man?t.sskin:t.skin),ss=man?t.sskinS:t.skinS,c=o.cloth||(man?t.shirt[0]:t.top[0]),trim=o.trim||(man?t.collar:t.trim);
  const mx=lerp(sx,ex,man?.62:1),my=lerp(sy,ey,man?.62:1);
  return (man?L(`M${sx} ${sy}L${ex} ${ey}`,sk,70):'')+L(`M${ex} ${ey}L${hX} ${hY}`,sk,60)+L(`M${sx} ${sy}L${mx} ${my}`,c,106)+(man?'':L(`M${ex} ${ey}L${lerp(ex,hX,.2)} ${lerp(ey,hY,.2)}`,c,82))
@@ -79,7 +79,7 @@ const manB=(t,old,o)=>tint(saji({...t,hairH:old?'#c3c8da':t.hairH,sskin:'#b5714a
 const roomS=(u,d,o)=>sajiShot(u,o.span,{look:[[0,[7,5]]],nod:[[0,5]],blink:[d*.45],cam:push(d,410,330,1.3,1.36),...o});
 const roomR=(u,d,o)=>reenaShot(u,o.span,{key:false,look:[[0,[7,3]]],nod:[[0,7]],blink:[d*.4],lid:.26,cam:push(d,600,325,1.3,1.36),...o});
 const sayS=(u,s,span,x=720)=>say(u,x,96,s,span,[585,250]), sayR=(u,s,span,x=890)=>say(u,x,150,s,span,[730,290]);
-const eat=(u,t,per=2.6)=>{const c=(u%per)/per,p=key(c,[[0,0],[.35,1],[.55,1],[.9,0]]);return G(330,292,.98,arm(t,1,lerp(96,62,p),lerp(322,104,p),c<.45?C(34,-4,10,'#fff6df'):''));};
+const eat=(u,t,per=2.6)=>{const c=(u%per)/per,p=key(c,[[0,0],[.35,1],[.55,1],[.9,0]]);return G(330,292,.98,arm(t,1,lerp(96,62,p),lerp(322,134,p),c<.45?C(34,-4,10,'#fff6df'):'',{len:142}));};
 const chew=(u,per=2.6)=>{const c=(u%per)/per;return c>.5&&c<.95?.25+.2*Math.sin(u*14):0;};
 const bedLook=(d,at)=>[[0,[7,5]],[at,[7,5]],[at+.4,[11,1]],[d,[11,1]]];
 
@@ -94,7 +94,7 @@ const shot={
  traffic:(u,d)=>{const x=lerp(-200,2300,cl((u-.5)/1.5)),near=fade(u,.9,2.1,.35);return cam(...key(u,push(d,560,370,1.12,1.2)),road(DAY)+G(x,560,1.15,lorry())+G(430,285,1,R1(DAY,u,{look:key(u,[[0,[-8,0]],[.8,[-8,0]],[1.7,[11,0]],[2.4,[4,9]]]),lid:lerp(.06,.5,near),brow:-1.3,mouth:-8,nod:lerp(6,-3,near),arm:arm(DAY,0,60,lerp(330,250,near),`<g transform="rotate(-8)">${R(-20,-66,170,108,'#fffdf4',10)+R(-20,-66,170,28,'#0f8583',8)+R(-6,-26,44,54,'#ffd9b0',4)+C(16,-6,12,'#a9553f')+rep(3,i=>R(52,-22+i*18,84-i*14,8,'#9fb6c2',3))}</g>`)})));},
  start:(u,d)=>{const go=Math.max(0,u-(d-.9)),sh=u<d-.9?2.2*Math.sin(u*34):0;return cam(...key(u,push(d,740,385,1.06,1.1)),yardBare(DAY)+G(650+go*go*520,640,1.12,riders(DAY,{bob:sh*.6,look:key(u,[[0,[4,10]],[1.2,[4,10]],[1.6,[9,0]]]),brow:-1,mouth:key(u,[[1.2,-8],[1.7,1]]),lid:blinks(u,.06,[1.4]),nod:key(u,[[0,10],[1.6,2]])}))+(u>.7?rep(3,i=>C(570-i*38-(u*60%30),640-i*8,11+i*5,'#ffffff','opacity=".5"')):''));},
  ride:(u,d)=>{const x=u*260;return cam(640,380,1.08,road(DAY,{x})+G(lerp(1500,-700,u/d),500,1,bus())+G(420+20*Math.sin(u),648+2*Math.sin(u*15),1.25,riders(DAY,{bob:1.8*Math.sin(u*21),look:[9,0],lid:blinks(u,.03,[.9]),brow:-1.1,mouth:-7,kidNod:-3+2*Math.sin(u*5)})));},
- arrive:(u,d)=>cam(...key(u,push(d,560,400,1.1,1.18)),school(DAY)+G(key(u,[[0,20],[.6,170]]),650,1.14,riders(DAY,{alan:false,look:[9,4],lid:blinks(u,.12,[1]),brow:.6,smile:1}))+G(860,450,.78,flip(breathe(u,alan(DAY,{smile:1,brow:.8,look:[6,-1],nod:-3})+arm(DAY,0,-220+26*Math.sin(u*11),60,'',{cloth:'#fffdf4',trim:'#fff'}))))),
+ arrive:(u,d)=>cam(...key(u,push(d,560,400,1.1,1.18)),school(DAY)+G(key(u,[[0,20],[.6,170]]),650,1.14,riders(DAY,{alan:false,look:[9,4],lid:blinks(u,.12,[1]),brow:.6,smile:1}))+G(860,450,.78,flip(breathe(u,alan(DAY,{smile:1,brow:.8,look:[6,-1],nod:-3})+arm(DAY,0,-220+26*Math.sin(u*11),60,'',{cloth:'#fffdf4',trim:'#fff',bend:-1}))))),
  rideHome:(u,d,v)=>cam(...key(u,push(d,620,362,1.02,1.06)),road(DAY,{x:900+u*200})+G(430,652+1.5*Math.sin(u*13),1.25,riders(DAY,{alan:false,bob:Math.sin(u*18),smile:1,brow:.7,lid:blinks(u,.12,[1.3,3.4]),look:[8,0]}))+think(900,230,130,G(-10,20,.92,saji(DAY,{smile:1,lid:.16,brow:.4,look:[2,2]})),(u-v('d_11')[0]+.2)/.4,[650,170])),
  biju1:(u,d)=>cam(...key(u,push(d,650,360,1.04,1.1)),kuwaitStreet(DAY)+G(420,300,.98,S1(DAY,u,{look:[4,9],lid:blinks(u,.36,[1.1]),brow:-1.1,mouth:-9,nod:9}))),
  biju2:(u,d)=>{const go=Math.max(0,u-(d-1.3)),out=go>0;return cam(...key(u,push(d,660,370,1.08,1.14)),kuwaitStreet(DAY)+G(1060+go*go*420,612,1,taxi()+(out?G(24,-112,.2,biju(DAY,{look:[-6,2]})):''))+G(330,300,.95,S1(DAY,u,{look:key(u,[[0,[8,2]],[d-1.2,[8,2]],[d-.4,[11,3]]]),lid:blinks(u,.3,[1.7]),brow:-1,mouth:-8,nod:3,arm:out?arm(DAY,1,205+20*Math.sin(u*8),60):arm(DAY,1,250,235+4*Math.sin(u*3))}))
@@ -186,7 +186,7 @@ const shot={
  changeQ:(u,d,v)=>roomR(u,d,{span:v('e_06'),look:[[0,[9,0]]],nod:[[0,4],[.9,-1]],brow:.8,smile:1,lid:.14,cam:push(d,600,315,1.46,1.54)})+sayR(u,'അച്ചായാ, ചോദ്യം മാറ്റിക്കേ.',v('e_06'),900),
  comment:(u,d)=>cam(...key(u,push(d,600,350,1.06,1.12)),hall(DAY)+G(400,295,1,R1(DAY,u,{look:key(u,[[0,[1,2]],[2.8,[1,2]],[3.3,[10,2]]]),smile:1,brow:.5,lid:blinks(u,.14,[1.4,3.2]),nod:4,arm:armR(DAY,0)})))+G(945,300,1,`<g opacity="${cl((u-.7)/.3)}">${P('M-200 80L-290 130L-150 104Z','#fffdf4')+R(-220,-90,440,200,'#fffdf4',26)+R(-190,-50,380,84,'#e9f4f2',14)+rep(3,i=>C(-40+i*40,-8-8*Math.max(0,Math.sin(u*6-i*.8)),11,'#0a6568'))+R(60,52,130,40,'#0a6568',20)+P('M112 60L142 72L112 84L118 72Z','#fff')}</g>`),
  nextStory:(u,d)=>cam(...key(u,push(d,640,350,1.05,1.24)),home(N,G(480,268,.98,breathe(u*1.6,other(N,{smile:0,look:key(u,[[0,[6,5]],[1.4,[6,5]],[2,[3,10]]]),lid:blinks(u,.4,[1.7,3.4]),brow:-1.5,mouth:key(u,[[0,5],[1.2,5],[1.9,-10]]),nod:key(u,[[0,5],[2,15]])})+arm(N,0,120,330,handPhone(u<1.6?'#8fc4ff':'#0b1230'),{cloth:'#8fb0c8'}))+tear(u)))+R(0,0,1280,720,'#0b1230',0,`opacity="${.3*sm(cl(u/2))}"`)),
- end:(u,d)=>cam(...key(u,push(3,640,370,1.08,1.02)),yardEmpty(DAY)+G(330,300,.98,R1(DAY,u,{look:[2,1],smile:1,brow:.6,lid:blinks(u,.14,[1.1]),nod:4,arm:arm(DAY,0,-190+22*Math.sin(u*9),40)}))+G(600,450,.7,breathe(u,alan(DAY,{look:[1,-1],smile:1,brow:.6,nod:-2+3*Math.sin(u*3)})))),
+ end:(u,d)=>cam(...key(u,push(3,640,370,1.08,1.02)),yardEmpty(DAY)+G(410,300,.98,R1(DAY,u,{look:[2,1],smile:1,brow:.6,lid:blinks(u,.14,[1.1]),nod:4,arm:arm(DAY,0,-240+22*Math.sin(u*9),50,'',{bend:-1})}))+G(690,450,.7,breathe(u,alan(DAY,{look:[1,-1],smile:1,brow:.6,nod:-2+3*Math.sin(u*3)})))),
 };
 const bubbleQ=(x,y,p)=>p<=0?'':`<g opacity="${cl(p/.3)}">${P(`M${x-20} ${y+60}L${x} ${y+110}L${x+20} ${y+60}Z`,'#fffdf4')+R(x-80,y-20,160,86,'#fffdf4',24)+rep(3,i=>C(x-38+i*38,y+23,9+2*Math.sin(p*5-i),'#9fb6c2'))}</g>`;
 const tear=u=>u<2.2?'':G(40,60+((u-2.2)*46)%90,1,P('M0 -14Q12 6 0 12Q-12 6 0 -14Z','#bfe9ff'));
