@@ -33,4 +33,6 @@
 
 | Version | What was found | Fix | Rechecked |
 |---|---|---|---|
-| Script v1 | Waiting for Anees's read-aloud | | |
+| Script v1 | Anees approved it unchanged, 25 Dec 2026 | None | |
+| Look v1 | Anees: the characters in Kerala 02 looked better | Look v2, approved 25 Dec 2026 | Yes |
+| Shots, all 92 | Bubble tails crossed faces, one bubble left the frame, half-orange wedding shirt, newborn with a girl's haircut, heads cropped in four shots | Fixed in `art/scenes.js` | Stills at 20, 50 and 92% of each shot |
