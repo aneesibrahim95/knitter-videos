@@ -39,3 +39,10 @@ const bigAnswer=c=>()=>HDEFS+`<defs>${lin('ka','#e0488f','#8a1f5a')+lin('kb','#b
    +T(44,692,'പ്രവാസി ദാമ്പത്യം',z('പ്രവാസി ദാമ്പത്യം',570,84),c.s)})();
 Object.assign(thumbs,{B:bigAnswer({w1:'#d9f3ee',w2:'#8fd3cb',t:.28,glow:.75,floor:'#14595a',edge:'#ffffff',q:'#17343c',a:'#d1203a',s:'#ffffff',b:'#e8a92c'}),
  C:bigAnswer({w1:'#ffcf4a',w2:'#f59a2a',t:.13,glow:.5,floor:'#5a1838',edge:'#fff6dc',q:'#4a1230',a:'#b3122f',s:'#ffffff',b:'#1f7f8c'})});
+// Thumbnail D: A with the two spoken lines much bigger, on two lines each; the scene is a little smaller to make room.
+Object.assign(thumbs,{D:()=>{const sub=(s,a,b)=>{if(!s.includes(a))throw Error('thumb D: missing '+a);return s.replace(a,b)};
+ let s=thumbs.A();s=s.slice(0,s.lastIndexOf('<text x="640"'));
+ s=sub(s,G(300,372,1.02,'@').split('@')[0],G(300,424,.86,'@').split('@')[0]);s=sub(s,G(612,585,.93,'@').split('@')[0],G(610,585,.74,'@').split('@')[0]);s=sub(s,G(1090,592,1.36,'@').split('@')[0],G(1072,592,1.16,'@').split('@')[0]);
+ const c=document.createElement('canvas').getContext('2d'),z=(t,w,m)=>{c.font='100px AK';return Math.min(m,100*w/c.measureText(t).width)},
+  X=(x,y,t,q,f,an)=>`<text x="${x}" y="${y}" text-anchor="${an}" font-family="AK, K" font-size="${q}" fill="${f}" filter="url(#ts)">${t}</text>`,t='പ്രവാസി ദാമ്പത്യം';
+ return s+X(640,686,t,z(t,860,140),'url(#gold)','middle')+X(28,100,'“കണ്ണെന്താ',102,'#fff1d2','start')+X(66,216,'ചുവന്നത്?”',102,'#fff1d2','start')+X(1252,104,'“സോപ്പ്',108,'#fff1d2','end')+X(1252,216,'പോയതാ”',108,'#fff1d2','end')}});
