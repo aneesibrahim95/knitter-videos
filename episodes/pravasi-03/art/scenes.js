@@ -55,7 +55,7 @@ const S3={
  notHim:(u,d,v)=>{const c=M(u,d,700,350,1.1,1.26),tip=pt(c,716,400);return cam(...c,gate(D3,{car:1010})+G(640,330,1.12,F(aadiBust,D3,u,{look:[8,-6],brow:-1.4,mouth:-5,say:saying(u,v('h_03')),lid:.02,nod:key(u,[[0,-3],[.3,-3],[.55,3],[.8,-3]]),noNear:1,far:[[118,300],[104,420]]}))+skirt()+grip())+say(u,1010,70,'അല്ല, എന്റെ അച്ഛൻ ഫോണിലാ.',v('h_03'),tip,{l:tip[0]+20,hold:.8});},
  armsDrop:(u,d)=>{const p=sm(cl((u-.6)/2));return cam(...M(u,d,850,380,1.4,1.62),gate(D3)+bag(1090,650,.62)+G(850,262,.43,flipX(F(pradeepKneel,D3,u,{drop:p,smile:u<.7?1:0,brow:[[0,.6],[.6,.4],[1.6,-1.3]],mouth:-8,look:[[0,[7,3]],[1.4,[7,3]],[2.2,[4,9]]],nod:[[0,2],[1.4,3],[2.6,13]],lid:[[0,.18],[2.6,.4]]}))));},
  twoFathers:(u,d)=>cam(...M(u,d,640,360,1.02,1.1),gate(D3,{car:false})+G(900,280,1,flipX(F(pradeep,D3,u,{look:[6,6],brow:-1.3,mouth:-7,nod:8,lid:.3}))+'')+G(400,350+4*Math.sin(u*1.4),1.02,phoneBig(D3,{say:talk(u,[.3,1.1])+talk(u,[1.5,2.2])}))+rep(2,i=>`<g transform="translate(-216 0) ${i?'translate(1232 0) scale(-1 1)':''}">${P('M290 760L402 560Q408 450 458 420H482V640Q446 680 406 760Z',D3.skin)+rep(4,q=>L(`M468 ${440+q*42}h46`,D3.skin,43))}</g>`)),
- weToo:(u,d)=>S2.stranger(Math.min(d,u*1.6),d),
+ weToo:(u,d)=>S2.stranger(u<2?u*1.6:lerp(3.2,d,(u-2)/(d-2)),d),
  why:(u,d)=>cam(...M(u,d,660,360,1.06,1.2),gate(D3,{car:false})+G(560,340,1.12,F(aadiBust,D3,u,{...kidLook,look:[[0,[8,-6]],[1.6,[8,-6]],[2,[8,2]]],lid:.02,noNear:1}))+G(-90,0,1,skirt()+grip()))+think(1010,220,150,G(0,20,.52,phoneBig(D3)),(u-.7)/.35,[760,330],D3,'w'),
 
  // Two years earlier
