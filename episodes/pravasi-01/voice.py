@@ -3,6 +3,7 @@
     python episodes/pravasi-01/voice.py <raw takes dir> <out dir> [script folder]
 
 Takes are named by clip id (h_01.mp3, t_05b.mp3). Order and pauses come from cues.csv.
+A speeds.json next to the takes ({"h_03": 1.0}) overrides the 1.25x speed for single clips.
 Writes voice.wav and timings.json (clip id -> [start, end]).
 """
 import csv, json, subprocess, sys
@@ -14,6 +15,7 @@ SCRIPT = sys.argv[3] if len(sys.argv) > 3 else 'pravasi-01_empty-daily-call'
 CUES = Path(__file__).resolve().parents[2] / 'scripts' / SCRIPT / 'cues.csv'
 TRIM = 'silenceremove=start_periods=1:start_threshold=-45dB'
 LEAD = TAIL = 0.3
+SPEEDS = json.loads((RAW / 'speeds.json').read_text()) if (RAW / 'speeds.json').exists() else {}
 
 def run(*args):
     r = subprocess.run(args, capture_output=True, text=True)
@@ -26,7 +28,7 @@ def duration(path):
 def process(cid):
     out = OUT / 'proc' / f'{cid}.wav'
     run('ffmpeg', '-v', 'error', '-y', '-i', RAW / f'{cid}.mp3', '-af',
-        f'{TRIM},areverse,{TRIM},areverse,atempo=1.25,aformat=sample_rates=48000:channel_layouts=mono', out)
+        f'{TRIM},areverse,{TRIM},areverse,atempo={SPEEDS.get(cid, 1.25)},aformat=sample_rates=48000:channel_layouts=mono', out)
     return duration(out)
 
 (OUT / 'proc').mkdir(parents=True, exist_ok=True)

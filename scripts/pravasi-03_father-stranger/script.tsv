@@ -1,7 +1,7 @@
 id	who	tone	stress	pause	cue	text
 h_01	N	quietly	-		First line, straight in. Plain fact, no drama.	രണ്ട് വർഷം കഴിഞ്ഞ് ഗൾഫിൽ നിന്ന് വന്ന അച്ഛനെ കണ്ടപ്പോൾ മൂന്ന് വയസ്സുള്ള ആദി അമ്മയുടെ പുറകിൽ ഒളിച്ചു.
 h_02	ദിവ്യ	gently	-	0.4	Coaxing him, a little embarrassed in front of everyone.	മോനേ, ഇത് നിന്റെ അച്ഛനാ.
-h_03	ആദി	innocent	ഫോണിലാ	1.4	A small child stating a fact. No put-on child's voice. Hold the silence after it.	അല്ല, എന്റെ അച്ഛൻ ഫോണിലാ.
+h_03	ആദി	complaining	ഫോണിലാ	1.4	Child's voice (Mishi), complaining. Hold the silence after it.	അല്ല, എന്റെ അച്ഛൻ ഫോണിലാ.
 h_04	N	softly	-	1.0	Let the hurt sit in the hands. Do not push it.	മോനെ എടുക്കാൻ നീട്ടിയ കൈ പ്രദീപ് പതുക്കെ താഴ്ത്തി.
 h_05	N	-	-			എല്ലാ ദിവസവും വീഡിയോ കോളിൽ കാണുന്ന അച്ഛനാണ് മുന്നിൽ നിൽക്കുന്നത്.
 h_06	N	gently	-		To the viewer, like a friend.	ലീവിന് വരുന്ന അച്ഛന്റെ അടുത്ത് പോവാതെ മക്കൾ മാറിനിൽക്കുന്നത് നമ്മളും കണ്ടിട്ടില്ലേ?
@@ -23,7 +23,7 @@ l_02	N	-	-	0.4		ആദി ഒളിച്ചുനിൽക്കുന്നത
 l_03	അമ്മ	cheerful	-		She means well. She thinks a push will fix it.	ചെല്ല് മോനേ, അച്ഛനൊരുമ്മ കൊടുക്ക്.
 l_04	N	-	-			പക്ഷേ ആദി കരഞ്ഞുകൊണ്ട് വീണ്ടും ദിവ്യയെ കെട്ടിപ്പിടിച്ചു.
 l_05	N	quietly	-			അന്ന് രാത്രി കിടക്കാൻ നേരത്ത് അവൻ അമ്മയോട് പതുക്കെ ഒരു കാര്യം പറഞ്ഞു.
-l_06	ആദി	innocent+quietly	-	1.4	A plain request. He does not know that it hurts. Long silence after it.	അമ്മേ, ആ മാമനോട് പോവാൻ പറ.
+l_06	ആദി	complaining	-	1.4	Child's voice (Mishi), complaining to his mother. He does not know that it hurts. Long silence after it.	അമ്മേ, ആ മാമനോട് പോവാൻ പറ.
 l_07	N	sad	-		Low, held in.	അത് കേട്ട പ്രദീപ് ഒന്നും പറയാതെ തലയിണയുമെടുത്ത് ഹാളിൽ പോയി കിടന്നു.
 l_08	N	-	-		A new morning. Lift it a little.	പിറ്റേന്ന് രാവിലെ റിയാദിൽ നിന്ന് കൊണ്ടുവന്ന ഒരു വലിയ കളിപ്പാട്ടം കാണിച്ച് പ്രദീപ് ആദിയെ വിളിച്ചു.
 l_09	N	-	-			ആദി കളിപ്പാട്ടം വാങ്ങി, പക്ഷേ പ്രദീപ് അവനെ പിടിച്ച് എടുത്തപ്പോൾ ഉറക്കെ കരഞ്ഞു.
