@@ -24,3 +24,18 @@ Object.assign(thumbs,{A:()=>HDEFS+`<defs>${lin('ka','#c43f7c','#3a0e2c')+lin('kb
  +R(0,0,1280,720,'url(#vg)')+R(0,0,1280,720,'url(#fl)')+R(0,0,1280,720,'#000',0,'filter="url(#gn)" opacity=".06"')
  +(()=>{const c=document.createElement('canvas').getContext('2d');const z=(s,w,m)=>{c.font='100px AK';return Math.min(m,100*w/c.measureText(s).width)},t='പ്രവാസി ദാമ്പത്യം',X=(x,y,s,q,fill,an)=>`<text x="${x}" y="${y}" text-anchor="${an}" font-family="AK, K" font-size="${q}" fill="${fill}" filter="url(#ts)">${s}</text>`,a='“കണ്ണെന്താ ചുവന്നത്?”',b='“സോപ്പ് പോയതാ”';
   return X(640,686,t,z(t,930,150),'url(#gold)','middle')+X(28,118,a,z(a,600,88),'#fff1d2','start')+X(1252,118,b,z(b,470,88),'#fff1d2','end')})()});
+// Thumbnails B and C: made to look unlike video 1's H2 (no night blue, no gold title along the bottom, no pair of quotes). Her answer is the biggest thing in the frame.
+const tapStream=c=>mod(P('M96 -400V-452H112V-404Z','#8fa3b8')+P('M130 -396H40Q14 -396 14 -368V-336H44V-360Q44 -368 52 -368H400V-396Z','#8fa3b8')+C(104,-382,24,'#b9c8d6')+R(76,-464,54,14,'#e4533f',7))
+ +P('M17 -336H41L46 -96H12Z','url(#wt)')+mod(P('M-54 -98H112L92 0H-34Z',c.b))+E(29,-98,84,17,'#e9f8ff')+E(29,-98,46,9,'#fff')+rep(9,i=>C(-20+i*13,-112-((i*17)%24),3.5+(i%3),'#ffffff'));
+const bigAnswer=c=>()=>HDEFS+`<defs>${lin('ka','#e0488f','#8a1f5a')+lin('kb','#b02e70','#5c1442')+lin('kc','#f56aa3','#a82a69')+lin('hr','#2b3266','#0a0c1e')+lin('daywall',c.w1,c.w2)}
+ <linearGradient id="wt" x2="1" y2="0"><stop stop-color="#6fbfe8"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#5fb2e0"/></linearGradient>
+ <radialGradient id="day"><stop stop-color="#fff" stop-opacity="${c.glow}"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>`
+ +R(0,0,1280,720,'url(#daywall)')+rep(9,i=>rep(5,j=>R(i*146+4,j*122+4,138,114,'#fff',8,`opacity="${(i*5+j*3)%7==0?c.t+.12:c.t}"`)))
+ +C(900,250,620,'url(#day)')+R(0,596,1280,124,c.floor)+E(990,634,330,22,'#000','opacity=".3" filter="url(#b18)"')
+ +G(652,640,1.12,tapStream(c))+G(1128,650,1.47,flip(crouch()))
+ +(()=>{const x=document.createElement('canvas').getContext('2d'),z=(s,w,m)=>{x.font='100px AK';return Math.min(m,100*w/x.measureText(s).width)},
+  T=(px,y,s,q,fill,sw=0)=>`<text x="${px}" y="${y}" font-family="AK, K" font-size="${q}" fill="${fill}" ${sw?`stroke="${c.edge}" stroke-width="${sw}" stroke-linejoin="round" paint-order="stroke"`:''}>${s}</text>`;
+  return T(44,104,'“കണ്ണെന്താ ചുവന്നത്?”',z('“കണ്ണെന്താ ചുവന്നത്?”',560,66),c.q,10)+T(36,290,'“സോപ്പ്',z('“സോപ്പ്',540,200),c.a,18)+T(36,470,'പോയതാ”',z('പോയതാ”',560,170),c.a,18)
+   +T(44,692,'പ്രവാസി ദാമ്പത്യം',z('പ്രവാസി ദാമ്പത്യം',570,84),c.s)})();
+Object.assign(thumbs,{B:bigAnswer({w1:'#d9f3ee',w2:'#8fd3cb',t:.28,glow:.75,floor:'#14595a',edge:'#ffffff',q:'#17343c',a:'#d1203a',s:'#ffffff',b:'#e8a92c'}),
+ C:bigAnswer({w1:'#ffcf4a',w2:'#f59a2a',t:.13,glow:.5,floor:'#5a1838',edge:'#fff6dc',q:'#4a1230',a:'#b3122f',s:'#ffffff',b:'#1f7f8c'})});
