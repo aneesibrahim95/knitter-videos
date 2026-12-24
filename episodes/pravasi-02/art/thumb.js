@@ -53,3 +53,11 @@ Object.assign(thumbs,{E:()=>{const sub=(s,a,b)=>{if(!s.includes(a))throw Error('
  const c=document.createElement('canvas').getContext('2d'),z=(t,w,m)=>{c.font='100px AK';return Math.min(m,100*w/c.measureText(t).width)},
   X=(x,y,t,q,f,an)=>`<text x="${x}" y="${y}" text-anchor="${an}" font-family="AK, K" font-size="${q}" fill="${f}" filter="url(#ts)">${t}</text>`,t='പ്രവാസി ദാമ്പത്യം';
  return s+X(640,686,t,z(t,900,146),'url(#gold)','middle')+X(36,88,'“കണ്ണെന്താ',76,'#fff1d2','start')+X(64,174,'ചുവന്നത്?”',76,'#fff1d2','start')+X(1244,88,'“സോപ്പ്',78,'#fff1d2','end')+X(1244,174,'പോയതാ”',78,'#fff1d2','end')}});
+// Thumbnail F: E turned over: series name on top, spoken lines below (clear of the duration stamp), floor and scene raised.
+Object.assign(thumbs,{F:()=>{const sub=(s,a,b)=>{if(!s.includes(a))throw Error('thumb F: missing '+a);return s.replace(a,b)};
+ let s=thumbs.A();s=s.slice(0,s.lastIndexOf('<text x="640"'));
+ s=sub(s,G(300,372,1.02,'@').split('@')[0],G(300,346,.92,'@').split('@')[0]);s=sub(s,G(612,585,.93,'@').split('@')[0],G(612,530,.8,'@').split('@')[0]);s=sub(s,G(1090,592,1.36,'@').split('@')[0],G(1082,538,1.2,'@').split('@')[0]);
+ s=sub(s,'y="574"','y="520"').replace('cy="588"','cy="534"').replace('cy="590"','cy="536"');
+ const c=document.createElement('canvas').getContext('2d'),z=(t,w,m)=>{c.font='100px AK';return Math.min(m,100*w/c.measureText(t).width)},
+  X=(x,y,t,q,f,an)=>`<text x="${x}" y="${y}" text-anchor="${an}" font-family="AK, K" font-size="${q}" fill="${f}" filter="url(#ts)">${t}</text>`,t='പ്രവാസി ദാമ്പത്യം';
+ return s+X(640,122,t,z(t,900,146),'url(#gold)','middle')+X(36,618,'“കണ്ണെന്താ',76,'#fff1d2','start')+X(64,700,'ചുവന്നത്?”',76,'#fff1d2','start')+X(1112,618,'“സോപ്പ്',78,'#fff1d2','end')+X(1112,700,'പോയതാ”',78,'#fff1d2','end')}});
