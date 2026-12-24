@@ -6,7 +6,7 @@
 - **Lived moment:** he comes home after two years and his son hides behind her. "എന്റെ അച്ഛൻ ഫോണിലാ."
 - **Sentence to remember:** വേണ്ടെങ്കിൽ വേണ്ട, അച്ഛൻ ഇവിടെത്തന്നെയുണ്ട്.
 - **What they can do tonight:** give the child ten minutes of the call, and play.
-- **Authorisation:** Anees, 24 Dec 2026, chose "Three-year-old who hides (as planned)". Script final the same day. Open: look of the new cast, voice spend.
+- **Authorisation:** Anees, 24 Dec 2026, chose "Three-year-old who hides (as planned)". Script final the same day. Look approved and voice recorded the same day. Open: full watch with sound, title, thumbnail.
 - **Plan:** https://claude.ai/artifact/3kB1W4aTyUaVCufiRFVCTi
 - **Must not resemble:** a phone-call opening (1 and 2), a child revealing a secret (2), a split screen (G06), airport scenes.
 - **New visual idea:** the floor tiles between father and son shrink from six to none. No label or counter.

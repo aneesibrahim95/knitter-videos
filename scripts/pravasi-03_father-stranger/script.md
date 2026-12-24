@@ -1,6 +1,6 @@
 # പ്രവാസി ദാമ്പത്യം 3: the father his son does not know
 
-Status: draft v1, 24 Dec 2026, waiting for Anees's read-aloud. **Bold = the word to stress**, only where the wrong stress changes the meaning.
+Status: final, 24 Dec 2026. **Bold = the word to stress**, only where the wrong stress changes the meaning.
 Edit `script.tsv`, then run `build/build_script.py`. Speaker labels are never spoken. N = narration. Tone `-` = Amal's normal calm voice.
 Tone is direction only: record WITHOUT the tone tags in `tts.tsv` (Anees, 23 Dec 2026).
 Pradeep, Divya, Aadi and the family are composites, not real people.
