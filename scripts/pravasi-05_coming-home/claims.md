@@ -1,0 +1,15 @@
+## Claims table
+
+| Lines | What we say | Source | Population and limits | Status |
+|---|---|---|---|---|
+| w_02 | More than half of 330 Gulf returnees in Bengal felt unwanted in their own family | [Study of returnees in Murshidabad](https://www.iipsindia.ac.in/sites/default/files/Socio-economic%20Reintegration%20of%20Gulf.pdf), table 15.3 | 330 men, seven villages, 2019. 55.8% after return; 31.5% said they had felt it before going too, from memory. Not Kerala | Verified from the paper's text, read through a page reader |
+| w_04, w_05 | Kerala wives decide more on their own while the husband is abroad; in homes where he has returned, that difference was not seen | [Ramirez Gallego, Rajan and Bedi](https://www.taylorfrancis.com/chapters/edit/10.4324/9781003109747-5/impact-male-migrants-return-women-left-behind-jurany-ramirez-gallego-irudaya-rajan-arjun-bedi) | 2016 Kerala survey, over 2,000 women. Compares different homes at one time; it did not follow the same wives | Verified from the abstract only |
+| w_03, w_06, w_07, w_09 | It need not be lack of love; both are worried about their place | None | Our reading of this story. Never present it as a study result | Inference |
+| w_08 | After duty away, the disruption of routines grew from the first month to the second | [Knobloch et al. 2016](https://reachfamilies.umn.edu/sites/default/files/rdoc/Knobloch_2016.pdf) | 118 US military couples, followed for three months. Their time away was months, not 18 years | Verified from the university's summary |
+| t_13 | 4 lakh lasts about a year at 30,000 a month | Arithmetic: 13.3 months | Invented family | Checked |
+| g_07 | About 18 lakh have returned to Kerala, and job loss was the most common reason | [Kerala Migration Survey 2023](https://iimad.org/wp-content/uploads/2024/06/KMS-2023-Report.pdf), tables 4.2 and 4.13 | 17.9 lakh. Job loss was 18.4%, the largest single reason but not a majority | Verified from the report's text |
+| g_15 | Wives did worse when the husband stayed without work and when money was short | [Australian HILDA study](https://www.doi.org/10.1186/s40172-017-0056-1) | 4,934 couples. Losing the job had no clear effect by itself. Groups are small, so this describes, it does not prove cause | Verified from the paper's text |
+| g_16 | NORKA has a loan scheme for people who worked abroad at least two years and came back | [NORKA FAQ](https://norkaroots.org/faq), [2025 renewal with SBI](https://english.deshabhimani.com/deshabhimani-english-/kerala-news/norka-sbi-renews-ndprem-loan-scheme-for-returned-emigrants-48549) | NDPREM. Approval is up to the bank. For the description: 1800 425 3939 from India | Verified; recheck on upload day |
+| g_19 | Tele-MANAS 14416, day and night | [JIPMER page](https://jipmer.edu.in/Tele-MANAS) and the PIB listing | For viewers in India. No proof that it works from the Gulf | Recheck on upload day |
+
+I found no study that tests these four steps on returning pravasi families. They are our inference. The warning in g_17 about putting all savings into one business is common sense, not a study result.
