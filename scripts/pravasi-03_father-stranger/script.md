@@ -1,6 +1,6 @@
 # പ്രവാസി ദാമ്പത്യം 3: the father his son does not know
 
-Status: final, 24 Dec 2026. **Bold = the word to stress**, only where the wrong stress changes the meaning.
+Status: draft v1, 24 Dec 2026, waiting for Anees's read-aloud. **Bold = the word to stress**, only where the wrong stress changes the meaning.
 Edit `script.tsv`, then run `build/build_script.py`. Speaker labels are never spoken. N = narration. Tone `-` = Amal's normal calm voice.
 Tone is direction only: record WITHOUT the tone tags in `tts.tsv` (Anees, 23 Dec 2026).
 Pradeep, Divya, Aadi and the family are composites, not real people.
@@ -14,7 +14,7 @@ Pradeep, Divya, Aadi and the family are composites, not real people.
 |---|---|---|---|---|
 | h_01 | N | quietly | രണ്ട് വർഷം കഴിഞ്ഞ് ഗൾഫിൽ നിന്ന് വന്ന അച്ഛനെ കണ്ടപ്പോൾ മൂന്ന് വയസ്സുള്ള ആദി അമ്മയുടെ പുറകിൽ ഒളിച്ചു. | First line, straight in. Plain fact, no drama. |
 | h_02 | ദിവ്യ | gently | മോനേ, ഇത് നിന്റെ അച്ഛനാ. | Coaxing him, a little embarrassed in front of everyone. |
-| h_03 | ആദി | innocent | അല്ല, എന്റെ അച്ഛൻ **ഫോണിലാ**. | A small child stating a fact. No put-on child's voice. Hold the silence after it. |
+| h_03 | ആദി | complaining | അല്ല, എന്റെ അച്ഛൻ **ഫോണിലാ**. | Recording sent by Anees, pitched to a child (kid_voice.py). Hold the silence after it. |
 | h_04 | N | softly | മോനെ എടുക്കാൻ നീട്ടിയ കൈ പ്രദീപ് പതുക്കെ താഴ്ത്തി. | Let the hurt sit in the hands. Do not push it. |
 | h_05 | N | - | എല്ലാ ദിവസവും വീഡിയോ കോളിൽ കാണുന്ന അച്ഛനാണ് മുന്നിൽ നിൽക്കുന്നത്. |  |
 | h_06 | N | gently | ലീവിന് വരുന്ന അച്ഛന്റെ അടുത്ത് പോവാതെ മക്കൾ മാറിനിൽക്കുന്നത് നമ്മളും കണ്ടിട്ടില്ലേ? | To the viewer, like a friend. |
@@ -46,7 +46,7 @@ Pradeep, Divya, Aadi and the family are composites, not real people.
 | l_03 | അമ്മ | cheerful | ചെല്ല് മോനേ, അച്ഛനൊരുമ്മ കൊടുക്ക്. | She means well. She thinks a push will fix it. |
 | l_04 | N | - | പക്ഷേ ആദി കരഞ്ഞുകൊണ്ട് വീണ്ടും ദിവ്യയെ കെട്ടിപ്പിടിച്ചു. |  |
 | l_05 | N | quietly | അന്ന് രാത്രി കിടക്കാൻ നേരത്ത് അവൻ അമ്മയോട് പതുക്കെ ഒരു കാര്യം പറഞ്ഞു. |  |
-| l_06 | ആദി | innocent+quietly | അമ്മേ, ആ മാമനോട് പോവാൻ പറ. | A plain request. He does not know that it hurts. Long silence after it. |
+| l_06 | ആദി | complaining | അമ്മേ, ആ മാമനോട് പോവാൻ പറ. | Recording sent by Anees, pitched to a child (kid_voice.py). Complaining to his mother. He does not know that it hurts. Long silence after it. |
 | l_07 | N | sad | അത് കേട്ട പ്രദീപ് ഒന്നും പറയാതെ തലയിണയുമെടുത്ത് ഹാളിൽ പോയി കിടന്നു. | Low, held in. |
 | l_08 | N | - | പിറ്റേന്ന് രാവിലെ റിയാദിൽ നിന്ന് കൊണ്ടുവന്ന ഒരു വലിയ കളിപ്പാട്ടം കാണിച്ച് പ്രദീപ് ആദിയെ വിളിച്ചു. | A new morning. Lift it a little. |
 | l_09 | N | - | ആദി കളിപ്പാട്ടം വാങ്ങി, പക്ഷേ പ്രദീപ് അവനെ പിടിച്ച് എടുത്തപ്പോൾ ഉറക്കെ കരഞ്ഞു. |  |

@@ -13,7 +13,7 @@ Bold marks the word to stress, only where the wrong stress would change the mean
 |-----|-------|-----------------------------|-----------------|
 | h_01 | N | രണ്ട് വർഷം കഴിഞ്ഞ് ഗൾഫിൽ നിന്ന് വന്ന അച്ഛനെ കണ്ടപ്പോൾ മൂന്ന് വയസ്സുള്ള ആദി അമ്മയുടെ പുറകിൽ ഒളിച്ചു. | Quietly. First line, straight in. Plain fact, no drama. |
 | h_02 | ദിവ്യ | മോനേ, ഇത് നിന്റെ അച്ഛനാ. | Gently. Coaxing him, a little embarrassed in front of everyone. |
-| h_03 | ആദി | അല്ല, എന്റെ അച്ഛൻ **ഫോണിലാ**. | Innocent. A small child stating a fact. No put-on child's voice. Hold the silence after it. |
+| h_03 | ആദി | അല്ല, എന്റെ അച്ഛൻ **ഫോണിലാ**. | Complaining. Recording sent by Anees, pitched to a child (kid_voice.py). Hold the silence after it. |
 | h_04 | N | മോനെ എടുക്കാൻ നീട്ടിയ കൈ പ്രദീപ് പതുക്കെ താഴ്ത്തി. | Softly. Let the hurt sit in the hands. Do not push it. |
 | h_05 | N | എല്ലാ ദിവസവും വീഡിയോ കോളിൽ കാണുന്ന അച്ഛനാണ് മുന്നിൽ നിൽക്കുന്നത്. |  |
 | h_06 | N | ലീവിന് വരുന്ന അച്ഛന്റെ അടുത്ത് പോവാതെ മക്കൾ മാറിനിൽക്കുന്നത് നമ്മളും കണ്ടിട്ടില്ലേ? | Gently. To the viewer, like a friend. |
@@ -45,7 +45,7 @@ Bold marks the word to stress, only where the wrong stress would change the mean
 | l_03 | അമ്മ | ചെല്ല് മോനേ, അച്ഛനൊരുമ്മ കൊടുക്ക്. | Cheerful. She means well. She thinks a push will fix it. |
 | l_04 | N | പക്ഷേ ആദി കരഞ്ഞുകൊണ്ട് വീണ്ടും ദിവ്യയെ കെട്ടിപ്പിടിച്ചു. |  |
 | l_05 | N | അന്ന് രാത്രി കിടക്കാൻ നേരത്ത് അവൻ അമ്മയോട് പതുക്കെ ഒരു കാര്യം പറഞ്ഞു. | Quietly. |
-| l_06 | ആദി | അമ്മേ, ആ മാമനോട് പോവാൻ പറ. | Innocent, quietly. A plain request. He does not know that it hurts. Long silence after it. |
+| l_06 | ആദി | അമ്മേ, ആ മാമനോട് പോവാൻ പറ. | Complaining. Recording sent by Anees, pitched to a child (kid_voice.py). Complaining to his mother. He does not know that it hurts. Long silence after it. |
 | l_07 | N | അത് കേട്ട പ്രദീപ് ഒന്നും പറയാതെ തലയിണയുമെടുത്ത് ഹാളിൽ പോയി കിടന്നു. | Sad. Low, held in. |
 | l_08 | N | പിറ്റേന്ന് രാവിലെ റിയാദിൽ നിന്ന് കൊണ്ടുവന്ന ഒരു വലിയ കളിപ്പാട്ടം കാണിച്ച് പ്രദീപ് ആദിയെ വിളിച്ചു. | A new morning. Lift it a little. |
 | l_09 | N | ആദി കളിപ്പാട്ടം വാങ്ങി, പക്ഷേ പ്രദീപ് അവനെ പിടിച്ച് എടുത്തപ്പോൾ ഉറക്കെ കരഞ്ഞു. |  |
