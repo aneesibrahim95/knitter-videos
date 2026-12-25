@@ -17,6 +17,27 @@ const home=()=>`<defs><linearGradient id="gr" x2="0" y2="1"><stop stop-color="#0
  +R(0,528,1280,192,'url(#path)')+`<g filter="url(#mid)">${carW(1010,540,.56)}</g>`
  +E(895,626,150,13,'#2c1016','opacity=".45" filter="url(#b18)"')+bag(1050,600,.5)
  +R(0,0,1280,320,'url(#topB)')+`<g filter="url(#rim2)">${G(888,372,.285,flipX(pradeepKneel(D3,{smile:1,brow:.8,look:[7,3],nod:2})))}</g>`;
+// C, D, E: fewer objects, light doing the work. dad() is the same kneeling father in every version.
+const dad=(x,y,k)=>`<g filter="url(#rim2)">${G(x,y,k,flipX(pradeepKneel(D3,{smile:1,brow:.8,look:[7,3],nod:2})))}</g>`;
+const lg=(id,...st)=>`<linearGradient id="${id}" x2="0" y2="1">${st.map(([o,c,a=1])=>`<stop offset="${o}" stop-color="${c}" stop-opacity="${a}"/>`).join('')}</linearGradient>`;
+const rg=(id,...st)=>`<radialGradient id="${id}">${st.map(([o,c,a=1])=>`<stop offset="${o}" stop-color="${c}" stop-opacity="${a}"/>`).join('')}</radialGradient>`;
+const bl=(id,n)=>`<filter id="${id}" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="${n}"/></filter>`;
+// C: a dark room, the father in the lit doorway, his light reaching across the floor.
+const door=()=>`<defs>${lg('cW',[0,'#170a08'],[.6,'#3a1a10'],[1,'#1a0b08'])}${lg('cD',[0,'#ffb347'],[.55,'#ffd98a'],[1,'#fff1c4'])}${rg('cG',[0,'#ffb95a',.75],[.5,'#e07a2a',.28],[1,'#e07a2a',0])}${lg('cF',[0,'#ffcf7a',.85],[1,'#ff9a3c',0])}${bl('c8',7)}${bl('c3',2.5)}</defs>`
+ +R(0,0,1280,720,'url(#cW)')+C(895,440,520,'url(#cG)')+R(0,582,1280,138,'#120706','opacity=".55"')
+ +R(742,292,306,300,'#5a2712',4)+R(760,308,270,284,'url(#cD)')+P('M760 592H1030L1180 740H420Z','url(#cF)','filter="url(#c8)"')
+ +P('M850 600H950L760 740H470Z','#2a0f08','opacity=".5" filter="url(#c8)"')+R(752,300,286,292,'none',0,'stroke="#ffd98a" stroke-width="6" opacity=".6" filter="url(#c3)"')+dad(893,398,.262);
+// D: monsoon dusk. Mist, blurred palms, wet ground that mirrors him.
+const rain=()=>`<defs>${lg('dS',[0,'#062a33'],[.45,'#1f6a72'],[.74,'#c9dccb'],[1,'#8fb0a6'])}${lg('dG',[0,'#7fa39b'],[.4,'#2f5f62'],[1,'#06232b'])}${rg('dL',[0,'#fff4d0',.95],[.4,'#ffe1a0',.45],[1,'#ffe1a0',0])}${lg('dT',[0,'#03181e',.8],[1,'#03181e',0])}${bl('d14',12)}${bl('d6',5)}${bl('d2',1.2)}</defs>`
+ +R(0,0,1280,560,'url(#dS)')+C(890,440,330,'url(#dL)')+`<g filter="url(#d14)">${palm(690,220,1.1,'#2b6d70')+palm(1120,190,1.2,'#2b6d70')+E(640,540,240,70,'#3f7c78')+E(1200,540,260,90,'#3f7c78')}</g><g filter="url(#d6)">${palm(1230,140,1.5,'#0b3a42')+palm(600,170,1.3,'#0f444b')}</g>`
+ +R(0,540,1280,180,'url(#dG)')+E(880,542,620,20,'#b9d3c4','opacity=".8" filter="url(#d14)"')+E(890,600,260,30,'#fff0c0','opacity=".45" filter="url(#d14)"')
+ +`<g opacity=".32" filter="url(#d6)" transform="translate(0 1262) scale(1 -1)">${dad(888,376,.285)}</g>`+dad(888,372,.285)
+ +`<g stroke="#eafaf4" stroke-linecap="round" filter="url(#d2)">${rep(110,i=>{const x=(i*197)%1400-60,y=(i*113)%720,l=26+(i*37)%46;return `<path d="M${x} ${y}l${-l*.2} ${l}" stroke-width="${1.4+(i%3)*.7}" opacity="${.16+(i%5)*.06}"/>`})}</g>`+R(0,0,1280,330,'url(#dT)');
+// E: the words made visible. He comes out of the phone the boy knows him from.
+const phone=()=>`<defs>${rg('eB',[0,'#f0803a'],[.45,'#a8341f'],[1,'#3a0d12'])}${lg('eP',[0,'#8fe3ff'],[.6,'#e6f9ff'],[1,'#fff6da'])}${rg('eG',[0,'#c9f3ff',.8],[1,'#c9f3ff',0])}${lg('eF',[0,'#3a0d12',0],[1,'#2a080c',.95])}${bl('e10',9)}</defs>`
+ +R(0,0,1280,720,'#3a0d12')+E(890,430,860,560,'url(#eB)')+C(890,450,360,'url(#eG)','opacity=".6"')
+ +R(738,292,310,420,'#1a0508',40,'opacity=".6" filter="url(#e10)"')+R(746,286,290,420,'#0d1020',38)+R(760,300,262,392,'url(#eP)',26)+R(850,308,82,14,'#0d1020',7)
+ +R(0,560,1280,160,'url(#eF)')+E(895,628,170,14,'#1a0508','opacity=".55" filter="url(#e10)"')+dad(888,374,.285);
 const thumbOn=bg=>TD+`<defs><linearGradient id="eve" x2="0" y2="1"><stop stop-color="#c93a48"/><stop offset=".4" stop-color="#f2694f"/><stop offset=".8" stop-color="#ffd58a"/><stop offset="1" stop-color="#ffe9b4"/></linearGradient>
  <filter id="soft" x="-10%" y="-30%" width="120%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="9" result="a"/><feFlood flood-color="#5a0f22" flood-opacity=".75"/><feComposite in2="a" operator="in" result="A"/><feOffset in="SourceAlpha" dy="4" result="o"/><feGaussianBlur in="o" stdDeviation="1.5" result="b"/><feFlood flood-color="#4a0c1c" flood-opacity=".8"/><feComposite in2="b" operator="in" result="B"/><feMerge><feMergeNode in="A"/><feMergeNode in="B"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
  <filter id="b40" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="34"/></filter><radialGradient id="sun"><stop stop-color="#fffbe6"/><stop offset=".2" stop-color="#fff0b8" stop-opacity=".95"/><stop offset=".45" stop-color="#ffdc8a" stop-opacity=".45"/><stop offset="1" stop-color="#ffc46a" stop-opacity="0"/></radialGradient>
@@ -29,4 +50,4 @@ const thumbOn=bg=>TD+`<defs><linearGradient id="eve" x2="0" y2="1"><stop stop-co
  +R(0,0,1280,720,'#000',0,'filter="url(#gn)" opacity=".05"')
  +word(915,136,'“എന്റെ അച്ഛൻ',fit('“എന്റെ അച്ഛൻ',680,140),'#fffaf0')+word(915,270,'ഫോണിലാ”',fit('ഫോണിലാ”',560,140),'#fff06a')
  +word(850,700,'പ്രവാസി ദാമ്പത്യം',fit('പ്രവാസി ദാമ്പത്യം',540,86),'#fffaf0');
-window.thumb3={A:()=>thumbOn(evening()),B:()=>thumbOn(home())};
+window.thumb3={A:()=>thumbOn(evening()),B:()=>thumbOn(home()),C:()=>thumbOn(door()),D:()=>thumbOn(rain()),E:()=>thumbOn(phone())};
