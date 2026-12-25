@@ -18,4 +18,4 @@ Build, in order (cloud only). S = `kerala-04_one-more-year`:
 
 Voice: 103 clips, one take each, no tone tags, 3,859 credits. Raw takes and timings are in the project files, `voice/raw-final`.
 
-Status 25 Dec 2026: script and look approved by Anees. Full video v1 built, waiting for Anees's full watch. Not uploaded.
+Status 25 Dec 2026: script and look approved by Anees. Full video v2 built (v1 with an end frame that leaves room for end-screen cards), waiting for Anees's full watch. Not uploaded.

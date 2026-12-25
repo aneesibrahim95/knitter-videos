@@ -147,7 +147,8 @@ const SK={
  sendsLine:(u,d,v)=>{const a=v('e_02a')[0],b=v('e_02b')[0];return chat2(u,'അശോകേട്ടൻ',ash(SD,{age:1,smile:1,look:[2,3]}),SK.vidK()+[['വലിയ വീടൊന്നും വേണ്ട,',a],['നിങ്ങൾ ഇങ്ങ് വന്നാൽ മതി.',a+1.1],['ഏത് മാസം വരുമെന്ന് നമുക്ക്',b],['ഒരുമിച്ചിരുന്ന് എഴുതാം.',b+1.2]].map(([s,q],i)=>msg(-22+i*66,letters(u,s,q,.04)||' ',1,(u-q)/.1,25)).join(''),[1.05,1.12],d);},
  yourYears:(u,d)=>{const b=d*.58,n=Math.floor(cl((u-b)/1.5)*22)+1;return cam(...M(u,d,640,360,1.03,1.1),sroom(SD,{win:70,bunk:false})+G(330,300,1,F(ash,SD,u,{look:[[0,[8,1]],[b,[8,1]],[b+1.2,[2,2]]],brow:.1,mouth:1,nod:3})))+cal(720,130,1.1,0,{note:[' ','  5 വർഷം?'],fs:30})+(u>b?stack(1040,130,1.1,Math.min(12,n/2|0),2,{note:[' ','    ? വർഷം'],fs:30}):'');},
  commentBox:(u,d)=>cam(...M(u,d,640,370,1.04,1.08),land(HD)+G(350,305,1,F(ash,HD,u,{look:[[0,[1,2]],[.5,[8,2]]],smile:1,brow:.5,nod:4})))+G(900,300,1,`<g opacity="${cl((u+.1)/.2)}">${P('M-200 80L-290 130L-150 104Z','#10486f')+R(-220,-90,440,200,'#10486f',26)+R(-190,-50,380,84,'#ffffff',14)+rep(3,i=>C(-40+i*40,-8-8*Math.max(0,Math.sin(u*6-i*.8)),11,'#0a6568'))+R(60,52,130,40,'#28b5a6',20)+P('M112 60L142 72L112 84L118 72Z','#fff')}</g>`),
- bye:(u,d)=>cam(640,360,1.02,land(HD)+khouse(640,612,1,{up:1})+G(300,310,.98,F(ash,HD,u,{look:[1,2],smile:1,brow:.5,nod:3},1))+G(980,310,.96,flipX(F(shobha,HD,u,{look:[1,2],smile:1,brow:.6,nod:4})))),
+ // The right side stays empty for the end screen: two cards and the Subscribe button.
+ bye:(u,d)=>cam(640,360,1.02,land(HD)+khouse(300,612,.86,{up:1})+G(165,412,.66,F(ash,HD,u,{look:[1,2],smile:1,brow:.5,nod:3},1))+G(465,418,.65,flipX(F(shobha,HD,u,{look:[1,2],smile:1,brow:.6,nod:4})))),
 };
 
 const SHK=[['h_02','babuCalls'],['h_03a','babuAsks',HD,.2],['h_04','pockets'],['h_05','letsSee',HD,.25],['h_06','notWasted',HD,.3,.3],['h_07','amongUs',HD,.3,.4],['h_08','whereGone',HN4,.3,.3],
