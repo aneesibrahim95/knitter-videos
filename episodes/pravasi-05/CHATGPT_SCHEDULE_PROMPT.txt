@@ -18,7 +18,7 @@ RULES
 
 STEPS
 1. Open studio.youtube.com. It may open on my personal channel. Click the profile picture, then "Switch account", and choose "Knitter" (@knitterchannel). Do not continue until Studio shows Knitter.
-2. In Content, check that no video with the title below exists already. If one does, stop and tell me.
+2. In Content, check that no video with the title below exists already. If one does, do not upload it again: open that video, check every setting against steps 4 to 13, and fix only what is missing or different.
 3. Click Create, then "Upload videos", and pick 1_video.mp4.
 4. Paste the title:
 
@@ -63,7 +63,7 @@ STEPS
 ====================
 
 6. Thumbnail: upload 2_thumbnail.jpg. Check that the preview shows a crying man in a violet checked shirt in a bright cream room, with a blue suitcase and his wife on the right, not an automatic frame from the video.
-7. Playlist: tick "കേരളത്തിലെ വിവാഹം: കണക്കുകളിലൂടെ | Kerala Marriage, Data Explained".
+7. Playlist: tick only "പ്രവാസി ദാമ്പത്യം | Pravasi Marriage Stories". If "കേരളത്തിലെ വിവാഹം: കണക്കുകളിലൂടെ | Kerala Marriage, Data Explained" is already ticked for this video, untick it.
 8. Audience: "No, it's not made for kids". No age restriction.
 9. Click "Show more". Paste these tags:
 
@@ -71,14 +71,19 @@ STEPS
 
 Set the video language to Malayalam. Leave the other settings as they are.
 10. Video elements, subtitles: upload 3_captions_ml.srt as a file "with timing", language Malayalam. Save.
-11. Video elements, end screen: add one video element set to "Best for viewer" and one Subscribe element. Both start at 7:38 and stay to the end of the video. Do not cover a face or text. Save.
+11. Video elements, end screen: add exactly three elements. All three start at 7:38 and stay to the end of the video (7:44). Put them in the empty right side of the frame, one below the other, not overlapping:
+   - top right: one Video element, set to "Best for viewer"
+   - middle right: one Playlist element, set to "പ്രവാസി ദാമ്പത്യം | Pravasi Marriage Stories"
+   - bottom right: one Subscribe element
+   Make the video and playlist boxes about one third of the frame width so that all three fit. Do not cover the three people on the left. Save.
 12. Checks: wait for them to finish. If any copyright or other issue appears, stop and tell me.
 13. Visibility: choose "Schedule". Set 27 December 2026, 9:30 PM. Check that the time zone shown is India (GMT+5:30). Then click "Schedule".
 
 CHECK AT THE END
-Open Content and confirm that the video shows "Scheduled", then open it and confirm the date, time, title, thumbnail, playlist, Malayalam captions and end screen.
+Open Content and confirm that the video shows "Scheduled", then open it and confirm the date, time, title, thumbnail, playlist, Malayalam captions and all three end screen elements (video, playlist, Subscribe).
 Then tell me:
 - the video link
 - the exact scheduled date, time and time zone
 - anything you skipped or could not do
 - that the AI question is still waiting for me
+- that the pinned comment still has to be posted after the video is live (I have a separate prompt for that)

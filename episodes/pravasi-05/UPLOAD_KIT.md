@@ -51,5 +51,7 @@ Schedule: Sunday 27 December 2026, 9:30 PM IST, asked for by Anees on 25 Dec. Up
 
 ## On upload day
 - Tele-MANAS 14416, NORKA 1800 425 3939 and the NDPREM loan scheme were rechecked online on 25 Dec 2026.
-- End screen: 7:38 to the end, "Best for viewer" plus Subscribe. The right half of the frame is left empty for it.
+- End screen (Anees, 25 Dec): 7:38 to the end, three elements down the empty right side: a "Best for viewer" video, the playlist "പ്രവാസി ദാമ്പത്യം | Pravasi Marriage Stories", and Subscribe.
+- Playlist: "പ്രവാസി ദാമ്പത്യം | Pravasi Marriage Stories".
+- Pinned comment: comments are off until the video is public, so run `CHATGPT_PINNED_COMMENT_PROMPT.txt` after it goes live.
 - The AI-label question is Anees's to answer.
