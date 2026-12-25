@@ -1,12 +1,12 @@
-# Pravasi 04 upload kit (Knitter), DRAFT
+# Pravasi 04 upload kit (Knitter), FINAL
 
-Chapter times match the recorded voice; redo them if a line is redone. Do not upload before Anees approves the full video, title and thumbnail.
+Anees, 25 Dec 2026, 08:20 IST: deploy, scheduled for Saturday 26 December 2026, 6:00 PM IST.
 
-## Title (proposed)
+## Title
 ഗൾഫിൽ നിന്ന് അയക്കുന്ന പൈസ ആരുടെ കയ്യിൽ? ഭാര്യയുടെയോ അമ്മയുടെയോ?
 
 ## Files
-`pravasi-04_full_v1.mp4`, `pravasi-04_ml.srt`, `thumb_B` (evening room; awaiting approval; A, flat green, was turned down). Thumbnail source: `art/thumb.js`.
+`pravasi-04_full_v1.mp4`, `pravasi-04_ml.srt`, `thumb_B` (evening room; final; A, flat green, was turned down). Thumbnail source: `art/thumb.js`.
 
 ## Description
 "ഉമ്മാ, മോളുടെ ചുമയ്ക്ക് മരുന്ന് വാങ്ങണം. ഒരു മുന്നൂറ് രൂപ തരുമോ?" ഭർത്താവ് ഗൾഫിൽ നിന്ന് മാസം ഇരുപത്തയ്യായിരം അയക്കുന്നുണ്ട്, എന്നിട്ടും നസീറയ്ക്ക് ഇങ്ങനെ ചോദിക്കേണ്ടിവരുന്നു. ആരും മോശക്കാരല്ലാത്ത ഒരു വീട്ടിൽ ഇത് എങ്ങനെ സംഭവിക്കുന്നു എന്നും, ആരെയും വേദനിപ്പിക്കാതെ അത് മാറ്റാൻ ചെയ്യാവുന്ന നാല് കാര്യങ്ങളും ഈ വീഡിയോയിൽ കാണാം.
@@ -41,10 +41,13 @@ Chapter times match the recorded voice; redo them if a line is redone. Do not up
 
 #Malayalam #Pravasi #Gulf #Marriage #Relationships
 
+## Tags
+പ്രവാസി, പ്രവാസി ദാമ്പത്യം, പ്രവാസിയുടെ ഭാര്യ, ഗൾഫ് ഭാര്യ, ഗൾഫ് പൈസ, അമ്മായിയമ്മ, കുടുംബ ബജറ്റ്, ദാമ്പത്യം, pravasi malayalam, pravasi wife, gulf wife, money and marriage malayalam, malayalam relationship, malayalam psychology
+
 ## Pinned comment
 ഇത് ആരെയും കുറ്റം പറയാനല്ല. നമ്മുടെ വീട്ടിലും ഇങ്ങനെയൊന്ന് സംസാരിക്കണം. ഈ വീഡിയോയും ഈ ഒരു വരിയും അയച്ചാൽ മതി.
 
 ## On upload day
 - Recheck that helpline 181 is still listed.
-- End screen: the last 6 seconds. The right half of the frame is left empty for it.
+- End screen: 7:31 to the end, "Best for viewer" plus Subscribe. The right half of the frame is left empty for it.
 - The AI-label question is Anees's to answer.
