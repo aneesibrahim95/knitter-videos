@@ -6,7 +6,7 @@ Chapter times match the recorded voice; redo them if a line is redone. Do not up
 പ്രവാസി അച്ഛനെ കണ്ട് മൂന്ന് വയസ്സുകാരൻ ഒളിച്ചത് എന്തുകൊണ്ട്?
 
 ## Files
-`pravasi-03_full_v2.mp4`, `pravasi-03_ml.srt`, `thumb_B` (awaiting approval). Thumbnail source: `art/thumb.js`.
+`pravasi-03_full_v2.mp4`, `pravasi-03_ml.srt`, `thumb_C_3840x2160.jpg` (approved 25 Dec 2026). Thumbnail source: `art/thumb.js`.
 
 ## Description
 "മോനേ, ഇത് നിന്റെ അച്ഛനാ." "അല്ല, എന്റെ അച്ഛൻ ഫോണിലാ." രണ്ട് വർഷം കഴിഞ്ഞ് ലീവിന് വന്ന അച്ഛനെ കണ്ട് മോൻ ഒളിച്ചാൽ എന്ത് ചെയ്യും? കുട്ടി മാറിനിൽക്കുന്നത് എന്തുകൊണ്ടാണെന്നും, അവനെ പതുക്കെ അടുപ്പിക്കാൻ വീട്ടിൽ ചെയ്യാവുന്ന നാല് കാര്യങ്ങളും ഈ വീഡിയോയിൽ കാണാം.
