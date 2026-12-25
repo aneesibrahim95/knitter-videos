@@ -1,6 +1,6 @@
 // pravasi-05 sets and still boards. Two objects carry the story: the blue suitcase and the row of kitchen tins.
-const TINS=[['#e4533f','മുളക്'],['#ffb53e','മഞ്ഞൾ'],['#0f8583','കടുക്'],['#8b62cf','ജീരകം'],['#59a6d8','പരിപ്പ്'],['#c9853f','മല്ലി']];
-const tin=(x,y,k,i,lab)=>{const [c,n]=TINS[i%6];return G(x,y,k,R(-38,-104,76,104,c,8)+R(14,-104,24,104,'#121c3b',8,'opacity=".16"')+R(-42,-116,84,18,'#dfe7f0',6)+R(-42,-104,84,6,'#9fb0c9')+(lab?R(-34,-72,68,36,'#fffdf4',4)+TXT(0,-48,n,n.length>5?13.5:16,INK3):''));};
+const TINS=[['#e4533f','മുളക്'],['#ffb53e','മഞ്ഞൾ'],['#0f8583','കടുക്'],['#8b62cf','ജീരകം'],['#59a6d8','പരിപ്പ്'],['#c9853f','മല്ലി'],['#e4568f','ഉപ്പ്']];
+const tin=(x,y,k,i,lab)=>{const [c,n]=TINS[i%7];return G(x,y,k,R(-38,-104,76,104,c,8)+R(14,-104,24,104,'#121c3b',8,'opacity=".16"')+R(-42,-116,84,18,'#dfe7f0',6)+R(-42,-104,84,6,'#9fb0c9')+(lab?R(-34,-72,68,36,'#fffdf4',4)+TXT(0,-48,n,n.length>5?13.5:16,INK3):''));};
 const cooker=(x,y,k)=>G(x,y,k,R(-150,-36,300,36,INK3,8)+C(-70,-16,9,'#ff8a5c')+C(70,-16,9,'#ff8a5c')+rep(5,i=>P(`M${46+i*13} -36q-7 -14 4 -26q11 12 7 26Z`,'#58a9de'))+P('M4 -58H136L118 -22L22 -22Z'.replace(/-22/g,'-46'),INK3));
 const fryPan=(x,y,k,p=0,smoke=0)=>G(x,y,k,P('M-84 -40H84Q76 0 36 0H-36Q-76 0 -84 -40Z','#33506e')+E(0,-40,84,13,'#121c3b')+E(0,-39,70,9,'#e0a93c')+L('M84 -34L176 -52','#8a4f2a',14)+(smoke?rep(4,i=>L(`M${-44+i*30} ${-62}q${-26+i*5} -46 6 -84q30 -36 -4 -86`,'#aeb8cc',22-i*2,`opacity="${.5-i*.06}"`)):''));
 // Lisy's kitchen. o.sorted: Jose has lined the tins up by size, all labelled. Otherwise they stand the way she uses them.
@@ -8,7 +8,7 @@ function kit5(t,o={}){const n=t===N5;
  return R(0,0,1280,720,'url(#wall)')+rep(6,j=>rep(17,i=>R(i*78+2,250+j*44,74,40,(i*3+j*5)%7?(n?'#263c78':'#fffaf0'):(n?'#31559b':'#ffc98f'),3)))
  +windowR(o.win??890,60,220,170,t,R(o.win??890,60,220,170,'url(#sky)')+palm((o.win??890)+70,140,.6,t.palm)+C((o.win??890)+176,96,18,t.moon))+rep(4,i=>R((o.win??890)+40+i*44,60,7,170,t.frame))
  +R(60,214,700,16,'#8a4f2a',4)+R(90,230,14,30,'#6b3634')+R(716,230,14,30,'#6b3634')
- +(o.sorted?rep(7,i=>tin(116+i*84,214,1-.045*i,i,1)):[[112,1.05,0],[196,.78,4],[270,1,5],[420,.8,2],[500,1.05,1],[584,.7,3],[690,.95,0]].map(([x,k,i])=>tin(x,214,k,i)).join(''))
+ +(o.tins===false?'':o.sorted?rep(7,i=>tin(116+i*84,214,1-.045*i,i,1)):[[112,1.05,0],[196,.78,4],[270,1,5],[420,.8,2],[500,1.05,1],[584,.7,3],[690,.95,6]].map(([x,k,i])=>tin(x,214,k,i)).join(''))
  +R(0,520,1280,24,'#9a4a3a')+R(0,544,1280,176,'#c4764a')+rep(5,i=>R(24+i*256,566,220,140,'#a85c38',8)+C(220+i*256,632,8,t.gold));}
 // Front yard with a low wall and an open gate.
 function yard5(t){return sky(t,[1130,90])+cloud(230,90,.8)+cloud(760,60,.55)+P('M0 400Q300 330 640 380T1280 350V560H0Z','#8fd19a')+palm(1180,170,.95,'#2f8a5a')+palm(60,200,.8,'#2f8a5a')
