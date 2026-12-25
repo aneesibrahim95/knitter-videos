@@ -1,0 +1,84 @@
+Upload one video to YouTube Studio and SCHEDULE it. Work in my browser, where I am signed in. Do every step yourself, including picking the files.
+
+PUBLISH TIME
+Sunday 27 December 2026, 9:30 PM India time (GMT+5:30).
+Use "Schedule". Never choose "Public" or "Publish now", and do not set it as a Premiere.
+
+FILES (in C:\Users\anees\Desktop\Youtube project\videos\pravasi-05\upload\)
+- Video: 1_video.mp4 (about 149 MB, 7 min 44 s)
+- Thumbnail: 2_thumbnail.jpg
+- Captions: 3_captions_ml.srt
+
+RULES
+- Copy the Malayalam text exactly as written below. Do not translate, correct or shorten it.
+- Do not change any other video or any channel setting.
+- Do not answer the question about AI or altered content. Leave it blank and tell me. If Studio will not continue without an answer, stop and ask me.
+- Do not open another page in the Studio tab while the video is uploading.
+- If a file is missing, or something on screen does not match these steps, stop and ask me.
+
+STEPS
+1. Open studio.youtube.com. It may open on my personal channel. Click the profile picture, then "Switch account", and choose "Knitter" (@knitterchannel). Do not continue until Studio shows Knitter.
+2. In Content, check that no video with the title below exists already. If one does, stop and tell me.
+3. Click Create, then "Upload videos", and pick 1_video.mp4.
+4. Paste the title:
+
+പ്രവാസം നിർത്തി വന്ന ഭർത്താവിനോട് ഭാര്യ ചോദിച്ചു: ഇനി എന്നാ തിരിച്ചു പോകുന്നത്?
+
+5. Paste the description, which is everything between the two lines of equals signs:
+
+====================
+"ജോസേട്ടൻ ഇനി എന്നാ തിരിച്ചു പോകുന്നത്?" പതിനെട്ട് വർഷം കാത്തിരുന്ന ഭാര്യയാണ് അത് ചോദിച്ചത്. ജോസ് കേട്ടത് "നിങ്ങളെ ഇവിടെ വേണ്ട" എന്നാണ്. ലിസി ശരിക്കും പറഞ്ഞത് മറ്റൊന്നായിരുന്നു. പ്രവാസം നിർത്തി ഒരാൾ വീട്ടിലെത്തുമ്പോൾ ഭാര്യയുടെയും ഭർത്താവിന്റെയും ഉള്ളിൽ എന്താണ് നടക്കുന്നതെന്നും, രണ്ടുപേർക്കും ചെയ്യാവുന്ന നാല് കാര്യങ്ങളും ഈ വീഡിയോയിൽ കാണാം.
+
+ജോസും ലിസിയും അന്നയും സാങ്കൽപ്പിക കഥാപാത്രങ്ങളാണ്.
+
+00:00 ഇനി എന്നാ തിരിച്ചു പോകുന്നത്?
+00:33 ജോസ് വന്നിറങ്ങിയ ദിവസം
+01:40 വരാത്ത ബാങ്ക് മെസ്സേജ്
+02:24 എന്തുകൊണ്ട് ഇങ്ങനെ തോന്നുന്നു?
+03:14 വാതിലിന് പിന്നിൽ കേട്ടത്
+04:26 ആദ്യം ചോദിച്ചപ്പോൾ
+05:26 ഒന്ന്: വരുന്നതിന് മുമ്പ് ഉള്ള കാര്യം പറയാം
+05:57 രണ്ട്: ചോദ്യത്തിന് പകരം പേടി പറയാം
+06:14 മൂന്ന്: വീട്ടിൽ സ്ഥിരമായൊരു പണി
+06:29 നാല്: ജോലിക്കാര്യത്തിന് ആഴ്ചയിൽ ഒരു ദിവസം
+06:45 നോർക്കയുടെ സഹായം
+07:00 ആരോടും മിണ്ടാതെ മാറിയിരുന്നാൽ
+07:13 ഈ വീഡിയോ അയച്ചുകൊടുക്കാം
+
+നോർക്ക (ഇന്ത്യയിൽ നിന്ന്, ടോൾ ഫ്രീ): 1800 425 3939. ലോൺ കിട്ടുമോ എന്ന് തീരുമാനിക്കുന്നത് ബാങ്കാണ്.
+ടെലി മനസ്സ് (ഇന്ത്യയിൽ, രാത്രിയും പകലും): 14416.
+
+പ്രവാസം നിർത്തി നാട്ടിൽ വന്നപ്പോൾ നിങ്ങൾക്ക് ഏറ്റവും ബുദ്ധിമുട്ടായി തോന്നിയത് എന്താണ്? കമന്റിൽ എഴുതൂ.
+
+പഠനങ്ങൾ:
+- Murshidabad study of 330 Gulf returnees, West Bengal (IIPS)
+- Ramirez Gallego, Rajan and Bedi: Kerala survey 2016, wives of returned migrants
+- Knobloch et al. (2016): 118 US military couples after deployment
+- Kerala Migration Survey 2023
+- Australian HILDA study: a partner's job loss and mental health
+
+ഈ നാല് കാര്യങ്ങൾ തിരിച്ചെത്തിയ പ്രവാസി കുടുംബങ്ങളിൽ നേരിട്ട് പരീക്ഷിച്ച പഠനം ഞങ്ങൾ കണ്ടിട്ടില്ല.
+
+#Malayalam #Pravasi #Gulf #Marriage #Relationships
+====================
+
+6. Thumbnail: upload 2_thumbnail.jpg. Check that the preview shows a crying man in a violet checked shirt in a bright cream room, with a blue suitcase and his wife on the right, not an automatic frame from the video.
+7. Playlist: tick "കേരളത്തിലെ വിവാഹം: കണക്കുകളിലൂടെ | Kerala Marriage, Data Explained".
+8. Audience: "No, it's not made for kids". No age restriction.
+9. Click "Show more". Paste these tags:
+
+പ്രവാസി, പ്രവാസി ദാമ്പത്യം, പ്രവാസം നിർത്തി, തിരിച്ചുവന്ന പ്രവാസി, പ്രവാസിയുടെ ഭാര്യ, ഗൾഫ് മലയാളി, നോർക്ക, നോർക്ക ലോൺ, ദാമ്പത്യം, pravasi malayalam, gulf return malayalam, norka loan, gulf wife, malayalam relationship, malayalam psychology
+
+Set the video language to Malayalam. Leave the other settings as they are.
+10. Video elements, subtitles: upload 3_captions_ml.srt as a file "with timing", language Malayalam. Save.
+11. Video elements, end screen: add one video element set to "Best for viewer" and one Subscribe element. Both start at 7:38 and stay to the end of the video. Do not cover a face or text. Save.
+12. Checks: wait for them to finish. If any copyright or other issue appears, stop and tell me.
+13. Visibility: choose "Schedule". Set 27 December 2026, 9:30 PM. Check that the time zone shown is India (GMT+5:30). Then click "Schedule".
+
+CHECK AT THE END
+Open Content and confirm that the video shows "Scheduled", then open it and confirm the date, time, title, thumbnail, playlist, Malayalam captions and end screen.
+Then tell me:
+- the video link
+- the exact scheduled date, time and time zone
+- anything you skipped or could not do
+- that the AI question is still waiting for me
