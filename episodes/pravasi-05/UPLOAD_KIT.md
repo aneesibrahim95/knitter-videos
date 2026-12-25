@@ -1,6 +1,6 @@
 # Pravasi 05 upload kit (Knitter), FINAL
 
-Schedule: Sunday 27 December 2026, 9:30 PM IST, asked for by Anees on 25 Dec. Upload is done with `CHATGPT_SCHEDULE_PROMPT.txt`. Not confirmed as scheduled yet.
+Schedule: Sunday 27 December 2026, 9:30 PM IST, asked for by Anees on 25 Dec. Upload is done with `CHATGPT_SCHEDULE_PROMPT.txt`. Scheduled and checked in Studio: https://youtu.be/Pp0BDHYmSvc
 
 ## Title
 പ്രവാസം നിർത്തി വന്ന ഭർത്താവിനോട് ഭാര്യ ചോദിച്ചു: ഇനി എന്നാ തിരിച്ചു പോകുന്നത്?
