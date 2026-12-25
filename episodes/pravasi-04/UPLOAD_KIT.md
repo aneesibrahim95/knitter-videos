@@ -6,7 +6,7 @@ Chapter times match the recorded voice; redo them if a line is redone. Do not up
 ഗൾഫിൽ നിന്ന് അയക്കുന്ന പൈസ ആരുടെ കയ്യിൽ? ഭാര്യയുടെയോ അമ്മയുടെയോ?
 
 ## Files
-`pravasi-04_full_v1.mp4`, `pravasi-04_ml.srt`, `thumb_A` (awaiting approval). Thumbnail source: `art/thumb.js`.
+`pravasi-04_full_v1.mp4`, `pravasi-04_ml.srt`, `thumb_B` (evening room; awaiting approval; A, flat green, was turned down). Thumbnail source: `art/thumb.js`.
 
 ## Description
 "ഉമ്മാ, മോളുടെ ചുമയ്ക്ക് മരുന്ന് വാങ്ങണം. ഒരു മുന്നൂറ് രൂപ തരുമോ?" ഭർത്താവ് ഗൾഫിൽ നിന്ന് മാസം ഇരുപത്തയ്യായിരം അയക്കുന്നുണ്ട്, എന്നിട്ടും നസീറയ്ക്ക് ഇങ്ങനെ ചോദിക്കേണ്ടിവരുന്നു. ആരും മോശക്കാരല്ലാത്ത ഒരു വീട്ടിൽ ഇത് എങ്ങനെ സംഭവിക്കുന്നു എന്നും, ആരെയും വേദനിപ്പിക്കാതെ അത് മാറ്റാൻ ചെയ്യാവുന്ന നാല് കാര്യങ്ങളും ഈ വീഡിയോയിൽ കാണാം.
