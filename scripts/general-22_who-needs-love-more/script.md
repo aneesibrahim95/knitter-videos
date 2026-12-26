@@ -14,12 +14,13 @@ Bold marks the word to stress, only where the wrong stress would change the mean
 
 | ID | Who | Tone | Line | Cue |
 |---|---|---|---|---|
-| h_01 | N | - | പിരിഞ്ഞ ദിവസം കരഞ്ഞത് നീതുവാണ്, വിവേക് ചിരിച്ചുകൊണ്ട് കൈ വീശി. | First line, straight in. Two pictures: her tears, his smile. Leave a beat after it. |
-| h_02 | N | quietly | പക്ഷേ എട്ട് മാസം കഴിഞ്ഞിട്ടും, പഴയ ചാറ്റ് ഡിലീറ്റ് ചെയ്യാൻ പറ്റാത്തത് **വിവേകിനാണ്**. | The turn. Take your time. |
-| h_03 | N | - | ഒരു ദിവസം വൈകുന്നേരം, വർഷങ്ങളായി കാത്തിരുന്ന ഒരു സന്തോഷവാർത്ത വിവേകിന് കിട്ടി. |  |
-| h_04 | N | softly | അത് ആരോടെങ്കിലും പറയാൻ ഫോൺ എടുത്തപ്പോൾ, വിരൽ അറിയാതെ ചെന്നത് നീതുവിന്റെ പേരിലേക്കാണ്. | Happy news and nobody to give it to. Do not make it sad, just say it. |
-| h_05 | N | gently | എന്ത് വിശേഷം ഉണ്ടായാലും ആദ്യം വിളിക്കാൻ തോന്നുന്ന ഒരാൾ നമുക്കും ഉണ്ടാവാറില്ലേ? | To the viewer, like a friend. Give them time to think of a name. |
-| h_06 | N | curious | അങ്ങനെയൊരാൾ പോയാൽ കൂടുതൽ തളരുന്നത് ആരാണ്, ആണോ പെണ്ണോ? | The question the whole video answers. No teasing. |
+| h_01 | വിവേക് (മെസ്സേജ്) | excited | എനിക്ക് കിട്ടിയെടീ! | A burst of joy. He is typing it, almost saying it out loud. The viewer should smile first. |
+| h_02 | N | - | ജീവിതത്തിലെ ഏറ്റവും വലിയ സന്തോഷവാർത്ത വിവേക് ആദ്യം ടൈപ്പ് ചെയ്തത്, പിരിഞ്ഞുപോയ **കാമുകിക്കാണ്**. | Start light, then the last word changes everything. Leave a beat after it. |
+| h_03 | N | quietly | പക്ഷേ സെൻഡ് ബട്ടണിന്റെ മുകളിൽ എത്തിയപ്പോൾ അവന്റെ വിരൽ നിന്നു. | Stop here. Do not tell whether he sends it. |
+| h_04 | N | - | എട്ട് മാസം മുമ്പ് പിരിഞ്ഞ ദിവസം കരഞ്ഞത് **അവളാണ്**, അവൻ ചിരിച്ചുകൊണ്ട് പറഞ്ഞത് ഇത്രമാത്രം. | Plain. The surprise is in the next line. |
+| h_05 | വിവേക് | casual | എനിക്ക് കുഴപ്പമൊന്നുമില്ല. | Too light. He is hiding it. This is the line on the thumbnail. |
+| h_06 | N | curious | കരഞ്ഞ ആൾ പതുക്കെ മുന്നോട്ട് പോയിട്ടും, ചിരിച്ച ആൾ ഇപ്പോഴും അവിടെത്തന്നെ നിന്നുപോയത് എന്തുകൊണ്ടാണ്? | The puzzle. Ask it as if you really want to know. |
+| h_07 | N | curious | ശരിക്കും സ്നേഹം കൂടുതൽ വേണ്ടത് ആണിനോ പെണ്ണിനോ? | The question the whole video answers. No teasing. |
 
 ## 2. Eight months earlier (the single reset)
 

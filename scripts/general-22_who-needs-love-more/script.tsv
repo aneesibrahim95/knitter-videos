@@ -1,10 +1,11 @@
 id	who	tone	stress	pause	cue	text
-h_01	N	-	-	1.1	First line, straight in. Two pictures: her tears, his smile. Leave a beat after it.	പിരിഞ്ഞ ദിവസം കരഞ്ഞത് നീതുവാണ്, വിവേക് ചിരിച്ചുകൊണ്ട് കൈ വീശി.
-h_02	N	quietly	വിവേകിനാണ്	1.4	The turn. Take your time.	പക്ഷേ എട്ട് മാസം കഴിഞ്ഞിട്ടും, പഴയ ചാറ്റ് ഡിലീറ്റ് ചെയ്യാൻ പറ്റാത്തത് വിവേകിനാണ്.
-h_03	N	-	-	0.8		ഒരു ദിവസം വൈകുന്നേരം, വർഷങ്ങളായി കാത്തിരുന്ന ഒരു സന്തോഷവാർത്ത വിവേകിന് കിട്ടി.
-h_04	N	softly	-	1.4	Happy news and nobody to give it to. Do not make it sad, just say it.	അത് ആരോടെങ്കിലും പറയാൻ ഫോൺ എടുത്തപ്പോൾ, വിരൽ അറിയാതെ ചെന്നത് നീതുവിന്റെ പേരിലേക്കാണ്.
-h_05	N	gently	-	1.3	To the viewer, like a friend. Give them time to think of a name.	എന്ത് വിശേഷം ഉണ്ടായാലും ആദ്യം വിളിക്കാൻ തോന്നുന്ന ഒരാൾ നമുക്കും ഉണ്ടാവാറില്ലേ?
-h_06	N	curious	-	1.9	The question the whole video answers. No teasing.	അങ്ങനെയൊരാൾ പോയാൽ കൂടുതൽ തളരുന്നത് ആരാണ്, ആണോ പെണ്ണോ?
+h_01	വിവേക് (മെസ്സേജ്)	excited	-	0.9	A burst of joy. He is typing it, almost saying it out loud. The viewer should smile first.	എനിക്ക് കിട്ടിയെടീ!
+h_02	N	-	കാമുകിക്കാണ്	1.3	Start light, then the last word changes everything. Leave a beat after it.	ജീവിതത്തിലെ ഏറ്റവും വലിയ സന്തോഷവാർത്ത വിവേക് ആദ്യം ടൈപ്പ് ചെയ്തത്, പിരിഞ്ഞുപോയ കാമുകിക്കാണ്.
+h_03	N	quietly	-	1.4	Stop here. Do not tell whether he sends it.	പക്ഷേ സെൻഡ് ബട്ടണിന്റെ മുകളിൽ എത്തിയപ്പോൾ അവന്റെ വിരൽ നിന്നു.
+h_04	N	-	അവളാണ്	0.85	Plain. The surprise is in the next line.	എട്ട് മാസം മുമ്പ് പിരിഞ്ഞ ദിവസം കരഞ്ഞത് അവളാണ്, അവൻ ചിരിച്ചുകൊണ്ട് പറഞ്ഞത് ഇത്രമാത്രം.
+h_05	വിവേക്	casual	-	1.4	Too light. He is hiding it. This is the line on the thumbnail.	എനിക്ക് കുഴപ്പമൊന്നുമില്ല.
+h_06	N	curious	-	1.3	The puzzle. Ask it as if you really want to know.	കരഞ്ഞ ആൾ പതുക്കെ മുന്നോട്ട് പോയിട്ടും, ചിരിച്ച ആൾ ഇപ്പോഴും അവിടെത്തന്നെ നിന്നുപോയത് എന്തുകൊണ്ടാണ്?
+h_07	N	curious	-	1.9	The question the whole video answers. No teasing.	ശരിക്കും സ്നേഹം കൂടുതൽ വേണ്ടത് ആണിനോ പെണ്ണിനോ?
 d_01	N	-	-	0.9	Clear step back in time. Slow and settled.	എട്ട് മാസം മുമ്പുള്ള ഒരു രാത്രി, തൃശ്ശൂർ റെയിൽവേ സ്റ്റേഷൻ.
 d_02	N	-	-	0.85		പ്ലാറ്റ്‌ഫോമിലെ ഒരു ബെഞ്ചിൽ നീതുവും വിവേകും ഇരിക്കുന്നുണ്ട്, ട്രെയിൻ വരാൻ ഇനി പത്ത് മിനിറ്റേയുള്ളൂ.
 d_03	N	warmly	-	0.8		നാല് വർഷമായി അവർ സ്നേഹത്തിലായിരുന്നു.
