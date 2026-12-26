@@ -60,6 +60,15 @@ k4f(){const {SD:D,ash,aArm,sroom}=Q.k4,at=s=>G(985,310,1.4,`<g transform="scale(
  +lit(at(aArm(D,[140,215],[172,420],[222,226],1)),'qrkf')
  +lit(at(ash(D,{age:2,look:[6,9],lid:.3,brow:-1.1,mouth:-5,nod:10})),'qrkf')
  +T(30,152,'23 വർഷം ഗൾഫിൽ',fit('23 വർഷം ഗൾഫിൽ',740),'#fff')+T(30,310,'പൈസ എവിടെ?',fit('പൈസ എവിടെ?',740),'#ffe04a')},
+// He hides the slip while his wife watches from the lit door (h_04, t_01, t_06). The amount stays under his hand.
+k4g(){const {HD:D,HN4:N,ash,aArm,shoStand,hroom}=Q.k4,at=s=>G(400,318,1.36,`<g transform="scale(-1 1)">${s}</g>`);
+ return `<defs>${WHITE}${rim('qrkg',1,.2,'#ffb84a','#fff3cf',.9)}${rim('qrkw',-1,.2,'#ffb84a','#fff3cf',.6)}${ln('qdr',0,330,0,720,[0,'#ffe6a8'],[1,'#ffb45a'])}${pt('qgg',1010,500,470,[0,'#ffcf7a',.75],[.5,'#ffa84a',.2],[1,'#ffa84a',0])}${ln('qsg',90,0,560,60,[0,'#8f90c8'],[.7,'#ffffff'],[1,'#ffffff'])}${ln('qtg',0,0,0,330,[0,'#0a1830',.7],[1,'#0a1830',0])}</defs>`
+ +soft(hroom(N,{win:-400}))+R(886,300,250,430,'#4a2a1c',6)+R(904,318,214,420,'url(#qdr)')+all('qgg','style="mix-blend-mode:screen"')+all('qtg')
+ +`<clipPath id="qcd"><path d="M904 318H1118V720H904Z"/></clipPath><g clip-path="url(#qcd)">${G(1012,440,.6,`<g transform="scale(-1 1)">${shoStand(D,{age:2,look:[9,0],lid:.12,brow:-.5,mouth:-3})}</g>`)}</g>`
+ +lit(at(ash(D,{age:2,look:[-19,1],lid:.04,brow:-1,mouth:-4,nod:3})),'qrkg',[['qsg','multiply',.5]])
+ +G(170,560,1.12,`<g filter="url(#b12)" opacity=".5">${R(-86,-120,190,260,'#02060a')}</g>`+P('M-94 -132L92 -138L98 160H-90Z','#fffef8')+rep(3,i=>R(-70,-104+i*28,[136,98,118][i],11,'#c4cbd9',3))+T(-72,22,'ബാക്കി',fit('ബാക്കി',142),'#23306b','start','')+T(-72,84,'₹',52,'#c22f2f','start',''),-7)
+ +lit(at(aArm(D,[40,560],[104,440],[146,236],1)),'qrkg')
+ +T(610,128,'“ഭാര്യ ഇത്',fit('“ഭാര്യ ഇത്',420),'#fff')+T(610,262,'അറിയരുത്!”',fit('അറിയരുത്!”',620),'#ffe04a')},
 k4(){const {SD:D,ash,aArm,sroom}=Q.k4,at=s=>G(1040,300,1.32,`<g transform="scale(-1 1)">${s}</g>`);
  return `<defs>${WHITE}${rim('qrimk',.3,1,'#ffb45a','#fff3cf',.7)}${ln('qshk',860,0,1240,120,[0,'#ffffff'],[.6,'#ffffff'],[1,'#9a86a8'])}${ln('qtxk',0,0,1280,0,[0,'#0b3f58',.88],[.6,'#0e5a6c',.62],[1,'#ffb45a',.22])}</defs>`
  +soft(sroom(D,{win:1,bunk:0}))+all('qtxk')
