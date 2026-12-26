@@ -1,0 +1,21 @@
+// node cover.cjs <spec.json> <out> <scale> [ids]
+const fs=require('fs'),path=require('path');const B=process.env.KIT;const {chromium}=require('playwright');
+const src=fs.readFileSync(B+'/render.cjs','utf8');
+const mk=src.slice(src.indexOf('const B ='),src.indexOf('async function open')).replace('__dirname',JSON.stringify(B));
+const page=new Function('fs','path',mk+';return page')(fs,path);
+(async()=>{const [spec,out,scale,only]=process.argv.slice(2);const S=JSON.parse(fs.readFileSync(spec));fs.mkdirSync(out,{recursive:true});
+const br=await chromium.launch();const ids=(only?only.split(','):Object.keys(S));
+const job=async id=>{const [t,k,x,y,lines,o={}]=S[id];const pg=await br.newPage({viewport:{width:1080,height:1920},deviceScaleFactor:+scale});
+await pg.setContent(page(id));await pg.waitForFunction(()=>window.KNITTER&&KNITTER.ready);
+await pg.evaluate(({t,k,x,y,lines,o})=>{KNITTER.frame(t,false);const s=document.getElementById('stage');const d=s.querySelector('defs');const body=[...s.childNodes].filter(n=>n!==d);
+const G=document.createElementNS('http://www.w3.org/2000/svg','g');body.forEach(n=>G.appendChild(n));
+const tx=Math.min(0,Math.max(1080-1080*k,540-x*k)),ty=Math.min(0,Math.max(1920-1920*k,860-y*k));G.setAttribute('transform',`translate(${tx} ${ty}) scale(${k})`);s.appendChild(G);
+const top=o.top,max=930;const sizes=lines.map(l=>Math.min(o.size||168,100*max/K.width(l,100)));const small=o.small||.8;
+const key=o.key??lines.length-1;const fs2=sizes.map((z,i)=>i===key?z:Math.min(z,Math.max(...sizes)*small,132));
+const gap=1.32;let H=fs2.reduce((a,z)=>a+z*gap,0);let yy=top?(o.y||300):(o.y||1610)-H;
+d.innerHTML+=`<linearGradient id="cv" x2="0" y2="1">${top?'<stop stop-color="#0c0826" stop-opacity=".92"/><stop offset=".6" stop-color="#0c0826" stop-opacity=".7"/><stop offset="1" stop-color="#0c0826" stop-opacity="0"/>':'<stop stop-color="#0c0826" stop-opacity="0"/><stop offset=".3" stop-color="#0c0826" stop-opacity=".66"/><stop offset="1" stop-color="#0c0826" stop-opacity=".84"/>'}</linearGradient><filter id="sh" x="-20%" y="-30%" width="140%" height="170%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#050214" flood-opacity=".85"/></filter>`;
+let h=top?K.r(0,0,1080,yy+H+260,'url(#cv)'):K.r(0,yy-170,1080,1920-yy+170,'url(#cv)');
+h+='<g filter="url(#sh)">';lines.forEach((l,i)=>{yy+=fs2[i]*gap;h+=K.text(540,yy-fs2[i]*.34,l,fs2[i],i===key?'#ffd54a':'#ffffff')});h+='</g>';
+const w=document.createElementNS('http://www.w3.org/2000/svg','g');w.innerHTML=h;s.appendChild(w);},{t,k,x,y,lines,o});
+await pg.screenshot({path:`${out}/${id}.png`});await pg.close()};
+const q=[...ids];await Promise.all([0,1,2,3].map(async()=>{while(q.length)await job(q.shift())}));await br.close()})().catch(e=>{console.error(e);process.exit(1)});
