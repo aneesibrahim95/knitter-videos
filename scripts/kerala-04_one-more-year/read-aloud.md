@@ -4,7 +4,7 @@
 
 - **Title:** 23 വർഷം ഗൾഫിൽ ജോലി ചെയ്തിട്ടും ബാക്കി 40,000 രൂപ. ആ പൈസ എവിടെപ്പോയി?
 - **Thumbnail words:** "ഒരു വർഷം കൂടി..." with "ബാക്കി ₹40,000"
-- **Length:** about 8 minutes, estimated from NRI video 4
+- **Length:** about 7.5 minutes, estimated from NRI video 4
 - **People:** Ashokan (33, then 56), an electrician from Vadakara who worked in Sharjah; his wife Shobha; Babu, a relative; Vishnu (26), who takes over his room; a neighbour. All are invented.
 
 Bold marks the word to stress, only where the wrong stress would change the meaning. The last column is direction for the voice and is never spoken. N is the narrator.
@@ -37,6 +37,8 @@ Bold marks the word to stress, only where the wrong stress would change the mean
 | d_09 | N | ആ സമയത്താണ് തൊട്ടടുത്ത പറമ്പിൽ ഒരു രണ്ടുനില വീട് വന്നത്, അതോടെ കാണുന്നവരെല്ലാം അശോകനോട് ഒരേ കാര്യം ചോദിച്ചു. |  |
 | d_10 | അയൽക്കാരൻ | ഇത്രയും കാലം ഗൾഫിൽ നിന്നിട്ട് മുകളിലൊരു നില എടുത്തില്ലേ അശോകാ? | Casual. Friendly. He thinks he is making conversation. |
 | d_11 | അശോകൻ | ഒരു വർഷം കൂടി ശോഭേ. ആ നില കൂടി തീർന്നാൽ ഞാനിങ്ങ് പോരും. | Gently. He is asking for permission, not announcing. He believes it is only one year. |
+| d_12 | N | ഇളയ മകൾ അമ്മുവിന് അന്ന് ഏഴ് വയസ്സാണ്. അച്ഛൻ തിരിച്ചുവരുന്ന മാസം അവൾ വീട്ടിലെ കലണ്ടറിൽ വട്ടമിട്ടുവെച്ചിരുന്നു. | Softly, then normal. A child comes into the room. Light, not sad yet. |
+| d_13 | അമ്മു (7) | അപ്പോ ഞാനിത് മായ്ക്കണോ അച്ഛാ? | Gently. Innocent. She is only asking what to do with the circle. Leave the silence after it. |
 
 ## 3. One more year
 
@@ -45,10 +47,12 @@ Bold marks the word to stress, only where the wrong stress would change the mean
 | l_01 | N | ആ ഒരു വർഷം **നാല്** വർഷമായി, എട്ട് ലക്ഷം രൂപ മുകളിലത്തെ നിലയ്ക്ക് ചെലവായി. |  |
 | l_02 | N | അത് കഴിഞ്ഞപ്പോൾ പെങ്ങളുടെ മോളുടെ കല്യാണം വന്നു, പിന്നെ അനിയന് ഒരു കട തുടങ്ങാൻ പൈസ വേണ്ടിവന്നു. | One need after another. Do not blame anybody. |
 | l_03 | അശോകൻ (ചിന്ത) | ഇല്ലെന്ന് പറഞ്ഞാൽ, ഗൾഫിൽ പോയപ്പോൾ ഞാൻ ആളാകെ മാറിപ്പോയെന്ന് അവർ വിചാരിക്കില്ലേ? | Worried and quietly. He is afraid of being called proud. |
-| l_04 | N | അതുകൊണ്ട് കയ്യിൽ ഇല്ലാത്തപ്പോൾ കടം വാങ്ങിയിട്ടാണെങ്കിലും അശോകൻ കൊടുത്തു, അത് കടം വാങ്ങിയതാണെന്ന് ആരോടും പറഞ്ഞില്ല. |  |
 | l_05 | N | പിന്നെ മക്കളുടെ പഠിപ്പ്, ഓരോരുത്തരുടെയും കല്യാണം, ഓരോന്ന് കഴിയുമ്പോഴും അശോകൻ ശോഭയോട് ഒരേ കാര്യം പറഞ്ഞു. |  |
 | l_06 | അശോകൻ | ഒരു വർഷം കൂടി. | Tired. The same words, years older. No energy left in them. |
 | l_07 | N | ഇനി പോരുകയല്ലേ എന്ന് ഓരോ ലീവിനും ശോഭ ചോദിക്കുമായിരുന്നു, പതിനഞ്ച് വർഷം കഴിഞ്ഞപ്പോൾ അവൾ അത് ചോദിക്കാതെയായി. | Softly. The saddest change in the story. Quiet. |
+| l_13 | N | അമ്മുവിന്റെ കല്യാണത്തലേന്ന് അശോകൻ അവൾക്കൊരു മാല കൊടുത്തു. |  |
+| l_14 | അമ്മു | എനിക്കിതൊന്നും വേണ്ടായിരുന്നു അച്ഛാ. അച്ഛൻ ഇവിടെ ഉണ്ടായാൽ മതിയായിരുന്നു. | Softly. No complaint. She says it because he is leaving again. |
+| l_15 | N | കല്യാണം കഴിഞ്ഞ് പത്താം ദിവസം, അശോകൻ വീണ്ടും ഷാർജയിലേക്ക് പോയി. | Quietly. Plain. Do not explain it. |
 | l_08 | N | അമ്പത്തിയാറാം വയസ്സിൽ, ഒരു കെട്ടിടത്തിലെ ഏണിയിൽ നിൽക്കുമ്പോൾ അശോകന് തലചുറ്റി. |  |
 | l_09 | N | ബിപി വളരെ കൂടുതലാണ്, ഇനി ഉയരത്തിൽ കയറിയുള്ള ജോലി വേണ്ടെന്ന് ഡോക്ടർ പറഞ്ഞു. |  |
 | l_10 | N | നാട്ടിലേക്ക് പോരുന്ന ദിവസം, ആ ആണിയിൽ നിന്ന് അശോകൻ ഇരുപത്തിമൂന്ന് കലണ്ടറുകൾ ഒരുമിച്ച് താഴെയിറക്കി. | Quietly. Slow. Feel the weight of them. |
@@ -62,12 +66,7 @@ Bold marks the word to stress, only where the wrong stress would change the mean
 | w_01 | N | അശോകൻ എടുത്ത തീരുമാനങ്ങളിൽ ഏതാണ് തെറ്റിപ്പോയത്? | Curious. What the viewer is asking. |
 | w_02 | N | വീടും, മക്കളുടെ കല്യാണവും, ബന്ധുക്കളെ സഹായിച്ചതും, **ഓരോന്നായി** നോക്കിയാൽ എല്ലാം സ്നേഹം കൊണ്ട് ചെയ്തതാണ്. | Gently. No blame. |
 | w_03 | N | പക്ഷേ പന്തുമായി അടുത്തെത്തുമ്പോഴേക്കും ഗോൾപോസ്റ്റ് പിന്നോട്ട് മാറ്റിവെക്കുന്ന ഒരു കളി പോലെയായിരുന്നു അത്. | Easy picture, everyday voice. |
-| w_04 | N | സ്വിറ്റ്സർലൻഡിലെ ഒരു പഠനത്തിൽ, വരുമാനം കൂടുതലുള്ളവർക്ക് ജീവിക്കാൻ **മതിയെന്ന്** തോന്നുന്ന തുകയും കൂടുതലായിരുന്നു. |  |
-| w_05 | N | അതായത് കയ്യിൽ വരുന്ന പൈസ കൂടുമ്പോൾ, ഇത്ര മതി എന്ന നമ്മുടെ കണക്കും അറിയാതെ കൂടെ വളരാം. | Gently. Slow. This is the idea to take home. |
-| w_06 | N | ഇത് മലയാളിയുടെ മാത്രം കാര്യമല്ല, കുറച്ചു കാലത്തേക്ക് മാത്രമെന്ന് വിചാരിച്ച് ജർമ്മനിയിലേക്ക് പോയവരിൽ പകുതിയിലധികം പേരും പിന്നെ അവിടെ സ്ഥിരതാമസമായി. |  |
-| w_07 | N | പക്ഷേ ഗൾഫിൽ ജോലിയില്ലാതെ അങ്ങനെ സ്ഥിരമായി താമസിക്കാൻ മിക്കവർക്കും പറ്റില്ല, ഒരു ദിവസം തിരിച്ചു വരേണ്ടി വരും. | The difference for a Gulf family. |
 | w_08 | N | പ്രവാസം നിർത്തി കേരളത്തിൽ തിരിച്ചെത്തിയവരോട് കാരണം ചോദിച്ച സർവേയിൽ, വിചാരിച്ച ലക്ഷ്യം നേടിയിട്ട് വന്നവർ നൂറിൽ **അഞ്ച്** പേർ പോലുമില്ല. | Let the number land. |
-| w_09 | N | ജോലി പോയതും, ശമ്പളം കുറവായതും, അസുഖം വന്നതുമൊക്കെയാണ് അതിലും എത്രയോ കൂടുതൽ പേർ പറഞ്ഞത്. |  |
 | w_10 | N | അശോകന്റെ ശമ്പളത്തിൽ വീടിന് ഒരു പങ്കുണ്ടായിരുന്നു, കല്യാണത്തിന് ഒരു പങ്കുണ്ടായിരുന്നു, ബന്ധുക്കൾക്കും ഒരു പങ്കുണ്ടായിരുന്നു. |  |
 | w_11 | N | പക്ഷേ അശോകന് **തിരിച്ചുവരാൻ** വേണ്ടി ഒരു പങ്ക് ആരും മാറ്റിവെച്ചില്ല, അശോകനും അത് ഓർത്തില്ല. | Quietly. Say it simply and stop. |
 | w_12 | N | ആ മുകളിലത്തെ നിലയ്ക്ക് ശരിക്കും കൊടുത്ത വില എട്ട് ലക്ഷം രൂപയല്ല, അശോകന്റെ ജീവിതത്തിലെ **നാല്** വർഷമാണ്. | Softly. The line to remember. Quiet and even, leave it alone after. |
@@ -94,6 +93,8 @@ Bold marks the word to stress, only where the wrong stress would change the mean
 | p_01 | N | രണ്ട് മാസം കഴിഞ്ഞപ്പോൾ ആ നിലയിൽ ഒരു കുടുംബം താമസം തുടങ്ങി, മാസം എണ്ണായിരം രൂപ വാടക കിട്ടും. | Warmly. Lift it. |
 | p_02 | N | ഏണിയിൽ കയറാൻ പറ്റില്ലെങ്കിലും അശോകന് പണിയറിയാം, അയാൾ വീട്ടിലിരുന്ന് നാട്ടുകാരുടെ ഫാനും മിക്സിയും നന്നാക്കിക്കൊടുക്കാൻ തുടങ്ങി. |  |
 | p_03 | N | പോയ വർഷങ്ങൾ ഇതുകൊണ്ട് തിരിച്ചുകിട്ടില്ല, എന്നാലും ഓരോ മാസവും എങ്ങനെ കഴിയുമെന്ന പേടി കുറഞ്ഞു. | Honest. No magic. |
+| p_13 | N | അടുത്ത ഞായറാഴ്ച അമ്മു വന്നപ്പോൾ, വാതിൽ തുറന്നത് അശോകനാണ്. അകത്തുകയറിയ ഉടനെ അവൾ കലണ്ടറിൽ ആ ദിവസം വട്ടമിട്ടു. | Warmly. The door he never opened before. |
+| p_14 | അമ്മു | ഇനി ഇത് മായ്ക്കണ്ടല്ലോ, അല്ലേ അച്ഛാ? | Playful and softly. The same question from when she was seven, answered at last. Smiling, close to tears. |
 | p_04 | N | ആ സമയത്താണ് ബാബു വീണ്ടും പൈസ ചോദിച്ചു വന്നത്, ഇത്തവണ അശോകൻ ഉള്ള കാര്യം പറഞ്ഞു. |  |
 | p_05 | അശോകൻ | അമ്പതിനായിരം എന്റെ കയ്യിലില്ല ബാബൂ. ഒരു അയ്യായിരം ഞാൻ തരാം, അത് തിരിച്ചു തരണ്ട. | Gently. Calm. Compare it with his answer at the ATM. |
 | p_06 | ബാബു | അയ്യോ, ഞാനറിഞ്ഞില്ല അശോകേട്ടാ. ചോദിക്കുമ്പോഴൊക്കെ തന്നതുകൊണ്ട്, കയ്യിൽ ഇഷ്ടംപോലെ ഉണ്ടാവുമെന്ന് വിചാരിച്ചു. | Surprised, then regretful. He truly did not know. |
@@ -112,8 +113,6 @@ Bold marks the word to stress, only where the wrong stress would change the mean
 | g_02 | N | ഒന്നാമത്തേത്, തിരിച്ചുവരാൻ എത്ര രൂപ വേണമെന്നും ഏത് മാസം വരുമെന്നും രണ്ടുപേരും കൂടി എഴുതിവെക്കുക. |  |
 | g_03 | N | നാട്ടിൽ മാസം എത്ര ചെലവുണ്ട്, അതിൽ എത്ര നാട്ടിൽ നിന്ന് തന്നെ കണ്ടെത്താം, ബാക്കി എവിടെ നിന്ന് വരും, ഈ മൂന്ന് ചോദ്യങ്ങളിൽ നിന്ന് തുടങ്ങാം. | Three questions. Give each its own small space. |
 | g_04 | N | ഒരു മാസം ഉറപ്പിച്ച് പറയാൻ പറ്റുന്നില്ലെങ്കിൽ, ഓരോ ലീവിനും ഒരു വൈകുന്നേരം ഇത് സംസാരിക്കാൻ മാത്രം മാറ്റിവെക്കുക. | Gently. The easier step. |
-| g_05 | N | ദോഹയിൽ ജോലി ചെയ്യുന്നവരെ പൈസ കൈകാര്യം ചെയ്യുന്നതിനെക്കുറിച്ചുള്ള ഒരു ക്ലാസിന് വിളിച്ചപ്പോൾ, കേരളത്തിലുള്ള ഭാര്യയോട് ആലോചിച്ച് തീരുമാനമെടുക്കുന്നവർ കൂടി. |  |
-| g_06 | N | ആ പഠനത്തിൽ, ആദ്യം സമ്പാദ്യം **കുറവായിരുന്നവർക്ക്** ഒരു വർഷം കഴിഞ്ഞപ്പോൾ കൂടുതൽ സമ്പാദ്യമുണ്ടായിരുന്നു. |  |
 | g_07 | N | രണ്ടാമത്തേത്, തിരിച്ചുവരവിനായി മാത്രം വേറൊരു അക്കൗണ്ട്, ശമ്പളം കിട്ടിയാൽ വീട്ടിലേക്ക് അയക്കുന്നതിന് **മുമ്പ്** ചെറിയൊരു തുക അതിലിടുക. |  |
 | g_08 | N | ഇന്ത്യയിലെ നിർമാണത്തൊഴിലാളികളിൽ നടത്തിയ ഒരു പഠനത്തിൽ, മാറ്റിവെക്കുന്ന പൈസ രണ്ട് കവറിലാക്കിയവർ, ഒറ്റ കവറിലിട്ടവരേക്കാൾ കൂടുതൽ സമ്പാദിച്ചു. |  |
 | g_09 | N | മൂന്നാമത്തേത്, പുതിയൊരു ചെലവ് വരുമ്പോൾ എത്ര രൂപയാവുമെന്ന് മാത്രമല്ല, ഇതുകൂടി ചോദിക്കുക. |  |
@@ -140,14 +139,8 @@ Bold marks the word to stress, only where the wrong stress would change the mean
 
 | Lines | What we say | Source | Population and limits | Status |
 |---|---|---|---|---|
-| w_04, w_05 | People with a higher income also name a higher amount as "enough" | [Stutzer, 2004](https://wwz.unibas.ch/fileadmin/user_upload/wwz/00_Professuren/Stutzer_Politische_Oekonomie/Publications/Stutzer_Aspiration.pdf) | About 4,500 people in Switzerland, 1992 to 1994. Income 10% higher went with a "sufficient" amount about 4% higher. It mostly compares different people, so w_05 says "can grow" | Read through a summary of the paper |
-| w_06 | More than half of the migrants to Germany who planned a temporary stay ended up staying for good | [Kaufmann and others, 2025](https://research.ceu.edu/en/publications/why-do-migrants-stay-unexpectedly-misperceptions-and-implications/) | "The majority", in the abstract; no exact figure there. Germany lets many people settle; Gulf states mostly do not (w_07) | Verified from the abstract |
-| w_07 | Most Gulf residents cannot simply stay on without a job | General knowledge of the work-visa system | Long-term visas such as the UAE golden visa exist, so we say "most" | Recheck wording on upload day |
 | w_08 | Fewer than 5 in 100 returned emigrants gave "achieved my goal" as a reason | [Kerala Migration Survey 2023, published paper](https://gift.res.in/wp-content/uploads/2024/09/Kerala-Migration-Survey-Report-2023-Irudaya-Raj.pdf) | 4.4%. Returnees from every country, not only the Gulf. It is the reason they gave, so others may also have saved something | Verified |
-| w_09 | Many more said job loss, low pay or illness | [Kerala Migration Survey 2023, full report](https://iimad.org/wp-content/uploads/2024/06/KMS-2023-Report.pdf), Table 4.13 | 18.4%, 13.8% and 11.2%. The report is marked as a draft, so no figures are spoken. Other reasons: preferred to work in Kerala 16.1%, to retire 12.1% | Verified, draft table |
 | w_10, w_11, w_12 | Every need had a share except his return; the floor cost four years | None | Our reading of this invented story, never a study result | Inference |
-| g_05 | After a money class, more migrants and wives decided together | [Seshan and Yang, 2014](https://www.nber.org/papers/w19805.pdf) | 200 couples: husbands in Doha, wives in Kerala. Up by about 13 percentage points; weak statistical support (10% level). Only 41% of those invited came | Read through a summary of the paper |
-| g_06 | Those who had saved little had saved more later | Same study | About ₹96,000 more than the comparison group after 13 to 17 months. For the whole group the difference was not reliable, so we name only this group | Read through a summary of the paper |
 | g_08 | Savings split into two envelopes grew more than in one | [Soman and Cheema, 2011](https://www.russellsage.org/sites/default/files/u137/jmr-C-s014-s021-online.pdf) | 146 labourers' households in rural India, 14 weeks: ₹414 against ₹241. Cash in envelopes, not bank accounts | Read through a summary of the paper |
 | g_16 | A small pension for members of the Pravasi Welfare Fund who join before 60 | [Welfare Board membership page](https://pravasikerala.org/eng/index.php/membership); [December 2026 report on the fund](https://www.outlookmoney.com/retirement/retirementkeralam-pravasi-pension-scheme-to-continue-says-cm-vd-satheesan) | Ages 18 to 60. ₹350 a month abroad, ₹200 after returning, at least five years, minimum ₹3,500 or ₹3,000. The fund is short of money and the Chief Minister said in December 2026 that it will continue. That is why the line warns not to rely on it | Recheck on upload day; amounts go in the description only |
 | g_18 | Tele-MANAS 14416, day and night | [JIPMER page](https://jipmer.edu.in/Tele-MANAS) | For viewers in India. No proof that it works from the Gulf | Recheck on upload day |
