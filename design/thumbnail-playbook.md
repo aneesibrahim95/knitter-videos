@@ -204,6 +204,7 @@ Anees rejected the flat crying-face thumbnails of Pravasi 06, Pravasi 07 and Ker
 5. No outlines, bands, stickers or flat backgrounds.
 
 6. **Leave one question open** (Anees, 27 Dec 2026: "more interesting and should create curiosity"). Pick a line somebody says in the video that makes the viewer ask what, who or why, and don't show the answer. A cover that shows the whole story was not approved. Whether this raises clicks is untested.
+   **But the question must be clear without the story.** Quotes that need context ("ഇത് മായ്ക്കണോ, അച്ഛാ?", "അമ്പതിനായിരം കടം തരുമോ?") were "too confusing" (Anees, 27 Dec 2026). Say the situation, then ask one plain question.
 7. Clothes and age must match the exact scene shown, not only the character.
 
 Check each cover side by side with a frame of the video before delivery.

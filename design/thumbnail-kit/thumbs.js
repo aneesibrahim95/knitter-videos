@@ -52,6 +52,14 @@ k4e(){const {HD:D,ash,aArm,babu,atm}=Q.k4,at=s=>G(960,300,1.28,`<g transform="sc
  +lit(at(ash(D,{age:2,look:[-9,3],lid:.2,brow:-1.1,mouth:-4.5,nod:4})),'qrke')
  +lit(at(G(66,262,.72,`<g transform="scale(-1 1)">`+P('M-90 -130H90V120l-18 12l-18 -12l-18 12l-18 -12l-18 12l-18 -12l-18 12l-18 -12l-18 12l-18 -12Z','#fffef8')+rep(4,i=>R(-66,-104+i*26,[132,96,116,80][i],10,'#c4cbd9',3))+T(-66,44,'ബാക്കി',40,'#23306b','start','')+'</g>',-8)+aArm(D,[-140,262],[-60,420],[62,318],0)),'qrke')
  +all('qbk')+T(30,104,'“അമ്പതിനായിരം',fit('“അമ്പതിനായിരം',700),'#fff')+T(30,220,'കടം തരുമോ?”',fit('കടം തരുമോ?”',620),'#ffe04a')},
+// One man, an empty wallet, one plain question (h_08). Understood without knowing the story.
+k4f(){const {SD:D,ash,aArm,sroom}=Q.k4,at=s=>G(985,310,1.4,`<g transform="scale(-1 1)">${s}</g>`);
+ return `<defs>${WHITE}${rim('qrkf',.3,1,'#ffb45a','#fff3cf',.7)}${ln('qtf',0,0,1280,0,[0,'#0a3348',.95],[.55,'#0e5a6c',.8],[1,'#ffb45a',.25])}</defs>`
+ +soft(sroom(D,{win:-400,bunk:false}))+all('qtf')
+ +G(530,570,1.25,`<g transform="scale(1 .82)"><g filter="url(#b12)" opacity=".5">${R(-160,-80,330,180,'#02060a',16)}</g>`+P('M-160 -84Q-80 -104 0 -84Q80 -104 160 -84V84Q80 66 0 84Q-80 66 -160 84Z','#7a4326')+P('M-146 -68Q-76 -84 -8 -68V64Q-76 50 -146 64Z','#3d1f12')+P('M8 -68Q76 -84 146 -68V64Q76 50 8 64Z','#3d1f12')+G(76,-10,1,R(-52,-34,104,60,'#a9c4e8',4)+R(-46,-28,92,48,'none',3,'stroke="#4f73b5" stroke-width="3"')+T(0,-4,'₹100',22,'#23407e','middle',''),4)+P('M-146 0Q-76 -14 -8 0V64Q-76 50 -146 64Z','#a8623a')+P('M8 0Q76 -14 146 0V64Q76 50 8 64Z','#a8623a')+L('M-138 10Q-76 -4 -16 10M16 10Q76 -4 138 10','#e0a870',3,'stroke-dasharray="9 8"')+L('M0 -84V84','#5b2f1b',6)+'</g>',-5)
+ +lit(at(aArm(D,[140,215],[172,420],[222,226],1)),'qrkf')
+ +lit(at(ash(D,{age:2,look:[6,9],lid:.3,brow:-1.1,mouth:-5,nod:10})),'qrkf')
+ +T(30,152,'23 വർഷം ഗൾഫിൽ',fit('23 വർഷം ഗൾഫിൽ',740),'#fff')+T(30,310,'പൈസ എവിടെ?',fit('പൈസ എവിടെ?',740),'#ffe04a')},
 k4(){const {SD:D,ash,aArm,sroom}=Q.k4,at=s=>G(1040,300,1.32,`<g transform="scale(-1 1)">${s}</g>`);
  return `<defs>${WHITE}${rim('qrimk',.3,1,'#ffb45a','#fff3cf',.7)}${ln('qshk',860,0,1240,120,[0,'#ffffff'],[.6,'#ffffff'],[1,'#9a86a8'])}${ln('qtxk',0,0,1280,0,[0,'#0b3f58',.88],[.6,'#0e5a6c',.62],[1,'#ffb45a',.22])}</defs>`
  +soft(sroom(D,{win:1,bunk:0}))+all('qtxk')
