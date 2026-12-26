@@ -1,6 +1,6 @@
 # pravasi-07: the neighbours' eyes
 
-Look v2 (approved for this series with video 4). Status 25 Dec 2026: script and look approved by Anees. Full video v1 built, waiting for Anees's full watch. Not uploaded.
+Look v2 (approved for this series with video 4). Status 25 Dec 2026: script and look approved by Anees. Anees found v1 a bit rushed (26 Dec), so v2 has longer pauses, mostly around dialogue. Waiting for the verdict on v2. Not uploaded.
 
 - Script source: `scripts/pravasi-07_neighbours-eyes/script.tsv`; rebuild with `build/build_script.py`.
 - Art: `art/cast.js` (people), `art/sets.js` (places and the 15 still boards). It reuses the helpers of episodes pravasi-01 to pravasi-06.
@@ -16,4 +16,4 @@ Build, in order (cloud only). S = `pravasi-07_neighbours-eyes`:
 3. `python episodes/pravasi-07/sfx.py <voice dir>` writes the effects and the mix; `python episodes/pravasi-01/captions.py <timings.json> <out.srt> S` writes the captions.
 4. Join frames and `mix.wav` with ffmpeg. Thumbnail: `node episodes/pravasi-07/art/thumb.cjs <out dir>`.
 
-Voice: 113 clips, one take each, no tone tags. Raw takes and timings are in the project files, `voice/raw-final`.
+Voice: 113 clips, one take each, no tone tags. Raw takes and timings are in the project files, `voice/raw-final` (`timings_v2.json` belongs to video v2). Keep `speeds.json` next to the takes: it plays t_07b at 1.05x instead of 1.25x.
