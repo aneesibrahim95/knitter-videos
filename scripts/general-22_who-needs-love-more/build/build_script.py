@@ -1,0 +1,29 @@
+"""Edit script.tsv, then run this. It writes the voice files (see tools/voice-cues/build_cues.py),
+script.md (with ids and tones) and read-aloud.md (the version Anees reads)."""
+import sys
+from pathlib import Path
+D = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(D.parents[1] / 'tools/voice-cues'))
+from build_cues import build
+rows, clips = build(D)
+S = [('h', '1. The question (cold open)'), ('d', '2. Eight months earlier (the single reset)'), ('l', '3. Who each of them had'), ('w', '4. Who needs love more?'),
+     ('t', '5. The evening of the good news'), ('p', '6. What changed'), ('g', '7. For the viewer: three things'), ('e', '8. Close')]
+def bold(r):
+    t, at = r['text'], 0
+    for w in r['stress'].split('/'):
+        if w == '-': continue
+        i = t.index(w, at); t = t[:i] + f'**{w}**' + t[i + len(w):]; at = i + len(w) + 4
+    return t
+def sound(r):
+    tone = '' if r['tone'] == '-' else ', then '.join('normal' if x == '-' else x.replace('+', ' and ') for x in r['tone'].split('/')).capitalize() + '.'
+    return (tone + ' ' + r['cue']).strip()
+chars = sum(len(c['spoken']) for c in clips)
+# Pravasi 07 v2: 7,815 spoken characters ran 8:33 with its pauses.
+minutes = 8.55 * chars / 7815
+intro = (D / 'intro.md').read_text(encoding='utf-8').replace('LENGTH', f'{round(minutes * 2) / 2:g}')
+claims = (D / 'claims.md').read_text(encoding='utf-8')
+def doc(head, line):
+    return intro + ''.join(f'\n## {t}\n\n{head}\n' + ''.join(line(r) for r in rows if r['id'].startswith(k + '_')) for k, t in S) + '\n' + claims
+(D / 'script.md').write_text(doc('| ID | Who | Tone | Line | Cue |\n|---|---|---|---|---|', lambda r: f"| {r['id']} | {r['who']} | {r['tone']} | {bold(r)} | {r['cue']} |\n"), encoding='utf-8')
+(D / 'read-aloud.md').write_text(doc('| No. | Who | Line | How it should sound |\n|-----|-------|-----------------------------|-----------------|', lambda r: f"| {r['id']} | {r['who']} | {bold(r)} | {sound(r)} |\n"), encoding='utf-8')
+print(f'{chars} spoken characters, about {minutes:.1f} min, about {chars / 2:.0f} credits without tone tags')
