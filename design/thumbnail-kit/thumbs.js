@@ -4,15 +4,15 @@
 const series=()=>T(640,694,'പ്രവാസി ദാമ്പത്യം',fit('പ്രവാസി ദാമ്പത്യം',700),'url(#gold)','middle');
 const all=(id,x='')=>R(0,0,1280,720,`url(#${id})`,0,x),soft=s=>`<g filter="url(#b2)" transform="translate(-20 -12) scale(1.034)">${s}</g>`;
 const foot=(id,c)=>ln(id,0,520,0,720,[0,c,0],[.75,c,.85],[1,c,.95])+all(id);
-window.TH={
-n6(){const {D6,N6,sreeja,srPhone,sew6}=Q.p6,at=s=>G(320,222,1.14,s);
+window.TH={n6b(){return this.n6('12:07 AM')},
+n6(time='01:07 AM'){const {D6,N6,sreeja,srPhone,sew6}=Q.p6,at=s=>G(320,222,1.14,s);
  return `<defs>${WHITE}${rim('qrim6',-1,.2,'#7fc4ff','#e2f4ff',.7)}${pt('qglow6',500,500,480,[0,'#bfe6ff',.55],[.4,'#6fb8ff',.2],[1,'#6fb8ff',0])}${ln('qsh6',60,0,420,60,[0,'#6a68b0'],[.6,'#ffffff'],[1,'#ffffff'])}${ln('qtx6',560,0,900,0,[0,'#0b1440',0],[1,'#0b1440',.6])}</defs>`
  +soft(sew6(N6,{win:620,rail:false}))+all('qtx6')
  +lit(at(sreeja(D6,{look:[7,8],lid:.3,brow:-1,mouth:-4.5,nod:8})),'qrim6',[['qsh6','multiply',.55]])
  +lit(at(srPhone(D6)),'qrim6',[['qsh6','multiply',.3]])+all('qglow6','style="mix-blend-mode:screen"')
  +foot('qft6','#070a26')
- +`<g transform="rotate(-2 1000 200)"><g filter="url(#b20)" opacity=".6">${R(770,60,480,240,'#02030a',44)}</g>${P('M786 48H1210Q1250 48 1250 88V238Q1250 278 1210 278H822Q782 278 782 238V100Q782 64 742 48Z','#ffffff')}${T(814,152,'ഉറങ്ങാൻ',fit('ഉറങ്ങാൻ',404),'#131a33','start','')}${T(814,246,'പോവുകയാ',fit('പോവുകയാ',404),'#131a33','start','')}</g>`
- +C(800,378,56,'#38e07b','filter="url(#b20)" opacity=".85"')+C(800,378,27,'#38e07b')+T(840,416,'ഓൺലൈൻ',fit('ഓൺലൈൻ',408),'#5cf598')+T(1240,512,'12:07 AM',84,'#fff','end')+series()},
+ +`<g transform="rotate(-2 1000 200)"><g filter="url(#b20)" opacity=".6">${R(770,50,480,300,'#02030a',44)}</g>${P('M786 34H1210Q1250 34 1250 74V292Q1250 332 1210 332H822Q782 332 782 292V86Q782 50 742 34Z','#ffffff')}${T(816,104,'ഭർത്താവ്',fit('ഭർത്താവ്',300),'#0b7f74','start','')}${T(814,206,'ഉറങ്ങാൻ',fit('ഉറങ്ങാൻ',404),'#131a33','start','')}${T(814,300,'പോവുകയാ',fit('പോവുകയാ',404),'#131a33','start','')}</g>`
+ +C(800,418,56,'#38e07b','filter="url(#b20)" opacity=".85"')+C(800,418,27,'#38e07b')+T(840,456,'ഓൺലൈൻ',fit('ഓൺലൈൻ',408),'#5cf598')+T(1240,548,time,84,'#fff','end')+series()},
 n7(){const {D7:D,remya,omana,nbr1,nbr2,lane7}=Q.p7;
  const nb=G(385,440,.86,nbr1(D,{look:[11,-1],brow:.6,smile:1}))+G(125,440,.86,nbr2(D,{look:[11,-1],brow:.5,say:.35}))+G(250,480,.95,omana(D,{look:[11,-1],brow:.4,say:.45}));
  return `<defs>${WHITE}${rim('qrim7',1,.2,'#ffb45a','#fff3cf',.7)}${ln('qsh7',820,0,1240,60,[0,'#ffffff'],[.6,'#ffffff'],[1,'#c890a8'])}${ln('qwarm',0,0,0,720,[0,'#ff8a5a',.38],[1,'#ffc46a',.12])}${ln('qtop',0,0,0,340,[0,'#8a2a4a',.85],[.6,'#a83a4a',.6],[1,'#c8604a',0])}</defs>`
