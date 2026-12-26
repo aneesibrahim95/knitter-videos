@@ -198,9 +198,11 @@ Anees rejected the flat crying-face thumbnails of Pravasi 06, Pravasi 07 and Ker
 **Rules tried in this round**
 
 1. Two light sources of different colour (lamp and phone, sunset and shade). Light carries the mood.
-2. Profile faces with soft shading. Half-lowered eyes, brow raised at the inner end, closed lips, at most one thin tear.
+2. **The people are the video's own drawings, unchanged** (Anees, 26 Dec 2026: thumbnail characters must match the main video). Load the episode's `cast.js` and sets; never invent a face for the cover. Use the video's normal worried expression, slightly stronger: no tear, no heavy shading on the skin. The invented profile faces (thumb_B) were rejected as weird and not matching.
 3. The person reacts to something visible: the phone, the neighbours, the slip.
 4. The words are the evidence or the line somebody said, not a description of the feeling.
 5. No outlines, bands, stickers or flat backgrounds.
 
-Code: `design/thumbnail-kit/` (`node shot.cjs <out> n6,n7,k4 [3]`; needs Playwright).
+Check each cover side by side with a frame of the video before delivery.
+
+Code: `design/thumbnail-kit/` (`node shot.cjs <out> n6,n7,k4 <1 or 3> <episodes dir>`; needs Playwright). The episodes folder must hold the art of pravasi-01 to -07 and kerala-04, which are on the branches ac9s5s, m0aawh and a64509 until merged.

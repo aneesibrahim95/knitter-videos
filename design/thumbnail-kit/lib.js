@@ -1,4 +1,4 @@
-// Shared drawing kit for the lit-scene thumbnails: soft-shaded profile heads, limbs, two-colour rim light, text.
+(()=>{// Shared drawing kit for the lit-scene thumbnails: soft-shaded profile heads, limbs, two-colour rim light, text.
 const P=(d,f,x='')=>`<path d="${d}" fill="${f}" ${x}/>`,L=(d,s,w,x='')=>`<path d="${d}" fill="none" stroke="${s}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${x}/>`;
 const R=(x,y,w,h,f,r=0,e='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" ${e}/>`,C=(x,y,r,f,e='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" ${e}/>`,E=(x,y,a,b,f,e='')=>`<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${f}" ${e}/>`;
 const G=(x,y,k,s,r=0,fx=1)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${k*fx} ${k})">${s}</g>`,rep=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
@@ -43,3 +43,10 @@ const strands=(n,f,c,w=2.5,o=.5)=>rep(n,i=>L(f(i/(n-1)),c,w,`opacity="${o}"`));
 
 const smirk=(c='#5a1c2c',open=0)=>open?P('M222 236C233 238 239 243 236 247L224 251Q210 250 198 242Q206 262 222 268Q232 270 233 262Q230 256 224 253L236 247Z',c)+P('M200 244Q212 251 226 251L222 258Q208 256 200 244Z','#f4e6dc'):P('M222 236C233 238 239 243 238 248L226 253Q210 254 196 242Q208 242 222 236Z',c)+P('M200 246Q214 254 226 253C232 255 236 260 233 266Q212 270 200 246Z',c)+L('M194 238Q206 252 230 252','#1c0810',3.5);
 const stache=c=>paint('M222 224C232 230 240 240 236 246C222 240 208 246 192 258C186 250 194 234 208 226Q216 221 222 224Z',c,[['M200 232Q216 224 230 236L222 238Q208 236 196 248Z','#fff',2,.35]]);
+
+// The video's own character, unchanged in shape and colour, lit by the scene. washes: [gradient id, blend mode, opacity], clipped to the figure.
+const lit=(s,rimId,washes=[])=>{const i='m'+(++uid);return `<mask id="${i}" maskUnits="userSpaceOnUse" x="-200" y="-200" width="1700" height="1200"><g filter="url(#white)">${s}</g></mask><g style="isolation:isolate"><g filter="url(#${rimId})">${s}</g>${washes.map(([g,m,o=1])=>`<g mask="url(#${i})" style="mix-blend-mode:${m}">${R(-200,-200,1700,1200,`url(#${g})`,0,`opacity="${o}"`)}</g>`).join('')}</g>`};
+const pt=(id,cx,cy,r,...st)=>`<radialGradient id="${id}" gradientUnits="userSpaceOnUse" cx="${cx}" cy="${cy}" r="${r}">${st.map(([o,c,a=1])=>`<stop offset="${o}" stop-color="${c}" stop-opacity="${a}"/>`).join('')}</radialGradient>`;
+const ln=(id,x1,y1,x2,y2,...st)=>`<linearGradient id="${id}" gradientUnits="userSpaceOnUse" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}">${st.map(([o,c,a=1])=>`<stop offset="${o}" stop-color="${c}" stop-opacity="${a}"/>`).join('')}</linearGradient>`;
+const WHITE='<filter id="white" x="-10%" y="-10%" width="120%" height="120%"><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0"/></filter>';
+window.K={P,L,R,C,E,G,rep,lin,rad,rim,paint,BASE,GRADE,fit,T,lit,pt,ln,WHITE};})();
