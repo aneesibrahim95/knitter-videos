@@ -18,8 +18,8 @@ def sound(r):
     tone = '' if r['tone'] == '-' else ', then '.join('normal' if x == '-' else x.replace('+', ' and ') for x in r['tone'].split('/')).capitalize() + '.'
     return (tone + ' ' + r['cue']).strip()
 chars = sum(len(c['spoken']) for c in clips)
-# Pravasi 07 v2: 7,815 spoken characters ran 8:33 with its pauses.
-minutes = 8.55 * chars / 7815
+# Pravasi 07 v2 ran 8:33: 0.052 s of speech per character, plus the pauses.
+minutes = (0.052 * chars + sum(c['pause_after_s'] for c in clips)) / 60
 intro = (D / 'intro.md').read_text(encoding='utf-8').replace('LENGTH', f'{round(minutes * 2) / 2:g}')
 claims = (D / 'claims.md').read_text(encoding='utf-8')
 def doc(head, line):

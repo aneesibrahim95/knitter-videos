@@ -4,7 +4,7 @@
 
 - **Title:** സ്നേഹം കൂടുതൽ വേണ്ടത് ആണിനോ പെണ്ണിനോ?
 - **Thumbnail words (suggestion):** "എനിക്ക് കുഴപ്പമൊന്നുമില്ല"
-- **Length:** about 7 minutes, estimated from an earlier video
+- **Length:** about 8 minutes, estimated from an earlier video
 - **People:** Vivek and Neethu from Thrissur, his friend Joby, his father, her friend Shahana and her sister. All are invented.
 - **The answer the video gives:** both need love, but many men have only one person they can open up to.
 
@@ -14,42 +14,48 @@ Bold marks the word to stress, only where the wrong stress would change the mean
 
 | No. | Who | Line | How it should sound |
 |-----|-------|-----------------------------|-----------------|
-| h_01 | N | പിരിഞ്ഞ ദിവസം കരഞ്ഞത് നീതുവാണ്, വിവേക് ചിരിച്ചുകൊണ്ട് കൈ വീശി. | First line, straight in. Two pictures side by side: her tears, his smile. |
-| h_02 | N | പക്ഷേ എട്ട് മാസം കഴിഞ്ഞിട്ടും, പഴയ ചാറ്റ് ഡിലീറ്റ് ചെയ്യാൻ പറ്റാത്തത് **വിവേകിനാണ്**. | Quietly. The turn. The weight is on whose hands cannot let go. |
+| h_01 | N | പിരിഞ്ഞ ദിവസം കരഞ്ഞത് നീതുവാണ്, വിവേക് ചിരിച്ചുകൊണ്ട് കൈ വീശി. | First line, straight in. Two pictures: her tears, his smile. Leave a beat after it. |
+| h_02 | N | പക്ഷേ എട്ട് മാസം കഴിഞ്ഞിട്ടും, പഴയ ചാറ്റ് ഡിലീറ്റ് ചെയ്യാൻ പറ്റാത്തത് **വിവേകിനാണ്**. | Quietly. The turn. Take your time. |
 | h_03 | N | ഒരു ദിവസം വൈകുന്നേരം, വർഷങ്ങളായി കാത്തിരുന്ന ഒരു സന്തോഷവാർത്ത വിവേകിന് കിട്ടി. |  |
-| h_04 | N | അത് പറയാൻ ഫോൺ എടുത്തപ്പോൾ, വിരൽ അറിയാതെ ചെന്നത് നീതുവിന്റെ പേരിലേക്കാണ്. | Softly. Happy news and nobody to give it to. Do not make it sad, just say it. |
-| h_05 | N | എന്ത് വിശേഷം ഉണ്ടായാലും ആദ്യം വിളിക്കാൻ തോന്നുന്ന ഒരാൾ നമുക്കും ഉണ്ടാവാറില്ലേ? | Gently. To the viewer, like a friend. |
+| h_04 | N | അത് ആരോടെങ്കിലും പറയാൻ ഫോൺ എടുത്തപ്പോൾ, വിരൽ അറിയാതെ ചെന്നത് നീതുവിന്റെ പേരിലേക്കാണ്. | Softly. Happy news and nobody to give it to. Do not make it sad, just say it. |
+| h_05 | N | എന്ത് വിശേഷം ഉണ്ടായാലും ആദ്യം വിളിക്കാൻ തോന്നുന്ന ഒരാൾ നമുക്കും ഉണ്ടാവാറില്ലേ? | Gently. To the viewer, like a friend. Give them time to think of a name. |
 | h_06 | N | അങ്ങനെയൊരാൾ പോയാൽ കൂടുതൽ തളരുന്നത് ആരാണ്, ആണോ പെണ്ണോ? | Curious. The question the whole video answers. No teasing. |
 
 ## 2. Eight months earlier (the single reset)
 
 | No. | Who | Line | How it should sound |
 |-----|-------|-----------------------------|-----------------|
-| d_01 | N | എട്ട് മാസം മുമ്പ്, തൃശ്ശൂർ റെയിൽവേ സ്റ്റേഷനിൽ വെച്ചാണ് അവർ അവസാനമായി കണ്ടത്. | Clear step back in time. |
-| d_02 | N | നഴ്സായ നീതുവിന് ജർമ്മനിയിൽ ജോലി ശരിയായിരുന്നു, അവിടെത്തന്നെ ജീവിക്കാനായിരുന്നു അവൾക്ക് ആഗ്രഹം. |  |
-| d_03 | N | വിവേകിന് നാട് വിടാൻ പറ്റില്ലായിരുന്നു, സുഖമില്ലാത്ത അച്ഛനെ നോക്കാൻ വീട്ടിൽ വേറെ ആരുമില്ല. | Equal respect for his reason. |
-| d_04 | N | മാസങ്ങളോളം സംസാരിച്ചിട്ടാണ് നാല് വർഷത്തെ ആ ബന്ധം നിർത്താൻ രണ്ടുപേരും കൂടി തീരുമാനിച്ചത്. | Quietly. Nobody is to blame. |
-| d_05 | നീതു | നിനക്ക് സങ്കടമില്ലേ വിവേകേ? | Hurt and softly. Crying, but she truly wants to know. |
-| d_06 | വിവേക് | എനിക്ക് കുഴപ്പമൊന്നുമില്ല. നീ സമാധാനമായിട്ട് പോ. | Casual. Too quick and too light. He is hiding it. |
-| d_07 | N | അവനത് പറഞ്ഞത് അവളെ വിഷമിപ്പിക്കാതിരിക്കാനാണ്. | Softly. What she takes away from it. Keep it fair to him. |
-| d_08 | N | പക്ഷേ നീതു കേട്ടത്, താൻ പോവുന്നതിൽ അവന് വലിയ വിഷമമൊന്നുമില്ലെന്നാണ്. | Softly. Even and quiet. |
+| d_01 | N | എട്ട് മാസം മുമ്പുള്ള ഒരു രാത്രി, തൃശ്ശൂർ റെയിൽവേ സ്റ്റേഷൻ. | Clear step back in time. Slow and settled. |
+| d_02 | N | പ്ലാറ്റ്‌ഫോമിലെ ഒരു ബെഞ്ചിൽ നീതുവും വിവേകും ഇരിക്കുന്നുണ്ട്, ട്രെയിൻ വരാൻ ഇനി പത്ത് മിനിറ്റേയുള്ളൂ. |  |
+| d_03 | N | നാല് വർഷമായി അവർ സ്നേഹത്തിലായിരുന്നു. | Warmly. |
+| d_04 | N | നഴ്സായ നീതുവിന് ജർമ്മനിയിൽ ജോലി ശരിയായി, അവിടെത്തന്നെ ജീവിക്കാനായിരുന്നു അവൾക്ക് ആഗ്രഹം. |  |
+| d_05 | N | വിവേകിന് നാട് വിടാൻ പറ്റില്ലായിരുന്നു, സുഖമില്ലാത്ത അച്ഛനെ നോക്കാൻ വീട്ടിൽ വേറെ ആരുമില്ല. | Equal respect for his reason. |
+| d_06 | N | മാസങ്ങളോളം സംസാരിച്ചു, കരഞ്ഞു, അവസാനം ഇത് നിർത്താമെന്ന് രണ്ടുപേരും കൂടി തീരുമാനിച്ചു. | Quietly. Nobody is to blame. |
+| d_07 | N | ട്രെയിനിന്റെ അനൗൺസ്മെന്റ് കേട്ടപ്പോൾ നീതുവിന്റെ കണ്ണ് നിറഞ്ഞു. | Quietly. |
+| d_08 | നീതു | നിനക്ക് സങ്കടമില്ലേ വിവേകേ? | Hurt and softly. Crying, but she truly wants to know. Long silence after it. |
+| d_09 | N | വിവേകിന്റെ തൊണ്ടയിൽ എന്തോ വന്ന് തടഞ്ഞു, പക്ഷേ അവൻ ചിരിച്ചു. | Quietly. He almost says it. |
+| d_10 | വിവേക് | എനിക്ക് കുഴപ്പമൊന്നുമില്ല. നീ സമാധാനമായിട്ട് പോ. | Casual. Too light. He is hiding it. |
+| d_11 | N | അവനത് പറഞ്ഞത് അവളെ വിഷമിപ്പിക്കാതിരിക്കാനാണ്. | Softly. Keep it fair to him. |
+| d_12 | N | പക്ഷേ നീതു കേട്ടത്, താൻ പോവുന്നതിൽ അവന് വലിയ വിഷമമൊന്നുമില്ലെന്നാണ്. | Softly. Even and quiet. |
 
 ## 3. Who each of them had
 
 | No. | Who | Line | How it should sound |
 |-----|-------|-----------------------------|-----------------|
-| l_01 | N | ആ രാത്രി നീതു അവളുടെ കൂട്ടുകാരി ഷഹാനയെ വിളിച്ച് ഒരുപാട് നേരം കരഞ്ഞു. |  |
-| l_02 | N | പിറ്റേന്ന് ചേച്ചി വന്നു, ഒന്നും ചോദിക്കാതെ കുറേനേരം കൂടെയിരുന്നു. | Warmly. People around her. Warm. |
-| l_03 | N | ജർമ്മനിയിൽ എത്തിയിട്ടും കരച്ചിൽ വന്ന രാത്രികൾ ഉണ്ടായിരുന്നു, പക്ഷേ അന്നൊക്കെ വിളിക്കാൻ അവൾക്ക് ആരെങ്കിലും ഉണ്ടായിരുന്നു. | Her pain is real. Do not make it sound easy. |
-| l_04 | N | വിവേകിനോടും കൂട്ടുകാരൻ ജോബി ചോദിച്ചതാണ്. | Move to him. |
-| l_05 | ജോബി | എടാ, നിനക്ക് കുഴപ്പമൊന്നുമില്ലല്ലോ? | Concerned. He does care. A little awkward. |
-| l_06 | വിവേക് | ഏയ്, എനിക്കെന്ത് കുഴപ്പം. നീ വണ്ടിയെടുക്ക്. | Casual. Same light voice as at the station. |
-| l_07 | N | ജോബി അത് വിശ്വസിച്ചു, പിന്നെ ആരും ആ കാര്യം ചോദിച്ചില്ല. | No blame on Joby. |
-| l_08 | N | പകൽ ഒരു കടയിൽ ജോലി, രാത്രി പി എസ് സി പഠിത്തം, പുറമേ നോക്കിയാൽ വിവേകിന് ഒരു മാറ്റവുമില്ല. |  |
-| l_09 | N | പക്ഷേ രാത്രി പതിനൊന്ന് മണിയാവുമ്പോൾ അവന്റെ കൈ അറിയാതെ ഫോണിലേക്ക് പോവും. | Quietly. Now what nobody saw. |
-| l_10 | N | നാല് വർഷം ആ സമയത്താണ് നീതു വിളിച്ച്, അവനോട് പി എസ് സി ചോദ്യങ്ങൾ ചോദിച്ചിരുന്നത്. | Softly. A small, warm memory. |
-| l_11 | N | കടയിലെ വഴക്കും അച്ഛന്റെ അസുഖവും പരീക്ഷയുടെ പേടിയുമൊക്കെ അവൻ പറഞ്ഞിരുന്നതും ആ ഒരു കോളിലാണ്. | Softly. The habit, not the drama. |
-| l_12 | N | നീതു പോയപ്പോൾ വിവേകിന് നഷ്ടപ്പെട്ടത് കാമുകിയെ **മാത്രമല്ല**, എല്ലാം തുറന്നുപറയാൻ ഉണ്ടായിരുന്ന ഒരേയൊരു ആളെ കൂടിയാണ്. | Quietly. The line to remember. Leave it alone after. |
+| l_01 | N | ട്രെയിനിൽ കയറിയ ഉടനെ നീതു കൂട്ടുകാരി ഷഹാനയെ വിളിച്ചു. |  |
+| l_02 | N | ഒന്നും പറയാൻ പറ്റിയില്ല, കുറേനേരം കരഞ്ഞു, ഷഹാന ഫോൺ വെക്കാതെ അത് കേട്ടിരുന്നു. | Softly. |
+| l_03 | N | വീട്ടിലെത്തിയപ്പോൾ ചേച്ചി ഒന്നും ചോദിക്കാതെ അടുത്ത് വന്ന് കിടന്നു. | Warmly. People around her. Warm. |
+| l_04 | N | ജർമ്മനിയിൽ എത്തിയിട്ടും കരച്ചിൽ വന്ന രാത്രികൾ ഉണ്ടായിരുന്നു, പക്ഷേ അന്നൊക്കെ വിളിക്കാൻ അവൾക്ക് ആരെങ്കിലും ഉണ്ടായിരുന്നു. | Her pain is real. Do not make it sound easy. |
+| l_05 | N | വിവേകിനോടും ഒരാൾ ചോദിച്ചു, പത്ത് വർഷമായി കൂടെയുള്ള കൂട്ടുകാരൻ ജോബി. | Move to him. New breath. |
+| l_06 | ജോബി | എടാ, നിനക്ക് കുഴപ്പമൊന്നുമില്ലല്ലോ? | Concerned. He does care. A little awkward. |
+| l_07 | വിവേക് | ഏയ്, എനിക്കെന്ത് കുഴപ്പം. നീ വണ്ടിയെടുക്ക്. | Casual. Same light voice as at the station. |
+| l_08 | N | ജോബി അത് വിശ്വസിച്ചു, പിന്നെ ആരും ആ കാര്യം ചോദിച്ചില്ല. | No blame on Joby. |
+| l_09 | N | പകൽ കടയിലെ ജോലി, രാത്രി പി എസ് സി പഠിത്തം, പുറമേ നോക്കിയാൽ വിവേകിന് ഒരു മാറ്റവുമില്ല. |  |
+| l_10 | N | പക്ഷേ രാത്രി പതിനൊന്ന് മണിയാവുമ്പോൾ, അവന്റെ കൈ അറിയാതെ ഫോണിലേക്ക് പോവും. | Quietly. Now what nobody saw. Slow down. |
+| l_11 | N | നാല് വർഷം ആ സമയത്താണ് നീതു വിളിച്ച്, അവനോട് പി എസ് സി ചോദ്യങ്ങൾ ചോദിച്ചിരുന്നത്. | Softly. A small, warm memory. |
+| l_12 | N | ചോദ്യം കഴിഞ്ഞാൽ അവൻ അന്നത്തെ കാര്യങ്ങൾ പറയും, കടയിലെ വഴക്കും അച്ഛന്റെ അസുഖവും പരീക്ഷയുടെ പേടിയും. | Softly. The habit, not the drama. |
+| l_13 | N | അതൊന്നും അവൻ വേറെ ആരോടും പറഞ്ഞിരുന്നില്ല. | Quietly. |
+| l_14 | N | അതുകൊണ്ട് നീതു പോയപ്പോൾ വിവേകിന് നഷ്ടപ്പെട്ടത് കാമുകിയെ **മാത്രമല്ല**, എല്ലാം തുറന്നുപറയാൻ ഉണ്ടായിരുന്ന ഒരേയൊരു ആളെ കൂടിയാണ്. | Quietly. The line to remember. Leave it alone after. |
 
 ## 4. Who needs love more?
 
@@ -57,57 +63,66 @@ Bold marks the word to stress, only where the wrong stress would change the mean
 |-----|-------|-----------------------------|-----------------|
 | w_01 | N | അപ്പോൾ സ്നേഹം കൂടുതൽ വേണ്ടത് ആണിനാണോ? | Curious. The viewer's own question. |
 | w_02 | N | ആദ്യം ഒരു കാര്യം പറയാം, പെണ്ണിന് വേദന കുറവാണെന്ന് ആരും വിചാരിക്കരുത്. | Start with her side. |
-| w_03 | N | തൊണ്ണൂറ്റിയാറ് രാജ്യങ്ങളിലെ അയ്യായിരത്തി എഴുന്നൂറോളം പേരോട് ചോദിച്ചപ്പോൾ, പിരിയുമ്പോഴുള്ള വേദനയ്ക്ക് കുറച്ചുകൂടി മാർക്കിട്ടത് സ്ത്രീകളാണ്. |  |
-| w_04 | N | വ്യത്യാസം പലപ്പോഴും കാണുന്നത് പിരിഞ്ഞതിന് ശേഷമുള്ള മാസങ്ങളിലാണ്. | The turn of the explanation. Slow down. |
-| w_05 | N | വേറൊരു പഠനത്തിൽ, ആ സങ്കടത്തിൽ നിന്ന് പുറത്തുവരാൻ ഒരു വർഷത്തിൽ കൂടുതൽ എടുത്തവർ ആണുങ്ങളിലായിരുന്നു കൂടുതൽ. |  |
+| w_03 | N | തൊണ്ണൂറ്റിയാറ് രാജ്യങ്ങളിലെ ആളുകളോട് ചോദിച്ച ഒരു പഠനത്തിൽ, പിരിഞ്ഞപ്പോൾ കുറച്ചുകൂടി വേദനിച്ചെന്ന് പറഞ്ഞത് സ്ത്രീകളാണ്. |  |
+| w_04 | N | പക്ഷേ ആ സങ്കടത്തിൽ നിന്ന് പുറത്തുവരുന്ന കാര്യത്തിൽ കഥ കുറച്ച് മാറും. | The turn of the explanation. Slow down. |
+| w_05 | N | വേറൊരു പഠനത്തിൽ, അതിന് ഒരു വർഷത്തിൽ കൂടുതൽ എടുത്തവർ ആണുങ്ങളിലായിരുന്നു കൂടുതൽ. |  |
 | w_06 | N | അതെന്താ അങ്ങനെ? | Curious. Say what the viewer is thinking. |
-| w_07 | N | ഒരുപാട് പഠനങ്ങൾ ഒന്നിച്ച് നോക്കിയ ഒരു സംഘം ഗവേഷകർ പറയുന്നത്, പ്രണയബന്ധത്തെ കൂടുതൽ ആശ്രയിക്കുന്നത് ആണുങ്ങളാണെന്നാണ്. |  |
-| w_08 | N | അതിന് അവർ പറയുന്ന പ്രധാന കാരണം, മനസ്സ് തുറക്കാൻ ആണുങ്ങൾക്ക് പലപ്പോഴും വേറെ ആളുകൾ കുറവാണെന്നാണ്. | The reason. Plain and kind. |
-| w_09 | N | മനസ്സ് വിഷമിക്കുമ്പോൾ നിങ്ങൾ അത് ഒരു ഫ്രണ്ടിനോട് പറയുമോ എന്ന്, അമേരിക്കയിൽ ആറായിരത്തിലധികം പേരോട് ഒരു സർവേയിൽ ചോദിച്ചു. നൂറ് സ്ത്രീകളെ എടുത്താൽ, അതിൽ അമ്പത്തിനാല് പേരും മിക്കവാറും പറയുമെന്ന് പറഞ്ഞു. പക്ഷേ നൂറ് ആണുങ്ങളെ എടുത്താൽ, മുപ്പത്തിയെട്ട് പേരേ അങ്ങനെ പറഞ്ഞുള്ളൂ. അതായത് വിഷമം വരുമ്പോൾ കൂട്ടുകാരോട് പറയുന്ന ശീലം ആണുങ്ങളിൽ കുറവാണ്. | Two numbers. Give each one room. |
-| w_10 | N | അപ്പോൾ ആണുങ്ങൾ മനസ്സ് തുറക്കുന്നത് ആരോടാണ്? ബ്രിട്ടനിലെ ഒരു പഠനത്തിൽ ആളുകളോട് ചോദിച്ചു, ജീവിതത്തിൽ നിങ്ങൾക്ക് ഏറ്റവും അടുപ്പമുള്ള ആൾ ആരാണെന്ന്. പത്ത് ആണുങ്ങളിൽ എട്ട് പേരോളം പറഞ്ഞത് സ്വന്തം പങ്കാളിയെയാണ്. സ്ത്രീകളിൽ പങ്കാളിയെ പറഞ്ഞത് പത്തിൽ അഞ്ച് പേരോളം മാത്രം. ഇതിന്റെ അർത്ഥം എന്താണെന്ന് വെച്ചാൽ, ജോലിയിലെ ടെൻഷനും വീട്ടിലെ പ്രശ്നവും ഉള്ളിലെ പേടിയുമൊക്കെ പല ആണുങ്ങളും പറയുന്നത് ആ ഒരാളോട് മാത്രമായിരിക്കും. ആ ബന്ധം പിരിയുമ്പോൾ സങ്കടം ഉണ്ടാവും, പക്ഷേ ആ സങ്കടം പറയാനുള്ള ആളും കൂടെ പോയിട്ടുണ്ടാവും. വിവേകിന് സംഭവിച്ചതും അതാണ്. |  |
-| w_11 | N | ഒരു വീടിന് നാല് തൂണുണ്ടെങ്കിൽ ഒരെണ്ണം പോയാലും വീട് കുറച്ചൊക്കെ പിടിച്ചുനിൽക്കും. | Gently. A picture anyone can hold. Not poetic, just plain. |
-| w_12 | N | എല്ലാ ഭാരവും ഒരു തൂണിലാണെങ്കിലോ? | Quietly. Let it land. |
-| w_13 | N | ഇത് എല്ലാ ആണുങ്ങളുടെയും കാര്യമല്ല, ആണും പെണ്ണും തമ്മിൽ വ്യത്യാസം കാണാത്ത പഠനങ്ങളുമുണ്ട്. | Serious. Honest. This is what makes it trustworthy. |
-| w_14 | N | ഈ പഠനങ്ങൾ കൂടുതലും വിദേശത്ത് നടന്നതുമാണ്, പക്ഷേ വിവേകിനെപ്പോലെ ഒരാളെ നമുക്കൊക്കെ അറിയാമായിരിക്കും. |  |
-| w_15 | N | അതുകൊണ്ട് സ്നേഹം **രണ്ടുപേർക്കും** വേണം. പക്ഷേ മനസ്സ് തുറക്കാൻ പല ആണുങ്ങൾക്കും **ഒരാളേയുള്ളൂ**, ആ ആള് പോയാൽ അവർ ശരിക്കും ഒറ്റയ്ക്കാവും. | Gently. The answer to the title. Calm, no winner. |
+| w_07 | N | ഗവേഷകർ പറയുന്ന ഒരു പ്രധാന കാരണം, മനസ്സ് തുറക്കാൻ ആണുങ്ങൾക്ക് പലപ്പോഴും വേറെ ആളുകൾ കുറവാണെന്നാണ്. |  |
+| w_08 | N | മനസ്സ് വിഷമിക്കുമ്പോൾ നിങ്ങൾ അത് ഒരു ഫ്രണ്ടിനോട് പറയുമോ എന്ന്, അമേരിക്കയിൽ ആറായിരത്തിലധികം പേരോട് ഒരു സർവേയിൽ ചോദിച്ചു. | Set up the question first. |
+| w_09 | N | നൂറ് സ്ത്രീകളെ എടുത്താൽ, അതിൽ അമ്പത്തിനാല് പേരും മിക്കവാറും പറയുമെന്ന് പറഞ്ഞു. പക്ഷേ നൂറ് ആണുങ്ങളെ എടുത്താൽ, മുപ്പത്തിയെട്ട് പേരേ അങ്ങനെ പറഞ്ഞുള്ളൂ. | Two numbers. Give each one room. |
+| w_10 | N | അതായത് വിഷമം വരുമ്പോൾ കൂട്ടുകാരോട് പറയുന്ന ശീലം ആണുങ്ങളിൽ കുറവാണ്. | Gently. What the numbers mean. |
+| w_11 | N | അപ്പോൾ ആണുങ്ങൾ മനസ്സ് തുറക്കുന്നത് ആരോടാണ്? | Curious. |
+| w_12 | N | ബ്രിട്ടനിലെ ഒരു പഠനത്തിൽ ആളുകളോട് ചോദിച്ചു, ജീവിതത്തിൽ നിങ്ങൾക്ക് ഏറ്റവും അടുപ്പമുള്ള ആൾ ആരാണെന്ന്. |  |
+| w_13 | N | പത്ത് ആണുങ്ങളിൽ എട്ട് പേരോളം പറഞ്ഞത് സ്വന്തം പങ്കാളിയെയാണ്. സ്ത്രീകളിൽ പങ്കാളിയെ പറഞ്ഞത് പത്തിൽ അഞ്ച് പേരോളം മാത്രം. |  |
+| w_14 | N | ഇതിന്റെ അർത്ഥം എന്താണെന്ന് വെച്ചാൽ, ജോലിയിലെ ടെൻഷനും വീട്ടിലെ പ്രശ്നവും ഉള്ളിലെ പേടിയുമൊക്കെ പല ആണുങ്ങളും പറയുന്നത് ആ ഒരാളോട് മാത്രമായിരിക്കും. | Gently. |
+| w_15 | N | ആ ബന്ധം പിരിയുമ്പോൾ സങ്കടം ഉണ്ടാവും, പക്ഷേ ആ സങ്കടം പറയാനുള്ള ആളും കൂടെ പോയിട്ടുണ്ടാവും. വിവേകിന് സംഭവിച്ചതും അതാണ്. | Quietly. The heart of the explanation. Let it land. |
+| w_16 | N | ഇത് എല്ലാ ആണുങ്ങളുടെയും കാര്യമല്ല, ആണും പെണ്ണും തമ്മിൽ വ്യത്യാസം കാണാത്ത പഠനങ്ങളുമുണ്ട്. | Serious. Honest. This is what makes it trustworthy. |
+| w_17 | N | ഈ പഠനങ്ങൾ കൂടുതലും വിദേശത്ത് നടന്നതുമാണ്, പക്ഷേ വിവേകിനെപ്പോലെ ഒരാളെ നമുക്കൊക്കെ അറിയാമായിരിക്കും. |  |
+| w_18 | N | അതുകൊണ്ട് സ്നേഹം **രണ്ടുപേർക്കും** വേണം. പക്ഷേ മനസ്സ് തുറക്കാൻ പല ആണുങ്ങൾക്കും **ഒരാളേയുള്ളൂ**, ആ ആള് പോയാൽ അവർ ശരിക്കും ഒറ്റയ്ക്കാവും. | Gently. The answer to the title. Calm, no winner. |
 
 ## 5. The evening of the good news
 
 | No. | Who | Line | How it should sound |
 |-----|-------|-----------------------------|-----------------|
 | t_01 | N | ഇനി ആ സന്തോഷവാർത്ത വന്ന വൈകുന്നേരത്തിലേക്ക് തിരിച്ചുവരാം. | Back to the story, at the evening from the opening. |
-| t_02 | N | പി എസ് സി റാങ്ക് ലിസ്റ്റ് വന്നു, അതിൽ വിവേകിന്റെ പേരുണ്ട്. | Warmly. Lift it. This is a big day. |
-| t_03 | N | നീതുവിന്റെ ചാറ്റ് തുറന്ന് അവൻ ടൈപ്പ് ചെയ്തു, എനിക്ക് കിട്ടിയെടീ എന്ന്. | Softly. |
-| t_04 | N | കുറച്ചുനേരം അത് നോക്കിയിരുന്നിട്ട്, ഓരോ അക്ഷരമായി മായ്ച്ചുകളഞ്ഞു. | Quietly. The typed words disappear. Silence after it. |
-| t_05 | N | അപ്പോഴാണ് ജോബി വിളിക്കുന്നത്. | The phone breaks the silence. |
-| t_06 | ജോബി | എടാ, ലിസ്റ്റ് ഞാൻ കണ്ടു! പാർട്ടി എവിടെയാ? | Excited. Loud and truly happy for him. |
-| t_07 | N | എല്ലാം സെറ്റാണെന്ന് പറയാൻ വിവേക് വാ തുറന്നതാണ്, പക്ഷേ ഇത്തവണ അത് വന്നില്ല. | Quietly. The old answer is ready. |
-| t_08 | വിവേക് | എടാ, നിനക്കൊരു പത്ത് മിനിറ്റുണ്ടോ? എനിക്ക് അത്ര സുഖമില്ല. | Hurt and quietly. The bravest line in the story. Low, unsteady, no crying. |
-| t_09 | N | ജോബി പിന്നെ ഒന്നും ചോദിച്ചില്ല, ഇരുപത് മിനിറ്റിനുള്ളിൽ ബൈക്കുമായി വീടിന് മുന്നിലെത്തി. |  |
-| t_10 | N | തട്ടുകടയിലെ ബെഞ്ചിലിരുന്ന് എട്ട് മാസത്തെ കാര്യം വിവേക് പറഞ്ഞുതീർത്തു. |  |
-| t_11 | ജോബി | കുഴപ്പമില്ലെന്ന് നീ പറഞ്ഞപ്പോൾ ഞാനത് വിശ്വസിച്ചു. ഒന്നുകൂടി ചോദിക്കണമായിരുന്നു. | Regretful. Not an accusation. He is sorry he missed it. |
-| t_12 | വിവേക് | നിന്നോടിത് എങ്ങനെ പറയുമെന്ന് എനിക്കറിയില്ലായിരുന്നെടാ. | Quietly. Honest, almost surprised at himself. |
-| t_13 | ജോബി | അച്ഛൻ മരിച്ച സമയത്ത് **ഞാനും** ആരോടും ഒന്നും പറഞ്ഞില്ല. എല്ലാവരും വിചാരിച്ചത് ഞാൻ സ്ട്രോങ്ങാണെന്നാ. | Quietly. He has never told anyone. Looks at his tea. |
-| t_14 | N | പത്ത് വർഷമായി കൂട്ടുകാരായിരുന്ന രണ്ടുപേർ, അന്നാണ് ആദ്യമായി ഇങ്ങനെ സംസാരിക്കുന്നത്. | Softly. Two men, two glasses of tea. Leave room. |
+| t_02 | N | കടയിലെ തിരക്കിനിടയിലാണ് പി എസ് സി റാങ്ക് ലിസ്റ്റ് വന്നെന്ന് ആരോ പറഞ്ഞത്. |  |
+| t_03 | N | വിറയ്ക്കുന്ന കൈകൊണ്ട് വിവേക് ലിസ്റ്റ് തുറന്ന്, ഓരോ പേരായി താഴേക്ക് നോക്കി. | Quietly. Hold the breath with him. |
+| t_04 | N | അതിൽ അവന്റെ പേരുണ്ടായിരുന്നു. | Warmly. Lift it. This is a big day. |
+| t_05 | N | ആലോചിക്കാതെ നീതുവിന്റെ ചാറ്റ് തുറന്ന് അവൻ ടൈപ്പ് ചെയ്തു, എനിക്ക് കിട്ടിയെടീ എന്ന്. | Softly. |
+| t_06 | N | അയക്കാനുള്ള ബട്ടണിന്റെ മുകളിൽ വിരൽ കുറേനേരം നിന്നു. | Quietly. |
+| t_07 | N | പിന്നെ ഓരോ അക്ഷരമായി അത് മായ്ച്ചുകളഞ്ഞു. | Quietly. The typed words disappear. Silence after it. |
+| t_08 | N | അപ്പോഴാണ് ജോബി വിളിക്കുന്നത്. | The phone breaks the silence. |
+| t_09 | ജോബി | എടാ, ലിസ്റ്റ് ഞാൻ കണ്ടു! പാർട്ടി എവിടെയാ? | Excited. Loud and truly happy for him. |
+| t_10 | N | എല്ലാം സെറ്റാണെന്ന് പറയാൻ വിവേക് വാ തുറന്നതാണ്, പക്ഷേ ഇത്തവണ അത് വന്നില്ല. | Quietly. The old answer is ready, and it does not come. |
+| t_11 | വിവേക് | എടാ, നിനക്കൊരു പത്ത് മിനിറ്റുണ്ടോ? എനിക്ക് അത്ര സുഖമില്ല. | Hurt and quietly. The bravest line in the story. Low, unsteady, no crying. |
+| t_12 | N | ജോബി പിന്നെ ഒന്നും ചോദിച്ചില്ല, ഇരുപത് മിനിറ്റിനുള്ളിൽ ബൈക്കുമായി വീടിന് മുന്നിലെത്തി. |  |
+| t_13 | N | അവർ സ്ഥിരം പോവാറുള്ള തട്ടുകടയിലെ ബെഞ്ചിൽ പോയിരുന്നു, ചായ വന്നു, രണ്ടുപേരും കുറേനേരം ഒന്നും മിണ്ടിയില്ല. |  |
+| t_14 | വിവേക് | നീതു പോയതിൽ പിന്നെ എനിക്ക് ശരിക്ക് ഉറങ്ങാൻ പറ്റിയിട്ടില്ലെടാ. ഇന്ന് പേര് കണ്ടപ്പോഴും ആദ്യം ഓർത്തത് അവളെയാ. | Hurt and quietly. It finally comes out. Slow, looking at the glass. |
+| t_15 | ജോബി | കുഴപ്പമില്ലെന്ന് നീ പറഞ്ഞപ്പോൾ ഞാനത് വിശ്വസിച്ചു. ഒന്നുകൂടി ചോദിക്കണമായിരുന്നു. | Regretful. Not an accusation. He is sorry he missed it. |
+| t_16 | വിവേക് | നിന്നോടിത് എങ്ങനെ പറയുമെന്ന് എനിക്കറിയില്ലായിരുന്നെടാ. | Quietly. Honest, almost surprised at himself. |
+| t_17 | N | ജോബി കുറച്ചുനേരം ചായഗ്ലാസ്സിലേക്ക് നോക്കിയിരുന്നു. | Quietly. |
+| t_18 | ജോബി | അച്ഛൻ മരിച്ച സമയത്ത് **ഞാനും** ആരോടും ഒന്നും പറഞ്ഞില്ല. എല്ലാവരും വിചാരിച്ചത് ഞാൻ സ്ട്രോങ്ങാണെന്നാ. | Quietly. He has never told anyone. |
+| t_19 | N | പത്ത് വർഷത്തെ കൂട്ടാണ്, പക്ഷേ അവർ ആദ്യമായി ഇങ്ങനെ സംസാരിക്കുന്നത് അന്നാണ്. | Softly. Two men, two glasses of tea. Leave room. |
 
 ## 6. What changed
 
 | No. | Who | Line | How it should sound |
 |-----|-------|-----------------------------|-----------------|
 | p_01 | N | ഒരു ചായ കൊണ്ട് വിവേകിന്റെ സങ്കടം മാറിയൊന്നുമില്ല. | Honest. No magic. |
-| p_02 | N | പക്ഷേ പിന്നെ എല്ലാ ഞായറാഴ്ചയും അതേ ബെഞ്ചിൽ അവർ ഇരുന്നു, ചിലപ്പോൾ കാര്യം പറയും, ചിലപ്പോൾ കളിയും സിനിമയും മാത്രം. | Warmly. |
-| p_03 | N | ഒരു ദിവസം വിവേക് അച്ഛനോടും പറഞ്ഞു, നീതു പോയതിൽ നല്ല സങ്കടമുണ്ടായിരുന്നെന്ന്. | Warmly. His world gets a second door. |
-| p_04 | അച്ഛൻ | എനിക്കറിയാമായിരുന്നെടാ. നീ പറയുമെന്ന് വിചാരിച്ച് ഞാൻ കാത്തിരുന്നതാ. | Gently. An old man who noticed everything. |
-| p_05 | N | മാസങ്ങൾ കഴിഞ്ഞ് ജോലിയുടെ ഓർഡർ കയ്യിൽ കിട്ടിയപ്പോൾ, വിവേക് വീണ്ടും ഫോൺ എടുത്തു. | A new day. Lift it. |
-| p_06 | N | നീതുവിന്റെ ചാറ്റ് അപ്പോഴും അവിടെയുണ്ടായിരുന്നു, പക്ഷേ അവൻ ആദ്യം വിളിച്ചത് ജോബിയെയാണ്. | Softly. The same movement as in the opening, with a new ending. |
-| p_07 | വിവേക് | എടാ, ഓർഡർ കയ്യിൽ കിട്ടി! വൈകുന്നേരം പാർട്ടി എന്റെ വക. | Warmly. Laughing for real this time. |
+| p_02 | N | പക്ഷേ പിന്നെ എല്ലാ ഞായറാഴ്ചയും അതേ ബെഞ്ചിൽ അവർ ഇരുന്നു. | Warmly. |
+| p_03 | N | ചിലപ്പോൾ ഉള്ളിലുള്ളത് പറയും, ചിലപ്പോൾ കളിയും സിനിമയും മാത്രം. | Warmly. |
+| p_04 | N | ഒരു ദിവസം അച്ഛന് മരുന്ന് കൊടുക്കുമ്പോൾ വിവേക് പറഞ്ഞു, നീതു പോയതിൽ നല്ല സങ്കടമുണ്ടായിരുന്നെന്ന്. | His world gets a second door. |
+| p_05 | അച്ഛൻ | എനിക്കറിയാമായിരുന്നെടാ. നീ പറയുമെന്ന് വിചാരിച്ച് ഞാൻ കാത്തിരുന്നതാ. | Gently. An old man who noticed everything. |
+| p_06 | N | മാസങ്ങൾ കഴിഞ്ഞ് ജോലിയുടെ ഓർഡർ കയ്യിൽ കിട്ടിയപ്പോൾ, വിവേക് വീണ്ടും ഫോൺ എടുത്തു. | A new day. Lift it. |
+| p_07 | N | നീതുവിന്റെ ചാറ്റ് അപ്പോഴും അവിടെയുണ്ടായിരുന്നു, പക്ഷേ അവൻ ആദ്യം വിളിച്ചത് ജോബിയെയാണ്. | Softly. The same movement as in the opening, with a new ending. |
+| p_08 | വിവേക് | എടാ, ഓർഡർ കയ്യിൽ കിട്ടി! വൈകുന്നേരം പാർട്ടി എന്റെ വക. | Warmly. Laughing for real this time. |
 
 ## 7. For the viewer: three things
 
 | No. | Who | Line | How it should sound |
 |-----|-------|-----------------------------|-----------------|
 | g_01 | N | ഇനി നമ്മുടെ ജീവിതത്തിൽ ഇത് എങ്ങനെ ചെയ്യാമെന്ന് നോക്കാം. | Warmly. Turn to the viewer. Friendly, not a teacher. |
-| g_02 | N | ഒന്നാമത്തേത് ഉള്ളിൽ ഒതുക്കുന്ന ആളോടാണ്, വിശ്വാസമുള്ള ഒരാളെ വിളിച്ച് ഇങ്ങനെ പറഞ്ഞുനോക്കൂ. |  |
+| g_02 | N | ഒന്നാമത്തേത് എല്ലാം ഉള്ളിൽ ഒതുക്കുന്ന ആളോടാണ്, വിശ്വാസമുള്ള ഒരാളെ വിളിച്ച് ഇങ്ങനെ പറഞ്ഞുനോക്കൂ. |  |
 | g_03 | ഉദാഹരണം (വിവേക്) | എടാ, ഒരു പത്ത് മിനിറ്റുണ്ടോ? ഉപദേശമൊന്നും വേണ്ട, ഒന്ന് കേട്ടാൽ മതി. | Quietly. Ordinary voice. Anyone could say this. |
 | g_04 | N | നേരിട്ട് പറയാൻ പറ്റുന്നില്ലെങ്കിൽ ഒരു വോയ്സ് മെസ്സേജ് അയച്ചാലും മതി. | Gently. A smaller step for people who freeze. |
 | g_05 | N | കുറേ നാളായി വിളിക്കാത്ത ഒരാളാണെങ്കിലും മടിക്കണ്ട, പഠനങ്ങളിൽ കണ്ടത് നമ്മൾ വിചാരിക്കുന്നതിലും കൂടുതൽ സന്തോഷം അവർക്കുണ്ടാവുമെന്നാണ്. | Warmly. Good news for people who hesitate. |
@@ -133,10 +148,10 @@ Bold marks the word to stress, only where the wrong stress would change the mean
 |---|---|---|---|---|
 | w_02, w_03 | Women rated breakup pain slightly higher | [Report on Morris and others, 2015](https://www.sciencedaily.com/releases/2015/08/150806151406.htm) | 5,705 people in 96 countries. Emotional pain 6.84 for women and 6.58 for men, out of 10: a small gap | Verified from the report |
 | w_04, w_05 | More men than women took over a year to recover | Morris and Reiber, 2011, as described in [Wahring and others, 2025](https://www.cambridge.org/core/services/aop-file-manager/file/67763d024aaaffad189e6b59/romantic-relationships-matter-more-to-men-than-to-women.pdf) | We did not open the original study | Verified second-hand only |
-| w_07, w_08 | Researchers argue that men depend more on romantic relationships, mainly because they have fewer other people to open up to | [Wahring and others, 2025](https://www.cambridge.org/core/services/aop-file-manager/file/67763d024aaaffad189e6b59/romantic-relationships-matter-more-to-men-than-to-women.pdf) | A review and an argument, not one experiment. Mostly Western samples | Verified from the paper |
-| w_09 | 54% of women and 38% of men were extremely or very likely to turn to a friend for emotional support | [Pew Research Center, 2025](https://www.pewresearch.org/social-trends/2025/01/16/men-women-and-social-connections/) | 6,204 adults in the United States, September 2024 | Verified |
-| w_10 | About 80% of men and about half of women named their partner as the closest person | Liao and others, 2018, as described in the Wahring review above | United Kingdom. We did not open the original study. That many men tell their worries only to that person is our reading | Verified second-hand only |
-| w_13, w_14 | Some studies find no difference, and most are from abroad | The Wahring review above | It cites a German study with no gender difference after a breakup | Verified from the paper |
+| w_07 | Researchers say men often have fewer other people to open up to, which is one main reason a breakup can hit them longer | [Wahring and others, 2025](https://www.cambridge.org/core/services/aop-file-manager/file/67763d024aaaffad189e6b59/romantic-relationships-matter-more-to-men-than-to-women.pdf) | A review and an argument, not one experiment. Mostly Western samples | Verified from the paper |
+| w_08, w_09 | 54% of women and 38% of men were extremely or very likely to turn to a friend for emotional support | [Pew Research Center, 2025](https://www.pewresearch.org/social-trends/2025/01/16/men-women-and-social-connections/) | 6,204 adults in the United States, September 2024 | Verified |
+| w_12 to w_15 | About 80% of men and about half of women named their partner as the closest person | Liao and others, 2018, as described in the Wahring review above | United Kingdom. We did not open the original study. That many men tell their worries only to that person is our reading | Verified second-hand only |
+| w_16, w_17 | Some studies find no difference, and most are from abroad | The Wahring review above | It cites a German study with no gender difference after a breakup | Verified from the paper |
 | g_05 | People value being contacted more than the sender expects | [American Psychological Association, 2022](https://www.apa.org/news/press/releases/2022/07/friends-enjoy-being-reached) | More than 5,900 people. It tested short messages and small gifts, not sharing a sorrow | Verified from the summary |
 | g_02, g_03 | Being heard without judgement helps | [Interviews with 47 men](https://pmc.ncbi.nlm.nih.gov/articles/PMC9411703/) | Men in Canada and Australia after a breakup, recruited online | Verified from the paper |
 | g_13 | Tele-MANAS 14416 | [JIPMER page](https://jipmer.edu.in/Tele-MANAS) | For viewers in India | Recheck on upload day |
