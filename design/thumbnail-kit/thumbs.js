@@ -70,6 +70,16 @@ k4g(a='“ഭാര്യ ഇത്',b='അറിയരുത്!”'){const {HD
  +G(170,560,1.12,`<g filter="url(#b12)" opacity=".5">${R(-86,-120,190,260,'#02060a')}</g>`+P('M-94 -132L92 -138L98 160H-90Z','#fffef8')+rep(3,i=>R(-70,-104+i*28,[136,98,118][i],11,'#c4cbd9',3))+T(-72,22,'ബാക്കി',fit('ബാക്കി',142),'#23306b','start','')+T(-72,84,'₹',52,'#c22f2f','start',''),-7)
  +lit(at(aArm(D,[40,560],[104,440],[146,236],1)),'qrkg')
  +T(610,128,a,fit(a,420),'#fff')+T(610,262,b,fit(b,620),'#ffe04a')},
+// The moment Shobha sees the balance (t_01, t_02 "ഇത്രയേ ബാക്കിയുള്ളൂ"). Hard red and gold light; the amount stays covered.
+k4i(){const {HD:D,HN4:N,ash,aArm,shobha,hroom}=Q.k4,at=s=>G(392,330,1.42,`<g transform="scale(-1 1)">${s}</g>`);
+ return `<defs>${WHITE}${rim('qria',1.4,.2,'#ff5a2a','#ffd08a',1)}${rim('qrib',-1,-.3,'#ff7a3a','#ffe6b0',.9)}${ln('qbi',0,0,1280,0,[0,'#12040c',.93],[.5,'#4a0a18',.8],[1,'#a81e1c',.72])}${pt('qhi',860,430,520,[0,'#ffb03a',.75],[.45,'#ff5a2a',.35],[1,'#ff5a2a',0])}${ln('qsa',60,0,560,40,[0,'#8a7a9c'],[.6,'#ffffff'],[1,'#ffffff'])}${ln('qti',0,0,0,320,[0,'#1c040c',.85],[.7,'#1c040c',.5],[1,'#1c040c',0])}${pt('qsl',150,560,330,[0,'#fff3cf',.5],[1,'#fff3cf',0])}</defs>`
+ +soft(hroom(N,{win:-400}))+all('qbi')+all('qhi','style="mix-blend-mode:screen"')
+ +lit(G(1010,500,1.1,`<g transform="scale(-1 1)">${shobha(D,{age:2,look:[11,7],lid:0,brow:-1.1,mouth:-4,say:.75,nod:5})}</g>`),'qrib')
+ +all('qti')
+ +lit(at(ash(D,{age:2,look:[-17,2],lid:0,brow:-1.35,mouth:-6,nod:5})),'qria',[['qsa','multiply',.65]])
+ +G(128,574,1.02,`<g filter="url(#b12)" opacity=".6">${R(-86,-120,190,260,'#02060a')}</g>`+P('M-94 -132L92 -138L98 160H-90Z','#fffef8')+rep(3,i=>R(-70,-104+i*28,[136,98,118][i],11,'#c4cbd9',3))+T(-72,22,'ബാക്കി',fit('ബാക്കി',142),'#23306b','start','')+T(-72,84,'₹',52,'#d01818','start',''),-8)
+ +lit(at(aArm(D,[36,560],[150,440],[170,222],1)),'qria')
+ +T(590,132,'23 വർഷം ഗൾഫിൽ',fit('23 വർഷം ഗൾഫിൽ',650),'#fff')+T(590,268,'ഇത്രയേ ഉള്ളൂ?!',fit('ഇത്രയേ ഉള്ളൂ?!',650),'#ffe04a')},
 k4(){const {SD:D,ash,aArm,sroom}=Q.k4,at=s=>G(1040,300,1.32,`<g transform="scale(-1 1)">${s}</g>`);
  return `<defs>${WHITE}${rim('qrimk',.3,1,'#ffb45a','#fff3cf',.7)}${ln('qshk',860,0,1240,120,[0,'#ffffff'],[.6,'#ffffff'],[1,'#9a86a8'])}${ln('qtxk',0,0,1280,0,[0,'#0b3f58',.88],[.6,'#0e5a6c',.62],[1,'#ffb45a',.22])}</defs>`
  +soft(sroom(D,{win:1,bunk:0}))+all('qtxk')
