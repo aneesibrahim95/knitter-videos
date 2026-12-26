@@ -1,12 +1,12 @@
 # Kerala 04 upload kit (Knitter), DRAFT
 
-Not uploaded. Waiting for Anees's full watch, the title verdict and a new thumbnail. Playlist: "കേരളം ഇങ്ങനെയായത് എന്തുകൊണ്ട്? | Kerala Society Explained" (https://www.youtube.com/playlist?list=PLVqq245GY5hs).
+Not uploaded. Thumbnail approved. Waiting for Anees's full watch of v3 and the title verdict. Playlist: "കേരളം ഇങ്ങനെയായത് എന്തുകൊണ്ട്? | Kerala Society Explained" (https://www.youtube.com/playlist?list=PLVqq245GY5hs).
 
-## Title
+## Title (old proposal, being replaced: it gives away the amount the thumbnail hides)
 23 വർഷം ഗൾഫിൽ ജോലി ചെയ്തിട്ടും ബാക്കി 40,000 രൂപ. ആ പൈസ എവിടെപ്പോയി?
 
 ## Files
-`kerala-04_full_v3.mp4`, `kerala-04_ml.srt`, and a new thumbnail that is still to come. Do not use `thumb_A`: Anees rejected it on 26 Dec 2026.
+`kerala-04_full_v3.mp4`, `kerala-04_ml.srt`, `thumb_H3_23-years` (PNG 1280x720, JPG 3840x2160): Ashokan covers the amount on the slip, Shobha watches from the lit door, words "23 വർഷം ഗൾഫിൽ / ഇനി എന്ത് പറയും?". Anees chose it on 27 Dec 2026. Do not use any other thumb file.
 
 ## Description
 23 വർഷം ഷാർജയിൽ ജോലി ചെയ്ത അശോകന്റെ അക്കൗണ്ടിൽ ബാക്കിയുള്ളത് 40,000 രൂപയാണ്. അശോകൻ കുടിച്ചും കളിച്ചും പൈസ കളഞ്ഞ ആളല്ല. അഞ്ച് വർഷം കഴിഞ്ഞാൽ തിരിച്ചു വരാൻ പോയ ഒരാൾ, ഓരോ തവണയും "ഒരു വർഷം കൂടി" എന്ന് പറഞ്ഞ് 23 വർഷം നിന്നത് എങ്ങനെയാണ്? ഗൾഫിലുള്ളവർക്കും വീട്ടുകാർക്കും ഇപ്പോൾ തന്നെ തുടങ്ങാൻ പറ്റുന്ന നാല് കാര്യങ്ങളും ഈ വീഡിയോയിൽ കാണാം.
