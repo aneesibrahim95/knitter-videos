@@ -15,4 +15,4 @@ Build, in order (cloud only). S = `pravasi-06_online-no-call`:
 
 Voice: 104 clips, one take each, no tone tags. Raw takes and timings are in the project files, `voice/raw-final`.
 
-Status 26 Dec 2026: script and look approved by Anees. v2 has longer pauses (character lines average 0.99 s, v1 had 0.77 s) from the same takes. Waiting for Anees's full watch. Not uploaded.
+Status 26 Dec 2026: script and look approved by Anees. v2 = longer pauses. v3 = the night moved from 12 to 1:07 AM (Anees's choice): h_01, h_02, l_01 and p_08 re-recorded, clocks and message times changed. For v3, take those four clips and words.json from `voice/raw-final/v3-1am/` and the rest from `voice/raw-final/`. Thumbnail = thumb_D_1-07, made in the thumbnails thread. Waiting for Anees's full watch. Not uploaded.
