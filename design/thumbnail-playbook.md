@@ -183,3 +183,24 @@ Design faults:
 4. Flat red background matches YouTube's own UI red and signals alarm rather than a home evening.
 5. Three scattered "?" and "!" marks plus a sweat drop add clutter without meaning at phone size.
 6. Two-colour, two-line text is 5 words but long in pixels; it takes the top third and competes with both faces, so there is no single focal point.
+
+## 8. Lit-scene thumbnails (26 Dec 2026; proposed, waiting for Anees's verdict)
+
+Anees rejected the flat crying-face thumbnails of Pravasi 06, Pravasi 07 and Kerala 04 ("oh yuck").
+
+**Sample:** 23 channels (21 Malayalam, 2 English). From the latest 30 uploads of each, the top 3, middle 2 and bottom 3 by views, compared with that channel's own median: 184 thumbnails. Videos under a week old were left out. Grid: project files, `design/thumbnail-research/2026-12-26/`. Views are not click rate, and topic, title and age also move them, so this shows patterns and not causes.
+
+1. **Hits and flops on one channel often share the same template** (nissaaram, Chimmini Stories, MindWaves Unni). Topic and claim move views more than styling. A good design is a minimum standard, not a growth lever by itself.
+2. **The hits name one situation with a person in it** ("first night fear", "what the mother-in-law did to the pregnant wife"). Flops lean to generic labels, part numbers and lists.
+3. **Closest illustrated channel, STORIKKO:** its top three (145K, 40K, 21K; median about 0.8K) are warm, lit everyday Malayali moments. Its meme-face and split-screen thumbnails sit near or below the median.
+4. **Our own channel:** the two biggest videos (452K, 181K) use lit figures and body language, with no crying face. Both are pravasi videos, so topic is mixed in. Dark silhouettes alone don't work: Kerala 01, Mind 01 and Series 01 redo have 120 to 230 views.
+
+**Rules tried in this round**
+
+1. Two light sources of different colour (lamp and phone, sunset and shade). Light carries the mood.
+2. Profile faces with soft shading. Half-lowered eyes, brow raised at the inner end, closed lips, at most one thin tear.
+3. The person reacts to something visible: the phone, the neighbours, the slip.
+4. The words are the evidence or the line somebody said, not a description of the feeling.
+5. No outlines, bands, stickers or flat backgrounds.
+
+Code: `design/thumbnail-kit/` (`node shot.cjs <out> n6,n7,k4 [3]`; needs Playwright).
