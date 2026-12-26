@@ -203,6 +203,9 @@ Anees rejected the flat crying-face thumbnails of Pravasi 06, Pravasi 07 and Ker
 4. The words are the evidence or the line somebody said, not a description of the feeling.
 5. No outlines, bands, stickers or flat backgrounds.
 
+6. **Leave one question open** (Anees, 27 Dec 2026: "more interesting and should create curiosity"). Pick a line somebody says in the video that makes the viewer ask what, who or why, and don't show the answer. A cover that shows the whole story was not approved. Whether this raises clicks is untested.
+7. Clothes and age must match the exact scene shown, not only the character.
+
 Check each cover side by side with a frame of the video before delivery.
 
 Code: `design/thumbnail-kit/` (`node shot.cjs <out> n6,n7,k4 <1 or 3> <episodes dir>`; needs Playwright). The episodes folder must hold the art of pravasi-01 to -07 and kerala-04, which are on the branches ac9s5s, m0aawh and a64509 until merged.

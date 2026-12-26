@@ -36,6 +36,22 @@ n7e(){const {N7:N,D7:D,remya,alm7,suit7}=Q.p7;
  +lit(G(270,280,1.35,remya(D,{old:1,look:[8,8],lid:.32,brow:-1,mouth:-4.5,nod:8})),'qre')
  +foot('qfe','#0c0826')
  +T(530,140,'“ഇത് ആരാ',fit('“ഇത് ആരാ',500),'#fff')+T(530,280,'വാങ്ങിത്തന്നത്?”',fit('വാങ്ങിത്തന്നത്?”',710),'#ffe04a')+series()},
+// Ammu, 7, about to rub out the day her father was coming home (d_13). Why must it be erased?
+k4d(){const {HN4:N,HD:D,ash,ammu0,hroom,calDay,dayAt}=Q.k4,[X,Y]=dayAt(690,16,1.42);
+ return `<defs>${WHITE}${rim('qrkd',.6,.8,'#ffb84a','#fff3cf',.8)}${pt('qgk',690,210,520,[0,'#ffd98a',.6],[.5,'#ffb45a',.18],[1,'#ffb45a',0])}${ln('qfk',0,510,0,720,[0,'#071a2a',0],[.5,'#071a2a',.8],[1,'#071a2a',.96])}</defs>`
+ +soft(hroom(N,{win:60}))+all('qgk','style="mix-blend-mode:screen"')+calDay(690,16,1.42,0,1)
+ +lit(G(1090,268,1.12,`<g transform="scale(-1 1)">${ash(D,{age:0,look:[6,8],lid:.3,brow:-1.2,mouth:-5,nod:9})}</g>`),'qrkd')
+ +lit(G(280,290,1.2,ammu0(D,{look:[9,-1],lid:.1,brow:-1,mouth:-4,nod:0})),'qrkd')
+ +L(`M370 600Q560 590 ${X-46} ${Y+76}`,D.skin,44)+G(X-34,Y+40,1.1,R(-28,-22,60,36,'#ff8fb0',8)+R(-28,-22,26,36,'#3f7fe0',8),-40)+C(X-46,Y+66,27,D.skin)
+ +all('qfk')+T(640,668,'“ഇത് മായ്ക്കണോ, അച്ഛാ?”',fit('“ഇത് മായ്ക്കണോ, അച്ഛാ?”',1130),'#ffe04a','middle')},
+// Babu asks a "rich Gulf man" for a loan while Ashokan hides the slip (h_03). The amount is left out on purpose.
+k4e(){const {HD:D,ash,aArm,babu,atm}=Q.k4,at=s=>G(960,300,1.28,`<g transform="scale(-1 1)">${s}</g>`);
+ return `<defs>${WHITE}${rim('qrke',.4,.9,'#ffd08a','#fffbe6',.7)}${ln('qtk',0,0,0,330,[0,'#0b2a5c',.9],[.7,'#0b2a5c',.6],[1,'#0b2a5c',0])}${ln('qbk',0,560,0,720,[0,'#0b1c3c',0],[1,'#0b1c3c',.6])}</defs>`
+ +soft(R(0,0,1280,720,'#8fc3de')+R(0,600,1280,120,'#6d93aa')+atm(610,470,1.05))+all('qtk')
+ +lit(G(250,432,1.0,babu(D,{smile:1,look:[10,0],brow:.8,say:.4})),'qrke')
+ +lit(at(ash(D,{age:2,look:[-9,3],lid:.2,brow:-1.1,mouth:-4.5,nod:4})),'qrke')
+ +lit(at(G(66,262,.72,`<g transform="scale(-1 1)">`+P('M-90 -130H90V120l-18 12l-18 -12l-18 12l-18 -12l-18 12l-18 -12l-18 12l-18 -12l-18 12l-18 -12Z','#fffef8')+rep(4,i=>R(-66,-104+i*26,[132,96,116,80][i],10,'#c4cbd9',3))+T(-66,44,'ബാക്കി',40,'#23306b','start','')+'</g>',-8)+aArm(D,[-140,262],[-60,420],[62,318],0)),'qrke')
+ +all('qbk')+T(30,104,'“അമ്പതിനായിരം',fit('“അമ്പതിനായിരം',700),'#fff')+T(30,220,'കടം തരുമോ?”',fit('കടം തരുമോ?”',620),'#ffe04a')},
 k4(){const {SD:D,ash,aArm,sroom}=Q.k4,at=s=>G(1040,300,1.32,`<g transform="scale(-1 1)">${s}</g>`);
  return `<defs>${WHITE}${rim('qrimk',.3,1,'#ffb45a','#fff3cf',.7)}${ln('qshk',860,0,1240,120,[0,'#ffffff'],[.6,'#ffffff'],[1,'#9a86a8'])}${ln('qtxk',0,0,1280,0,[0,'#0b3f58',.88],[.6,'#0e5a6c',.62],[1,'#ffb45a',.22])}</defs>`
  +soft(sroom(D,{win:1,bunk:0}))+all('qtxk')
