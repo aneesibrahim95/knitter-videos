@@ -61,15 +61,21 @@ k4f(){const {SD:D,ash,aArm,sroom}=Q.k4,at=s=>G(985,310,1.4,`<g transform="scale(
  +lit(at(ash(D,{age:2,look:[6,9],lid:.3,brow:-1.1,mouth:-5,nod:10})),'qrkf')
  +T(30,152,'23 വർഷം ഗൾഫിൽ',fit('23 വർഷം ഗൾഫിൽ',740),'#fff')+T(30,310,'പൈസ എവിടെ?',fit('പൈസ എവിടെ?',740),'#ffe04a')},
 // He hides the slip while his wife watches from the lit door (h_04, t_01, t_06). The amount stays under his hand.
-k4h(){return this.k4g('ഭാര്യയോട്','എങ്ങനെ പറയും?')},
-k4g(a='“ഭാര്യ ഇത്',b='അറിയരുത്!”'){const {HD:D,HN4:N,ash,aArm,shoStand,hroom}=Q.k4,at=s=>G(400,318,1.36,`<g transform="scale(-1 1)">${s}</g>`);
- return `<defs>${WHITE}${rim('qrkg',1,.2,'#ffb84a','#fff3cf',.9)}${rim('qrkw',-1,.2,'#ffb84a','#fff3cf',.6)}${ln('qdr',0,330,0,720,[0,'#ffe6a8'],[1,'#ffb45a'])}${pt('qgg',1010,500,470,[0,'#ffcf7a',.75],[.5,'#ffa84a',.2],[1,'#ffa84a',0])}${ln('qsg',90,0,560,60,[0,'#8f90c8'],[.7,'#ffffff'],[1,'#ffffff'])}${ln('qtg',0,0,0,330,[0,'#0a1830',.7],[1,'#0a1830',0])}</defs>`
- +soft(hroom(N,{win:-400}))+R(886,300,250,430,'#4a2a1c',6)+R(904,318,214,420,'url(#qdr)')+all('qgg','style="mix-blend-mode:screen"')+all('qtg')
- +`<clipPath id="qcd"><path d="M904 318H1118V720H904Z"/></clipPath><g clip-path="url(#qcd)">${G(1012,440,.6,`<g transform="scale(-1 1)">${shoStand(D,{age:2,look:[9,0],lid:.12,brow:-.5,mouth:-3})}</g>`)}</g>`
+// Approved base (Anees, 27 Dec 2026: "This is good"): he covers the amount, his wife watches from the lit door. k4h = base, h1..h4 = variations.
+k4h(){return this.door({})},
+k4h1(){return this.door({him:[420,352,1.58],slip:[134,604,1.08],wife:[1010,480,.84],door:[862,304,310]})},
+k4h2(){return this.door({wash:['#14040c',.9,'#7a1218',.78],glow:['#ffb03a','#ff4a2a']})},
+k4h3(){return this.door({a:'23 വർഷം ഗൾഫിൽ',aw:620,b:'ഇനി എന്ത് പറയും?',bs:640})},
+k4h4(){return this.door({day:1})},
+door({a='ഭാര്യയോട്',aw=420,b='എങ്ങനെ പറയും?',bs=620,him=[400,318,1.36],slip=[170,560,1.12],wife=[1012,440,.6],door=[904,318,214],wash,glow=['#ffcf7a','#ffa84a'],day}){
+ const {HD:D,HN4:N,ash,aArm,shoStand,hroom}=Q.k4,[hx,hy,hk]=him,[dx,dy,dw]=door,at=s=>G(hx,hy,hk,`<g transform="scale(-1 1)">${s}</g>`),top=day?'#0f4a3c':'#0a1830';
+ return `<defs>${WHITE}${rim('qrkg',1,.2,'#ffb84a','#fff3cf',.9)}${ln('qdr',0,330,0,720,[0,'#ffe6a8'],[1,'#ffb45a'])}${pt('qgg',dx+dw/2,500,470,[0,glow[0],.75],[.5,glow[1],.2],[1,glow[1],0])}${ln('qsg',90,0,560,60,[0,day?'#d8d0c8':'#8f90c8'],[.7,'#ffffff'],[1,'#ffffff'])}${ln('qtg',0,0,0,340,[0,top,day?.92:.7],[.7,top,day?.7:.4],[1,top,0])}${wash?ln('qws',0,0,1280,0,[0,wash[0],wash[1]],[1,wash[2],wash[3]]):''}</defs>`
+ +soft(hroom(day?D:N,{win:-400}))+(wash?all('qws'):'')+R(dx-18,dy-18,dw+36,460,'#4a2a1c',6)+R(dx,dy,dw,430,'url(#qdr)')+all('qgg','style="mix-blend-mode:screen"')+all('qtg')
+ +`<clipPath id="qcd"><path d="M${dx} ${dy}H${dx+dw}V720H${dx}Z"/></clipPath><g clip-path="url(#qcd)">${G(...wife,`<g transform="scale(-1 1)">${shoStand(D,{age:2,look:[9,0],lid:.12,brow:-.5,mouth:-3})}</g>`)}</g>`
  +lit(at(ash(D,{age:2,look:[-19,1],lid:.04,brow:-1,mouth:-4,nod:3})),'qrkg',[['qsg','multiply',.5]])
- +G(170,560,1.12,`<g filter="url(#b12)" opacity=".5">${R(-86,-120,190,260,'#02060a')}</g>`+P('M-94 -132L92 -138L98 160H-90Z','#fffef8')+rep(3,i=>R(-70,-104+i*28,[136,98,118][i],11,'#c4cbd9',3))+T(-72,22,'ബാക്കി',fit('ബാക്കി',142),'#23306b','start','')+T(-72,84,'₹',52,'#c22f2f','start',''),-7)
- +lit(at(aArm(D,[40,560],[104,440],[146,236],1)),'qrkg')
- +T(610,128,a,fit(a,420),'#fff')+T(610,262,b,fit(b,620),'#ffe04a')},
+ +G(...slip,`<g filter="url(#b12)" opacity=".5">${R(-86,-120,190,260,'#02060a')}</g>`+P('M-94 -132L92 -138L98 160H-90Z','#fffef8')+rep(3,i=>R(-70,-104+i*28,[136,98,118][i],11,'#c4cbd9',3))+T(-72,22,'ബാക്കി',fit('ബാക്കി',142),'#23306b','start','')+T(-72,84,'₹',52,'#c22f2f','start',''),-7)
+ +lit(at(aArm(D,[40,560],[104,440],[(hx-slip[0]-32*slip[2]/1.12)/hk,(slip[1]+78*slip[2]/1.12-hy)/hk],1)),'qrkg')
+ +T(610,128,a,fit(a,aw),'#fff')+T(610,b.length>16?246:262,b,fit(b,bs),'#ffe04a')},
 // The moment Shobha sees the balance (t_01, t_02 "ഇത്രയേ ബാക്കിയുള്ളൂ"). Hard red and gold light; the amount stays covered.
 k4i(){const {HD:D,HN4:N,ash,aArm,shobha,hroom}=Q.k4,at=s=>G(392,330,1.42,`<g transform="scale(-1 1)">${s}</g>`);
  return `<defs>${WHITE}${rim('qria',1.4,.2,'#ff5a2a','#ffd08a',1)}${rim('qrib',-1,-.3,'#ff7a3a','#ffe6b0',.9)}${ln('qbi',0,0,1280,0,[0,'#12040c',.93],[.5,'#4a0a18',.8],[1,'#a81e1c',.72])}${pt('qhi',860,430,520,[0,'#ffb03a',.75],[.45,'#ff5a2a',.35],[1,'#ff5a2a',0])}${ln('qsa',60,0,560,40,[0,'#8a7a9c'],[.6,'#ffffff'],[1,'#ffffff'])}${ln('qti',0,0,0,320,[0,'#1c040c',.85],[.7,'#1c040c',.5],[1,'#1c040c',0])}${pt('qsl',150,560,330,[0,'#fff3cf',.5],[1,'#fff3cf',0])}</defs>`
