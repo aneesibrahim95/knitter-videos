@@ -16,6 +16,6 @@ Build, in order (cloud only). S = `kerala-04_one-more-year`:
 3. `python episodes/kerala-04/sfx.py <voice dir>` writes the effects and the mix; `python episodes/pravasi-01/captions.py <timings.json> <out.srt> S` writes the captions.
 4. Join frames and `mix.wav` with ffmpeg. Thumbnail: `node episodes/kerala-04/art/thumb.cjs <out dir>`.
 
-Voice: 103 clips, one take each, no tone tags, 3,859 credits. Raw takes and timings are in the project files, `voice/raw-final`.
+Voice: 105 clips in use, one take each, no tone tags. The first 103 cost 3,859 credits (8 lines were later cut) and the 10 clips for v3 cost 235. Raw takes and timings are in the project files, `voice/raw-final`.
 
-Status 25 Dec 2026: script and look approved by Anees. Full video v2 built (v1 with an end frame that leaves room for end-screen cards), waiting for Anees's full watch. Not uploaded.
+Status 26 Dec 2026: v3 built after Anees's notes on v2 (more emotion, better pacing). It adds the daughter's three scenes, cuts 8 slow lines, and has no pause under 0.7 s. Waiting for Anees's full watch. Not uploaded.
