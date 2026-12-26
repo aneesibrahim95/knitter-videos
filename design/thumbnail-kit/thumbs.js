@@ -24,7 +24,7 @@ n7(){const {D7:D,remya,omana,nbr1,nbr2,lane7}=Q.p7;
 n7d(){const {D7:D,remya,nbr2,lane7,auto}=Q.p7,at=s=>G(270,350,1.24,s);
  return `<defs>${WHITE}${rim('qrd',1,.2,'#ffe08a','#fffbe0',.8)}${ln('qdk',0,0,0,720,[0,'#141c4a',.82],[.5,'#1c2a5c',.45],[1,'#141c4a',.35])}${pt('qhl',820,470,430,[0,'#ffd46a',.75],[.5,'#ffb84a',.25],[1,'#ffb84a',0])}${ln('qsd',60,0,460,40,[0,'#7a78b8'],[.6,'#ffffff'],[1,'#ffffff'])}</defs>`
  +soft(lane7(D,{rain:1}))+all('qdk')+all('qhl','style="mix-blend-mode:screen"')
- +lit(G(868,606,.96,auto(D,G(0,-196,.4,remya(D,{look:[5,5],lid:.2,brow:-.6,mouth:-2})))),'qrd')
+ +lit(G(868,606,.96,auto(D,G(0,-196,.4,remya(D,{old:1,look:[5,5],lid:.2,brow:-.6,mouth:-2})))),'qrd')
  +rep(44,i=>L(`M${(i*251)%1340} ${(i*173)%720}l-15 52`,'#f0f6fc',3.5,'opacity=".45"'))
  +lit(at(nbr2(D,{look:[13,-1],lid:.02,brow:.9,say:.5,nod:3})),'qrd',[['qsd','multiply',.55]])
  +foot('qfd','#0a0a2c')
