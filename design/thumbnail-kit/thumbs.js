@@ -20,6 +20,22 @@ n7(){const {D7:D,remya,omana,nbr1,nbr2,lane7}=Q.p7;
  +lit(G(1010,285,1.3,remya(D,{look:[4,9],lid:.36,brow:-1,mouth:-4.5,nod:9})),'qrim7',[['qsh7','multiply',.5]])
  +foot('qft7','#2a0820')
  +T(30,130,'“ആരെ കാണിക്കാനാ',fit('“ആരെ കാണിക്കാനാ',740),'#fff')+T(30,256,'ഈ ഒരുക്കം?”',fit('ഈ ഒരുക്കം?”',600),'#ffe04a')+series()},
+// "I saw it myself": the neighbour's own line from the video (l_04). The cover leaves open what she saw.
+n7d(){const {D7:D,remya,nbr2,lane7,auto}=Q.p7,at=s=>G(270,350,1.24,s);
+ return `<defs>${WHITE}${rim('qrd',1,.2,'#ffe08a','#fffbe0',.8)}${ln('qdk',0,0,0,720,[0,'#141c4a',.82],[.5,'#1c2a5c',.45],[1,'#141c4a',.35])}${pt('qhl',820,470,430,[0,'#ffd46a',.75],[.5,'#ffb84a',.25],[1,'#ffb84a',0])}${ln('qsd',60,0,460,40,[0,'#7a78b8'],[.6,'#ffffff'],[1,'#ffffff'])}</defs>`
+ +soft(lane7(D,{rain:1}))+all('qdk')+all('qhl','style="mix-blend-mode:screen"')
+ +lit(G(868,606,.96,auto(D,G(0,-196,.4,remya(D,{look:[5,5],lid:.2,brow:-.6,mouth:-2})))),'qrd')
+ +rep(44,i=>L(`M${(i*251)%1340} ${(i*173)%720}l-15 52`,'#f0f6fc',3.5,'opacity=".45"'))
+ +lit(at(nbr2(D,{look:[13,-1],lid:.02,brow:.9,say:.5,nod:3})),'qrd',[['qsd','multiply',.55]])
+ +foot('qfd','#0a0a2c')
+ +T(520,120,'“ഞാൻ',fit('“ഞാൻ',290),'#fff')+T(520,262,'കണ്ടതാ!”',fit('കണ്ടതാ!”',620),'#ffe04a')+series()},
+// "Who bought this for you?" The answer in the video is her own husband.
+n7e(){const {N7:N,D7:D,remya,alm7,suit7}=Q.p7;
+ return `<defs>${WHITE}${rim('qre',1,.2,'#ffc84a','#fff3cf',.8)}${pt('qge',890,480,430,[0,'#ffcf5a',.85],[.45,'#ff9a4a',.3],[1,'#ff9a4a',0])}${ln('qte',0,0,0,420,[0,'#170f3c',.88],[.7,'#170f3c',.6],[1,'#170f3c',0])}</defs>`
+ +soft(alm7(N))+all('qte')+all('qge','style="mix-blend-mode:screen"')+lit(suit7(890,486,1.12),'qre')
+ +lit(G(270,280,1.35,remya(D,{old:1,look:[8,8],lid:.32,brow:-1,mouth:-4.5,nod:8})),'qre')
+ +foot('qfe','#0c0826')
+ +T(530,140,'“ഇത് ആരാ',fit('“ഇത് ആരാ',500),'#fff')+T(530,280,'വാങ്ങിത്തന്നത്?”',fit('വാങ്ങിത്തന്നത്?”',710),'#ffe04a')+series()},
 k4(){const {SD:D,ash,aArm,sroom}=Q.k4,at=s=>G(1040,300,1.32,`<g transform="scale(-1 1)">${s}</g>`);
  return `<defs>${WHITE}${rim('qrimk',.3,1,'#ffb45a','#fff3cf',.7)}${ln('qshk',860,0,1240,120,[0,'#ffffff'],[.6,'#ffffff'],[1,'#9a86a8'])}${ln('qtxk',0,0,1280,0,[0,'#0b3f58',.88],[.6,'#0e5a6c',.62],[1,'#ffb45a',.22])}</defs>`
  +soft(sroom(D,{win:1,bunk:0}))+all('qtxk')
