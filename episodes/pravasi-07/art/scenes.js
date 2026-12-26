@@ -48,7 +48,8 @@ const plain7=s=>s.replaceAll('url(#top)',PLAIN[0]).replaceAll('#ffc93a',PLAIN[0]
 const legs=(u,on)=>on?{near:[[-176+12*Math.sin(u*7),420],[-110+44*Math.sin(u*7),540]],far:[[172,420],[150-40*Math.sin(u*7),580]]}:{};
 const icon7={fish:P('M-60 0Q-10 -44 44 0L74 -26V26L44 0Q-10 44 -60 0Z','#59a6d8')+C(-34,-6,5,INK3),drop:P('M0 -52Q44 10 0 40Q-44 10 0 -52Z','#59a6d8'),flower:rep(5,i=>E(0,-26,16,24,'#f0426a',`transform="rotate(${i*72})"`))+C(0,0,12,'#ffd267'),pot:P('M-44 -10H44L30 44H-30Z','#c4764a')+R(-52,-24,104,18,'#a85c38',6)};
 const speech=(x,y,k,p,inner,c='#fffdf4')=>p<=0?'':G(x,y,k*sm(cl(p)),R(-86,-70,172,132,c,34)+P('M-30 56L-46 98L14 58Z',c)+inner);
-const family7=(u,o={})=>veranda7(D7)+G(300,300,.96,F(amma7,D7,u,{look:[2,2],smile:1,brow:.4,nod:3,...o},1))+G(860,290,1,flipX(F(remya,D7,u,{look:[2,2],smile:1,brow:.6,nod:3,...o})))+G(590,440,.78,F(chinnu,D7,u,{look:[1,1],smile:1,brow:.6,nod:3,sway:7*Math.sin(u*2.6),...o},2));
+const trio7=(u,o={})=>G(300,300,.96,F(amma7,D7,u,{look:[2,2],smile:1,brow:.4,nod:3,...o},1))+G(860,290,1,flipX(F(remya,D7,u,{look:[2,2],smile:1,brow:.6,nod:3,...o})))+G(590,440,.78,F(chinnu,D7,u,{look:[1,1],smile:1,brow:.6,nod:3,sway:7*Math.sin(u*2.6),...o},2));
+const family7=(u,o)=>veranda7(D7)+trio7(u,o);
 const crowdP=()=>R(-170,-170,340,340,'#f3d9c0')+G(-86,-40,.4,nbr1(D7,{look:[7,2],say:.4,brow:.6}))+G(84,-40,.4,flipX(nbr2(D7,{look:[7,2],say:.3,brow:.6})))+G(0,-10,.44,omana(D7,{look:[6,-4],mouth:0,brow:.6}));
 const noTrust=()=>R(-170,-170,340,340,'#42527f')+G(20,-6,.86,flipX(anil(N7,{look:[8,4],brow:-1.7,mouth:-8,lid:.4,nod:8})))+L('M-150 -150L150 150','#e4533f',0);
 const heard7=(u,d,t,bg,at,l,r,a,b)=>heard5(u,d,t,bg,at,l,r,a,b);
@@ -173,7 +174,8 @@ const S7={
  gaveUp:(u,d)=>cam(...M(u,d,560,360,1.05,1.12),veranda7(D7)+G(370,300,1,F(remya,D7,u,{look:[[0,[2,2]],[1.2,[8,-3]],[4,[2,2]]],brow:.2,mouth:2,nod:[[0,3],[1.2,-1],[4,3]]})))+[[830,170,suit7(0,10,.72),'#ffe3ee'],[1080,310,book7(0,0,.9,-8),'#dfeefb'],[830,480,bagB(0,54,.8),'#ffeccf']].map(([x,y,s,c],i)=>med(x,y,112,(u-1-i*.6)/.35,'gu'+i,c,s)).join(''),
  commentBox:(u,d)=>S5.commentBox(u,d).replace(/^[\s\S]*?(?=<g transform="translate\(900 300\))/,cam(...M(u,d,640,370,1.04,1.08),veranda7(D7)+G(350,305,1,F(remya,D7,u,{look:[[0,[1,2]],[.5,[8,2]]],smile:1,brow:.5,nod:4})))),
  twentieth:(u,d)=>{const n=1+Math.floor(cl((u-.4)/1.9)*19),x=go(u,2.7,d,900,1480);return cam(...M(u,d,640,365,1.03,1.12),yard5(D7)+G(420,300,1,F((t,o)=>woman(t,{sk:'#d9966c',ss:'#a9624a',c:'#c23f3f',d:'#8f2733',bindi:'#e4533f',...o,over:sareeOver('#d9553f','#ffd267')+rep(7,i=>C(-20+i*12,186+Math.sin(i)*10+(3-Math.abs(i-3))*14,9,'#fffaf0'))}),D7,u,{look:[8,1],smile:u<2.6?1:0,brow:[[0,.5],[3,-1.5]],mouth:-6,cry:[[0,0],[3.6,.7]]}))+G(x,300,.96,(u<2.7?flipX:a=>a)(F((t,o)=>man5(t,o,{c:'#fffaf0',s:'#cdd3e2',col:'#ffe08a'}),D7,u,{look:[7,2],smile:u<2.6?1:0,brow:[[0,.4],[3,-1]],mouth:-3},1)))+(u>2.4?suitcase(x-60,712,1.15):''))+month5(690,140,.66,n+'',i=>i<n?(i==19?'#e4533f':'#ffb53e'):0);},
- bye:(u,d)=>cam(640,360,1.02,family7(u)),
+ // Smaller and to the left, so the right third stays free for the three end-screen cards.
+ bye:(u,d)=>cam(640,360,1.02,veranda7(D7)+`<g transform="translate(-30 144) scale(.8)">${trio7(u)}</g>`),
 };
 
 const SH7=[['h_02a','askWho',D7,.25],['h_03','theyLaugh'],['h_04','putsAway',N7,.5,.5],['h_05','whoGave',N7],['h_06','weToo',D7,.3,.3],['h_07','whatBecame',D7,.3,.3],

@@ -1,6 +1,6 @@
 # pravasi-07: the neighbours' eyes
 
-Look v2 (approved for this series with video 4). Status 25 Dec 2026: script and look approved by Anees. Anees found v1 a bit rushed (26 Dec), so v2 has longer pauses, mostly around dialogue. Waiting for the verdict on v2. Not uploaded.
+Look v2 (approved for this series with video 4). Script and look approved by Anees on 25 Dec 2026. v2 has longer pauses, because v1 felt rushed. v3 (current) is v2 with the last shot redrawn: the people stand to the left, so the end-screen cards have the right third. Planned for Wed 30 Dec 2026, 10:30 PM IST; not yet confirmed as scheduled.
 
 - Script source: `scripts/pravasi-07_neighbours-eyes/script.tsv`; rebuild with `build/build_script.py`.
 - Art: `art/cast.js` (people), `art/sets.js` (places and the 15 still boards). It reuses the helpers of episodes pravasi-01 to pravasi-06.
