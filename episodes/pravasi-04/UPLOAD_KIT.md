@@ -1,6 +1,6 @@
 # Pravasi 04 upload kit (Knitter), FINAL
 
-Anees, 25 Dec 2026, 08:20 IST: deploy, scheduled for Saturday 26 December 2026, 6:00 PM IST.
+SCHEDULED: https://youtu.be/XNaxOh6yH4A, public Saturday 26 December 2026, 9:30 PM IST (time chosen by Anees, 25 Dec 22:11 IST).
 
 ## Title
 ഗൾഫിൽ നിന്ന് അയക്കുന്ന പൈസ ആരുടെ കയ്യിൽ? ഭാര്യയുടെയോ അമ്മയുടെയോ?
