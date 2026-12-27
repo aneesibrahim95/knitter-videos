@@ -14,13 +14,13 @@ window.cover22 = key => {
   </defs>`;
   const shot = station
     ? platform(t,{sign:false}) + C(635,175,320,'url(#g22halo)')
-      + G(350,282,1.52,neethu(t,{look:[9,0],brow:-1.4,mouth:-6,say:.35,nod:3}))
-      + G(900,275,1.58,flipX(vivek(t,{look:[7,1],brow:-.9,smile:1,nod:3})))
+      + G(342,271,1.40,neethu(t,{look:[9,0],brow:-1.4,mouth:-6,say:.35,nod:3}))
+      + G(917,264,1.44,flipX(vivek(t,{look:[7,1],brow:-.9,smile:1,nod:3})))
     : shop22(t) + R(0,0,1280,720,'#321c45',0,'opacity=".32"')
       + C(654,235,385,'url(#g22halo)')
-      + G(340,288,1.68,vivek(t,{look:[9,6],brow:-1.1,mouth:-5,nod:8}))
-      + chatPhone(920,-61,1.55,{rows:ROWS.map(([s,m,y,w])=>[s,m,y+265,w]),typed:MSG,r:6})
-      + thumb22(t,1084,487,1.65);
+      + G(278,257,1.44,vivek(t,{look:[9,6],brow:-1.1,mouth:-5,nod:8}))
+      + chatPhone(946,-85,1.48,{rows:ROWS.map(([s,m,y,w])=>[s,m,y+265,w]),typed:MSG,r:6})
+      + thumb22(t,1103,465,1.60);
   const ctx = document.createElement('canvas').getContext('2d');
   function line(words, y, maxSize, width, fill, x) {
     let size = maxSize;
@@ -32,8 +32,8 @@ window.cover22 = key => {
     return `<text x="${x}" y="${y}" text-anchor="middle" font-family="K" font-weight="900" font-size="${size}" paint-order="stroke fill" stroke="#090e26" stroke-width="${size*.105}" stroke-linejoin="round" fill="${fill}">${words}</text>`;
   }
   const words = station
-    ? line('നിനക്ക്',505,106,750,'#ffcf60',640)+line('സങ്കടമില്ലേ?',647,150,985,'#fffdf4',587)
-    : line('പിരിഞ്ഞിട്ടും',501,98,740,'#ffcf60',579)+line('ആദ്യം അവൾക്ക്?',638,126,1010,'#fffdf4',565);
+    ? line('നിനക്ക്',505,102,750,'#ffcf60',640)+line('സങ്കടമില്ലേ?',644,150,961,'#fffdf4',565)
+    : line('പിരിഞ്ഞിട്ടും',512,92,740,'#ffcf60',565)+line('ആദ്യം അവൾക്ക്?',638,126,976,'#fffdf4',558);
   return defs(t)+light+shot+R(0,345,1280,375,'url(#g22shade)')+words;
 };
 window.reference22 = key => key==='A' ? defs(N22)+S22.sheCried(2.5,4) :
