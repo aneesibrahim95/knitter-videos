@@ -13,4 +13,4 @@
 | g_11, g_12 | Women open up to friends more, and expect more closeness from friendship | [Pew Research Center, 2025](https://www.pewresearch.org/social-trends/2025/01/16/men-women-and-social-connections/) and [Hall, 2011](https://www.sciencegate.app/document/10.1177/0265407510386192), a review of 37 studies | Pew is from the United States: men and women are about equally likely to have at least one close friend, but women turn to friends more. Hall measured what people expect from friends, not how close they are. That women's friendships are closer is our reading | Pew verified; Hall from the abstract |
 | g_18 | Tele-MANAS 14416 | [JIPMER page](https://jipmer.edu.in/Tele-MANAS) | For viewers in India | Recheck on upload day |
 
-I found no Kerala study on this question. The story and the three steps are our own, not proven treatment.
+I found no Kerala study on this question. The story and the four steps are our own, not proven treatment.

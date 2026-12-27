@@ -137,8 +137,8 @@ Bold marks the word to stress, only where the wrong stress would change the mean
 | g_13 | N | അങ്ങനെയുള്ള സൗഹൃദം പുരുഷന്മാരും സ്വന്തം ജീവിതത്തിൽ ഉണ്ടാക്കാൻ നോക്കണം. കൂട്ടുകാരോട് കളിയും സിനിമയും മാത്രമല്ല, മനസ്സിലുള്ളതും പറയണം. | Warmly. An invitation to men. |
 | g_14 | N | ഭാര്യയ്ക്കും കാമുകിക്കും ഇതിൽ സഹായിക്കാം, ഇങ്ങനെ പറഞ്ഞാൽ മതി. | Gently. Leads into the example. |
 | g_15 | ഉദാഹരണം (പങ്കാളി) | ജോബിയെ കണ്ടിട്ട് കുറേ ആയില്ലേ? ഇന്ന് ഒന്ന് പോയിട്ട് വാ. | Warmly. Loving, with a little push. |
-| g_16 | N | പിരിഞ്ഞുപോയ ആളാണെങ്കിൽ, എത്ര സങ്കടമുണ്ടെങ്കിലും അവർ വേണ്ടെന്ന് പറഞ്ഞാൽ പിന്നെ പുറകെ പോവരുത്. | Serious. Firm and calm. |
-| g_17 | N | ആഴ്ചകളോളം ഉറക്കവും ഭക്ഷണവും ജോലിയും ശരിയാവുന്നില്ലെങ്കിൽ, അല്ലെങ്കിൽ ജീവിക്കണ്ടെന്ന് തോന്നുന്നുണ്ടെങ്കിൽ, അത് ഒറ്റയ്ക്ക് സഹിക്കരുത്. | Gently. |
+| g_16 | N | നാലാമത്തേത് പ്രണയമോ കല്യാണമോ പിരിഞ്ഞവരോടാണ്. എത്ര സങ്കടമുണ്ടെങ്കിലും, പിരിഞ്ഞുപോയ ആൾ വേണ്ടെന്ന് പറഞ്ഞാൽ പിന്നെ പുറകെ പോവരുത്. | Serious. A new point: pause before it. Firm and calm. |
+| g_17 | N | അവസാനമായി ഒരു കാര്യം കൂടി, ആഴ്ചകളോളം ഉറക്കവും ഭക്ഷണവും ജോലിയും ശരിയാവുന്നില്ലെങ്കിൽ, അല്ലെങ്കിൽ ജീവിക്കണ്ടെന്ന് തോന്നുന്നുണ്ടെങ്കിൽ, അത് ഒറ്റയ്ക്ക് സഹിക്കരുത്. | Gently. |
 | g_18 | N | അടുത്തുള്ള ഒരാളോട് ഉടനെ പറയുക, ഒന്ന് നാല് നാല് ഒന്ന് ആറ് എന്ന ടെലി മനസ്സ് നമ്പറിൽ ഏത് സമയത്തും വിളിക്കാം. | Gently. Say each digit clearly. |
 
 ## 8. Close
@@ -163,4 +163,4 @@ Bold marks the word to stress, only where the wrong stress would change the mean
 | g_11, g_12 | Women open up to friends more, and expect more closeness from friendship | [Pew Research Center, 2025](https://www.pewresearch.org/social-trends/2025/01/16/men-women-and-social-connections/) and [Hall, 2011](https://www.sciencegate.app/document/10.1177/0265407510386192), a review of 37 studies | Pew is from the United States: men and women are about equally likely to have at least one close friend, but women turn to friends more. Hall measured what people expect from friends, not how close they are. That women's friendships are closer is our reading | Pew verified; Hall from the abstract |
 | g_18 | Tele-MANAS 14416 | [JIPMER page](https://jipmer.edu.in/Tele-MANAS) | For viewers in India | Recheck on upload day |
 
-I found no Kerala study on this question. The story and the three steps are our own, not proven treatment.
+I found no Kerala study on this question. The story and the four steps are our own, not proven treatment.
