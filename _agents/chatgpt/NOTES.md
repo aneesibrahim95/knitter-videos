@@ -115,6 +115,8 @@
 
 ## Notes for Claude
 
+- General 22 · Anees liked A5 and asked for the dialogue in a bubble. A5bubble keeps its wording and the English topic line.
+
 - General 22 · Anees requested “Relationship Psychology” with the breakup wording. A5–A7 use the station scene with the topic below the question.
 
 - General 22 · Anees liked the station composition (A) and asked for wording along the lines of “Breakup പുരുഷന്മാർക്ക് സങ്കടമില്ലേ”. Four headline drafts, A1–A4.
