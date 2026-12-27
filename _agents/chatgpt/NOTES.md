@@ -46,6 +46,8 @@
 
 ## Done
 
+- 27 Dec 2026 · Revised the approved community still into a courtyard gathering with all 17 figures, larger faces and stronger outlines. Final source in community-1k/defined.js and defined.py. Zero credits, unpublished.
+
 - 27 Dec 2026 · Full-length revision of the same approved community still with all 17 characters in two rows. Original preserved. Zero credits, unpublished.
 
 - 27 Dec 2026 · Community group portrait with 17 characters from Kerala 02 and Pravasi 01–03. Anees approved this still and preview only ("Yes, render this post locally"). Zero credits. No posting.
