@@ -4,7 +4,7 @@
 
 - **Title:** സ്നേഹം കൂടുതൽ വേണ്ടത് ആണിനോ പെണ്ണിനോ?
 - **Thumbnail words (suggestion):** "എനിക്ക് കുഴപ്പമൊന്നുമില്ല"
-- **Length:** about 9 minutes, estimated from an earlier video
+- **Length:** about 9.5 minutes, estimated from an earlier video
 - **People:** Vivek and Neethu from Thrissur, his friend Joby, his father, her friend Shahana and her sister. All are invented.
 - **The answer the video gives:** both need love, but many men have only one person they can open up to.
 
@@ -138,8 +138,10 @@ Bold marks the word to stress, only where the wrong stress would change the mean
 | g_14 | N | ഭാര്യയ്ക്കും കാമുകിക്കും ഇതിൽ സഹായിക്കാം, ഇങ്ങനെ പറഞ്ഞാൽ മതി. | Gently. Leads into the example. |
 | g_15 | ഉദാഹരണം (പങ്കാളി) | ജോബിയെ കണ്ടിട്ട് കുറേ ആയില്ലേ? ഇന്ന് ഒന്ന് പോയിട്ട് വാ. | Warmly. Loving, with a little push. |
 | g_16 | N | നാലാമത്തേത് പ്രണയമോ കല്യാണമോ പിരിഞ്ഞവരോടാണ്. എത്ര സങ്കടമുണ്ടെങ്കിലും, പിരിഞ്ഞുപോയ ആൾ വേണ്ടെന്ന് പറഞ്ഞാൽ പിന്നെ പുറകെ പോവരുത്. | Serious. A new point: pause before it. Firm and calm. |
-| g_17 | N | അവസാനമായി ഒരു കാര്യം കൂടി, ആഴ്ചകളോളം ഉറക്കവും ഭക്ഷണവും ജോലിയും ശരിയാവുന്നില്ലെങ്കിൽ, അല്ലെങ്കിൽ ജീവിക്കണ്ടെന്ന് തോന്നുന്നുണ്ടെങ്കിൽ, അത് ഒറ്റയ്ക്ക് സഹിക്കരുത്. | Gently. |
-| g_18 | N | അടുത്തുള്ള ഒരാളോട് ഉടനെ പറയുക, ഒന്ന് നാല് നാല് ഒന്ന് ആറ് എന്ന ടെലി മനസ്സ് നമ്പറിൽ ഏത് സമയത്തും വിളിക്കാം. | Gently. Say each digit clearly. |
+| g_17 | N | കാരണം, വേണ്ടെന്ന് പറഞ്ഞിട്ടും പുറകെ ചെന്നാൽ, അവർക്കത് സ്നേഹമായിട്ടല്ല, ശല്യമായിട്ടും പേടിയായിട്ടുമാണ് തോന്നുക. | Serious. The first reason: the other person. Plain, not angry. |
+| g_18 | N | നിങ്ങളുടെ സങ്കടം മാറാനും അത് തടസ്സമാവും. പിരിഞ്ഞ ആളെ വീണ്ടും വീണ്ടും കാണുന്നവരിലും, അവരുടെ പ്രൊഫൈൽ എപ്പോഴും നോക്കുന്നവരിലും സങ്കടം കൂടുതലാണെന്ന് പഠനങ്ങളിൽ കണ്ടിട്ടുണ്ട്. | Gently. The second reason: yourself. Kind. |
+| g_19 | N | അവസാനമായി ഒരു കാര്യം കൂടി, ആഴ്ചകളോളം ഉറക്കവും ഭക്ഷണവും ജോലിയും ശരിയാവുന്നില്ലെങ്കിൽ, അല്ലെങ്കിൽ ജീവിക്കണ്ടെന്ന് തോന്നുന്നുണ്ടെങ്കിൽ, അത് ഒറ്റയ്ക്ക് സഹിക്കരുത്. | Gently. |
+| g_20 | N | അടുത്തുള്ള ഒരാളോട് ഉടനെ പറയുക, ഒന്ന് നാല് നാല് ഒന്ന് ആറ് എന്ന ടെലി മനസ്സ് നമ്പറിൽ ഏത് സമയത്തും വിളിക്കാം. | Gently. Say each digit clearly. |
 
 ## 8. Close
 
@@ -161,6 +163,7 @@ Bold marks the word to stress, only where the wrong stress would change the mean
 | g_05 | People value being contacted more than the sender expects | [American Psychological Association, 2022](https://www.apa.org/news/press/releases/2022/07/friends-enjoy-being-reached) | More than 5,900 people. It tested short messages and small gifts, not sharing a sorrow | Verified from the summary |
 | g_02, g_03 | Being heard without judgement helps | [Interviews with 47 men](https://pmc.ncbi.nlm.nih.gov/articles/PMC9411703/) | Men in Canada and Australia after a breakup, recruited online | Verified from the paper |
 | g_11, g_12 | Women open up to friends more, and expect more closeness from friendship | [Pew Research Center, 2025](https://www.pewresearch.org/social-trends/2025/01/16/men-women-and-social-connections/) and [Hall, 2011](https://www.sciencegate.app/document/10.1177/0265407510386192), a review of 37 studies | Pew is from the United States: men and women are about equally likely to have at least one close friend, but women turn to friends more. Hall measured what people expect from friends, not how close they are. That women's friendships are closer is our reading | Pew verified; Hall from the abstract |
-| g_18 | Tele-MANAS 14416 | [JIPMER page](https://jipmer.edu.in/Tele-MANAS) | For viewers in India | Recheck on upload day |
+| g_18 | Seeing an ex again and again, or checking their profile, goes with more distress | [O'Hara and others, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7709927), 122 separated adults; [Marshall, 2012](https://pubmed.ncbi.nlm.nih.gov/22946958/), 464 people, Facebook; [Sbarra and Emery, 2005](https://experts.arizona.edu/en/publications/the-emotional-sequelae-of-nonmarital-relationship-dissolution-ana/), 58 young adults | Small, Western, and they show a link, not proof of cause. In the 2020 study the link held only for people without children together. g_17 is our reading | 2020 verified in the paper; the others from their abstracts |
+| g_20 | Tele-MANAS 14416 | [JIPMER page](https://jipmer.edu.in/Tele-MANAS) | For viewers in India | Recheck on upload day |
 
 I found no Kerala study on this question. The story and the four steps are our own, not proven treatment.
