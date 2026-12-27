@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Knitter · Who’s in the courtyard?</title>
+<style>
+*{box-sizing:border-box}body{max-width:1280px;margin:auto;padding:2.5vw;background:#fff8e9;color:#222743;font:16px/1.4 system-ui}h1,h2{margin:.6em 0 .25em}p{margin:.4em 0 1em}main{display:grid;grid-template-columns:1.55fr 1fr;gap:20px;align-items:center}
+figure{position:relative;margin:0}img,canvas{width:100%;display:block}button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+figure button,b{background:#192646;color:white;border:2px solid #fff;border-radius:50%;height:1.8em;width:1.8em;display:inline-grid;place-content:center;font-weight:700}
+figure button{position:absolute;transform:translate(-50%,-50%);font-size:clamp(10px,1.25vw,16px)}aside button{display:flex;align-items:center;width:100%;gap:7px;text-align:left;font-size:clamp(13px,1.22vw,17px);padding:3px}
+aside span{margin-left:auto;font-size:.88em}button.on,b.on{background:#b93537;color:white}aside button.on{border-radius:20px}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}article{font-size:14px;font-weight:600}canvas{border:5px solid white;margin-bottom:5px}
+@media(max-width:730px){main{display:block}aside{margin-top:12px}aside button{font-size:16px}section{grid-template-columns:1fr 1fr}}
+</style>
+<h1>Who’s in the courtyard?</h1><p>Choose a name or number to find the character. The numbers appear only in this guide.</p>
+<main><figure><img src="Knitter-1000-reunion.png" alt="Knitter gathering with families and children"></figure><aside></aside></main>
+<h2>The photographs, left to right</h2><p>These frames show the earlier episodes in their original styles. The courtyard uses the episode character drawings with new poses and clothing details.</p><section></section>
+<script>
+const cast=[
+['Lissy','Kerala 02',6,38],['Jose','Kerala 02',20,38],['Alan','Kerala 02',31,36],['Vivek','General 22',43,35],['Jose','Pravasi 05',56,35],['Ammachi','Pravasi 01',69,39],['Saji','Pravasi 01',80,36],['Reena','Pravasi 01',91,40],
+['Nazeera','Pravasi 04',6,71],['Vinod’s mother','Pravasi 02',16,77],['Vinod','Pravasi 02',27,74],['Anju','Pravasi 02',38,67],['Malu','Pravasi 02',48,84],['Aadi','Pravasi 03',62,84],['Divya','Pravasi 03',72,67],['Pradeep','Pravasi 03',79,84],['Muthashi','Pravasi 03',92,75]];
+cast.forEach(([name,ep,x,y],i)=>{
+ for(const tag of ['figure','aside']){
+ const b=document.createElement('button');b.title=name+' · '+ep;b.dataset.n=i;
+ if(tag==='figure'){b.style.left=x+'%';b.style.top=y+'%';b.textContent=i+1;b.setAttribute('aria-label',b.title)}
+ else b.innerHTML='<b>'+(i+1)+'</b>'+name+'<span>'+ep+'</span>';
+ b.onclick=()=>document.querySelectorAll('button').forEach(a=>a.classList.toggle('on',a.dataset.n==i));
+ document.querySelector(tag).append(b)
+ }});
+const labels=['General 01 · Marriage in Kerala','General 02 · Arranged and love marriages','General 03 · Divorce','General 04 · Mother and wife','General 05 · Four Horsemen','General 06 · Pravasi marriage','Kerala 01 · Locked houses','Mind 01 · Worry time','Series 01 · Loneliness and health','Series 02 · Temperament','Series 03 · Rejection sensitivity','Series 04 · Manu and Meera','Kerala special · Three masks'];
+const frames=__MEMORIES__;
+frames.forEach((data,n)=>{
+ const a=document.createElement('article'),c=document.createElement('canvas');c.width=384;c.height=216;
+ c.getContext('2d').putImageData(new ImageData(Uint8ClampedArray.from(atob(data),v=>v.charCodeAt(0)),384,216),0,0);
+ a.append(c,(n+1)+' · '+labels[n]);document.querySelector('section').append(a)
+});
+</script></html>
