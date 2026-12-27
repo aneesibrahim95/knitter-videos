@@ -4,7 +4,7 @@
 
 - **Title:** സ്നേഹം കൂടുതൽ വേണ്ടത് ആണിനോ പെണ്ണിനോ?
 - **Thumbnail words (suggestion):** "എനിക്ക് കുഴപ്പമൊന്നുമില്ല"
-- **Length:** about 8 minutes, estimated from an earlier video
+- **Length:** about 8.5 minutes, estimated from an earlier video
 - **People:** Vivek and Neethu from Thrissur, his friend Joby, his father, her friend Shahana and her sister. All are invented.
 - **The answer the video gives:** both need love, but many men have only one person they can open up to.
 
@@ -68,7 +68,7 @@ Bold marks the word to stress, only where the wrong stress would change the mean
 | w_04 | N | - | പക്ഷേ ആ സങ്കടം മാറാൻ എത്ര കാലം എടുക്കും? | The turn of the explanation. Slow down. |
 | w_05 | N | - | ചിലർക്ക് പിരിഞ്ഞ് ഒരു വർഷം കഴിഞ്ഞാലും ആ സങ്കടം മാറില്ല, ഉറക്കം പോലും ശരിയാവില്ല. ഒരു പഠനത്തിൽ, അങ്ങനെ ഒരു വർഷത്തിൽ കൂടുതൽ വേണ്ടിവന്നവരിൽ കൂടുതലും പുരുഷന്മാരായിരുന്നു. |  |
 | w_06 | N | curious | അതെന്താ അങ്ങനെ? | Say what the viewer is thinking. |
-| w_07 | N | - | ഗവേഷകർ പറയുന്ന ഒരു പ്രധാന കാരണം, മനസ്സ് തുറക്കാൻ പുരുഷന്മാർക്ക് പലപ്പോഴും വേറെ ആളുകൾ കുറവാണെന്നാണ്. |  |
+| w_07 | N | - | ഗവേഷകർ പറയുന്ന ഒരു പ്രധാന കാരണം, മനസ്സ് തുറക്കാൻ പുരുഷന്മാർക്ക് പലപ്പോഴും വേറെ ആളുകൾ കുറവാണെന്നാണ്. കൂട്ടുകാർ ഇല്ലാത്തതുകൊണ്ടല്ല, കളിയും സിനിമയും ജോലിയുമൊക്കെ അവർ കൂട്ടുകാരോട് പറയും. പക്ഷേ ഉള്ളിൽ ഒരു വിഷമം വന്നാൽ, പലരും അത് മിണ്ടാതെ കൊണ്ടുനടക്കും. ചെറുപ്പം മുതൽ കേട്ടുവളർന്നത് ആൺകുട്ടികൾ കരയരുതെന്നല്ലേ? നീതുവിന് ഷഹാനയും ചേച്ചിയും ഉണ്ടായിരുന്നു, പക്ഷേ വിവേകിന് ജോബി അടുത്തുണ്ടായിട്ടും പറയാൻ പറ്റിയില്ല. |  |
 | w_08 | N | - | മനസ്സ് വിഷമിക്കുമ്പോൾ നിങ്ങൾ അത് ഒരു ഫ്രണ്ടിനോട് പറയുമോ എന്ന്, അമേരിക്കയിൽ ആറായിരത്തിലധികം പേരോട് ഒരു സർവേയിൽ ചോദിച്ചു. | Set up the question first. |
 | w_09 | N | - | നൂറ് സ്ത്രീകളെ എടുത്താൽ, അതിൽ അമ്പത്തിനാല് പേരും മിക്കവാറും പറയുമെന്ന് പറഞ്ഞു. പക്ഷേ നൂറ് പുരുഷന്മാരെ എടുത്താൽ, മുപ്പത്തിയെട്ട് പേരേ അങ്ങനെ പറഞ്ഞുള്ളൂ. | Two numbers. Give each one room. |
 | w_10 | N | gently | അതായത് വിഷമം വരുമ്പോൾ കൂട്ടുകാരോട് പറയുന്ന ശീലം പുരുഷന്മാരിൽ കുറവാണ്. | What the numbers mean. |
@@ -149,7 +149,7 @@ Bold marks the word to stress, only where the wrong stress would change the mean
 |---|---|---|---|---|
 | w_02, w_03 | Women rated breakup pain slightly higher | [Report on Morris and others, 2015](https://www.sciencedaily.com/releases/2015/08/150806151406.htm) | 5,705 people in 96 countries. Emotional pain 6.84 for women and 6.58 for men, out of 10: a small gap | Verified from the report |
 | w_04, w_05 | More men than women took over a year to recover | Morris and Reiber, 2011, as described in [Wahring and others, 2025](https://www.cambridge.org/core/services/aop-file-manager/file/67763d024aaaffad189e6b59/romantic-relationships-matter-more-to-men-than-to-women.pdf) | We did not open the original study | Verified second-hand only |
-| w_07 | Researchers say men often have fewer other people to open up to, which is one main reason a breakup can hit them longer | [Wahring and others, 2025](https://www.cambridge.org/core/services/aop-file-manager/file/67763d024aaaffad189e6b59/romantic-relationships-matter-more-to-men-than-to-women.pdf) | A review and an argument, not one experiment. Mostly Western samples | Verified from the paper |
+| w_07 | Researchers say men often have fewer other people to open up to, which is one main reason a breakup can hit them longer | [Wahring and others, 2025](https://www.cambridge.org/core/services/aop-file-manager/file/67763d024aaaffad189e6b59/romantic-relationships-matter-more-to-men-than-to-women.pdf) | A review and an argument, not one experiment. Mostly Western samples. The lines about what friends talk about and "boys should not cry" are our reading | Verified from the paper |
 | w_08, w_09 | 54% of women and 38% of men were extremely or very likely to turn to a friend for emotional support | [Pew Research Center, 2025](https://www.pewresearch.org/social-trends/2025/01/16/men-women-and-social-connections/) | 6,204 adults in the United States, September 2024 | Verified |
 | w_12 to w_15 | About 80% of men and about half of women named their partner as the closest person | Liao and others, 2018, as described in the Wahring review above | United Kingdom. We did not open the original study. That many men tell their worries only to that person is our reading | Verified second-hand only |
 | w_16, w_17 | Some studies find no difference, and most are from abroad | The Wahring review above | It cites a German study with no gender difference after a breakup | Verified from the paper |
