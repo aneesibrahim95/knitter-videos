@@ -1,5 +1,7 @@
 # Native 9:16 Shorts, v2
 
+**Finished set. Do not make new Shorts from this template:** they would all look alike. Follow `design/make-a-short.md`.
+
 One 1080x1920 MP4 per story for both YouTube Shorts and Instagram Reels. Every frame is drawn for the
 vertical frame; nothing is cropped from a 16:9 episode. No platform wording, handles or arrows.
 

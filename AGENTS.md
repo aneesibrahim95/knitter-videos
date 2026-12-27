@@ -5,7 +5,7 @@ behaviour and relationships. Owner: **Anees**. Agents: **Claude** (lead), **Anti
 Written by Claude. If this file and something Anees tells you in your own chat disagree, Anees wins.
 Tell Claude by writing it under "Notes for Claude" in your `_agents/<name>/NOTES.md`, so the rulebook gets updated.
 
-**Asked to make a video? Read this file, then follow `design/make-a-video.md` step by step.**
+**Asked to make a video? Read this file, then follow `design/make-a-video.md` step by step. For a Short or Reel, follow `design/make-a-short.md`.**
 
 Read this whole file before your first task, and again whenever it changes (check the date at the bottom).
 
@@ -43,7 +43,7 @@ Isolation comes from **folder ownership** (section 1a), not from branches.
 | **Kerala society explained** (`kerala-NN`) | Antigravity | `scripts/kerala-*`, `episodes/kerala-*`, `videos/kerala-*` |
 | **Pravasi** (`pravasi-NN`, പ്രവാസി ദാമ്പത്യം) | Claude, or whoever Anees asks | `scripts/pravasi-*`, `episodes/pravasi-*`, `videos/pravasi-*` |
 | **Mind Toolkit** (`mind-NN`) | Claude (until Anees assigns it) | `scripts/mind-*`, `episodes/mind-*`, `videos/mind-*` |
-| **Shorts** | Claude | `episodes/shorts/`, `videos/shorts/` |
+| **Shorts** (`short-<slug>`) | Claude, or whoever Anees asks | `scripts/short-*`, `episodes/short-*`, `videos/short-*`, and your own new row in `design/shorts-ledger.csv` |
 
 - **Anees can ask any agent for any episode in any set.** That request makes you the owner of that one episode's three folders. Add your row to `TASKS.md` first, so two agents never make the same video.
 - Everyone may write in their own `_agents/<name>/` folder.
@@ -95,12 +95,12 @@ Isolation comes from **folder ownership** (section 1a), not from branches.
   episodes/<set>-<NN>/ newer episodes: art/ (JavaScript that draws SVG), sfx.py, UPLOAD_KIT.md;
                        older ones: remotion-src/                               [in git]
   videos/<set>-<NN>/   finished videos, voice clips, SFX, thumbnails            [PC only, not in git]
-  design/              make-a-video.md (start here), story-and-craft.md (house pattern), quality-control.md, episode-worksheet.md, brand.md,
+  design/              make-a-video.md (start here), make-a-short.md (Shorts and Reels), shorts-ledger.csv, story-and-craft.md (house pattern), quality-control.md, episode-worksheet.md, brand.md,
                        style-profile.md, thumbnail-playbook.md, malayalam-narration-patterns.md, production-gotchas.md,
                        g03-g06-pattern.md (evidence only), thumbnail-research/, knitter-channel/
   skills/              Claude skill texts (malayalam-video-studio, malayalam-youtube-script, ...)
   style-references/    Malayalam script style models
-  tools/               make-video (voice, cloud drawing), voice-cues, silhouette-video-kit, remotion-lambda, delivery-analysis
+  tools/               make-video (voice, cloud drawing), make-short (starter, sameness check), voice-cues, silhouette-video-kit, remotion-lambda, delivery-analysis
   transcripts/         English reference transcripts                           [PC only]
 ```
 
@@ -212,4 +212,4 @@ composition and visual treatment.**
 - `plans/30-episode-evidence-series.md` is an unused duplicate and is deliberately not in the repo.
 
 ---
-Last updated: 27 Dec 2026 (Claude): any agent can make a full video: new `design/make-a-video.md`, cloud drawing for everyone, voice with Anees's yes, longer pauses, no tone tags, plain explanations, newest cover rules. Before that, 21 Dec 2026: Series 04 learnings merged as Anees approved (§5 decision ladder, §6 story-and-craft, §8 line labels, §9 spoken spelling + mix, §11 asking and QC). Earlier the same day: Kerala 02 learnings (§4 exceptions, §6 order + no slides/badges, §8 English words, §9 Kerala audio, §10 thumbnails).
+Last updated: 27 Dec 2026 (Claude): Shorts get their own guide, `design/make-a-short.md`, and must not look alike. Earlier that day: any agent can make a full video: new `design/make-a-video.md`, cloud drawing for everyone, voice with Anees's yes, longer pauses, no tone tags, plain explanations, newest cover rules. Before that, 21 Dec 2026: Series 04 learnings merged as Anees approved (§5 decision ladder, §6 story-and-craft, §8 line labels, §9 spoken spelling + mix, §11 asking and QC). Earlier the same day: Kerala 02 learnings (§4 exceptions, §6 order + no slides/badges, §8 English words, §9 Kerala audio, §10 thumbnails).
