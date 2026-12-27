@@ -102,6 +102,18 @@ v2: "...മാറിക്കഴിഞ്ഞിട്ടുണ്ടാവും
 **P13. No poetry, no imagery for its own sake.** Plain contrast beats metaphor.
 v1: "ഈ നാല് ശീലങ്ങൾ ഒരു ജ്യോത്സ്യനല്ല. ഒരു മുന്നറിയിപ്പ് വിളക്കാണ്." → v2: "ഈ നാല് ശീലങ്ങൾ നോക്കി ഒരു ബന്ധത്തിന്റെ ഭാവി പറയാൻ പറ്റില്ല. ഇതൊരു വാണിംഗ് സിഗ്നൽ മാത്രമാണ്."
 
+## Explain it plainly (Anees's comments on General 22, 27 Dec 2026)
+
+Almost every line Anees marked was a science or guide line, not a story line. Full version with before-and-after lines: skill `malayalam-youtube-script`.
+
+1. No ratio sentences ("പത്തിൽ എട്ട് പേർ... പത്തിൽ അഞ്ച് പേർ"). Say "മിക്ക പുരുഷന്മാരും", "പകുതിയിലധികം പേരും". Exact figures stay in the claims table.
+2. One finding at a time: the question, the answer, what it means in daily life, then back to the character.
+3. Show what an idea looks like before giving the finding. If simple is still unclear, explain more.
+4. Name the person (ഭാര്യ, കാമുകി, ഫ്രണ്ട്), never "ആ ഒരാൾ" or "വേറൊരാൾ". No poetic hinting outside story scenes.
+5. Announce every new piece of advice as a new point, say who it is for, and give the reason straight after it.
+6. Say പുരുഷന്മാർ, not ആണുങ്ങൾ, in narration.
+7. Pauses between clips: at least 0.7 s, 0.85 s around dialogue, 1.1 s or more after a question, 1.8 s or more at a chapter turn or before a new piece of advice. This replaces the 0.6 s and 1.0 s gaps above; Anees has still to judge it by ear.
+
 ## What NOT to copy
 
 - Talking-head fillers (JBI's "ആ ഒരു", repeated "കല്യാണം കഴിക്കാനായിട്ട് വിവാഹം കഴിക്കാനായിട്ട്"; Sharique's "ഓക്കെ", "അപ്പൊ" every line). They are natural on camera and sound like errors in a TTS voice.
