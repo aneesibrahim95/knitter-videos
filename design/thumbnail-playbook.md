@@ -2,7 +2,7 @@
 title: Knitter thumbnail playbook
 written: 13 Dec 2026
 applies_to: every Knitter thumbnail (General and Series sets)
-status: standing rule. Read before any thumbnail or title work.
+status: standing rule. Read before any thumbnail or title work. Section 8 is the newest direction and wins over sections 3 to 6.
 ---
 
 # Knitter thumbnail playbook
@@ -37,6 +37,15 @@ Ranked from strongest to weakest. None of the sources is a randomised test of th
 | 10 | Our niche scan, YouTube, 13 Dec 2026 (section 5) | What Malayalam psychology and relationship winners actually look like | Absolute views, so channel size confounds it; shows patterns, not causes |
 
 **Where evidence is weak:** colour choice, font choice, shocked faces, arrows and circles, and exact word counts. None has good evidence either way. Use them for readability, not because they "boost CTR".
+
+### Random-sample study (26 Dec 2026)
+
+220 random videos from 44 channels (30 Malayalam), five each. Every video was compared with the uploads around it on its own channel, and designs were coded before views were seen. Report: https://claude.ai/artifact/WFpf45LUrLxGKSFD7XL81Z. Data: project files, `design/thumbnail-research/2026-12-26-random-220/`.
+
+1. **No design trait reliably predicted views.** None of 27 traits survived correction for multiple tests, and design traits could not predict an unseen channel's results. Ranges are wide, so small effects remain possible.
+2. **One template gives hits and flops.** Five random uploads on one channel typically differ 11.6 times from best to worst. Choose the topic and the exact claim before styling.
+3. **Leads to test, not rules:** dark backgrounds did worse on psychology and story videos (0.41 times the views, range 0.23 to 0.72, uncorrected). Split layouts did worse (0.56 times, 16 videos).
+4. **Never call a look proven** from views alone. Only Test & Compare on our own videos can show cause.
 
 ## 3. Design rules
 
@@ -76,7 +85,7 @@ Anees: "the thumbnails you are giving are too confusing. that people are not cli
 ### Composition and colour
 
 1. One focal point the eye lands on first (usually the main face), then the text, then the secondary element. Three reading steps at most.
-2. Strong value contrast between subject and background. Dark, saturated backgrounds suit Anees's taste and stand out against YouTube's white and dark UI. Avoid flat YouTube red as the full background.
+2. Strong value contrast between subject and background. Dark, saturated backgrounds suit Anees's taste, but no evidence shows they win views, and dark did worse on psychology and story videos in the 26 Dec 2026 sample. When the primary is dark, consider testing the same scene and words in a clearly brighter version (Test & Compare). Avoid flat YouTube red as the full background.
 3. Keep the bottom-right corner free (the duration stamp covers it). Keep the Series badge small (top-left or top-right corner); it must not take the centre of the frame.
 4. No decorative clutter: scattered question marks, sweat drops, arrows and glows only if they carry meaning at phone size.
 
@@ -117,7 +126,7 @@ Source: `videos/general-03/remotion-src/src/ThumbsV2.tsx`. Series 02 thumb L (`v
 2. Near-black navy backgrounds merge with YouTube dark mode. Use a lighter field, or let a bright element touch the frame edge.
 3. Each text line at least 18% of frame height (about 130 px on 720).
 4. Faces are optional: Science 4 Mass uses big text as the image in 14 of 15 popular thumbnails (one coder, low-grade evidence); Eden and 1of10 find faces nearly as common in flops as in hits. A text-as-image variant (5-7 plain words over one simple object or scene) is a valid Test & Compare arm.
-5. When a face is used, do not hand-code SVG faces (rejected as not premium, 14 Dec). Use AI-generated illustration (allowed without disclosure for thumbnails per YouTube Help 14328491; avoid photoreal people), a CC0 base such as Open Peeps, or a commissioned character sheet. Source: /mnt/project-files/research-pack-2026-12-14/REVIEW-2026-12-14.md section 4.
+5. Use the episode's own characters from its `cast.js`. No AI image generators (Anees, 15 Dec 2026) and no newly invented face (Anees, 26 Dec 2026). This replaces an older note here that suggested AI illustration.
 
 6. Export 4K natively, never by upscaling: render the vector scene at 3x (headless Chrome `--window-size=1280,720 --force-device-scale-factor=3`, Playwright `deviceScaleFactor: 3`, or Remotion `still --scale=3`). Kerala 02 V5D came out crisp at 277 KB.
 7. Embed Noto Sans Malayalam (700/900 woff2) in standalone HTML/SVG thumbnails, or the text falls back to a thin system font. No emoji in stroked text (renders as an empty box). Details: `design/production-gotchas.md`.
@@ -183,3 +192,34 @@ Design faults:
 4. Flat red background matches YouTube's own UI red and signals alarm rather than a home evening.
 5. Three scattered "?" and "!" marks plus a sweat drop add clutter without meaning at phone size.
 6. Two-colour, two-line text is 5 words but long in pixels; it takes the top third and competes with both faces, so there is no single focal point.
+
+## 8. Lit-scene thumbnails (26 and 27 Dec 2026; Anees approved three covers made this way)
+
+Approved: `n6` (Pravasi 06), `n7d` (Pravasi 07, "ഞാൻ കണ്ടതാ!": "This one is good") and `k4h3` (Kerala 04, "23 വർഷം ഗൾഫിൽ / ഇനി എന്ത് പറയും?": "This one looks nice"). They are in `design/thumbnail-kit/thumbs.js`. Their effect on clicks is not known yet.
+
+Anees rejected the flat crying-face thumbnails of Pravasi 06, Pravasi 07 and Kerala 04 ("oh yuck").
+
+**Sample:** 23 channels (21 Malayalam, 2 English). From the latest 30 uploads of each, the top 3, middle 2 and bottom 3 by views, compared with that channel's own median: 184 thumbnails. Videos under a week old were left out. Grid: project files, `design/thumbnail-research/2026-12-26/`. Views are not click rate, and topic, title and age also move them, so this shows patterns and not causes.
+
+1. **Hits and flops on one channel often share the same template** (nissaaram, Chimmini Stories, MindWaves Unni). Topic and claim move views more than styling. A good design is a minimum standard, not a growth lever by itself.
+2. **The hits name one situation with a person in it** ("first night fear", "what the mother-in-law did to the pregnant wife"). Flops lean to generic labels, part numbers and lists.
+3. **Closest illustrated channel, STORIKKO:** its top three (145K, 40K, 21K; median about 0.8K) are warm, lit everyday Malayali moments. Its meme-face and split-screen thumbnails sit near or below the median.
+4. **Our own channel:** the two biggest videos (452K, 181K) use lit figures and body language, with no crying face. Both are pravasi videos, so topic is mixed in. Dark silhouettes alone don't work: Kerala 01, Mind 01 and Series 01 redo have 120 to 230 views.
+
+**Rules tried in this round**
+
+1. Two light sources of different colour (lamp and phone, sunset and shade). Light carries the mood.
+2. **The people are the video's own drawings, unchanged** (Anees, 26 Dec 2026: thumbnail characters must match the main video). Load the episode's `cast.js` and sets; never invent a face for the cover. Use the video's normal worried expression, slightly stronger: no tear, no heavy shading on the skin. The invented profile faces (thumb_B) were rejected as weird and not matching.
+3. The person reacts to something visible: the phone, the neighbours, the slip.
+4. The words are the evidence or the line somebody said, not a description of the feeling.
+5. No outlines, bands, stickers or flat backgrounds.
+
+6. **Leave one question open** (Anees, 27 Dec 2026: "more interesting and should create curiosity"). Pick a line somebody says in the video that makes the viewer ask what, who or why, and don't show the answer. A cover that shows the whole story was not approved. Whether this raises clicks is untested.
+   **But the question must be clear without the story.** Quotes that need context ("ഇത് മായ്ക്കണോ, അച്ഛാ?", "അമ്പതിനായിരം കടം തരുമോ?") were "too confusing" (Anees, 27 Dec 2026). Say the situation, then ask one plain question.
+7. Clothes and age must match the exact scene shown, not only the character.
+
+Check each cover side by side with a frame of the video before delivery.
+
+8. **Clear but flat is not enough** (Anees, 27 Dec 2026: "quite more intriguing"). A secret or tension between two people in one glance did better with Anees than a plain question over one person.
+
+Code: `design/thumbnail-kit/`. Draw covers in the cloud: `python tools/make-video/submit_render.py kerala-04 --covers k4h3`.

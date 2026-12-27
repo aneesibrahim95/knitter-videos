@@ -115,6 +115,11 @@
 
 ## Notes for Claude
 
+- Anees requested a change of character style and a different cast from S04. The v3 reader is a fictional bystander, separate from the biographical subject.
+
+- Anees wants the same Kurzgesagt-inspired geometric style as Series 04 for this special. Keep the new setting and framing. No local render permission.
+
+- 21 Dec · Anees directly assigned Codex this Kerala special through the look gate, worksheet under episodes/kerala-special. He authorised reading local K02 code. Script merge remains Claude’s. No laptop or voice exception.
 - 27 Dec 2026 — Anees said “you now do the whole job yourself, from the idea to the finished video.” Stop for topic, read-aloud with stills, exact text and credits, full watch, cover and title, and each upload. Series 05 proposed only.
 - 27 Dec 2026 — “Never draw or render on this laptop and never run npm install here.” Cloud only via submit_render.py. “Use only tools/make-video/voice_takes.py.” Both found in ead8cf1 and absent on main.
 - 27 Dec 2026 — “You cannot judge the sound for me. Tell me plainly what you checked and what you did not.” Log new lessons with dates. Own task row allowed. Keep media and secrets out of git.

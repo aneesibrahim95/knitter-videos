@@ -7,6 +7,7 @@ description: "Make Anees's Malayalam Knitter explainer videos: research, promise
 
 Every episode is a new story with a new visual idea, built on a fixed identity. The rules live in the repo, so read them first, every time:
 
+- `design/make-a-video.md`: the steps, commands and stops of the current toolchain (SVG art drawn in the cloud, no Remotion). It wins over the build notes below.
 - `AGENTS.md`: ownership, git, costs, the laptop rule, voice settings, thumbnails.
 - `design/story-and-craft.md`: what to make (promise, one story in order, science at the "why", repair, viewer guide, faces, camera, sound).
 - `design/quality-control.md`: how a cut is judged. Includes Anees's full first-time watch.
@@ -32,9 +33,11 @@ Write `scripts/<ep>/design_research.md`, about two pages:
 
 Fill in the worksheet's five entries: cover words and expression, title, first spoken line, what changes in the room, and the question that carries the body. The first line pays off the cover and title within 5 s and works with the screen off. Recommend one. If Anees asks for options, vary the emotional premise, not the colours.
 
+**Choose the topic and the exact claim before any thumbnail styling.** In a random sample of 220 videos from 44 channels (26 Dec 2026), no thumbnail design trait reliably predicted views, and channels got hits and flops from the same template. Write 3 different claims for the video, each a specific event, result or question the video really answers. Pick one with Anees, then draw the cover.
+
 ### 3. Script and read-aloud
 
-Use the `malayalam-youtube-script` skill. Keep the script chronological, label every line by type, and include a claims table. **Anees's native read-aloud is mandatory before any voice is generated.** Show changed lines together with their neighbours.
+Use the `malayalam-youtube-script` skill. Keep the script chronological, label every line by type, and include a claims table. Before Anees sees it, check every science and guide line against "Explain it plainly" in the narration patterns. **Anees's native read-aloud is mandatory before any voice is generated.** Show changed lines together with their neighbours.
 
 When adapting an existing script, work on a copy (`script_vN+1.md`, plus `CHANGES_vN+1.md` with the before and after of key lines).
 - **Allowed:** restructure around the story, write a stronger cold open, add a composite character, turn abstract lines into scenes, cut lines with no story job, shorten for pace.
@@ -68,9 +71,8 @@ Carry the approved hook's proportions, acting, lighting and rhythm through the m
 
 **Assemble:**
 - Trim the leading and trailing silence of each clip, then apply `atempo=1.25`.
-- Pauses go only between clips: 0.6 s normally, 1.0 s after a question or a reveal, 1.8 s at a chapter turn. Adjust by ear.
+- Pauses go only between clips: at least 0.7 s, 0.85 s next to a character's line, 1.1 s after a question, 1.8 s at a chapter turn or before new advice. Adjust by ear.
 - Never cut a clip at its internal pauses.
-- The Kerala set uses its own chapter-take trial (AGENTS.md §9).
 
 **Cue ledger:** id, speaker or line type, display line, spoken form, take, cost, approval, and whether it was heard in the mix. Reuse approved takes wherever the wording fits.
 
@@ -95,6 +97,8 @@ Carry the approved hook's proportions, acting, lighting and rhythm through the m
 - Never write "flows well" or "works" before his watch.
 - Keep a review log in `scripts/<ep>/review_log.md`.
 - Release: final MP4, thumbnail (from the playbook: one primary, plus at most one Test & Compare challenger, never a split-screen), Malayalam-first title, description, chapters from the final timing, SRT, pinned comment and end screen. Uploading, publishing, pinning, replacing and deleting each need Anees's authority.
+- Thumbnail pass or fail check: readable at 168 px wide, one idea, words a real person would say, honest to the video, clearly different from the channel's last thumbnails. Once it passes and Anees approves, stop restyling.
+- Test & Compare: the challenger differs in the claim or the scene. The first design question worth testing is brightness on relationship and story videos: same scene and words, dark against clearly brighter.
 - Shorts: at most two, each a different question that the episode answers, with a cover-worthy frame and Related video set to the episode.
 
 ## Review and learn
@@ -117,6 +121,11 @@ Carry the approved hook's proportions, acting, lighting and rhythm through the m
 **Moderate:**
 - Guo, Kim & Rubin 2014: informal delivery and no padding hold attention. This is from MOOCs, not YouTube.
 - Information gap: open a specific question the viewer can name, then close it.
+
+**Thumbnails** (our own study, 26 Dec 2026: 220 random videos, each compared with its own channel's usual views; details in `design/thumbnail-playbook.md`):
+- No reliable link with views was found for face size, strong emotion, word count, numbers, clutter, colour strength, or photo against illustration. Small effects can't be ruled out.
+- Leads to test, not rules: dark backgrounds did worse on psychology and story videos (0.41 times the views, not significant after correction), and split layouts did worse (0.56 times, 16 videos).
+- Views aren't click rate. Never call a look proven from views. Only Test & Compare on Knitter's own videos can show cause.
 
 **Weak** (creator lore, so test it against our retention): the strongest concrete scene goes in the first 30 s. The old rules about changing the visual every 4-8 s, a camera event every 10 s, and a pattern interrupt every 60-90 s are **retired**. Stable blocking with purposeful action worked better (Series 04).
 

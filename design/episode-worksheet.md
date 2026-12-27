@@ -41,7 +41,9 @@ Rules it serves: `story-and-craft.md` (what to make) and `quality-control.md` (h
 |---|---|---|---|---|
 | | | | | |
 
-| Cue ID | Approved display line | Spoken form if different | Performance and pause | Existing take or new cost | Native read-aloud and approval | Heard in mix |
+Tone, cue and pause for every line live in `script.tsv`, and `cues.csv` is built from it (AGENTS.md section 9). Use this table only for lines that need extra notes.
+
+| Cue ID | Approved display line | Spoken form if different | Tone, cue and pause | Existing take or new cost | Native read-aloud and approval | Heard in mix |
 |---|---|---|---|---|---|---|
 | | | | | | | |
 

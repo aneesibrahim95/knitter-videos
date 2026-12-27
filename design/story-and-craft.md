@@ -87,7 +87,7 @@ Follow `malayalam-narration-patterns.md`. In addition:
 
 ## 9. Sound
 
-1. Amal Suresh – Calm, eleven_v4, `ml`. One sentence per take, at 1.25x with pitch kept. Pauses go only between clips: 0.6 s normally, 1.0 s after a question or a reveal, 1.8 s at a chapter turn. These are starting points, so listen and adjust per line. The Kerala set is running a trial of chapter-length takes at 1.10x (AGENTS.md §9) until its retention is compared with G03 and G06.
+1. Amal Suresh – Calm, eleven_v4, `ml`. One sentence per take, at 1.25x with pitch kept. Pauses go only between clips: at least 0.7 s, 0.85 s next to a character's line, 1.1 s after a question, 1.8 s at a chapter turn or before new advice. These are starting points, so adjust per line.
 2. Never cut a take at its internal pauses.
 3. No music. The mix is built around the voice: low room tone for place and time, and only effects that have a reason. A quiet beat may need no effect. No dramatic stings under emotional lines.
 4. Keep the display spelling and the spoken input separate in the cue ledger.
@@ -99,6 +99,16 @@ Follow `malayalam-narration-patterns.md`. In addition:
 2. Publish one primary thumbnail. Add at most one Test & Compare challenger, which must differ in the idea, and only once the video gets enough impressions for a result. Never a split-screen. (Anees, 21 Dec 2026)
 3. Make at most two Shorts per episode. Each asks a different question that the full episode answers, has a selectable cover frame, and links the episode as its Related video.
 
+## 11. Lessons from the Pravasi videos, Kerala 04 and General 22 (24 to 27 Dec 2026)
+
+1. **Show the loss in a lived scene** (Anees on Kerala 04: "lacks a bit of emotional connect"). That cut listed what the man paid and never showed what he missed. Three short scenes with his daughter fixed it.
+2. **Keep characters speaking through the "why" part.** Kerala 04 had 80 seconds without a character right after its saddest moment.
+3. **Play key scenes out** (Anees on General 22: "feels pretty rushed"). Give a scene its silence, its small actions and its actual words instead of one summary line.
+4. **The hook must raise a puzzle** (Anees: "The hook should hook properly"). A hook that summarises the story leaves nothing to find out.
+5. **Nobody is a villain,** and a mirrored moment near the end shows what changed: the same place or the same question, answered differently.
+6. **Explain plainly.** See `malayalam-narration-patterns.md`, "Explain it plainly".
+
 ## Change log
 
+- 27 Dec 2026: §9 pauses and §11 added from Anees's comments (Claude).
 - 21 Dec 2026: created from the Series 04 handoff and the Kerala 02 review (Claude). Approved by Anees on the decision card "Update as recommended".

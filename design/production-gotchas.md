@@ -19,6 +19,16 @@ Add new rows here (Claude edits; other agents propose in their NOTES.md).
 | `alimiter` pushes the level back up after loudness normalisation | `alimiter` normalises its output by default (`level=enabled`). Always pass **`alimiter=limit=0.80:level=disabled:attack=5:release=60`**. K02 master hit -15.2 LUFS, TP -3.7 dBFS with it. |
 | `atempo` on a whole file also shortens the pauses | Speed speech segments only and rebuild the gaps yourself (see `build_v5_audio.py`, `speed_speech_preserve_pauses`). Add a short fade at every cut or it clicks. |
 
+## Drawing the film (SVG art, `film.cjs`)
+
+| Problem | Fix |
+|---|---|
+| A full run of about 15,000 frames crashed near frame 8,500 | Draw in parts. `tools/make-video/make_video.py` draws one minute at a time and redraws missing frames. |
+| A later episode's art overwrote names from an earlier one | `film.cjs` loads each episode's files inside nested functions. Keep that. |
+| A gradient from another episode appeared in a cover | Gradient ids repeat (`sky`, `wall`). Give new ones a unique prefix. |
+| The end cards covered the couple | Keep the right side empty for the last 6 seconds. |
+| One line sounded much faster than the rest | Put its id and a lower speed in `speeds.json` next to the takes, e.g. `{"t_07b": 1.05}`. |
+
 ## Malayalam text in headless Chrome / Remotion
 
 | Problem | Fix |
