@@ -46,6 +46,8 @@
 
 ## Done
 
+- 27 Dec 2026 · Community group portrait with 17 characters from Kerala 02 and Pravasi 01–03. Anees approved this still and preview only ("Yes, render this post locally"). Zero credits. No posting.
+
 - General 22 · 27 Dec 2026. Anees approved v1 after watching with sound. Published https://youtu.be/UgCM7edRcz8 with D3B, Malayalam captions, chapters and end screen. Verified public status and watch page.
 
 - Hook review update · h_01 opens on the fictional customer and cuts to Asha at frame 106. Three Malayalam setting banners in h_02. Checked the close-ups and all three labels at 540 px. No further chapters started.
