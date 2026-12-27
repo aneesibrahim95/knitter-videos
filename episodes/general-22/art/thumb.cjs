@@ -5,7 +5,7 @@ const [out, keys] = process.argv.slice(2);
 const read = (ep, name) => fs.readFileSync(path.resolve(__dirname,'../..',ep,'art',name+'.js'),'utf8');
 const src = ['pravasi-03','pravasi-04','pravasi-05','general-22'].reduceRight(
   (inner,ep) => '(()=>{\n'+['cast','sets','scenes'].map(f=>read(ep,f)).join('\n')+'\n'+inner+'\n})();',
-  read('general-22','thumb'));
+  read('general-22','thumb_v2')+'\n'+read('general-22','thumb'));
 new Function(src);
 (async()=>{
   const browser = await chromium.launch();
@@ -27,6 +27,7 @@ new Function(src);
         },key);
         await page.screenshot(scale===1 ? {path:base+'.png'} : {path:base+'_4K.jpg',quality:96});
         if(scale===1){
+          if(key.startsWith('A') && key.length>1) continue;
           await page.evaluate(k=>document.getElementById('s').innerHTML=window.reference22(k),key);
           await page.screenshot({path:base+'_scene.jpg',quality:88});
         }

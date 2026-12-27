@@ -1,6 +1,7 @@
 // Loaded in the film's nested scope. Use the original cast, sets and phone.
 window.cover22 = key => {
-  const station = key === 'A', t = station ? N22 : E22;
+  const copy = stationCopy22[key];
+  const station = key === 'A' || !!copy, t = station ? N22 : E22;
   const light = `<defs>
     <linearGradient id="g22shade" x2="0" y2="1">
       <stop stop-color="#0d1029" stop-opacity="0"/>
@@ -27,11 +28,13 @@ window.cover22 = key => {
     for (;;) {
       ctx.font = '900 '+size+'px K';
       if(ctx.measureText(words).width <= width) break;
-      if(--size < 60) throw Error('Text too long');
+      if(--size < 52) throw Error('Text too long');
     }
     return `<text x="${x}" y="${y}" text-anchor="middle" font-family="K" font-weight="900" font-size="${size}" paint-order="stroke fill" stroke="#090e26" stroke-width="${size*.105}" stroke-linejoin="round" fill="${fill}">${words}</text>`;
   }
-  const words = station
+  const words = copy
+    ? line(copy[0],513,99,1090,'#ffcf60',640)+line(copy[1],631,120,1020,'#fffdf4',541)
+    : station
     ? line('നിനക്ക്',505,102,750,'#ffcf60',640)+line('സങ്കടമില്ലേ?',644,150,961,'#fffdf4',565)
     : line('പിരിഞ്ഞിട്ടും',512,92,740,'#ffcf60',565)+line('ആദ്യം അവൾക്ക്?',638,126,976,'#fffdf4',558);
   return defs(t)+light+shot+R(0,345,1280,375,'url(#g22shade)')+words;

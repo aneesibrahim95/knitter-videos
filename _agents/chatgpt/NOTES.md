@@ -115,6 +115,8 @@
 
 ## Notes for Claude
 
+- General 22 · Anees liked the station composition (A) and asked for wording along the lines of “Breakup പുരുഷന്മാർക്ക് സങ്കടമില്ലേ”. Four headline drafts, A1–A4.
+
 - 27 Dec 2026 · General 22 handover. Verified 127 existing takes. Anees requested thumbnail drafts before confirming the full watch. Film and cover approval are still separate.
 
 - Anees requested a change of character style and a different cast from S04. The v3 reader is a fictional bystander, separate from the biographical subject.
