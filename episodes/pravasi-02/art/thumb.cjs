@@ -1,0 +1,6 @@
+// node thumb.cjs <out dir> [names]   1280x720 PNG and native 3840x2160 JPG of each thumbnail
+const {chromium}=require('playwright');(async()=>{const out=process.argv[2],A=__dirname+'/../../pravasi-01/art/',b=await chromium.launch();
+for(const [k,ext] of [[1,'png'],[3,'jpg']]){const p=await b.newPage({viewport:{width:1280,height:720},deviceScaleFactor:k});p.on('pageerror',e=>console.log(String(e)));await p.goto('file://'+__dirname+'/film.html');await p.evaluate(()=>document.fonts.load('900 31px K','ഒ1'));
+for(const f of ['thumb','thumb2','thumb3','thumb4','thumb5'])await p.addScriptTag({path:A+f+'.js'});await p.addScriptTag({path:__dirname+'/thumb.js'});await p.evaluate(async()=>{const f=new FontFace('AK','url(../../pravasi-01/art/f-anek-800.woff2)');await f.load();document.fonts.add(f)});
+for(const n of (process.argv[3]||'A').split(',')){await p.evaluate(n=>{document.getElementById('s').innerHTML=defs(NI)+thumbs[n]().replace('src:url(f-anek','src:url(../../pravasi-01/art/f-anek').replace('src:url(f-serif','src:url(../../pravasi-01/art/f-serif')},n);await p.waitForTimeout(300);await p.screenshot({path:`${out}/thumb_${n}_${1280*k}x${720*k}.${ext}`,...(ext=='jpg'?{type:'jpeg',quality:92}:{})});}}
+await b.close()})()

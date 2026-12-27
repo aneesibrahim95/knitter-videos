@@ -43,7 +43,7 @@ Plain reading: v1 was built like English. Short "X is Y" sentences, English-styl
 What it means for us:
 1. **They speak in runs of 7–10 words, then a half-second pause.** Our v1 had a sentence (and a 0.6 s clip gap) every 4.8 words. That is the choppy, "slide-like" feel. Fix it in the script: join short sentences so a clip carries 7–12 words; keep the gaps Anees approved (0.6 s normal, 1.0 s before a reveal or after a question, 1.8 s at chapter starts). Those gaps already match S4M's 0.5–0.7 s.
 2. **Long dramatic pauses are rare** (1–7% of pauses). Save the 1.0 s and 1.8 s gaps for real beats.
-3. **The pause comes before the connector, not after it.** The words most often heard right after a pause are അതായത്, പക്ഷേ, എന്നാൽ, അങ്ങനെ, അതുകൊണ്ട്, അപ്പൊ, ഈ / ആ. So start a sentence or clip with the connector and do not put a comma after it ("പക്ഷേ അതുകൊണ്ട്...", not "പക്ഷേ, അതുകൊണ്ട്...").
+3. **The pause comes before the connector, not after it.** The words most often heard right after a pause are അതായത്, പക്ഷേ, എന്നാൽ, അങ്ങനെ, അതുകൊണ്ട്, അപ്പൊ, ഈ / ആ. So start a sentence or clip with the connector and do not put a comma after it by habit ("പക്ഷേ അതുകൊണ്ട്...", not "പക്ഷേ, അതുകൊണ്ട്...").
 4. **Runs end on a finite verb**: ആണ്, ഉണ്ട്, കഴിയും, ആയിരിക്കും, വിളിക്കുന്നത്, നോക്കാം. End sentences on the verb; don't trail a phrase after it.
 5. Our rate is already right. Amal at 1.25x with these gaps lands near S4M's ~105–110 words per minute overall.
 6. **Kerala set (21 Dec 2026):** chapter-level takes at 1.10x speech-only with contrast holds (0.40–0.85 s, ~4 earned holds up to 1.55 s), measured from a long-form Malayalam storytelling reference (median pause 0.33 s, P90 0.80 s). Details in AGENTS.md §9.
@@ -102,6 +102,26 @@ v2: "...മാറിക്കഴിഞ്ഞിട്ടുണ്ടാവും
 **P13. No poetry, no imagery for its own sake.** Plain contrast beats metaphor.
 v1: "ഈ നാല് ശീലങ്ങൾ ഒരു ജ്യോത്സ്യനല്ല. ഒരു മുന്നറിയിപ്പ് വിളക്കാണ്." → v2: "ഈ നാല് ശീലങ്ങൾ നോക്കി ഒരു ബന്ധത്തിന്റെ ഭാവി പറയാൻ പറ്റില്ല. ഇതൊരു വാണിംഗ് സിഗ്നൽ മാത്രമാണ്."
 
+## Explain it plainly (Anees's comments on General 22, 27 Dec 2026)
+
+Almost every line Anees marked was a science or guide line, not a story line. Check every science and guide line against this list before Anees sees a script.
+
+1. No ratio sentences ("പത്തിൽ എട്ട് പേർ... പത്തിൽ അഞ്ച് പേർ"). Say "മിക്ക പുരുഷന്മാരും", "പകുതിയിലധികം പേരും". Exact figures stay in the claims table.
+2. One finding at a time: the question, the answer, what it means in daily life, then back to the character.
+3. Show what an idea looks like before giving the finding. If simple is still unclear, explain more.
+4. Name the person (ഭാര്യ, കാമുകി, ഫ്രണ്ട്), never "ആ ഒരാൾ" or "വേറൊരാൾ". No poetic hinting outside story scenes.
+5. Announce every new piece of advice as a new point, say who it is for, and give the reason straight after it.
+6. Say പുരുഷന്മാർ, not ആണുങ്ങൾ, in narration.
+7. Pauses between clips: at least 0.7 s, 0.85 s around dialogue, 1.1 s or more after a question, 1.8 s or more at a chapter turn or before a new piece of advice. This replaces the 0.6 s and 1.0 s gaps above; Anees has still to judge it by ear.
+8. When Anees marks one line, fix every similar line in the script.
+
+| Anees's comment | Before | After |
+|---|---|---|
+| "these kind of sentences are confusing" | പത്ത് ആണുങ്ങളിൽ എട്ട് പേരോളം പറഞ്ഞത് സ്വന്തം പങ്കാളിയെന്നാണ്. പത്ത് സ്ത്രീകളിൽ അഞ്ച് പേരോളമേ അങ്ങനെ പറഞ്ഞുള്ളൂ. | മിക്ക പുരുഷന്മാരും പറഞ്ഞത് ഒരേ ഉത്തരമാണ്, എന്റെ ഭാര്യ, അല്ലെങ്കിൽ എന്റെ കാമുകി. പക്ഷേ സ്ത്രീകളിൽ പകുതിയോളം പേർ പറഞ്ഞത് ഒരു ഫ്രണ്ടിന്റെയോ ബന്ധുവിന്റെയോ പേരാണ്. |
+| "just tell who that oraal is. dont try to be poetic here" | പല ആണുങ്ങൾക്കും നഷ്ടപ്പെടുന്നത് ഏറ്റവും അടുപ്പമുള്ള ആ ഒരാളെത്തന്നെയാണ്. | പല പുരുഷന്മാരും പറയുന്നത് ഭാര്യയോടോ കാമുകിയോടോ മാത്രമായിരിക്കും. അതുകൊണ്ട് ആ ബന്ധം പിരിഞ്ഞാൽ, സങ്കടം തുറന്നുപറയാൻ പലർക്കും വേറെ ആരുമുണ്ടാവില്ല. |
+| "Simplify. If it needs more defining, do it" | ആ സങ്കടത്തിൽ നിന്ന് പുറത്തുവരാൻ ഒരു വർഷത്തിൽ കൂടുതൽ എടുത്തവർ ആണുങ്ങളിലായിരുന്നു കൂടുതൽ. | ചിലർക്ക് പിരിഞ്ഞ് ഒരു വർഷം കഴിഞ്ഞാലും ആ സങ്കടം മാറില്ല, ഉറക്കം പോലും ശരിയാവില്ല. ഒരു പഠനത്തിൽ കണ്ടത്, ഇങ്ങനെ ഒരു വർഷത്തിലധികം വേദനിക്കുന്നവരിൽ കൂടുതലും പുരുഷന്മാരാണെന്നാണ്. |
+| "mark here like you are telling a next point", "Tell why also" | പിരിഞ്ഞുപോയ ആളാണെങ്കിൽ, എത്ര സങ്കടമുണ്ടെങ്കിലും അവർ വേണ്ടെന്ന് പറഞ്ഞാൽ പിന്നെ പുറകെ പോവരുത്. | നാലാമത്തേത് പ്രണയമോ കല്യാണമോ പിരിഞ്ഞവരോടാണ്. എത്ര സങ്കടമുണ്ടെങ്കിലും, പിരിഞ്ഞുപോയ ആൾ വേണ്ടെന്ന് പറഞ്ഞാൽ പിന്നെ പുറകെ പോവരുത്. കാരണം, വേണ്ടെന്ന് പറഞ്ഞിട്ടും പുറകെ ചെന്നാൽ, അവർക്കത് സ്നേഹമായിട്ടല്ല, ശല്യമായിട്ടും പേടിയായിട്ടുമാണ് തോന്നുക. |
+
 ## What NOT to copy
 
 - Talking-head fillers (JBI's "ആ ഒരു", repeated "കല്യാണം കഴിക്കാനായിട്ട് വിവാഹം കഴിക്കാനായിട്ട്"; Sharique's "ഓക്കെ", "അപ്പൊ" every line). They are natural on camera and sound like errors in a TTS voice.
@@ -116,13 +136,67 @@ v1: "ഈ നാല് ശീലങ്ങൾ ഒരു ജ്യോത്സ്�
 - [ ] Each term is shown before it is named ("ഇതിനെയാണ് X എന്ന് വിളിക്കുന്നത്") where possible; `അഥവാ` at most twice.
 - [ ] At least one "-ആറില്ലേ?" or "നമ്മൾ" relatable line per section.
 - [ ] Sentences average 7–10 words; fragments only for lists or punch lines.
-- [ ] Connectors open sentences with no comma after them.
+- [ ] Connectors open sentences. A comma after one only where the reader really pauses.
+- [ ] No clipped line that makes the listener guess; pointing words say what they refer to.
 - [ ] Every line is labelled narration, dialogue (whose), thought or "heard as" in the production notes, never in the TTS text (Series 04, 21 Dec 2026).
+- [ ] Every spoken line has a tone, and the tone fits what the person feels at that moment, and a cue (see "Tone and cues"); `cues.csv` is built.
 - [ ] Where a pronoun could point to two people or two days, the person or time is named again.
 - [ ] No line only announces that a question is interesting; the question does the work.
 - [ ] Advice is something a person can notice, say or do: `കുറച്ച് സമയം എടുക്കൂ` → `ഇപ്പോ എട്ടര കഴിഞ്ഞു. ഒമ്പത് മണിക്ക് ഞാൻ വരാം. അപ്പോ സംസാരിച്ചാലോ?`
 - [ ] Spoken form differs from display form where needed (written Tele-MANAS, spoken `ടെലി മനസ്സ്`); both are in the cue ledger.
 - [ ] Read it aloud: if Anees would not say it to a friend over tea, rewrite it. Read dialogue as the person in the room: if it sounds like a counsellor lecturing mid-argument, simplify.
+
+## What Anees's own edits show (Shajir script, 22 Dec 2026)
+
+Anees rewrote lines of the Shajir script with ChatGPT before the second recording. This is the best evidence we have of the wording they want, but it is one script. Sources: `read-aloud_v1.md` against `cues_v1.tsv` on the Kerala special branch, and the Series 04 handoff in `_agents/chatgpt/knitter-handoff-v1/`.
+
+| What they changed | Before → after |
+|---|---|
+| **Finish the thought.** A clipped instruction became a full, clear one, even though it got longer. | `ആ കൂട്ടത്തെ എണ്ണുക.` → `നമ്മളെപ്പറ്റി മോശമായി കരുതുമെന്ന് നമ്മൾ പേടിക്കുന്ന ആ കൂട്ടത്തിലെ ആളുകളുടെ എണ്ണം ഒന്ന് നോക്കുക.` |
+| **Close a quoted thought inside the sentence.** In narration, do not leave it hanging as a fragment. | `...ഒറ്റ വാചകത്തിൽ പറഞ്ഞു. ഈ നാട്ടുകാർ എന്ത് വിചാരിക്കും.` → `...ഈ നാട്ടുകാർ എന്ത് വിചാരിക്കുമെന്നുള്ള തോന്നൽ.` |
+| **Say what a pointing word refers to.** | `ഈ മുഖംമൂടികളെക്കുറിച്ച് പറഞ്ഞത്.` gained `നമ്മൾ നമ്മളെത്തന്നെ മറച്ചുവെക്കാൻ ഉപയോഗിക്കുന്ന ഈ മുഖംമൂടികളെക്കുറിച്ച്.` |
+| **Link the steps.** | `അവരിൽ കൂടുതൽ പേർ...` → `അതിനുശേഷം അവരിൽ കൂടുതൽ പേർ...` |
+| **Do not overclaim or accuse.** Use `ഒരു പരിധിവരെ`, `പലപ്പോഴും`, `അത്ര`. | `ഒരു തെറ്റായ ഊഹമാണ്` → `നമ്മുടെ ധാരണയാണ്`; `ഒരു വിലയുണ്ട്` → `ഒരു പരിധിവരെ വിലയുണ്ട്` |
+| **Turn the finding towards hope.** | `ആ ഊഹം തിരുത്തിയാൽ ആളുകൾ ചെയ്യുന്നതും മാറും.` → `...ഒപ്റ്റിമിസ്റ്റിക്കായി തിരുത്തിയാൽ, പരിഹരിക്കാവുന്ന പ്രശ്നങ്ങളേ ഉള്ളൂ പലപ്പോഴും നമ്മൾക്ക്.` |
+| **Give the exact words to say.** | `...ഇങ്ങനെ ചോദിച്ചുനോക്കൂ.` → `“ജോലിയൊക്കെ എങ്ങനെ പോകുന്നു? ജോലി ഇഷ്ടപ്പെടുന്നുണ്ടോ?” എന്ന് ചോദിക്കുക.` |
+
+Two older rules change because of this:
+- **Clear beats short.** Aim for one breath, but keep a longer explaining line when cutting it makes the listener guess. Dialogue stays short.
+- **A comma after `അതായത്`, `പക്ഷേ` or `പിന്നെ` is allowed** where the reader really pauses. Anees added these. The measured channels usually run straight on, so it is a choice, not a habit.
+
+## Tone and cues (Anees, 23 Dec 2026: every script from now on)
+
+### Tone
+
+**Anees listened to both versions and chose recording without tone tags (23 Dec 2026).** Keep writing tones as direction for whoever reads, edits or animates the line, but do not send them to ElevenLabs.
+
+`eleven_v4` performs English words in square brackets placed right before the text. The tags are not spoken. Source: ElevenLabs' own v4 guide, read 23 Dec 2026. It says nothing about Malayalam, so check the first voiced hook by ear before voicing the rest.
+
+1. Keep a `tone` column in `script.tsv`. Every line of dialogue, thought or example speech has a tone. Narration has one where the feeling changes; `-` means Amal's normal calm voice.
+2. Name how the line **sounds**, not what the person does: `[tired]`, `[hurt]`, `[playful]`, `[quietly]`. `[smiling]` or `[looking away]` are not performed. Plain words, no hyphens.
+3. One tone, two at most (`[hurt] [softly]`). If the tone turns inside a line, give each sentence its own: `[surprised] നീ ഒറ്റയ്ക്കോ? [concerned] പേടിച്ചില്ലേ?`
+4. We voice one clip per sentence, so a tag does not carry over to the next clip. Repeat it when the feeling continues.
+5. Pick the tone from what the person feels at that point in the story, including what they hide. A cold call and a repaired call must sound different.
+6. No `[slowly]` or `[pause]`: speed and gaps are set in the edit. No sound-effect, accent or singing tags. Keep narration mild so it stays one narrator.
+7. Captions use the clean text, never the tags. Tags count as characters, so include them in the credit estimate.
+
+### Cues
+
+The cue sheet has the same job as the one made for the Shajir video, with a tone column added. It has one row per voice clip.
+
+1. Every line of dialogue, thought or example speech has a cue. Narration has one where the delivery matters.
+2. A cue is one short instruction on how the line should land, or what the person is hiding: "Too quick. She has something to say and swallows it." Do not repeat the tone word, and do not describe the picture.
+3. Pauses: leave `pause` empty for the house timing (0.7 s, 0.85 s next to a character's line, 1.1 s after a question, 1.8 s at a chapter end). Set it only for a reason: 1.2 to 1.5 s for the few lines that need silence.
+4. For the lines that carry the story, also name the word to stress and how loud the line is. From the Series 04 hook: "Tight voice, no shouting. Stress `ഏറ്റവും വലിയ തെറ്റ്`." and "Quiet, unsteady, almost afraid of the answer."
+   - **Mark the stressed word only where the wrong stress would change the meaning** (Anees, 23 Dec 2026: "Only some sentences with a scope of misunderstanding needs this"). Test: read the line stressing each word in turn; if one reading says something else, mark the right word in the `stress` column of `script.tsv`, otherwise leave `-`. Usual cases: "too" (-ഉം, കൂടി), മാത്രം, എന്നും, a contrast between two people, and a reply that corrects the other person. Pravasi 01 has 19 in 107 lines.
+   - Malayalam has no capital letters, so ElevenLabs' usual way to stress a word does not exist here. `tools/voice-cues/stress_check.py` measures which word stands out in a take. It is a rough guide; a native ear decides.
+   - **Do not use `[emphatic] word [calmly]`.** Tested on six lines, 23 Dec 2026: it scored well on the measurement, but Anees rejected it by ear ("B doesn't work"). Reword the line instead, so the grammar carries the stress: `അത് ഫോൺ വെക്കാൻ നേരത്തല്ലേ ചോദിക്കാറ്?` became `അത് ചോദിക്കുന്നത് ഫോൺ വെക്കാന്നേരത്തല്ലേ?` (being tested by ear).
+   - **Merge words where speech merges them** (Anees, 23 Dec 2026: "In Malayalam sometimes you merge a few words to make it continuous. That can also be used according to the situation"). His example: `എന്നിട്ടെന്നോടെന്താ പറയാഞ്ഞത്?` Use it mainly in dialogue, not in every line.
+5. Strong feeling is held in, never acted big. Amal narrates every character and never imitates a real person. Leave a small pause before a real person's quote.
+6. `take`, `cost_credits`, `approval`, `start_s`, `end_s` and `heard_by` stay empty until the voice exists. Never fill them with guesses.
+7. Fill `spoken` only when the voice needs a different spelling from the caption.
+
+Build: `python tools/voice-cues/build_cues.py scripts/<folder>`. Worked example: `scripts/pravasi-01_empty-daily-call/`.
 
 ## TTS pronunciation fixes (ElevenLabs eleven_v4, verified by ear)
 

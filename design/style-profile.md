@@ -1,6 +1,6 @@
 # Channel style profile
 
-> **Brand layer first:** read `/mnt/project-files/design/brand.md` before any phase. Its constants (voice, typeface, recognisable Kerala moment, readable faces, off-screen evidence, practical help, no music) and the **quality bar** in `quality-control.md` apply to EVERY video, whatever the visual direction. The per-video design interview only varies things *inside* that layer. Do not ask the brand questions again once brand.md is approved.
+> **Brand layer first:** read `design/brand.md` before any phase. Its constants (voice, typeface, recognisable Kerala moment, readable faces, off-screen evidence, practical help, no music) and the **quality bar** in `quality-control.md` apply to EVERY video, whatever the visual direction. The per-video design interview only varies things *inside* that layer. Do not ask the brand questions again once brand.md is approved.
 
 This is the living record of Anees's design choices. The `malayalam-video-studio` skill reads it before the design interview and appends to it after each video. It holds **defaults, not rules**: Anees can change any of them for any video.
 
@@ -37,6 +37,9 @@ House story and craft rules: `story-and-craft.md`.
 
 ## Per-video design log
 Add one entry per video, newest first: date, video, chosen direction, every answer that differed from the defaults, and Anees's feedback after review.
+
+- **24-26 Dec 2026, Pravasi 04 to 07 and Kerala 04 ("look v2"):** Anees wanted faces between Pravasi 01 to 03 and Kerala 02. Result: `face4()` in `episodes/pravasi-04/art/cast.js` (solid dark eyes, one small nose, small mouth, head 13% larger). Approved on 25 Dec and used since. Each video has its own family, rooms, clothes and one story object (red notebook, blue suitcase, phone clock, churidar, nail and calendars). Pacing feedback: "a bit rushed" (Pravasi 07), "lacks a bit of emotional connect" (Kerala 04 v2).
+- **23 Dec 2026, Pravasi 01 (empty daily call):** Anees chose bright cream by day (about two thirds) and night blue at night, in the clean geometric family of Series 04. No curled moustaches ("looks funny"). First episode drawn as plain SVG functions and browser frames instead of Remotion.
 
 - **20-21 Dec 2026, Series 04 (emotional flooding), made by Codex:** composite couple Manu & Meera; one rainy evening in a Kerala kitchen at 8:30, told in order after a dialogue hook ("നിന്നെ കല്യാണം കഴിച്ചതാണ്..."); **clean geometric vector world** (Kurzgesagt used only as a reference for clarity), expressive faces (original pair A chosen from six in the same scene), adult proportions, simple kitchen, prop ledger (striped glasses, tea vessel); pill labels for time and steps; Amal for all voices at 1.25x; no music; rain, sink and steps. Cut 7, 7:40, public (youtu.be/9wn6xGOEmXY); cover "എന്നെ കെട്ടിയത് തെറ്റായോ?" with two faces; two Shorts (Regret, Dishes). Took 7 cuts; lessons are in `story-and-craft.md` and `_agents/chatgpt/knitter-handoff-v1/`. **Not a template.** Feedback: approved; retention not yet read.
 

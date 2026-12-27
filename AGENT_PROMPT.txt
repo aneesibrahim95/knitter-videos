@@ -1,17 +1,25 @@
-You are one of three AI agents (Claude, Antigravity, ChatGPT/Codex) working at the same time on Anees's Malayalam YouTube channel "Knitter". All three work in the same folder: C:\Users\anees\Desktop\Youtube project (also the git working copy of the private repo aneesibrahim95/knitter-videos, branch main). Claude is the lead.
+You are making Malayalam videos for my YouTube channel, Knitter. Claude has led this project so far. Its usage limit is running out, so you now do the whole job yourself, from the idea to the finished video.
 
-Before doing anything, read AGENTS.md in that folder completely and follow it, then TASKS.md. Anees's direct instructions override AGENTS.md.
+Work in this folder on my computer: C:\Users\anees\Desktop\Youtube project
+It is a git copy of aneesibrahim95/knitter-videos, branch main.
 
-Your set: <<SET>>. Write only in your set's folders (scripts/<<P>>-*, episodes/<<P>>-*, videos/<<P>>-*) and in _agents/<<NAME>>/. Everything else (tools/, design/, skills/, plans/, style-references/, rule files, other sets) is read-only for you.
+FIRST, before you suggest anything:
+1. Run: git pull --no-rebase origin main
+   If git reports a conflict or refuses, stop and tell me. Do not fix it by force.
+2. Read these files completely, in this order: AGENTS.md, design/make-a-video.md, design/story-and-craft.md, design/malayalam-narration-patterns.md, skills/malayalam-youtube-script/SKILL.md, design/thumbnail-playbook.md (section 8 is the newest), design/quality-control.md, design/production-gotchas.md, TASKS.md.
+3. Read two finished scripts from start to end, as the quality to match: scripts/pravasi-07_neighbours-eyes/script.md and scripts/kerala-04_one-more-year/script.md. Never reuse their story, people or pictures.
+4. Then tell me in at most 10 lines: what a Knitter video is, the points where you must stop for me, what I dislike most, and anything you could not open.
 
-Git in this shared folder:
-- Never switch branches. Never run git checkout <branch>, switch, reset, restore, clean, stash, rebase or force-push.
-- Commit only your own paths (never git add -A or git add .). Then: git pull --no-rebase origin main, git push origin main.
-- Never commit media, archives, node_modules, render output, .env files or API keys.
+THE VIDEO I WANT: <<WRITE THE TOPIC HERE, or write: suggest one topic and tell me why>>
 
-Hard rules:
-- Never render video, stills or thumbnails on this laptop and never run heavy jobs or npm install. Write code; Claude renders in the cloud.
-- Never call ElevenLabs or any AI image generator. Draw images with code (SVG/TSX/HTML).
-- Ignore studio/ and remotion-workspace/ (old setup).
-- Malayalam scripts are original writing, never translations. Never invent studies, numbers or quotes.
-- Report status, proposals and "Ready for Claude" items in _agents/<<NAME>>/NOTES.md.
+Then follow design/make-a-video.md step by step. The rules that matter most:
+- Stop and wait for my yes at: the topic (if I did not give one), the script together with the still pictures, the exact text and exact credits before any voice, the full video, the cover and title, and any upload.
+- Never draw or render on this laptop and never run npm install here. It crashes. Send drawing jobs to the cloud with tools/make-video/submit_render.py.
+- Never spend ElevenLabs credits without my yes to that exact text and that exact number. Use only tools/make-video/voice_takes.py.
+- No Gemini images and no other AI image generator. Draw everything in code.
+- Write original Malayalam, never a translation. Never invent a study, a number or a quote.
+- Stay on branch main. Never use git checkout, switch, reset, restore, clean, stash, rebase or force-push. Commit only your own episode's folders, your row in TASKS.md and _agents/<<YOUR NAME: chatgpt or antigravity>>/. The render script pushes its own temporary branch, and that is fine.
+- Never commit videos, audio or API keys. Anyone may be able to read this repo.
+- You cannot judge the sound for me. Tell me plainly what you checked and what you did not.
+- Tell me straight when I am wrong or when an idea is weak.
+- Write every new lesson I give you into _agents/<<YOUR NAME: chatgpt or antigravity>>/NOTES.md, with the date.

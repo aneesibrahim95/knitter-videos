@@ -5,6 +5,8 @@ behaviour and relationships. Owner: **Anees**. Agents: **Claude** (lead), **Anti
 Written by Claude. If this file and something Anees tells you in your own chat disagree, Anees wins.
 Tell Claude by writing it under "Notes for Claude" in your `_agents/<name>/NOTES.md`, so the rulebook gets updated.
 
+**Asked to make a video? Read this file, then follow `design/make-a-video.md` step by step.**
+
 Read this whole file before your first task, and again whenever it changes (check the date at the bottom).
 
 ## 0. One shared folder (Anees, 20 Dec 2026)
@@ -13,9 +15,10 @@ Read this whole file before your first task, and again whenever it changes (chec
 and in Codex (the local Codex app / CLI / IDE extension, **not Codex cloud**). Claude works there through Remote
 Control and in the cloud.
 
-That folder is also the git working copy of the private GitHub repo `aneesibrahim95/knitter-videos`, branch `main`.
+That folder is also the git working copy of the GitHub repo `aneesibrahim95/knitter-videos`, branch `main`.
 Git keeps code, scripts, plans, design docs and rules. It does **not** keep media: video, audio, renders, voice clips,
 node_modules and the old PC-only folders are ignored by `.gitignore` and stay on the PC only.
+**The repo was public when last checked (27 Dec 2026), so treat everything you commit as readable by anyone.** No private details, no channel analytics, no unreleased media.
 
 Because all three agents share **one** working copy, there is only one branch checked out for everyone (`main`).
 Isolation comes from **folder ownership** (section 1a), not from branches.
@@ -26,9 +29,9 @@ Isolation comes from **folder ownership** (section 1a), not from branches.
 
 | Agent | Role |
 |---|---|
-| **Claude** | Lead. Assigns tasks in `TASKS.md`, reviews what lands in git, owns the shared files. Runs narration (ElevenLabs) and all renders (cloud). |
-| **Antigravity** | Owns the **Kerala society explained** set. Scratch area: `_agents/antigravity/` |
-| **ChatGPT / Codex** | Owns the **Series** set. Scratch area: `_agents/chatgpt/` |
+| **Claude** | Lead. Assigns tasks in `TASKS.md`, reviews what lands in git, owns the shared files. May be away for days when its limit is used up; then nobody waits for it. |
+| **Antigravity** | Makes full videos when Anees asks. Owns the **Kerala society explained** set. Scratch area: `_agents/antigravity/` |
+| **ChatGPT / Codex** | Makes full videos when Anees asks. Owns the **Series** set. Scratch area: `_agents/chatgpt/` |
 | **Anees** | Decides topics, design, final approval, uploads. Approves anything that costs money or credits. |
 
 ## 1a. Set ownership (Anees, 20 Dec 2026, "for now")
@@ -38,16 +41,17 @@ Isolation comes from **folder ownership** (section 1a), not from branches.
 | **General** (`general-NN`) | Claude | `scripts/general-*`, `episodes/general-*`, `videos/general-*` |
 | **Series** (`series-NN`) | ChatGPT / Codex | `scripts/series-*`, `episodes/series-*`, `videos/series-*` (incl. `series-01-redo`, `series-02-redo`) |
 | **Kerala society explained** (`kerala-NN`) | Antigravity | `scripts/kerala-*`, `episodes/kerala-*`, `videos/kerala-*` |
+| **Pravasi** (`pravasi-NN`, പ്രവാസി ദാമ്പത്യം) | Claude, or whoever Anees asks | `scripts/pravasi-*`, `episodes/pravasi-*`, `videos/pravasi-*` |
 | **Mind Toolkit** (`mind-NN`) | Claude (until Anees assigns it) | `scripts/mind-*`, `episodes/mind-*`, `videos/mind-*` |
 | **Shorts** | Claude | `episodes/shorts/`, `videos/shorts/` |
 
+- **Anees can ask any agent for any episode in any set.** That request makes you the owner of that one episode's three folders. Add your row to `TASKS.md` first, so two agents never make the same video.
 - Everyone may write in their own `_agents/<name>/` folder.
 - **Shared and read-only for Antigravity and ChatGPT:** `tools/`, `design/`, `skills/`, `style-references/`, `plans/`,
   `transcripts/`, `AGENTS.md`, `TASKS.md`, `AGENT_PROMPT.txt`, `README.md`, `.gitignore`, and every other set's folders.
   Want a shared file changed? Put your proposed version in `_agents/<name>/proposals/` and note it in your NOTES.md. Claude merges it.
 - Need a shared helper changed for your episode? Copy it into your episode folder and change the copy.
-- **Narration (ElevenLabs) and all renders stay on Claude's single cloud path** for every set. When a script has passed
-  Anees's read-aloud, or episode code is ready to render, write it in your NOTES.md under "Ready for Claude".
+- **Whoever makes the episode also voices and draws it**, under the limits of sections 4 and 9. Nobody waits for Claude.
 - Episode topics come from your set's plan in `plans/`; don't take a topic from another set's plan.
 - Old PC-only folders (`studio/`, `remotion-workspace/`, `_cloud-export/`, `_cloud-pull-*/`, `_to_delete/`, `tests/`) are
   not part of the workflow. Don't build on them, don't delete them.
@@ -72,7 +76,7 @@ Isolation comes from **folder ownership** (section 1a), not from branches.
 ## 3. Tasks
 
 1. **Work only inside your own set (section 1a) or on a task assigned to you in `TASKS.md`.** Don't touch files outside them.
-2. **Only Claude edits `TASKS.md`.** To propose a task, report status or ask for something, write it in your
+2. **In `TASKS.md`, change only your own rows** (add one, update its status). Claude keeps the rest tidy. To propose a task, report status or ask for something, write it in your
    `_agents/<name>/NOTES.md` (sections: Doing now, Done, Ready for Claude, Proposals, Conflicts, Notes for Claude).
 3. **New version = new file** for drafts (`script_v2.md`, `Thumb_B.tsx`) unless the task says to edit in place.
 4. **Finish cleanly:** commit your own paths, push, and add a 1-3 line entry to your NOTES.md. Don't leave half-written files overnight without a note.
@@ -82,31 +86,31 @@ Isolation comes from **folder ownership** (section 1a), not from branches.
 
 ```
   AGENTS.md            this rulebook (Claude edits only)
-  TASKS.md             task board (Claude edits only)
+  TASKS.md             task board (each agent edits its own rows)
   AGENT_PROMPT.txt     the prompt Anees pastes into Antigravity / ChatGPT
   README.md            layout overview
   _agents/<name>/      each agent's scratch area + NOTES.md
   plans/               playlist plans (General, Series, Kerala society, Mind Toolkit)
   scripts/<set>-<NN>_<slug>/   narration .tsv, script.md (+ claims table), screenplay, design notes, style-frame .tsx
-  episodes/<set>-<NN>/ Remotion source (remotion-src/: src/, package.json, render/mix scripts, small public/ images),
-                       upload/ (UPLOAD_KIT.md, .srt, thumbnail .tsx)          [in git]
+  episodes/<set>-<NN>/ newer episodes: art/ (JavaScript that draws SVG), sfx.py, UPLOAD_KIT.md;
+                       older ones: remotion-src/                               [in git]
   videos/<set>-<NN>/   finished videos, voice clips, SFX, thumbnails            [PC only, not in git]
-  design/              story-and-craft.md (house pattern), quality-control.md, episode-worksheet.md, brand.md,
+  design/              make-a-video.md (start here), story-and-craft.md (house pattern), quality-control.md, episode-worksheet.md, brand.md,
                        style-profile.md, thumbnail-playbook.md, malayalam-narration-patterns.md, production-gotchas.md,
                        g03-g06-pattern.md (evidence only), thumbnail-research/, knitter-channel/
   skills/              Claude skill texts (malayalam-video-studio, malayalam-youtube-script, ...)
   style-references/    Malayalam script style models
-  tools/               silhouette-video-kit, remotion-lambda, delivery-analysis
+  tools/               make-video (voice, cloud drawing), voice-cues, silhouette-video-kit, remotion-lambda, delivery-analysis
   transcripts/         English reference transcripts                           [PC only]
 ```
 
-Naming: sets are `general`, `series`, `kerala`, `mind`; episodes `general-07_<slug>`, `series-04_<slug>`, `kerala-02_<slug>`, `mind-02_<slug>`.
+Naming: sets are `general`, `series`, `kerala`, `mind`, `pravasi`; episodes `general-07_<slug>`, `series-04_<slug>`, `kerala-02_<slug>`, `mind-02_<slug>`.
 
 ## 4. The laptop rule (hard rule)
 
 **Never render on this laptop.** No Remotion renders, no stills, no thumbnails renders, no ffmpeg batch encodes, no
-`npm install` of big projects, no long jobs. It crashes (16 GB RAM, thin laptop; G02 was lost at 91%). All renders run in the cloud (Claude).
-Writing and editing text/code files here is fine. `git pull`/`commit`/`push` are fine; `npm install` and renders are not. If a task seems to need a render, write the code and hand it to Claude.
+`npm install` of big projects, no long jobs. It crashes (16 GB RAM, thin laptop; G02 was lost at 91%). All renders run in the cloud: `python tools/make-video/submit_render.py` (see `design/make-a-video.md`).
+Writing and editing text/code files here is fine. `git pull`/`commit`/`push` are fine; `npm install` and renders are not. The voice script `tools/make-video/voice_takes.py` is fine on the laptop too, because it only downloads small files.
 
 **Exceptions (Anees, 21 Dec 2026):** only when Anees asks for a local render or local voice for one specific task in your chat.
 The exception covers that task only, never the next one. Log it in your NOTES.md (what, when, his words) and report credits used; Claude records it in TASKS.md.
@@ -131,7 +135,7 @@ Ask Anees only about unresolved creative choices or authority. A direction he ch
 Malayalam fonts, ffmpeg limiter, pronunciation, 4K exports).
 
 Good jobs for Antigravity/ChatGPT: research and fact-checking with sources, script drafts, claims tables, thumbnail concepts
-and title options, Remotion/TSX component code (unrendered), SRT/upload-kit drafts, analytics write-ups.
+and title options, episode art, SRT/upload-kit drafts, analytics write-ups, and whole videos when Anees asks.
 
 ## 6. Story and craft (standing rule; full detail in `design\story-and-craft.md`)
 
@@ -160,31 +164,37 @@ composition and visual treatment.**
 - **Original Malayalam writing, never a translation** of the English transcripts or of any other channel.
 - Primary model: **Science 4 Mass** (calm, clear, evidence-led). Hooks only from JBI Tv / Aadhil Unais; sentence construction only from Sharique.
 - Spoken Kerala register; Manglish for English/clinical terms where people actually say them in English. This holds **in narration and on screen**: keep the English a Kerala viewer would say or expect (`Zero Income Test`, `B.Com`, `FULL PRICE` / `DISCOUNT`, `California`) instead of literal Malayalam coinages (`പൂജ്യം വരുമാന ടെസ്റ്റ്` was rejected, 21 Dec 2026).
-- Follow `design\malayalam-narration-patterns.md` exactly. Key points: general truths in -ും / -ആറുണ്ട് (not -ുന്നു); verbs, not -ൽ verb-nouns; no എന്നത്; no comma asides; show first, then "ഇതിനെയാണ് X എന്ന് വിളിക്കുന്നത്"; അഥവാ at most ~2 per video; more നമ്മൾ and -ആറില്ലേ?; most sentences one breath (about 7-12 words; keep a longer one when its rhythm works aloud); connector opens the sentence.
+- Follow `design\malayalam-narration-patterns.md` exactly. Key points: general truths in -ും / -ആറുണ്ട് (not -ുന്നു); verbs, not -ൽ verb-nouns; no എന്നത്; no comma asides; show first, then "ഇതിനെയാണ് X എന്ന് വിളിക്കുന്നത്"; അഥവാ at most ~2 per video; more നമ്മൾ and -ആറില്ലേ?; most sentences one breath (about 7-12 words; keep a longer one when its rhythm works aloud); connector opens the sentence; clear beats short, so finish the thought (see "What Anees's own edits show").
 - Label every line as narration, dialogue (whose), thought or "heard as" in production notes; labels never reach the TTS text. Name the person or time again when a pronoun could point two ways. Replace abstract advice with words a person can say or an action they can do.
 - No greeting and no fixed sign-off unless Anees chooses one.
-- Format: `narration.tsv` (one line per row: id, text) + `script.md` with a claims table (claim, source, link, status).
+- **Explain it plainly** (Anees, 27 Dec 2026): no "8 out of 10" sentences, one finding at a time, name the person, no poetic hints, and every piece of advice is a new point with its reason. Rules and before/after lines: `design\malayalam-narration-patterns.md`.
+- Format: `script.tsv` built into `narration.tsv` + `script.md` with a claims table (claim, source, link, status).
 - **Native read-aloud by Anees is mandatory** before narration is generated.
 
 ## 9. Voice and audio
 
 - Narrator: **ElevenLabs "Amal Suresh - Calm"**, model `eleven_v4`, language `ml`.
-- **ElevenLabs credits are shared and limited (starter plan). Only Claude generates narration, and only after Anees approves. Antigravity/ChatGPT: never call ElevenLabs** unless Anees grants a §4 exception for that exact text and cost.
-- **General, Series, Mind Toolkit (default):** one clip per sentence. Speech sped to **1.25x** (ffmpeg atempo, pitch kept). Pauses between clips: 0.6 s normal, 1.0 s after a question and around reveals, 1.8 s at chapter starts.
-- **Kerala set (Anees approved, 21 Dec 2026; trial until Kerala 02's 7-day retention is compared with G03/G06):** one cohesive take per chapter
+- **ElevenLabs credits are shared and limited.** Any agent may record narration, but only with `tools/make-video/voice_takes.py` (Claude also has the connector), and only after Anees has said yes in that agent's chat to the exact text and the exact number of credits. One yes covers one script. Never record a line twice unless Anees marked it.
+- **Default for every set:** one clip per sentence. Speech sped to **1.25x** (ffmpeg atempo, pitch kept). Pauses between clips: at least 0.7 s, 0.85 s next to a character's line, 1.1 s after a question, 1.8 s at a chapter turn or before new advice (Anees called shorter ones "a bit rushed", 26 Dec 2026).
+- **Kerala 02 only (a trial of 21 Dec 2026; Kerala 04 went back to the default):** one cohesive take per chapter
   (`eleven_v4`, stability 0.50, similarity_boost 0.80, one direction tag for the whole video, e.g. `[warm, deeply empathetic Malayalam storyteller, natural conversational pace]`),
   so the tone doesn't jump between clips. Speed **speech only** to **1.10x**; rebuild the pauses as contrast holds: 0.40-0.55 s for momentum, 0.65-0.85 s for normal beats,
   and only ~4 earned holds of 1.20-1.55 s. Reference: `episodes/kerala-02/build_v5_audio.py`. Cost: a one-word fix re-voices a whole chapter, so lock the text before voicing.
 - **Cutting a take at its internal pauses:** only the chapter-take method above, which cuts at detected silences and adds short fades. Never hard-cut mid-phrase or without fades ("sounds awful", 18 Dec).
 - **Display vs spoken spelling:** keep both in the cue ledger. Captions use the official name; the TTS input uses what Anees wants heard (e.g. written Tele-MANAS, spoken ടെലി മനസ്സ്). Confirm by listening in context.
+- **Tone and cues in every script (Anees, 23 Dec 2026, standing rule: "The tone and cues should be there for all scripts"):** every long video and Short, before the read-aloud. Already voiced videos stay as they are.
+  - **Tone** = how a line sounds. It is direction only. **Record without tone tags:** Anees compared both by ear and chose no tags (23 Dec 2026). To move the stress, reword the line. Dialogue and thoughts always have one; narration has one where the feeling changes.
+  - **Cue** = how the line should land, plus the silence after it. It is never spoken and never sent to ElevenLabs.
+  - Write `script.tsv`, then run `python tools/voice-cues/build_cues.py scripts/<folder>`. It makes `cues.csv` (the cue sheet), `tts.tsv` and `narration.tsv`, and stops if a spoken line has no tone or cue. A script without `cues.csv` is not finished.
+  - How to choose tones and write cues: `design/malayalam-narration-patterns.md`, "Tone and cues".
 - All characters are voiced by Amal unless Anees decides otherwise for an episode.
 - **No background music.** Voice-first mix: low room tone for place and time, only motivated effects, nothing loud under emotional lines; a quiet beat may need no effect. Scene-matched sound effects are fine (ambience about -32 LUFS, one-shots about -24 LUFS, voice about -15 LUFS).
 
 ## 10. Images, thumbnails, titles
 
 - **No Gemini and no AI image generators** for scene art or thumbnails. Draw with code: SVG / Remotion TSX / HTML-canvas.
-- Every thumbnail follows `design\thumbnail-playbook.md`: one lived moment + one big emotional face + 2-5 everyday Malayalam words; no abstract metaphors or poetry; give the situation, not only the feeling; high contrast; must read at 168 px wide. Explainer look, not drama look. Anees rejected neon/bright looks and repeated face+text formats. He wants clickbait-style hooks tried, but honest to the video.
-- **Look like the video:** draw thumbnails from the episode's own 2D art (pure 2D video = pure 2D thumbnail). Strong in-video frames make good candidates.
+- Every thumbnail follows `design\thumbnail-playbook.md`: one lived moment + the video's own characters in a lit scene (section 8, the newest rules) + 2-6 everyday Malayalam words; no big crying faces; no abstract metaphors or poetry; give the situation, not only the feeling; high contrast; must read at 168 px wide. Explainer look, not drama look. Anees rejected neon/bright looks and repeated face+text formats. He wants clickbait-style hooks tried, but honest to the video.
+- **Look like the video (Anees, 26 Dec 2026):** use the episode's own characters, clothes and rooms, never a newly drawn face. Leave one open question that is clear without knowing the story. Strong in-video frames make good candidates.
 - **Text never blocks the picture:** no chunky pill boxes over faces or key props. Borderless heavy-outlined Noto Sans Malayalam 900 over a soft dark bottom fade; lift characters above the text zone; keep the bottom-right duration badge clear; check at 168 px in dark and light mode.
 - **Test & Compare (Anees, 21 Dec 2026):** one primary thumbnail per the playbook, plus at most one challenger that differs in the idea (not cosmetics), run in YouTube Test & Compare once impressions allow. **No split-screen thumbnails.**
 - Titles: **Malayalam first** (the English part gets cut on mobile), naming the moment or the surprising claim, matching the thumbnail. State the thumbnail's question in the video's first 5 s.
@@ -202,4 +212,4 @@ composition and visual treatment.**
 - `plans/30-episode-evidence-series.md` is an unused duplicate and is deliberately not in the repo.
 
 ---
-Last updated: 21 Dec 2026 (Claude): Series 04 learnings merged as Anees approved (§5 decision ladder, §6 story-and-craft, §8 line labels, §9 spoken spelling + mix, §11 asking and QC). Earlier the same day: Kerala 02 learnings (§4 exceptions, §6 order + no slides/badges, §8 English words, §9 Kerala audio, §10 thumbnails).
+Last updated: 27 Dec 2026 (Claude): any agent can make a full video: new `design/make-a-video.md`, cloud drawing for everyone, voice with Anees's yes, longer pauses, no tone tags, plain explanations, newest cover rules. Before that, 21 Dec 2026: Series 04 learnings merged as Anees approved (§5 decision ladder, §6 story-and-craft, §8 line labels, §9 spoken spelling + mix, §11 asking and QC). Earlier the same day: Kerala 02 learnings (§4 exceptions, §6 order + no slides/badges, §8 English words, §9 Kerala audio, §10 thumbnails).

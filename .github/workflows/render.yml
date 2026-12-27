@@ -1,0 +1,47 @@
+# Draws boards, thumbnails, stills and full videos in the cloud. Jobs come from tools/make-video/submit_render.py.
+name: Render
+on:
+  push:
+    branches: ['render/**']
+permissions:
+  contents: write   # only to delete the temporary render branch
+concurrency:
+  group: ${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Install ffmpeg, numpy and the browser
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install --quiet numpy
+          npm install --global --silent playwright@1.63.0
+          playwright install --with-deps chromium
+      - name: Draw
+        run: |
+          export NODE_PATH="$(npm root -g)"
+          python - <<'PY'
+          import json, subprocess, sys
+          job = json.load(open('render-job/job.json'))
+          print(job, flush=True)
+          sys.exit(subprocess.run([sys.executable, 'tools/make-video/make_video.py', job['episode'], 'result', *job['options']]).returncode)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: result
+          path: |
+            result
+            !result/work/frames
+            !result/work/proc
+            !result/work/placeholder
+            !result/work/*.wav
+          retention-days: 3
+      - name: Delete the temporary branch
+        if: always() && startsWith(github.ref, 'refs/heads/render/')
+        run: git push origin --delete "${GITHUB_REF#refs/heads/}"

@@ -1,0 +1,55 @@
+// General 03 second short: "bear it for the children", seen from the height of the child.
+(() => {
+  const { S, hump, mix, rnd, INK, g, at, flip, rot, op, r, e, o, p, rep, grad, glow, clip, text, person, kid, front, clock, palm, stars, moon, windowBox, bulb, low, cam, cup, clamp, door, n } = K;
+  const mom = { skin: '#eda06c', sh: '#ba604b', hair: '#2b1b30', hi: '#57384f', blush: '#e86c5b', cut: 'long', wear: 'kurta', top: ['#7a5ac0', '#4d3888'], shade: '#443178', trim: '#f0dcff', legs: '#3a2c66', leg2: '#cdb8ff', bangle: '#ffd166', lips: '#a3294b' };
+  const dad = { skin: '#cf8656', sh: '#97503d', hair: '#211a2a', hi: '#463a50', blush: '#c5604a', cut: 'crop', beard: 'mous', wear: 'shirt', top: ['#5fa08a', '#36705f'], shade: '#2f6253', trim: '#dff5ea', legs: '#3a4058', leg2: '#5a6180' };
+  const aunt = { skin: '#d9925f', sh: '#a35844', hair: '#a9a4b6', hi: '#d8d4e0', brow: '#8a8498', blush: '#d06a50', cut: 'bun', wear: 'saree', top: ['#c9574a', '#8c3340'], shade: '#7d2e3a', trim: '#ffd27a', drape: '#e07a5a', drape2: '#b8483f', legs: '#a33d40', leg2: '#ffd27a', specs: '#4a3550', bangle: '#ffd27a', lips: '#8c2f42' };
+  const kuttan = { skin: '#e29a66', sh: '#ad5e48', hair: '#241b2e', hi: '#4c3d58', blush: '#e2725c', cut: 'curly', top: ['#ffc24a', '#e08a30'], trim: '#fff3d0', legs: '#3f6fa8' };
+  const lamp = '#ffd27a';
+  // His drawing: three people and a sun. tear = pulled in two
+  const art = (x, y, k, tear = 0) => { const half = (l) => clip(l ? '<path d="M-150 -110H-6L14 -60L-12 -10L12 50L-4 110H-150Z"/>' : '<path d="M150 -110H-6L14 -60L-12 -10L12 50L-4 110H150Z"/>', r(-150, -110, 300, 220, '#fffdf2', 5) + o(104, -70, 24, '#ffb02e') + p('-150 84H150', '#5f9a5a', 9) + [[-84, 1, '#36705f'], [0, .72, '#e08a30'], [84, 1, '#4d3888']].map(([q, s, c]) => o(q, 84 - 128 * s, 21 * s, '#e29a66') + p(`${q} ${84 - 104 * s}V${84 - 40 * s}M${q - 28 * s} ${84 - 78 * s}H${q + 28 * s}M${q} ${84 - 40 * s}l${-18 * s} ${38 * s}M${q} ${84 - 40 * s}l${18 * s} ${38 * s}`, c, 10)).join('')); return at(x, y, k, at(-60 * tear, 20 * tear, 1, rot(-13 * tear, 0, 0, half(1))) + at(60 * tear, 34 * tear, 1, rot(15 * tear, 0, 0, half(0)))); };
+  const envelope = (x, y, k, a, c = '#fffdf2') => at(x, y, k, rot(a, 0, 0, r(-62, -42, 124, 84, c, 6) + p('-58 -38L0 12L58 -38', '#d45357', 6)));
+
+  const room = (a, b, f, s) => r(-200, -200, 1500, 2400, grad(a, b)) + r(-200, 1330, 1500, 900, f) + r(-200, 1324, 1500, 14, 'rgba(255,240,210,.35)') + s;
+
+  K.mount(DATA, (t, c, lip) => {
+    // 1. The oldest advice, and who is listening behind the door
+    if (t < c.d_10.start - .35) {
+      const a = 1.85, z = S(t, a - .1, a + 1);
+      return cam(mix(1, 1.28, z), mix(540, 690, z), mix(860, 930, z), room('#f2d3a0', '#d9926a', grad('#94503f', '#52293a'), windowBox(90, 270, 240, 320, r(90, 270, 240, 320, grad('#cdeef0', '#f4efbf')) + palm(220, 440, .8, '#3f8f6b', 3 * Math.sin(t)), '#7a4a34', 1) + r(690, 330, 300, 1000, '#5b2f38') + r(712, 352, 256, 978, '#2a1c40') + glow(840, 900, 300, '#7a6ab8', .5) + kid(t, 856, 930, .82, kuttan, 'worry', { lookX: -.9, l: [-70, 150], rt: [70, 300] }) + p('712 352L790 400V1310L712 1330Z', '#a8604a') +
+        person(t, { look: aunt, x: 210, y: 720, k: 1.42, legs: 'stand', mood: 'soft', lip: t < a ? lip(t) : 0, near: { x: 138, y: 250 + 8 * Math.sin(t * 6), pose: 'open' } }) + person(t, { look: mom, x: 545, y: 730, k: 1.38, flip: 1, legs: 'stand', mood: 'sad', gaze: .5, seed: 1, near: { x: 26, y: 312 } }))) + low(.42, '#33182e');
+    }
+    // 2. A house of shouting; then a small quiet one
+    if (t < c.d_11.start - .3) {
+      const a = c.d_10.start, calm = a + 2.95;
+      if (t < calm) { const sh = 7 * Math.sin(t * 31), q = Math.sin(t * 7);
+        return r(0, 0, 1080, 1920, grad('#8f2f3f', '#3c1a3a')) + g(`translate(${n(sh)} 0)`, op(.72, at(270, 420, 2.1, p('-60 60Q-96 0 -60 -50T40 -60Q76 -30 64 10L88 28L60 40Q60 74 20 74L60 110Q130 150 120 330H-150Q-150 160 -60 60Z', '#1c0c26') + p(`60 170L${n(170 + 14 * q)} ${n(70 - 26 * q)}`, '#1c0c26', 34)) + flip(840, 440, 2.1, p('-60 60Q-96 0 -60 -50T40 -60Q76 -30 64 10L88 28L60 40Q60 74 20 74L60 110Q130 150 120 330H-150Q-150 160 -60 60Z', '#1c0c26') + p(`60 170L${n(165 - 12 * q)} ${n(90 + 26 * q)}`, '#1c0c26', 34)))) + rep(6, i => p(`${540 + (i - 2.5) * 34} ${520 + (i % 2) * 40}l${(i - 2.5) * 16} ${-90 - (i % 3) * 20 - 14 * q}`, '#ffca55', 9)) +
+          r(0, 1000, 1080, 70, '#7a4238', 10) + r(90, 1070, 50, 480, '#5b2f30') + r(940, 1070, 50, 480, '#5b2f30') + op(.5, r(140, 1070, 800, 480, '#160a22')) + r(0, 1550, 1080, 370, '#2a1230') + kid(t, 540, 1170, .92, kuttan, 'closed', { sit: 1, l: [-104, 20], rt: [104, 20], tilt: 2 * Math.sin(t * 13) }) + p('484 1222q-6 14 0 20q8 -6 0 -20M596 1218q-6 14 0 20q8 -6 0 -20', '#b1ecff') + low(.36, '#1c0c26'); }
+      return room('#ffe6b0', '#f0b47e', grad('#a9674a', '#5f3440'), windowBox(130, 280, 260, 330, r(130, 280, 260, 330, grad('#2f3a78', '#8a6a9a')) + stars(130, 280, 260, 200, 8, '#fff', t) + moon(310, 380, 28), '#8c5a3c', 1) + bulb(640, 0, 230, lamp, .7) + art(700, 520, .8) + person(t, { look: mom, x: 350, y: 760, k: 1.46, legs: 'sit', mood: 'soft', gaze: .2, near: { x: 130, y: 300, pose: 'rest' }, seed: 1 }) + kid(t, 730, 930, 1.12, kuttan, 'happy', { sit: 1, l: [-60, 290], rt: [72, 276], held: p('0 0L26 -48', '#e4572e', 12) }) + r(540, 1262, 420, 30, '#8c5a3c', 8) + r(590, 1290, 26, 190, '#6b4230') + r(890, 1290, 26, 190, '#6b4230') + r(620, 1244, 190, 16, '#fffdf2')) + low(.4, '#4a1f2a');
+    }
+    // 3. A calm house that breaks without warning
+    if (t < c.d_14.start - .25) {
+      const a = c.d_11.start, br = a + 1.75, tear = S(t, br, br + .3), z = S(t, br + .7, br + 3);
+      if (t < br) return room('#c9e6d2', '#f3d596', grad('#a9674a', '#5f3440'), art(495, 420, 1.05) + person(t, { look: dad, x: 230, y: 740, k: 1.36, mood: 'happy', near: { x: 120, y: 300 } }) + person(t, { look: mom, x: 850, y: 750, k: 1.34, flip: 1, mood: 'happy', seed: 1, near: { x: 120, y: 296 } }) + kid(t, 540, 850, .95, kuttan, 'laugh') + r(0, 1190, 1080, 730, grad('#a5603f', '#5a2f3a')) + r(0, 1180, 1080, 26, '#e0a070') + rep(3, i => e(230 + i * 310, 1186, 92, 18, '#dfe6f2') + e(230 + i * 310, 1180, 66, 12, '#ffd98f'))) + low(.4, '#4a1f2a');
+      return cam(mix(1, 1.2, z), 540, mix(860, 900, z), room('#93a3b8', '#7a6480', grad('#5a4260', '#2f2342'), art(495, 440, 1.25, tear) + door(740, 480, 240, 850, '#7a4a4a', { open: .7, inside: '#cfe0ea', frame: '#3a2a48' }) + at(690, 1330, 1, r(-90, -210, 180, 210, '#3f5a86', 18) + p('-34 -210V-250H34V-210', '#2a3f62', 13) + rep(3, i => r(-60 + i * 50, -190, 10, 170, '#5a78a8', 4))) + kid(t, 400, 900, 1.12, kuttan, z > .15 ? 'hurt' : 'shock', { lookY: -.7 + z, lookX: z > .2 ? .7 : 0 }) + (z > .4 ? p('352 958q-7 16 0 24q9 -8 0 -24', '#b1ecff') : ''))) + low(.42, '#1c1430');
+    }
+    // 4. Two adults at a table, no shouting
+    if (t < c.d_15.start - .25) return cam(1.06, 540, 870, room('#e6d3b4', '#c98f72', grad('#7f4a44', '#452639'), windowBox(400, 270, 280, 340, r(400, 270, 280, 340, grad('#f7c98a', '#e8855f')), '#7a4a34', 1) + person(t, { look: dad, x: 280, y: 740, k: 1.5, mood: 'regret', gaze: .25, near: { x: 128, y: 296, pose: 'rest' } }) + person(t, { look: mom, x: 800, y: 750, k: 1.46, flip: 1, mood: 'tired', gaze: .2, seed: 1, near: { x: 128, y: 292, pose: 'rest' } }) + r(0, 1200, 1080, 800, grad('#8a5040', '#4a2836')) + r(0, 1190, 1080, 26, '#c88a66') + cup(470, 1192, 1, '#fff6e0', t) + cup(610, 1192, 1, '#fff6e0', t + .5))) + low(.42, '#33182e');
+    // Two houses, one road
+    const houses = (t, who, sad) => r(0, 0, 1080, 1920, grad(sad ? '#8a94b8' : '#a9e0ea', sad ? '#d0a08a' : '#fbe6a4')) + p('0 800Q280 690 540 760T1080 730V1300H0Z', sad ? '#6f8a7a' : '#86bb7c') + [[30, '#5fa08a', '#8c3f48'], [650, '#7a5ac0', '#5a3f78']].map(([x, c1, rf]) => p(`${x - 24} 560L${x + 200} 390L${x + 424} 560Z`, rf) + r(x, 560, 400, 700, grad('#fff0d2', '#d9b48e')) + r(x + 120, 760, 160, 500, c1, 6) + r(x + 134, 774, 132, 486, '#ffe3a4')).join('') + r(0, 1250, 1080, 670, grad(sad ? '#a08474' : '#d9b484', sad ? '#5f4a58' : '#8a6a5a')) + who;
+    // 5. The child as postman; then the adults take the letters back
+    if (t < c.d_16.start - .25) {
+      const a = c.d_15.start, stop = a + 1.6, take = S(t, stop, stop + .5), x = t < stop ? 540 + 230 * Math.sin((t - a) * 4.2) : mix(540 + 230 * Math.sin(1.6 * 4.2), 540, take);
+      return houses(t, person(t, { look: dad, x: 165, y: 760, k: 1.12, legs: 'stand', mood: take > .5 ? 'regret' : 'angry', near: { x: 130, y: 210, pose: take > .5 ? 'rest' : 'point' } }) + person(t, { look: mom, x: 920, y: 770, k: 1.1, flip: 1, legs: 'stand', mood: take > .5 ? 'regret' : 'angry', seed: 1, near: { x: 130, y: 210, pose: take > .5 ? 'rest' : 'point' } }) + kid(t, x, 960, .98, kuttan, take > .6 ? 'soft' : 'worry', { walk: t < stop, l: [-84, 220], rt: [84, 220] }) + rep(7, i => { const s0 = [x + (i % 3 - 1) * 46, 1130 + 76 - i * 27], d = i % 2 ? [860, 1010] : [230, 1000]; return envelope(mix(s0[0], d[0], take), mix(s0[1], d[1], take) - 90 * Math.sin(take * Math.PI), .92, (i % 3 - 1) * 9 + 60 * take * (i % 2 ? 1 : -1)); }), take < .5) + low(.4, '#2a1a30');
+    }
+    // 6. A bad word about her lands on him
+    if (t < c.d_17.start - .25) {
+      const a = c.d_16.start, bad = S(t, a, a + .5), off = S(t, a + 1.35, a + 1.85);
+      return room('#b7a0b4', '#a87468', grad('#6a4450', '#38223a'), person(t, { look: dad, x: 270, y: 660, k: 1.6, legs: 'stand', mood: off > .5 ? 'regret' : 'angry', lip: off < .3 ? .3 + .5 * Math.abs(Math.sin(t * 9)) : 0, gaze: off > .5 ? .5 : .35, near: { x: mix(136, 84, off), y: mix(200, 300, off), pose: off > .5 ? 'open' : 'point' } }) +
+        op(bad * (1 - off), at(720, 560, .7 + .3 * bad, p('-170 0Q-210 -110 -90 -120Q-30 -190 60 -130Q190 -140 180 -20Q220 90 90 96Q20 150 -70 100Q-190 110 -170 0Z', '#2a1838') + p(`-110 -10Q-60 -90 -20 0T70 -10T130 ${n(10 + 8 * Math.sin(t * 20))}M-90 46Q-40 -20 10 46T110 40`, '#e4475a', 13))) + kid(t, 740, 950, 1.1, kuttan, off > .6 ? 'worry' : 'hurt', { tilt: 6 * bad * (1 - off), lookX: -.7 * off, lookY: mix(.9, -.3, off) })) + low(.42, '#24142e');
+    }
+    // 7. Two homes he can run between, carrying nothing but a kite
+    const a = c.d_17.start, x = mix(250, 640, S(t, a, a + 2.6)), kx = x + 110 + 40 * Math.sin(t * 1.7), ky = 400 + 24 * Math.sin(t * 2.3);
+    return cam(mix(1.08, 1, S(t, a, a + 3)), 540, 860, houses(t, person(t, { look: dad, x: 165, y: 760, k: 1.12, legs: 'stand', mood: 'happy', near: { x: 120, y: 130 + 22 * Math.sin(t * 6), pose: 'open', turn: -40 } }) + person(t, { look: mom, x: 920, y: 770, k: 1.1, flip: 1, legs: 'stand', mood: 'happy', seed: 1, near: { x: 124, y: 200, pose: 'open' } }) + p(`${n(x + 78)} 990Q${n(x + 30)} 700 ${n(kx)} ${n(ky)}`, '#fffaf0', 4) + at(kx, ky, 1, rot(18 + 7 * Math.sin(t * 2), 0, 0, p('0 -96L76 0L0 116L-76 0Z', '#e4572e') + p('0 -96L76 0H-76Z', '#ffca55') + p('0 116q26 34 0 66t0 66', '#fffaf0', 7))) + kid(t, x, 960, .98, kuttan, 'laugh', { walk: t < a + 2.6, l: [-120, 110], rt: [80, 40] }))) + low(.36, '#3a2a30');
+  });
+})();
