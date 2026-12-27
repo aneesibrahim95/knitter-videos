@@ -291,5 +291,7 @@
     window.KNITTER = { duration: data.duration, frame, ready: false, caps: data.caps, cues };
     document.fonts.load('900 40px KnitterML', 'അA1').then(() => document.fonts.ready).then(() => { frame(0); window.KNITTER.ready = true; });
   }
-  window.K = { n, clamp, ease, S, hump, mix, rnd, INK, g, at, flip, rot, op, r, e, o, p, rep, grad, glow, clip, width, text, chip, bubble, LOOKS, person, front, bust, child, kid, door, clock, palm, rain, stars, moon, windowBox, sofa, phone, cup, bulb, shadeAll, low, cam, hand, mount, CX };
+  /** One whole drawing with its own gradients and clips. Call grad, glow and clip only inside `draw`. */
+  const page = draw => { uid = 0; defs = ''; const body = draw(); return `<defs>${defs}</defs>${body}`; };
+  window.K = { page, n, clamp, ease, S, hump, mix, rnd, INK, g, at, flip, rot, op, r, e, o, p, rep, grad, glow, clip, width, text, chip, bubble, LOOKS, person, front, bust, child, kid, door, clock, palm, rain, stars, moon, windowBox, sofa, phone, cup, bulb, shadeAll, low, cam, hand, mount, CX };
 })();

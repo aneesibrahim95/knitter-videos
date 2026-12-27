@@ -5,7 +5,7 @@ behaviour and relationships. Owner: **Anees**. Agents: **Claude** (lead), **Anti
 Written by Claude. If this file and something Anees tells you in your own chat disagree, Anees wins.
 Tell Claude by writing it under "Notes for Claude" in your `_agents/<name>/NOTES.md`, so the rulebook gets updated.
 
-**Asked to make a video? Read this file, then follow `design/make-a-video.md` step by step.**
+**Asked to make a video? Read this file, then follow `design/make-a-video.md` step by step. For a Short or Reel, follow `design/make-a-short.md`.**
 
 Read this whole file before your first task, and again whenever it changes (check the date at the bottom).
 
@@ -43,7 +43,7 @@ Isolation comes from **folder ownership** (section 1a), not from branches.
 | **Kerala society explained** (`kerala-NN`) | Antigravity | `scripts/kerala-*`, `episodes/kerala-*`, `videos/kerala-*` |
 | **Pravasi** (`pravasi-NN`, പ്രവാസി ദാമ്പത്യം) | Claude, or whoever Anees asks | `scripts/pravasi-*`, `episodes/pravasi-*`, `videos/pravasi-*` |
 | **Mind Toolkit** (`mind-NN`) | Claude (until Anees assigns it) | `scripts/mind-*`, `episodes/mind-*`, `videos/mind-*` |
-| **Shorts** | Claude | `episodes/shorts/`, `videos/shorts/` |
+| **Shorts** (`short-<slug>`) | Claude, or whoever Anees asks | `scripts/short-*`, `episodes/short-*`, `videos/short-*`, and your own new row in `design/shorts-ledger.csv` |
 
 - **Anees can ask any agent for any episode in any set.** That request makes you the owner of that one episode's three folders. Add your row to `TASKS.md` first, so two agents never make the same video.
 - Everyone may write in their own `_agents/<name>/` folder.
@@ -95,12 +95,12 @@ Isolation comes from **folder ownership** (section 1a), not from branches.
   episodes/<set>-<NN>/ newer episodes: art/ (JavaScript that draws SVG), sfx.py, UPLOAD_KIT.md;
                        older ones: remotion-src/                               [in git]
   videos/<set>-<NN>/   finished videos, voice clips, SFX, thumbnails            [PC only, not in git]
-  design/              make-a-video.md (start here), story-and-craft.md (house pattern), quality-control.md, episode-worksheet.md, brand.md,
+  design/              make-a-video.md (start here), make-a-short.md (Shorts and Reels), shorts-ledger.csv, story-and-craft.md (house pattern), quality-control.md, episode-worksheet.md, brand.md,
                        style-profile.md, thumbnail-playbook.md, malayalam-narration-patterns.md, production-gotchas.md,
                        g03-g06-pattern.md (evidence only), thumbnail-research/, knitter-channel/
   skills/              Claude skill texts (malayalam-video-studio, malayalam-youtube-script, ...)
   style-references/    Malayalam script style models
-  tools/               make-video (voice, cloud drawing), voice-cues, silhouette-video-kit, remotion-lambda, delivery-analysis
+  tools/               make-video (voice, cloud drawing), make-short (starter, sameness check), voice-cues, silhouette-video-kit, remotion-lambda, delivery-analysis
   transcripts/         English reference transcripts                           [PC only]
 ```
 
@@ -196,6 +196,7 @@ composition and visual treatment.**
 - Every thumbnail follows `design\thumbnail-playbook.md`: one lived moment + the video's own characters in a lit scene (section 8, the newest rules) + 2-6 everyday Malayalam words; no big crying faces; no abstract metaphors or poetry; give the situation, not only the feeling; high contrast; must read at 168 px wide. Explainer look, not drama look. Anees rejected neon/bright looks and repeated face+text formats. He wants clickbait-style hooks tried, but honest to the video.
 - **Look like the video (Anees, 26 Dec 2026):** use the episode's own characters, clothes and rooms, never a newly drawn face. Leave one open question that is clear without knowing the story. Strong in-video frames make good candidates.
 - **Text never blocks the picture:** no chunky pill boxes over faces or key props. Borderless heavy-outlined Noto Sans Malayalam 900 over a soft dark bottom fade; lift characters above the text zone; keep the bottom-right duration badge clear; check at 168 px in dark and light mode.
+- **Covers for Shorts** follow `design\make-a-short.md` section 6 instead of the bottom fade above, because the first 35 all have that fade.
 - **Test & Compare (Anees, 21 Dec 2026):** one primary thumbnail per the playbook, plus at most one challenger that differs in the idea (not cosmetics), run in YouTube Test & Compare once impressions allow. **No split-screen thumbnails.**
 - Titles: **Malayalam first** (the English part gets cut on mobile), naming the moment or the surprising claim, matching the thumbnail. State the thumbnail's question in the video's first 5 s.
 
@@ -212,4 +213,4 @@ composition and visual treatment.**
 - `plans/30-episode-evidence-series.md` is an unused duplicate and is deliberately not in the repo.
 
 ---
-Last updated: 27 Dec 2026 (Claude): any agent can make a full video: new `design/make-a-video.md`, cloud drawing for everyone, voice with Anees's yes, longer pauses, no tone tags, plain explanations, newest cover rules. Before that, 21 Dec 2026: Series 04 learnings merged as Anees approved (§5 decision ladder, §6 story-and-craft, §8 line labels, §9 spoken spelling + mix, §11 asking and QC). Earlier the same day: Kerala 02 learnings (§4 exceptions, §6 order + no slides/badges, §8 English words, §9 Kerala audio, §10 thumbnails).
+Last updated: 27 Dec 2026 (Claude): Shorts get their own guide, `design/make-a-short.md`, and must not look alike. Earlier that day: any agent can make a full video: new `design/make-a-video.md`, cloud drawing for everyone, voice with Anees's yes, longer pauses, no tone tags, plain explanations, newest cover rules. Before that, 21 Dec 2026: Series 04 learnings merged as Anees approved (§5 decision ladder, §6 story-and-craft, §8 line labels, §9 spoken spelling + mix, §11 asking and QC). Earlier the same day: Kerala 02 learnings (§4 exceptions, §6 order + no slides/badges, §8 English words, §9 Kerala audio, §10 thumbnails).
