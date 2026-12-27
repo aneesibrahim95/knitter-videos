@@ -46,6 +46,8 @@
 
 ## Done
 
+- 27 Dec 2026 · Full-length revision of the same approved community still with all 17 characters in two rows. Original preserved. Zero credits, unpublished.
+
 - 27 Dec 2026 · Community group portrait with 17 characters from Kerala 02 and Pravasi 01–03. Anees approved this still and preview only ("Yes, render this post locally"). Zero credits. No posting.
 
 - General 22 · 27 Dec 2026. Anees approved v1 after watching with sound. Published https://youtu.be/UgCM7edRcz8 with D3B, Malayalam captions, chapters and end screen. Verified public status and watch page.
