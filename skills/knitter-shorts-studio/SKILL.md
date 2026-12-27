@@ -43,7 +43,7 @@ Stop for Anees's yes where it says **Stop**. One yes covers one step.
 7. **Cover.** This Short's own people or objects, 2 to 5 words or none, one open question. A new composition each time, inside y 240 to 1680, readable at 130 px wide. Put it beside the last 9 covers. If two could swap words unnoticed, draw it again.
 8. **Check.** Size, length, captions against the voice, loudness, black frames, safe zone, a still from every shot. You cannot hear audio: say what you did not check. **Stop:** Anees watches with sound.
 9. **Post** only when Anees says so. At most one a day and 3 to 5 a week, which is our own limit. No #shorts, Subscribe, Follow or handles in the video.
-10. **Record.** Run the check with `--add`. After 7 days note engaged views, viewed against swiped away, average percentage viewed and new subscribers. After ten Shorts, compare and update the guide.
+10. **Record.** Run the check with `--add`. After 7 days note engaged views, viewed against swiped away, average percentage viewed and new subscribers in `videos/short-<slug>/results.md` on the PC, never in the public repo. After ten Shorts, compare and update the guide.
 
 ## When Anees asks for many at once
 

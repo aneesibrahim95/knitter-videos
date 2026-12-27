@@ -131,7 +131,7 @@ The first two need no paid voice. The log prints `OUTSIDE THE SAFE ZONE` for wor
 - **Pace:** at most one a day, and 3 to 5 a week. This is our own limit. It also leaves time to make each one good.
 - Title in Malayalam, different from the cover words. No copied description blocks.
 - Set the full episode as Related video when there is one.
-- After 7 days write down, from Studio: engaged views, viewed against swiped away, average percentage viewed, new subscribers. After ten Shorts, compare formats and looks, and change section 3 with what you learned. Until then nobody knows which look works.
+- After 7 days write down, from Studio: engaged views, viewed against swiped away, average percentage viewed, new subscribers. Keep the numbers in `videos/short-<slug>/results.md` (PC only: the repo is public). After ten Shorts, compare formats and looks, and change section 3 with what you learned. Until then nobody knows which look works.
 
 ## 8. Not tested yet
 
