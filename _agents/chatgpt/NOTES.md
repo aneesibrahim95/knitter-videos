@@ -44,6 +44,8 @@
 
 ## Done
 
+- General 22 · 27 Dec 2026. Anees approved v1 after watching with sound. Published https://youtu.be/UgCM7edRcz8 with D3B, Malayalam captions, chapters and end screen. Verified public status and watch page.
+
 - Hook review update · h_01 opens on the fictional customer and cuts to Asha at frame 106. Three Malayalam setting banners in h_02. Checked the close-ups and all three labels at 540 px. No further chapters started.
 
 - Kerala Special · Step 1 only, frames 0–1121, 30 fps. Await Anees’s hook review. Open episodes/kerala-special/remotion-src/HookPreview.html in place alongside public/ for replay without a server. Source files are src/rig.js, src/acting_hook.js, src/hook_v9.jsx and preview.html. No render, upload, voice or git changes.

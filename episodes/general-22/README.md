@@ -15,4 +15,4 @@ Render in the cloud, never on the laptop:
 
 Add `--stills mid.5` for one still per shot. The film runs 9:45. The last 6.3 seconds keep the right side empty for the end screen.
 
-Left to do: Anees's full watch with sound and fixes, then cover and title (Anees approves), upload kit, and upload only on Anees's word.
+Anees approved the full cut without corrections. Published on 27 December 2026 with D3B and Malayalam captions. See [the release details](UPLOAD_KIT.md) and [the public video](https://youtu.be/UgCM7edRcz8).
