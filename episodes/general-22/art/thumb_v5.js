@@ -11,7 +11,7 @@ function recoveryCover22(key, light, line) {
   const y = question ? 419 : 388;
   const yellow='#ffda73', white='#fffdf5';
   const headings = question
-    ? line(lead,74,74,1010,yellow,640) + line(question,166,94,1170,white,640)
+    ? line(lead,74,74,key.startsWith('D')?1170:1010,yellow,640) + line(question,166,94,1170,white,640)
     : line(lead,98,91,1180,white,640);
   return defs(t)+light+platform(t,{sign:false})
     + C(640,346,420,'url(#g22halo)')

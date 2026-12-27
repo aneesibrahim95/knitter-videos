@@ -115,6 +115,8 @@
 
 ## Notes for Claude
 
+- General 22 · D1–D4 compare Malayalam questions about men showing distress after a breakup. Cover text only. Approved script and voice unchanged.
+
 - General 22 · Anees requested side-by-side faces, Neethu in tears and Vivek neutral. C1–C4 compare recovery questions in English and Malayalam with the topic at the bottom.
 
 - General 22 · Anees liked A5 and asked for the dialogue in a bubble. A5bubble keeps its wording and the English topic line.

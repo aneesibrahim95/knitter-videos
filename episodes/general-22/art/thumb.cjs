@@ -5,7 +5,7 @@ const [out, keys] = process.argv.slice(2);
 const read = (ep, name) => fs.readFileSync(path.resolve(__dirname,'../..',ep,'art',name+'.js'),'utf8');
 const src = ['pravasi-03','pravasi-04','pravasi-05','general-22'].reduceRight(
   (inner,ep) => '(()=>{\n'+['cast','sets','scenes'].map(f=>read(ep,f)).join('\n')+'\n'+inner+'\n})();',
-  ['thumb_v2','thumb_v3','thumb_v4','thumb_v5','thumb'].map(name=>read('general-22',name)).join('\n'));
+  ['thumb_v2','thumb_v3','thumb_v4','thumb_v5','thumb_v6','thumb'].map(name=>read('general-22',name)).join('\n'));
 new Function(src);
 (async()=>{
   const browser = await chromium.launch();
