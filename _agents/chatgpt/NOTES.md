@@ -115,6 +115,8 @@
 
 ## Notes for Claude
 
+- General 22 · Anees requested side-by-side faces, Neethu in tears and Vivek neutral. C1–C4 compare recovery questions in English and Malayalam with the topic at the bottom.
+
 - General 22 · Anees liked A5 and asked for the dialogue in a bubble. A5bubble keeps its wording and the English topic line.
 
 - General 22 · Anees requested “Relationship Psychology” with the breakup wording. A5–A7 use the station scene with the topic below the question.
