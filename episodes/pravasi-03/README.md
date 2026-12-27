@@ -19,3 +19,5 @@ Build, in order (cloud only). S = `pravasi-03_father-stranger`:
 4. Join frames and `mix.wav` with ffmpeg. Thumbnail: `node episodes/pravasi-03/art/thumb.cjs <out dir>`.
 
 Voice: 98 clips, one take each, no tone tags. Raw takes and timings are in the project files, `voice/raw-final`.
+
+Aadi's lines h_03 and l_06 are recordings Anees sent, made into a child's voice by `kid_voice.py` and saved as takes with speed 1 in `speeds.json` (level matched to about -16.5 LUFS). t_13 and p_08 are still Amal's until Anees records them.

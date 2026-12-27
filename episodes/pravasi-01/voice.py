@@ -26,9 +26,10 @@ def duration(path):
     return float(run('ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', path))
 
 def process(cid):
-    out = OUT / 'proc' / f'{cid}.wav'
+    out, speed = OUT / 'proc' / f'{cid}.wav', SPEEDS.get(cid, 1.25)
+    tempo = '' if speed == 1 else f'atempo={speed},'
     run('ffmpeg', '-v', 'error', '-y', '-i', RAW / f'{cid}.mp3', '-af',
-        f'{TRIM},areverse,{TRIM},areverse,atempo={SPEEDS.get(cid, 1.25)},aformat=sample_rates=48000:channel_layouts=mono', out)
+        f'{TRIM},areverse,{TRIM},areverse,{tempo}aformat=sample_rates=48000:channel_layouts=mono', out)
     return duration(out)
 
 (OUT / 'proc').mkdir(parents=True, exist_ok=True)
