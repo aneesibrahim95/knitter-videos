@@ -38,6 +38,15 @@ Ranked from strongest to weakest. None of the sources is a randomised test of th
 
 **Where evidence is weak:** colour choice, font choice, shocked faces, arrows and circles, and exact word counts. None has good evidence either way. Use them for readability, not because they "boost CTR".
 
+### Random-sample study (26 Dec 2026)
+
+220 random videos from 44 channels (30 Malayalam), five each. Every video was compared with the uploads around it on its own channel, and designs were coded before views were seen. Report: https://claude.ai/artifact/WFpf45LUrLxGKSFD7XL81Z. Data: project files, `design/thumbnail-research/2026-12-26-random-220/`.
+
+1. **No design trait reliably predicted views.** None of 27 traits survived correction for multiple tests, and design traits could not predict an unseen channel's results. Ranges are wide, so small effects remain possible.
+2. **One template gives hits and flops.** Five random uploads on one channel typically differ 11.6 times from best to worst. Choose the topic and the exact claim before styling.
+3. **Leads to test, not rules:** dark backgrounds did worse on psychology and story videos (0.41 times the views, range 0.23 to 0.72, uncorrected). Split layouts did worse (0.56 times, 16 videos).
+4. **Never call a look proven** from views alone. Only Test & Compare on our own videos can show cause.
+
 ## 3. Design rules
 
 ### The one-second rule (hard rule, Anees, 13 Dec 2026)
@@ -76,7 +85,7 @@ Anees: "the thumbnails you are giving are too confusing. that people are not cli
 ### Composition and colour
 
 1. One focal point the eye lands on first (usually the main face), then the text, then the secondary element. Three reading steps at most.
-2. Strong value contrast between subject and background. Dark, saturated backgrounds suit Anees's taste and stand out against YouTube's white and dark UI. Avoid flat YouTube red as the full background.
+2. Strong value contrast between subject and background. Dark, saturated backgrounds suit Anees's taste, but no evidence shows they win views, and dark did worse on psychology and story videos in the 26 Dec 2026 sample. When the primary is dark, consider testing the same scene and words in a clearly brighter version (Test & Compare). Avoid flat YouTube red as the full background.
 3. Keep the bottom-right corner free (the duration stamp covers it). Keep the Series badge small (top-left or top-right corner); it must not take the centre of the frame.
 4. No decorative clutter: scattered question marks, sweat drops, arrows and glows only if they carry meaning at phone size.
 
