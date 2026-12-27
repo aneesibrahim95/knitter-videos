@@ -2,7 +2,7 @@
 
 **Read this aloud once, at normal speed, and change any line you would not say yourself.** Edit the Malayalam here directly, or leave a comment on the line.
 
-- **Title:** ഉറങ്ങാൻ പോവുകയാണെന്ന് പറഞ്ഞ ഭർത്താവ് രാത്രി 12 മണിക്കും ഓൺലൈനിൽ
+- **Title:** ഉറങ്ങാൻ പോവുകയാണെന്ന് പറഞ്ഞ ഭർത്താവ് രാത്രി 1 മണിക്കും ഓൺലൈനിൽ
 - **Thumbnail words:** "ഉറങ്ങാൻ പോയ ആള് ഓൺലൈനിൽ?", with പ്രവാസി ദാമ്പത്യം large
 - **Length:** about 8 minutes, estimated from video 4
 - **People:** Sreeja, who sews at home in Palakkad, and her son Kannan (6); her husband Manoj, a food delivery rider in Dubai; a customer. All are invented.
@@ -13,8 +13,8 @@ Bold marks the word to stress, only where the wrong stress would change the mean
 
 | No. | Who | Line | How it should sound |
 |-----|-------|-----------------------------|-----------------|
-| h_01 | N | രാത്രി പന്ത്രണ്ട് മണിക്കും മനോജ് ഓൺലൈനിലുണ്ട്, പക്ഷേ ശ്രീജയെ ഇതുവരെ **വിളിച്ചിട്ടില്ല**. | Quietly. |
-| h_02 | N | ഒന്നര മണിക്കൂർ മുമ്പ് മനോജ് അയച്ച മെസ്സേജ് ഇതായിരുന്നു. | Plain. The message itself does the work. |
+| h_01 | N | രാത്രി ഒരു മണിക്കും മനോജ് ഓൺലൈനിലുണ്ട്, പക്ഷേ ശ്രീജയെ ഇതുവരെ **വിളിച്ചിട്ടില്ല**. | Quietly. |
+| h_02 | N | രണ്ടര മണിക്കൂർ മുമ്പ് മനോജ് അയച്ച മെസ്സേജ് ഇതായിരുന്നു. | Plain. The message itself does the work. |
 | h_03 | മനോജ് (മെസ്സേജ്) | ഞാൻ ഉറങ്ങാൻ പോവുകയാ. നാളെ വിളിക്കാം. | Casual. Short and flat, like a typed message. Nothing in it sounds wrong yet. |
 | h_04 | ശ്രീജ (ചിന്ത) | ഉറങ്ങാൻ പോയ ആള് പിന്നെ ആരോടാ ഈ സംസാരിക്കുന്നത്? | Worried and quietly. Hurt more than angry. She is afraid of the answer. |
 | h_05 | N | അപ്പോൾ സ്ക്രീനിൽ ടൈപ്പിംഗ് എന്ന് തെളിഞ്ഞു, ശ്രീജ അനങ്ങാതെ അത് നോക്കിയിരുന്നു. | She holds her breath. Let the hope rise. |
@@ -42,7 +42,7 @@ Bold marks the word to stress, only where the wrong stress would change the mean
 
 | No. | Who | Line | How it should sound |
 |-----|-------|-----------------------------|-----------------|
-| l_01 | N | അങ്ങനെയാണ് ആ രാത്രി പന്ത്രണ്ട് മണിക്ക്, മാഞ്ഞുപോയ ആ ടൈപ്പിംഗും നോക്കി ശ്രീജ ഇരുന്നത്. | Clear return to the opening night. |
+| l_01 | N | അങ്ങനെയാണ് ആ രാത്രി ഒരു മണിക്ക്, മാഞ്ഞുപോയ ആ ടൈപ്പിംഗും നോക്കി ശ്രീജ ഇരുന്നത്. | Clear return to the opening night. |
 | l_02 | N | ഒടുവിൽ അവൾ ആ സ്ക്രീനിന്റെ സ്ക്രീൻഷോട്ട് എടുത്ത് മനോജിന് അയച്ചു, കൂടെ ഇങ്ങനെ എഴുതി. |  |
 | l_03 | ശ്രീജ (മെസ്സേജ്) | ഉറങ്ങാൻ പോവുകയാണെന്ന് പറഞ്ഞിട്ട് ആരോടാ ഈ സംസാരം? | Hurt. Tight. She has typed and deleted it many times. |
 | l_04 | N | രണ്ട് മിനിറ്റിനുള്ളിൽ മനോജിന്റെ കോൾ വന്നു. |  |
@@ -103,7 +103,7 @@ Bold marks the word to stress, only where the wrong stress would change the mean
 | p_05 | N | ശ്രീജയ്ക്ക് വിശ്വാസം തിരിച്ചുവന്നത് മനോജ് സത്യം ചെയ്തതുകൊണ്ടല്ല, പറഞ്ഞ സമയത്ത് **വിളിച്ചതുകൊണ്ടാണ്**. | Gently. The real lesson about trust. |
 | p_06 | N | എന്നാലും ആ പേടി ഒറ്റ ദിവസം കൊണ്ട് മാറിയില്ല, ചില രാത്രികളിൽ ശ്രീജയുടെ കൈ വീണ്ടും ഫോണിലേക്ക് പോവും. | Honest. No magic. |
 | p_07 | N | ഒരാഴ്ച കഴിഞ്ഞ് ലാസ്റ്റ് സീൻ വീണ്ടും ഓണാക്കിയത് **മനോജ്** തന്നെയാണ്, ശ്രീജ അത് ആവശ്യപ്പെട്ടില്ല. |  |
-| p_08 | N | പിന്നെയൊരു രാത്രി പന്ത്രണ്ട് മണിക്ക്, മനോജ് ഓൺലൈനിലുണ്ട്, വിളിച്ചിട്ടുമില്ല. | Quietly. Exactly like the first line of the video. |
+| p_08 | N | പിന്നെയൊരു രാത്രി ഒരു മണിക്ക്, മനോജ് ഓൺലൈനിലുണ്ട്, വിളിച്ചിട്ടുമില്ല. | Quietly. Exactly like the first line of the video. |
 | p_09 | N | ശ്രീജ അത് കണ്ടു, എന്നിട്ട് ഒരു കോമഡി വീഡിയോ മനോജിന് അയച്ചുകൊടുത്തു. | Warmly. A smile is coming. |
 | p_10 | ശ്രീജ (മെസ്സേജ്) | ഇതും കൂടി കണ്ടിട്ട് കിടന്നുറങ്ങ് മനുഷ്യാ. | Playful. Mock scolding, full of love. |
 | p_11 | N | അതേ സമയം, അതേ ഓൺലൈൻ, പക്ഷേ ഇന്ന് ശ്രീജ ഫോൺ കമിഴ്ത്തിവെച്ച് സുഖമായി ഉറങ്ങി. | Warmly. Close the story here. A small smile, nothing more. |
