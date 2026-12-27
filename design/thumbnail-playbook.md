@@ -2,7 +2,7 @@
 title: Knitter thumbnail playbook
 written: 13 Dec 2026
 applies_to: every Knitter thumbnail (General and Series sets)
-status: standing rule. Read before any thumbnail or title work.
+status: standing rule. Read before any thumbnail or title work. Section 8 is the newest direction and wins over sections 3 to 6.
 ---
 
 # Knitter thumbnail playbook
@@ -126,7 +126,7 @@ Source: `videos/general-03/remotion-src/src/ThumbsV2.tsx`. Series 02 thumb L (`v
 2. Near-black navy backgrounds merge with YouTube dark mode. Use a lighter field, or let a bright element touch the frame edge.
 3. Each text line at least 18% of frame height (about 130 px on 720).
 4. Faces are optional: Science 4 Mass uses big text as the image in 14 of 15 popular thumbnails (one coder, low-grade evidence); Eden and 1of10 find faces nearly as common in flops as in hits. A text-as-image variant (5-7 plain words over one simple object or scene) is a valid Test & Compare arm.
-5. When a face is used, do not hand-code SVG faces (rejected as not premium, 14 Dec). Use AI-generated illustration (allowed without disclosure for thumbnails per YouTube Help 14328491; avoid photoreal people), a CC0 base such as Open Peeps, or a commissioned character sheet. Source: /mnt/project-files/research-pack-2026-12-14/REVIEW-2026-12-14.md section 4.
+5. Use the episode's own characters from its `cast.js`. No AI image generators (Anees, 15 Dec 2026) and no newly invented face (Anees, 26 Dec 2026). This replaces an older note here that suggested AI illustration.
 
 6. Export 4K natively, never by upscaling: render the vector scene at 3x (headless Chrome `--window-size=1280,720 --force-device-scale-factor=3`, Playwright `deviceScaleFactor: 3`, or Remotion `still --scale=3`). Kerala 02 V5D came out crisp at 277 KB.
 7. Embed Noto Sans Malayalam (700/900 woff2) in standalone HTML/SVG thumbnails, or the text falls back to a thin system font. No emoji in stroked text (renders as an empty box). Details: `design/production-gotchas.md`.
@@ -193,7 +193,9 @@ Design faults:
 5. Three scattered "?" and "!" marks plus a sweat drop add clutter without meaning at phone size.
 6. Two-colour, two-line text is 5 words but long in pixels; it takes the top third and competes with both faces, so there is no single focal point.
 
-## 8. Lit-scene thumbnails (26 Dec 2026; proposed, waiting for Anees's verdict)
+## 8. Lit-scene thumbnails (26 and 27 Dec 2026; Anees approved three covers made this way)
+
+Approved: `n6` (Pravasi 06), `n7d` (Pravasi 07, "ഞാൻ കണ്ടതാ!": "This one is good") and `k4h3` (Kerala 04, "23 വർഷം ഗൾഫിൽ / ഇനി എന്ത് പറയും?": "This one looks nice"). They are in `design/thumbnail-kit/thumbs.js`. Their effect on clicks is not known yet.
 
 Anees rejected the flat crying-face thumbnails of Pravasi 06, Pravasi 07 and Kerala 04 ("oh yuck").
 
@@ -218,4 +220,6 @@ Anees rejected the flat crying-face thumbnails of Pravasi 06, Pravasi 07 and Ker
 
 Check each cover side by side with a frame of the video before delivery.
 
-Code: `design/thumbnail-kit/` (`node shot.cjs <out> n6,n7,k4 <1 or 3> <episodes dir>`; needs Playwright). The episodes folder must hold the art of pravasi-01 to -07 and kerala-04, which are on the branches ac9s5s, m0aawh and a64509 until merged.
+8. **Clear but flat is not enough** (Anees, 27 Dec 2026: "quite more intriguing"). A secret or tension between two people in one glance did better with Anees than a plain question over one person.
+
+Code: `design/thumbnail-kit/`. Draw covers in the cloud: `python tools/make-video/submit_render.py kerala-04 --covers k4h3`.

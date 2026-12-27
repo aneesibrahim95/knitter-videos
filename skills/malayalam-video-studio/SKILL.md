@@ -7,6 +7,7 @@ description: "Make Anees's Malayalam Knitter explainer videos: research, promise
 
 Every episode is a new story with a new visual idea, built on a fixed identity. The rules live in the repo, so read them first, every time:
 
+- `design/make-a-video.md`: the steps, commands and stops of the current toolchain (SVG art drawn in the cloud, no Remotion). It wins over the build notes below.
 - `AGENTS.md`: ownership, git, costs, the laptop rule, voice settings, thumbnails.
 - `design/story-and-craft.md`: what to make (promise, one story in order, science at the "why", repair, viewer guide, faces, camera, sound).
 - `design/quality-control.md`: how a cut is judged. Includes Anees's full first-time watch.
@@ -36,7 +37,7 @@ Fill in the worksheet's five entries: cover words and expression, title, first s
 
 ### 3. Script and read-aloud
 
-Use the `malayalam-youtube-script` skill. Keep the script chronological, label every line by type, and include a claims table. **Anees's native read-aloud is mandatory before any voice is generated.** Show changed lines together with their neighbours.
+Use the `malayalam-youtube-script` skill. Keep the script chronological, label every line by type, and include a claims table. Before Anees sees it, check every science and guide line against "Explain it plainly" in the narration patterns. **Anees's native read-aloud is mandatory before any voice is generated.** Show changed lines together with their neighbours.
 
 When adapting an existing script, work on a copy (`script_vN+1.md`, plus `CHANGES_vN+1.md` with the before and after of key lines).
 - **Allowed:** restructure around the story, write a stronger cold open, add a composite character, turn abstract lines into scenes, cut lines with no story job, shorten for pace.
@@ -70,9 +71,8 @@ Carry the approved hook's proportions, acting, lighting and rhythm through the m
 
 **Assemble:**
 - Trim the leading and trailing silence of each clip, then apply `atempo=1.25`.
-- Pauses go only between clips: 0.6 s normally, 1.0 s after a question or a reveal, 1.8 s at a chapter turn. Adjust by ear.
+- Pauses go only between clips: at least 0.7 s, 0.85 s next to a character's line, 1.1 s after a question, 1.8 s at a chapter turn or before new advice. Adjust by ear.
 - Never cut a clip at its internal pauses.
-- The Kerala set uses its own chapter-take trial (AGENTS.md §9).
 
 **Cue ledger:** id, speaker or line type, display line, spoken form, take, cost, approval, and whether it was heard in the mix. Reuse approved takes wherever the wording fits.
 

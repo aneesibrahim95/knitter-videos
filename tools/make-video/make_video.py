@@ -2,6 +2,7 @@
 
     python tools/make-video/make_video.py pravasi-07 out --boards all            still boards from art/sets.js, to get the look approved
     python tools/make-video/make_video.py pravasi-07 out --thumbs C,D            thumbnails from art/thumb.js
+    python tools/make-video/make_video.py kerala-04 out --covers k4h3            covers from design/thumbnail-kit/thumbs.js
     python tools/make-video/make_video.py pravasi-07 out --script pravasi-07_neighbours-eyes --voice takes                 the full video
     python tools/make-video/make_video.py pravasi-07 out --script pravasi-07_neighbours-eyes --voice takes --stills mid.5  one still per shot
     python tools/make-video/make_video.py pravasi-07 out --script pravasi-07_neighbours-eyes --voice takes --part 100-130  only that part, with sound
@@ -48,18 +49,21 @@ def draw(film, timings, frames, a, b):
 
 ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
 ap.add_argument('episode'); ap.add_argument('out', type=Path)
-for name in ('boards', 'thumbs', 'script', 'voice', 'stills', 'part'): ap.add_argument('--' + name)
+for name in ('boards', 'thumbs', 'covers', 'script', 'voice', 'stills', 'part'): ap.add_argument('--' + name)
 o = ap.parse_args()
-if not (o.boards or o.thumbs or (o.script and o.voice)): ap.error('give --boards, --thumbs, or --script with --voice')
+if not (o.boards or o.thumbs or o.covers or (o.script and o.voice)): ap.error('give --boards, --thumbs, --covers, or --script with --voice')
 
 art, out = ROOT / 'episodes' / o.episode, o.out.resolve()
-if o.boards or o.thumbs:
+if o.boards or o.thumbs or o.covers:
     if o.boards:
         (out / 'boards').mkdir(parents=True, exist_ok=True)
         run('node', art / 'art' / 'shoot.cjs', out / 'boards', *([] if o.boards == 'all' else o.boards.split(',')))
     if o.thumbs:
         (out / 'thumbs').mkdir(parents=True, exist_ok=True)
         run('node', art / 'art' / 'thumb.cjs', out / 'thumbs', o.thumbs)
+    if o.covers:
+        (out / 'covers').mkdir(parents=True, exist_ok=True)
+        for scale in (1, 3): run('node', ROOT / 'design/thumbnail-kit/shot.cjs', out / 'covers', o.covers, scale)
     sys.exit()
 
 cues, work = ROOT / 'scripts' / o.script / 'cues.csv', out / 'work'; work.mkdir(parents=True, exist_ok=True)

@@ -65,13 +65,22 @@ Use these for explaining. Do not copy the structure: S4M runs 11 to 25 minutes, 
 
 **Sentence shape.** Most sentences should be short enough for one breath. Keep a longer one when its rhythm works aloud. No accidental repetition.
 
+**Explain it plainly** (Anees's comments on General 22, 27 Dec 2026). Check every science and guide line against `design/malayalam-narration-patterns.md`, "Explain it plainly", before Anees sees a script:
+- No ratio sentences ("പത്തിൽ എട്ട് പേർ"). Say "മിക്ക പുരുഷന്മാരും". Exact figures stay in the claims table.
+- One finding at a time: question, answer, what it means in daily life, then back to the character.
+- Name the person (ഭാര്യ, കാമുകി, ഫ്രണ്ട്), never "ആ ഒരാൾ" or "വേറൊരാൾ". No poetic hinting when explaining.
+- If a line is still unclear, explain more instead of squeezing it.
+- Every piece of advice is announced as a new point, says who it is for, and gives its reason.
+- Say പുരുഷന്മാർ, not ആണുങ്ങൾ, in narration.
+- When Anees marks one line, fix every similar line.
+
 **Numbers.** Use Indian units the viewer feels (ലക്ഷം, കോടി), written as spoken words in `narration.tsv`. Give one comparison for scale.
 
 ## Structure (from `design/story-and-craft.md`)
 
 1. **Promise first.** Before writing, fill in the worksheet's five entries: cover words, title, first spoken line, what changes in the room, and the question that carries the body. The first line pays off the cover and title within 5 s, and it works with the screen off.
-2. **Hook.** One lived moment from a Kerala home, in the form that suits it: a line of dialogue, a question to the viewer (`...ആറില്ലേ?`), or a small action. Then the viewer's own question (`നമുക്കും ചിലപ്പോഴൊക്കെ അങ്ങനെ തോന്നാറില്ലേ?`). No greeting, series talk, citation or list of questions in the first breath.
-3. **One reset, then one story in order.** One named composite person or couple. Make every time change clear by voice alone. No alternate timelines, replays or second endings. At each beat, keep separate what was said, what was heard, what the body did, what the person did, and what it cost the other person. Both people get motives the viewer can understand.
+2. **Hook.** One lived moment from a Kerala home, in the form that suits it: a line of dialogue, a question to the viewer (`...ആറില്ലേ?`), or a small action. Then the viewer's own question (`നമുക്കും ചിലപ്പോഴൊക്കെ അങ്ങനെ തോന്നാറില്ലേ?`). The hook must raise a puzzle, never summarise the story. No greeting, series talk, citation or list of questions in the first breath.
+3. **One reset, then one story in order.** One named composite person or couple. Make every time change clear by voice alone. Play the key scenes out: silence, small actions and the actual words said. No alternate timelines, replays or second endings. At each beat, keep separate what was said, what was heard, what the body did, what the person did, and what it cost the other person. Both people get motives the viewer can understand.
 4. **Science at the moment of "why".** Use 3 to 6 findings, said simply (`പഠനങ്ങളിൽ കണ്ടത്...`), with almost no researcher names. Then go straight back to the room. Use a Kerala number only when it is verified and fits, after the story has landed.
 5. **Repair inside the story,** with follow-through the viewer can see.
 6. **Explicit turn to the viewer** (`ഇനി നമ്മുടെ വീട്ടിൽ...`). Each step gets exact words, a visible action, and a fallback for when the step is too hard. Show how the other person experiences it. Add a safety line where coercion or danger is possible. The helpline is spoken as `ടെലി മനസ്സ്`, with the digits spoken as words.

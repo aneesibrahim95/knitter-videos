@@ -15,9 +15,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 
 def git(*args, env=None, text=None):
-    r = subprocess.run(['git', *args], cwd=ROOT, env=env, input=text, capture_output=True, text=True, encoding='utf-8')
-    if r.returncode: sys.exit(f'git {args[0]} failed:\n{r.stderr}')
-    return r.stdout.strip()
+    r = subprocess.run(['git', *args], cwd=ROOT, env=env, input=text.encode() if text else None, capture_output=True)  # bytes, or Windows adds \r
+    if r.returncode: sys.exit(f'git {args[0]} failed:\n{r.stderr.decode(errors="replace")}')
+    return r.stdout.decode().strip()
 
 if len(sys.argv) < 3 or sys.argv[1].startswith('-'): sys.exit(__doc__)
 episode, options = sys.argv[1], sys.argv[2:]

@@ -8,7 +8,7 @@ Edit only script.tsv in that folder. Columns:
   tone   ElevenLabs tone. "+" stacks two, "/" gives each sentence its own, "-" = the narrator's normal calm voice.
   stress only where stressing another word would change the meaning: the right word, spelled as in the text. Otherwise "-".
          "/" gives each sentence its own. Optional column. A direction and a check, never sent to ElevenLabs as is.
-  pause  seconds of silence after the line. Empty = house timing: 0.6, 1.0 after a question, 1.8 at a chapter end.
+  pause  seconds of silence after the line. Empty = house timing: 0.7, 0.85 next to a character's line, 1.1 after a question, 1.8 at a chapter end.
          "/" gives each sentence its own.
   cue    how the line should land, for whoever voices, edits or animates it. Never spoken, never sent to ElevenLabs.
   text   the approved words, as captions show them.
@@ -63,7 +63,8 @@ def build(folder):
             assert w == '-' or w in [x.strip('.,?!"“”') for x in t.split()], f'{cid}: stressed word "{w}" is not in the line'
         chapter_end = i + 1 == len(rows) or rows[i + 1]['id'].split('_')[0] != chapter
         for k in range(n):
-            auto = 1.8 if chapter_end and k == n - 1 else 1.0 if text[k].rstrip('"”').endswith('?') else 0.6
+            talk = r['who'] != 'N' or (k == n - 1 and not chapter_end and rows[i + 1]['who'] != 'N')
+            auto = 1.8 if chapter_end and k == n - 1 else 1.1 if text[k].rstrip('"”').endswith('?') else 0.85 if talk else 0.7
             clips.append(dict(
                 id=cid if n == 1 else cid + 'abcdefgh'[k], chapter=chapter, who='Narration' if r['who'] == 'N' else r['who'],
                 tone='normal' if tones[k] == '-' else tones[k].replace('+', ', '), stress='' if stress[k] == '-' else stress[k], cue=r['cue'],

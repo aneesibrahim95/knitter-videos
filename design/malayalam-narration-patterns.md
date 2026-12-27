@@ -104,7 +104,7 @@ v1: "ഈ നാല് ശീലങ്ങൾ ഒരു ജ്യോത്സ്�
 
 ## Explain it plainly (Anees's comments on General 22, 27 Dec 2026)
 
-Almost every line Anees marked was a science or guide line, not a story line. Full version with before-and-after lines: skill `malayalam-youtube-script`.
+Almost every line Anees marked was a science or guide line, not a story line. Check every science and guide line against this list before Anees sees a script.
 
 1. No ratio sentences ("പത്തിൽ എട്ട് പേർ... പത്തിൽ അഞ്ച് പേർ"). Say "മിക്ക പുരുഷന്മാരും", "പകുതിയിലധികം പേരും". Exact figures stay in the claims table.
 2. One finding at a time: the question, the answer, what it means in daily life, then back to the character.
@@ -113,6 +113,14 @@ Almost every line Anees marked was a science or guide line, not a story line. Fu
 5. Announce every new piece of advice as a new point, say who it is for, and give the reason straight after it.
 6. Say പുരുഷന്മാർ, not ആണുങ്ങൾ, in narration.
 7. Pauses between clips: at least 0.7 s, 0.85 s around dialogue, 1.1 s or more after a question, 1.8 s or more at a chapter turn or before a new piece of advice. This replaces the 0.6 s and 1.0 s gaps above; Anees has still to judge it by ear.
+8. When Anees marks one line, fix every similar line in the script.
+
+| Anees's comment | Before | After |
+|---|---|---|
+| "these kind of sentences are confusing" | പത്ത് ആണുങ്ങളിൽ എട്ട് പേരോളം പറഞ്ഞത് സ്വന്തം പങ്കാളിയെന്നാണ്. പത്ത് സ്ത്രീകളിൽ അഞ്ച് പേരോളമേ അങ്ങനെ പറഞ്ഞുള്ളൂ. | മിക്ക പുരുഷന്മാരും പറഞ്ഞത് ഒരേ ഉത്തരമാണ്, എന്റെ ഭാര്യ, അല്ലെങ്കിൽ എന്റെ കാമുകി. പക്ഷേ സ്ത്രീകളിൽ പകുതിയോളം പേർ പറഞ്ഞത് ഒരു ഫ്രണ്ടിന്റെയോ ബന്ധുവിന്റെയോ പേരാണ്. |
+| "just tell who that oraal is. dont try to be poetic here" | പല ആണുങ്ങൾക്കും നഷ്ടപ്പെടുന്നത് ഏറ്റവും അടുപ്പമുള്ള ആ ഒരാളെത്തന്നെയാണ്. | പല പുരുഷന്മാരും പറയുന്നത് ഭാര്യയോടോ കാമുകിയോടോ മാത്രമായിരിക്കും. അതുകൊണ്ട് ആ ബന്ധം പിരിഞ്ഞാൽ, സങ്കടം തുറന്നുപറയാൻ പലർക്കും വേറെ ആരുമുണ്ടാവില്ല. |
+| "Simplify. If it needs more defining, do it" | ആ സങ്കടത്തിൽ നിന്ന് പുറത്തുവരാൻ ഒരു വർഷത്തിൽ കൂടുതൽ എടുത്തവർ ആണുങ്ങളിലായിരുന്നു കൂടുതൽ. | ചിലർക്ക് പിരിഞ്ഞ് ഒരു വർഷം കഴിഞ്ഞാലും ആ സങ്കടം മാറില്ല, ഉറക്കം പോലും ശരിയാവില്ല. ഒരു പഠനത്തിൽ കണ്ടത്, ഇങ്ങനെ ഒരു വർഷത്തിലധികം വേദനിക്കുന്നവരിൽ കൂടുതലും പുരുഷന്മാരാണെന്നാണ്. |
+| "mark here like you are telling a next point", "Tell why also" | പിരിഞ്ഞുപോയ ആളാണെങ്കിൽ, എത്ര സങ്കടമുണ്ടെങ്കിലും അവർ വേണ്ടെന്ന് പറഞ്ഞാൽ പിന്നെ പുറകെ പോവരുത്. | നാലാമത്തേത് പ്രണയമോ കല്യാണമോ പിരിഞ്ഞവരോടാണ്. എത്ര സങ്കടമുണ്ടെങ്കിലും, പിരിഞ്ഞുപോയ ആൾ വേണ്ടെന്ന് പറഞ്ഞാൽ പിന്നെ പുറകെ പോവരുത്. കാരണം, വേണ്ടെന്ന് പറഞ്ഞിട്ടും പുറകെ ചെന്നാൽ, അവർക്കത് സ്നേഹമായിട്ടല്ല, ശല്യമായിട്ടും പേടിയായിട്ടുമാണ് തോന്നുക. |
 
 ## What NOT to copy
 
@@ -160,6 +168,8 @@ Two older rules change because of this:
 
 ### Tone
 
+**Anees listened to both versions and chose recording without tone tags (23 Dec 2026).** Keep writing tones as direction for whoever reads, edits or animates the line, but do not send them to ElevenLabs.
+
 `eleven_v4` performs English words in square brackets placed right before the text. The tags are not spoken. Source: ElevenLabs' own v4 guide, read 23 Dec 2026. It says nothing about Malayalam, so check the first voiced hook by ear before voicing the rest.
 
 1. Keep a `tone` column in `script.tsv`. Every line of dialogue, thought or example speech has a tone. Narration has one where the feeling changes; `-` means Amal's normal calm voice.
@@ -176,7 +186,7 @@ The cue sheet has the same job as the one made for the Shajir video, with a tone
 
 1. Every line of dialogue, thought or example speech has a cue. Narration has one where the delivery matters.
 2. A cue is one short instruction on how the line should land, or what the person is hiding: "Too quick. She has something to say and swallows it." Do not repeat the tone word, and do not describe the picture.
-3. Pauses: leave `pause` empty for the house timing (0.6 s, 1.0 s after a question, 1.8 s at a chapter end). Set it only for a reason: 0.3 to 0.4 s in quick back-and-forth, 1.2 to 1.5 s for the few lines that need silence.
+3. Pauses: leave `pause` empty for the house timing (0.7 s, 0.85 s next to a character's line, 1.1 s after a question, 1.8 s at a chapter end). Set it only for a reason: 1.2 to 1.5 s for the few lines that need silence.
 4. For the lines that carry the story, also name the word to stress and how loud the line is. From the Series 04 hook: "Tight voice, no shouting. Stress `ഏറ്റവും വലിയ തെറ്റ്`." and "Quiet, unsteady, almost afraid of the answer."
    - **Mark the stressed word only where the wrong stress would change the meaning** (Anees, 23 Dec 2026: "Only some sentences with a scope of misunderstanding needs this"). Test: read the line stressing each word in turn; if one reading says something else, mark the right word in the `stress` column of `script.tsv`, otherwise leave `-`. Usual cases: "too" (-ഉം, കൂടി), മാത്രം, എന്നും, a contrast between two people, and a reply that corrects the other person. Pravasi 01 has 19 in 107 lines.
    - Malayalam has no capital letters, so ElevenLabs' usual way to stress a word does not exist here. `tools/voice-cues/stress_check.py` measures which word stands out in a take. It is a rough guide; a native ear decides.
