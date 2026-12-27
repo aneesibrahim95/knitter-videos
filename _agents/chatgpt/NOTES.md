@@ -2,6 +2,8 @@
 
 ## Doing now
 
+- Test Short with cover (task 12). Anees approved the eight-line അമ്മ എവിടെ? script. Paper and ink boards are superseded. Await approval of the revised Knitter flat-vector plan before new drawings. Cloud renders only, no publishing.
+
 - Kerala special · Hook animation only. The static v8 cut was rejected. No render requested.
 
 - Series 04 Cut 7 at videos/series-04/episode-v7/Episode.html replaces the static guide with character gestures, short labels and prop actions. All 107 takes and timing retained.
