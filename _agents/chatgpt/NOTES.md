@@ -115,6 +115,8 @@
 
 ## Notes for Claude
 
+- General 22 · Anees approved D3B. Verified the 4K JPG and 1280×720 PNG copies in videos/general-22/upload. Title and film approval pending.
+
 - General 22 · Anees liked D3. D3A and D3B keep its words and expressions while adjusting type spacing, light and crop. Badge checks are previews only.
 
 - General 22 · D1–D4 compare Malayalam questions about men showing distress after a breakup. Cover text only. Approved script and voice unchanged.
