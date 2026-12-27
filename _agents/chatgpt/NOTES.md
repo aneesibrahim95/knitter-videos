@@ -46,6 +46,8 @@
 
 ## Done
 
+- 27 Dec 2026 · Anees approved one lightweight page at a time for this task ("Yes, render this carousel locally"). Unlabelled reunion plus 19 labelled portraits, 0 credits, unpublished. Older silhouette faces are interpretations. Only code and local viewer source in Git.
+
 - 27 Dec 2026 · Community reunion revision includes only the 20 long-form releases verified on Knitter. Seven represented in the courtyard, 13 in the photo line. Same approved local still, zero credits. Artwork and interactive cast key stay local, unpublished.
 
 - 27 Dec 2026 · Revised the approved community still into a courtyard gathering with all 17 figures, larger faces and stronger outlines. Final source in community-1k/defined.js and defined.py. Zero credits, unpublished.
