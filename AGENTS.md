@@ -95,7 +95,7 @@ Isolation comes from **folder ownership** (section 1a), not from branches.
   episodes/<set>-<NN>/ newer episodes: art/ (JavaScript that draws SVG), sfx.py, UPLOAD_KIT.md;
                        older ones: remotion-src/                               [in git]
   videos/<set>-<NN>/   finished videos, voice clips, SFX, thumbnails            [PC only, not in git]
-  design/              make-a-video.md (start here), make-a-short.md (Shorts and Reels), shorts-ledger.csv, story-and-craft.md (house pattern), quality-control.md, episode-worksheet.md, brand.md,
+  design/              make-a-video.md (start here), make-a-short.md (Shorts and Reels), shorts-ledger.csv, channel-style-reference.jpg, story-and-craft.md (house pattern), quality-control.md, episode-worksheet.md, brand.md,
                        style-profile.md, thumbnail-playbook.md, malayalam-narration-patterns.md, production-gotchas.md,
                        g03-g06-pattern.md (evidence only), thumbnail-research/, knitter-channel/
   skills/              Claude skill texts (malayalam-video-studio, malayalam-youtube-script, ...)
@@ -213,4 +213,4 @@ composition and visual treatment.**
 - `plans/30-episode-evidence-series.md` is an unused duplicate and is deliberately not in the repo.
 
 ---
-Last updated: 27 Dec 2026 (Claude): Shorts get their own guide, `design/make-a-short.md`, and must not look alike. Earlier that day: any agent can make a full video: new `design/make-a-video.md`, cloud drawing for everyone, voice with Anees's yes, longer pauses, no tone tags, plain explanations, newest cover rules. Before that, 21 Dec 2026: Series 04 learnings merged as Anees approved (§5 decision ladder, §6 story-and-craft, §8 line labels, §9 spoken spelling + mix, §11 asking and QC). Earlier the same day: Kerala 02 learnings (§4 exceptions, §6 order + no slides/badges, §8 English words, §9 Kerala audio, §10 thumbnails).
+Last updated: 27 Dec 2026 (Claude): Shorts get their own guide, `design/make-a-short.md`: new story, telling and cover each time, always in the channel's own drawing style (`design/channel-style-reference.jpg`). Earlier that day: any agent can make a full video: new `design/make-a-video.md`, cloud drawing for everyone, voice with Anees's yes, longer pauses, no tone tags, plain explanations, newest cover rules. Before that, 21 Dec 2026: Series 04 learnings merged as Anees approved (§5 decision ladder, §6 story-and-craft, §8 line labels, §9 spoken spelling + mix, §11 asking and QC). Earlier the same day: Kerala 02 learnings (§4 exceptions, §6 order + no slides/badges, §8 English words, §9 Kerala audio, §10 thumbnails).
