@@ -160,7 +160,7 @@ composition and visual treatment.**
 - **Original Malayalam writing, never a translation** of the English transcripts or of any other channel.
 - Primary model: **Science 4 Mass** (calm, clear, evidence-led). Hooks only from JBI Tv / Aadhil Unais; sentence construction only from Sharique.
 - Spoken Kerala register; Manglish for English/clinical terms where people actually say them in English. This holds **in narration and on screen**: keep the English a Kerala viewer would say or expect (`Zero Income Test`, `B.Com`, `FULL PRICE` / `DISCOUNT`, `California`) instead of literal Malayalam coinages (`പൂജ്യം വരുമാന ടെസ്റ്റ്` was rejected, 21 Dec 2026).
-- Follow `design\malayalam-narration-patterns.md` exactly. Key points: general truths in -ും / -ആറുണ്ട് (not -ുന്നു); verbs, not -ൽ verb-nouns; no എന്നത്; no comma asides; show first, then "ഇതിനെയാണ് X എന്ന് വിളിക്കുന്നത്"; അഥവാ at most ~2 per video; more നമ്മൾ and -ആറില്ലേ?; most sentences one breath (about 7-12 words; keep a longer one when its rhythm works aloud); connector opens the sentence.
+- Follow `design\malayalam-narration-patterns.md` exactly. Key points: general truths in -ും / -ആറുണ്ട് (not -ുന്നു); verbs, not -ൽ verb-nouns; no എന്നത്; no comma asides; show first, then "ഇതിനെയാണ് X എന്ന് വിളിക്കുന്നത്"; അഥവാ at most ~2 per video; more നമ്മൾ and -ആറില്ലേ?; most sentences one breath (about 7-12 words; keep a longer one when its rhythm works aloud); connector opens the sentence; clear beats short, so finish the thought (see "What Anees's own edits show").
 - Label every line as narration, dialogue (whose), thought or "heard as" in production notes; labels never reach the TTS text. Name the person or time again when a pronoun could point two ways. Replace abstract advice with words a person can say or an action they can do.
 - No greeting and no fixed sign-off unless Anees chooses one.
 - Format: `narration.tsv` (one line per row: id, text) + `script.md` with a claims table (claim, source, link, status).
@@ -177,6 +177,11 @@ composition and visual treatment.**
   and only ~4 earned holds of 1.20-1.55 s. Reference: `episodes/kerala-02/build_v5_audio.py`. Cost: a one-word fix re-voices a whole chapter, so lock the text before voicing.
 - **Cutting a take at its internal pauses:** only the chapter-take method above, which cuts at detected silences and adds short fades. Never hard-cut mid-phrase or without fades ("sounds awful", 18 Dec).
 - **Display vs spoken spelling:** keep both in the cue ledger. Captions use the official name; the TTS input uses what Anees wants heard (e.g. written Tele-MANAS, spoken ടെലി മനസ്സ്). Confirm by listening in context.
+- **Tone and cues in every script (Anees, 23 Dec 2026, standing rule: "The tone and cues should be there for all scripts"):** every long video and Short, before the read-aloud. Already voiced videos stay as they are.
+  - **Tone** = how a line sounds. It goes to ElevenLabs as an audio tag in front of the line, e.g. `[hurt] [softly] അച്ചായൻ ചോദിച്ചില്ലല്ലോ.` Dialogue and thoughts always have one; narration has one where the feeling changes.
+  - **Cue** = how the line should land, plus the silence after it. It is never spoken and never sent to ElevenLabs.
+  - Write `script.tsv`, then run `python tools/voice-cues/build_cues.py scripts/<folder>`. It makes `cues.csv` (the cue sheet), `tts.tsv` and `narration.tsv`, and stops if a spoken line has no tone or cue. A script without `cues.csv` is not finished.
+  - How to choose tones and write cues: `design/malayalam-narration-patterns.md`, "Tone and cues".
 - All characters are voiced by Amal unless Anees decides otherwise for an episode.
 - **No background music.** Voice-first mix: low room tone for place and time, only motivated effects, nothing loud under emotional lines; a quiet beat may need no effect. Scene-matched sound effects are fine (ambience about -32 LUFS, one-shots about -24 LUFS, voice about -15 LUFS).
 
