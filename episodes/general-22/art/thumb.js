@@ -32,7 +32,11 @@ window.cover22 = key => {
     }
     return `<text x="${x}" y="${y}" text-anchor="middle" font-family="K" font-weight="900" font-size="${size}" paint-order="stroke fill" stroke="#090e26" stroke-width="${size*.105}" stroke-linejoin="round" fill="${fill}">${words}</text>`;
   }
-  const words = copy
+  const words = ['A5','A6','A7'].includes(key)
+    ? line(copy[0],481,92,1130,'#ffcf60',640)
+      + line(copy[1],590,108,1120,'#fffdf4',640)
+      + line(topic22,692,54,800,'#ffcf60',640)
+    : copy
     ? line(copy[0],513,99,1090,'#ffcf60',640)+line(copy[1],631,120,1020,'#fffdf4',541)
     : station
     ? line('നിനക്ക്',505,102,750,'#ffcf60',640)+line('സങ്കടമില്ലേ?',644,150,961,'#fffdf4',565)

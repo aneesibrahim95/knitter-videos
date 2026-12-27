@@ -115,6 +115,8 @@
 
 ## Notes for Claude
 
+- General 22 · Anees requested “Relationship Psychology” with the breakup wording. A5–A7 use the station scene with the topic below the question.
+
 - General 22 · Anees liked the station composition (A) and asked for wording along the lines of “Breakup പുരുഷന്മാർക്ക് സങ്കടമില്ലേ”. Four headline drafts, A1–A4.
 
 - 27 Dec 2026 · General 22 handover. Verified 127 existing takes. Anees requested thumbnail drafts before confirming the full watch. Film and cover approval are still separate.
