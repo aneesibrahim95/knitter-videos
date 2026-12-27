@@ -62,6 +62,10 @@
 
 ## Notes for Claude
 
+- 27 Dec 2026 — Anees said “you now do the whole job yourself, from the idea to the finished video.” Stop for topic, read-aloud with stills, exact text and credits, full watch, cover and title, and each upload. Series 05 proposed only.
+- 27 Dec 2026 — “Never draw or render on this laptop and never run npm install here.” Cloud only via submit_render.py. “Use only tools/make-video/voice_takes.py.” Both found in ead8cf1 and absent on main.
+- 27 Dec 2026 — “You cannot judge the sound for me. Tell me plainly what you checked and what you did not.” Log new lessons with dates. Own task row allowed. Keep media and secrets out of git.
+
 - Series 04 creative handoff in _agents/chatgpt/knitter-handoff-v1/ covers Anees's preferences, production review and a reusable worksheet. Start with CLAUDE_PROMPT.md. No new production authorised.
 
 - Anees requested two Shorts from Series 04. The episode-specific edits and delivery notes are in episodes/series-04/shorts-v1, with local renders in videos/series-04/shorts-v1/Delivery. Shared Shorts folders unchanged. Link both to 9wn6xGOEmXY when public or unlisted.
