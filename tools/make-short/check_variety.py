@@ -49,7 +49,8 @@ def main():
         for r in before:
             if r[w].strip() == plan[w].strip(): problems.append(f'{w} is the same as in {r["id"]}')
     if problems: sys.exit('NOT DIFFERENT ENOUGH\n  ' + '\n  '.join(problems))
-    print('different enough on paper. Now look at it next to the last 9 covers.')
+    print('different enough on paper. Now two looks by eye: next to the last 9 covers (not the same video again?)')
+    print('and next to design/channel-style-reference.jpg (still clearly Knitter?)')
     if '--add' in sys.argv and len(before) == len(ledger):
         with open(LEDGER, 'a', encoding='utf-8', newline='') as f: csv.DictWriter(f, plan.keys(), lineterminator='\n').writerow(plan)
         print('added to the ledger')
