@@ -2,7 +2,7 @@
 name: Render
 on:
   push:
-    branches: ['render/**', 'claude/project-thread-vocx9o']  # TEMP test
+    branches: ['render/**']
 permissions:
   contents: write   # only to delete the temporary render branch
 concurrency:
