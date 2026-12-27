@@ -183,3 +183,30 @@ Design faults:
 4. Flat red background matches YouTube's own UI red and signals alarm rather than a home evening.
 5. Three scattered "?" and "!" marks plus a sweat drop add clutter without meaning at phone size.
 6. Two-colour, two-line text is 5 words but long in pixels; it takes the top third and competes with both faces, so there is no single focal point.
+
+## 8. Lit-scene thumbnails (26 Dec 2026; proposed, waiting for Anees's verdict)
+
+Anees rejected the flat crying-face thumbnails of Pravasi 06, Pravasi 07 and Kerala 04 ("oh yuck").
+
+**Sample:** 23 channels (21 Malayalam, 2 English). From the latest 30 uploads of each, the top 3, middle 2 and bottom 3 by views, compared with that channel's own median: 184 thumbnails. Videos under a week old were left out. Grid: project files, `design/thumbnail-research/2026-12-26/`. Views are not click rate, and topic, title and age also move them, so this shows patterns and not causes.
+
+1. **Hits and flops on one channel often share the same template** (nissaaram, Chimmini Stories, MindWaves Unni). Topic and claim move views more than styling. A good design is a minimum standard, not a growth lever by itself.
+2. **The hits name one situation with a person in it** ("first night fear", "what the mother-in-law did to the pregnant wife"). Flops lean to generic labels, part numbers and lists.
+3. **Closest illustrated channel, STORIKKO:** its top three (145K, 40K, 21K; median about 0.8K) are warm, lit everyday Malayali moments. Its meme-face and split-screen thumbnails sit near or below the median.
+4. **Our own channel:** the two biggest videos (452K, 181K) use lit figures and body language, with no crying face. Both are pravasi videos, so topic is mixed in. Dark silhouettes alone don't work: Kerala 01, Mind 01 and Series 01 redo have 120 to 230 views.
+
+**Rules tried in this round**
+
+1. Two light sources of different colour (lamp and phone, sunset and shade). Light carries the mood.
+2. **The people are the video's own drawings, unchanged** (Anees, 26 Dec 2026: thumbnail characters must match the main video). Load the episode's `cast.js` and sets; never invent a face for the cover. Use the video's normal worried expression, slightly stronger: no tear, no heavy shading on the skin. The invented profile faces (thumb_B) were rejected as weird and not matching.
+3. The person reacts to something visible: the phone, the neighbours, the slip.
+4. The words are the evidence or the line somebody said, not a description of the feeling.
+5. No outlines, bands, stickers or flat backgrounds.
+
+6. **Leave one question open** (Anees, 27 Dec 2026: "more interesting and should create curiosity"). Pick a line somebody says in the video that makes the viewer ask what, who or why, and don't show the answer. A cover that shows the whole story was not approved. Whether this raises clicks is untested.
+   **But the question must be clear without the story.** Quotes that need context ("ഇത് മായ്ക്കണോ, അച്ഛാ?", "അമ്പതിനായിരം കടം തരുമോ?") were "too confusing" (Anees, 27 Dec 2026). Say the situation, then ask one plain question.
+7. Clothes and age must match the exact scene shown, not only the character.
+
+Check each cover side by side with a frame of the video before delivery.
+
+Code: `design/thumbnail-kit/` (`node shot.cjs <out> n6,n7,k4 <1 or 3> <episodes dir>`; needs Playwright). The episodes folder must hold the art of pravasi-01 to -07 and kerala-04, which are on the branches ac9s5s, m0aawh and a64509 until merged.
