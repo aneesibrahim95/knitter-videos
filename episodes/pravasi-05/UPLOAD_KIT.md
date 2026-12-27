@@ -1,6 +1,6 @@
-# Pravasi 05 upload kit (Knitter), DRAFT
+# Pravasi 05 upload kit (Knitter), FINAL
 
-Not uploaded. Waiting for Anees's full watch, title and thumbnail verdict.
+Schedule: Sunday 27 December 2026, 9:30 PM IST, asked for by Anees on 25 Dec. Upload is done with `CHATGPT_SCHEDULE_PROMPT.txt`. Not confirmed as scheduled yet.
 
 ## Title
 പ്രവാസം നിർത്തി വന്ന ഭർത്താവിനോട് ഭാര്യ ചോദിച്ചു: ഇനി എന്നാ തിരിച്ചു പോകുന്നത്?
@@ -50,6 +50,6 @@ Not uploaded. Waiting for Anees's full watch, title and thumbnail verdict.
 പൈസയുണ്ടെങ്കിലും ഇല്ലെങ്കിലും ഇത് നിങ്ങളുടെ വീടാണ്. പ്രവാസം നിർത്തി വരാൻ ആലോചിക്കുന്ന ആർക്കെങ്കിലും ഈ വീഡിയോയും ഈ ഒരു വരിയും അയച്ചുകൊടുക്കൂ.
 
 ## On upload day
-- Recheck Tele-MANAS 14416, NORKA 1800 425 3939 and the NDPREM loan scheme.
+- Tele-MANAS 14416, NORKA 1800 425 3939 and the NDPREM loan scheme were rechecked online on 25 Dec 2026.
 - End screen: 7:38 to the end, "Best for viewer" plus Subscribe. The right half of the frame is left empty for it.
 - The AI-label question is Anees's to answer.
