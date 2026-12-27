@@ -24,3 +24,40 @@ Object.assign(thumbs,{A:()=>HDEFS+`<defs>${lin('ka','#c43f7c','#3a0e2c')+lin('kb
  +R(0,0,1280,720,'url(#vg)')+R(0,0,1280,720,'url(#fl)')+R(0,0,1280,720,'#000',0,'filter="url(#gn)" opacity=".06"')
  +(()=>{const c=document.createElement('canvas').getContext('2d');const z=(s,w,m)=>{c.font='100px AK';return Math.min(m,100*w/c.measureText(s).width)},t='പ്രവാസി ദാമ്പത്യം',X=(x,y,s,q,fill,an)=>`<text x="${x}" y="${y}" text-anchor="${an}" font-family="AK, K" font-size="${q}" fill="${fill}" filter="url(#ts)">${s}</text>`,a='“കണ്ണെന്താ ചുവന്നത്?”',b='“സോപ്പ് പോയതാ”';
   return X(640,686,t,z(t,930,150),'url(#gold)','middle')+X(28,118,a,z(a,600,88),'#fff1d2','start')+X(1252,118,b,z(b,470,88),'#fff1d2','end')})()});
+// Thumbnails B and C: made to look unlike video 1's H2 (no night blue, no gold title along the bottom, no pair of quotes). Her answer is the biggest thing in the frame.
+const tapStream=c=>mod(P('M96 -400V-452H112V-404Z','#8fa3b8')+P('M130 -396H40Q14 -396 14 -368V-336H44V-360Q44 -368 52 -368H400V-396Z','#8fa3b8')+C(104,-382,24,'#b9c8d6')+R(76,-464,54,14,'#e4533f',7))
+ +P('M17 -336H41L46 -96H12Z','url(#wt)')+mod(P('M-54 -98H112L92 0H-34Z',c.b))+E(29,-98,84,17,'#e9f8ff')+E(29,-98,46,9,'#fff')+rep(9,i=>C(-20+i*13,-112-((i*17)%24),3.5+(i%3),'#ffffff'));
+const bigAnswer=c=>()=>HDEFS+`<defs>${lin('ka','#e0488f','#8a1f5a')+lin('kb','#b02e70','#5c1442')+lin('kc','#f56aa3','#a82a69')+lin('hr','#2b3266','#0a0c1e')+lin('daywall',c.w1,c.w2)}
+ <linearGradient id="wt" x2="1" y2="0"><stop stop-color="#6fbfe8"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#5fb2e0"/></linearGradient>
+ <radialGradient id="day"><stop stop-color="#fff" stop-opacity="${c.glow}"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>`
+ +R(0,0,1280,720,'url(#daywall)')+rep(9,i=>rep(5,j=>R(i*146+4,j*122+4,138,114,'#fff',8,`opacity="${(i*5+j*3)%7==0?c.t+.12:c.t}"`)))
+ +C(900,250,620,'url(#day)')+R(0,596,1280,124,c.floor)+E(990,634,330,22,'#000','opacity=".3" filter="url(#b18)"')
+ +G(652,640,1.12,tapStream(c))+G(1128,650,1.47,flip(crouch()))
+ +(()=>{const x=document.createElement('canvas').getContext('2d'),z=(s,w,m)=>{x.font='100px AK';return Math.min(m,100*w/x.measureText(s).width)},
+  T=(px,y,s,q,fill,sw=0)=>`<text x="${px}" y="${y}" font-family="AK, K" font-size="${q}" fill="${fill}" ${sw?`stroke="${c.edge}" stroke-width="${sw}" stroke-linejoin="round" paint-order="stroke"`:''}>${s}</text>`;
+  return T(44,104,'“കണ്ണെന്താ ചുവന്നത്?”',z('“കണ്ണെന്താ ചുവന്നത്?”',560,66),c.q,10)+T(36,290,'“സോപ്പ്',z('“സോപ്പ്',540,200),c.a,18)+T(36,470,'പോയതാ”',z('പോയതാ”',560,170),c.a,18)
+   +T(44,692,'പ്രവാസി ദാമ്പത്യം',z('പ്രവാസി ദാമ്പത്യം',570,84),c.s)})();
+Object.assign(thumbs,{B:bigAnswer({w1:'#d9f3ee',w2:'#8fd3cb',t:.28,glow:.75,floor:'#14595a',edge:'#ffffff',q:'#17343c',a:'#d1203a',s:'#ffffff',b:'#e8a92c'}),
+ C:bigAnswer({w1:'#ffcf4a',w2:'#f59a2a',t:.13,glow:.5,floor:'#5a1838',edge:'#fff6dc',q:'#4a1230',a:'#b3122f',s:'#ffffff',b:'#1f7f8c'})});
+// Thumbnail D: A with the two spoken lines much bigger, on two lines each; the scene is a little smaller to make room.
+Object.assign(thumbs,{D:()=>{const sub=(s,a,b)=>{if(!s.includes(a))throw Error('thumb D: missing '+a);return s.replace(a,b)};
+ let s=thumbs.A();s=s.slice(0,s.lastIndexOf('<text x="640"'));
+ s=sub(s,G(300,372,1.02,'@').split('@')[0],G(300,424,.86,'@').split('@')[0]);s=sub(s,G(612,585,.93,'@').split('@')[0],G(610,585,.74,'@').split('@')[0]);s=sub(s,G(1090,592,1.36,'@').split('@')[0],G(1072,592,1.16,'@').split('@')[0]);
+ const c=document.createElement('canvas').getContext('2d'),z=(t,w,m)=>{c.font='100px AK';return Math.min(m,100*w/c.measureText(t).width)},
+  X=(x,y,t,q,f,an)=>`<text x="${x}" y="${y}" text-anchor="${an}" font-family="AK, K" font-size="${q}" fill="${f}" filter="url(#ts)">${t}</text>`,t='പ്രവാസി ദാമ്പത്യം';
+ return s+X(640,686,t,z(t,860,140),'url(#gold)','middle')+X(28,100,'“കണ്ണെന്താ',102,'#fff1d2','start')+X(66,216,'ചുവന്നത്?”',102,'#fff1d2','start')+X(1252,104,'“സോപ്പ്',108,'#fff1d2','end')+X(1252,216,'പോയതാ”',108,'#fff1d2','end')}});
+// Thumbnail E: between A and D, spoken lines about 1.4 times A.
+Object.assign(thumbs,{E:()=>{const sub=(s,a,b)=>{if(!s.includes(a))throw Error('thumb E: missing '+a);return s.replace(a,b)};
+ let s=thumbs.A();s=s.slice(0,s.lastIndexOf('<text x="640"'));
+ s=sub(s,G(300,372,1.02,'@').split('@')[0],G(300,400,.94,'@').split('@')[0]);s=sub(s,G(612,585,.93,'@').split('@')[0],G(612,585,.84,'@').split('@')[0]);s=sub(s,G(1090,592,1.36,'@').split('@')[0],G(1082,592,1.26,'@').split('@')[0]);
+ const c=document.createElement('canvas').getContext('2d'),z=(t,w,m)=>{c.font='100px AK';return Math.min(m,100*w/c.measureText(t).width)},
+  X=(x,y,t,q,f,an)=>`<text x="${x}" y="${y}" text-anchor="${an}" font-family="AK, K" font-size="${q}" fill="${f}" filter="url(#ts)">${t}</text>`,t='പ്രവാസി ദാമ്പത്യം';
+ return s+X(640,686,t,z(t,900,146),'url(#gold)','middle')+X(36,88,'“കണ്ണെന്താ',76,'#fff1d2','start')+X(64,174,'ചുവന്നത്?”',76,'#fff1d2','start')+X(1244,88,'“സോപ്പ്',78,'#fff1d2','end')+X(1244,174,'പോയതാ”',78,'#fff1d2','end')}});
+// Thumbnail F: E turned over: series name on top, spoken lines below (clear of the duration stamp), floor and scene raised.
+Object.assign(thumbs,{F:()=>{const sub=(s,a,b)=>{if(!s.includes(a))throw Error('thumb F: missing '+a);return s.replace(a,b)};
+ let s=thumbs.A();s=s.slice(0,s.lastIndexOf('<text x="640"'));
+ s=sub(s,G(300,372,1.02,'@').split('@')[0],G(300,346,.92,'@').split('@')[0]);s=sub(s,G(612,585,.93,'@').split('@')[0],G(612,530,.8,'@').split('@')[0]);s=sub(s,G(1090,592,1.36,'@').split('@')[0],G(1082,538,1.2,'@').split('@')[0]);
+ s=sub(s,'y="574"','y="520"').replace('cy="588"','cy="534"').replace('cy="590"','cy="536"');
+ const c=document.createElement('canvas').getContext('2d'),z=(t,w,m)=>{c.font='100px AK';return Math.min(m,100*w/c.measureText(t).width)},
+  X=(x,y,t,q,f,an)=>`<text x="${x}" y="${y}" text-anchor="${an}" font-family="AK, K" font-size="${q}" fill="${f}" filter="url(#ts)">${t}</text>`,t='പ്രവാസി ദാമ്പത്യം';
+ return s+X(640,122,t,z(t,900,146),'url(#gold)','middle')+X(36,618,'“കണ്ണെന്താ',76,'#fff1d2','start')+X(64,700,'ചുവന്നത്?”',76,'#fff1d2','start')+X(1112,618,'“സോപ്പ്',78,'#fff1d2','end')+X(1112,700,'പോയതാ”',78,'#fff1d2','end')}});
