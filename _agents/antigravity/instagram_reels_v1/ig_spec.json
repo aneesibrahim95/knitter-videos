@@ -900,7 +900,8 @@
           "srcEnd": 301.143,
           "dur": 34.433,
           "crop": {
-            "mode": "stack"
+            "mode": "tall",
+            "zoom": 1.1
           }
         },
         {
@@ -2599,7 +2600,8 @@
           "srcEnd": 159.401,
           "dur": 30.962,
           "crop": {
-            "mode": "stack"
+            "mode": "tall",
+            "zoom": 1.1
           }
         },
         {
@@ -4449,7 +4451,8 @@
           "srcEnd": 108.403,
           "dur": 15.002,
           "crop": {
-            "mode": "stack"
+            "mode": "tall",
+            "zoom": 1.1
           }
         },
         {
@@ -4458,7 +4461,8 @@
           "srcEnd": 167.082,
           "dur": 38.612,
           "crop": {
-            "mode": "stack"
+            "mode": "tall",
+            "zoom": 1.1
           }
         }
       ],
@@ -4627,7 +4631,8 @@
           "srcEnd": 367.742,
           "dur": 41.628,
           "crop": {
-            "mode": "stack"
+            "mode": "tall",
+            "zoom": 1.1
           }
         },
         {
@@ -4646,7 +4651,8 @@
           "srcEnd": 458.498,
           "dur": 9.638,
           "crop": {
-            "mode": "stack"
+            "mode": "tall",
+            "zoom": 1.1
           }
         }
       ],

@@ -15,10 +15,13 @@ SPEC = json.loads((BASE / "ig_spec.json").read_text(encoding="utf-8"))
 SZ = SPEC["safeZone"]  # top=220, bottom=420, left=80, right=160
 
 def ffprobe_line(path, stream, entries):
-    return subprocess.check_output(
-        ["ffprobe", "-v", "error", "-select_streams", stream, "-show_entries", f"stream={entries}", "-of", "csv=p=0", str(path)],
+    # ffprobe prints fields in its own stream order, not the requested order: return them in requested order
+    out = subprocess.check_output(
+        ["ffprobe", "-v", "error", "-select_streams", stream, "-show_entries", f"stream={entries}", "-of", "default=nw=1", str(path)],
         text=True,
-    ).strip().split(",")
+    )
+    kv = dict(line.split("=", 1) for line in out.strip().splitlines() if "=" in line)
+    return [kv.get(k, "") for k in entries.split(",")]
 
 def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else "test3"
