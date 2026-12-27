@@ -19,7 +19,7 @@ function albumArt(ink){
  function bloom(x,y,s,c,n=10){
   return g(x,y,s,0,repeat(n,i=>g(0,0,1,i*360/n,e(0,-16,6,16,c)))+e(0,0,9,9,gold));
  }
- function face(kind,fun){
+ function face(kind,fun,s){
   const dad=kind=='dad', mom=kind=='mom', kid=kind=='kid', adult=!kid, hair=black;
   const shade=mom||dad?skin:light;
   let b='';
@@ -35,7 +35,7 @@ function albumArt(ink){
   b+=p(mom?'M-104 0 Q-77 -22 -18 -94Q13 -54 69 -49L100 5Q135 -135 0 -138Q-135 -132 -104 0Z':
    dad?'M-102 6L-89 -74Q-65 -59 37 -89Q92 -105 96 7Q137 -115 69 -122Q14 -177 -79 -117Q-120 -89 -102 6Z':
    'M-103 -1Q-86 -60 -70 -56Q-11 -53 41 -98Q47 -68 96 -39L99 5Q146 -126 11 -145Q-116 -158 -103 -1Z',hair);
-  b+=line(mom?'M-25 -99Q-58 -57 -82 -49 M-18 -110Q34 -64 70 -64':'M-81 -84Q-43 -83 10 -120 M-68 -75Q-32 -78 -10 -93',mom?'#b7a8a1':ink?'#7091a6':'#694044',4);
+  b+=line(mom?'M-25 -99Q-58 -57 -82 -49 M-18 -110Q34 -64 70 -64':'M-81 -84Q-43 -83 10 -120 M-68 -75Q-32 -78 -10 -93',mom||dad&&s<1.2?'#b7a8a1':ink?'#7091a6':'#694044',4);
   if(!dad)b+=e(0,-43,mom?9:5,mom?9:5,red);
   for(const sign of ['1 1','-1 1']){
    const wink=mom&&fun&&sign=='1 1';
@@ -62,8 +62,9 @@ function albumArt(ink){
    body+=kid?p('M-129 152Q0 313 129 152L137 560H-137Z',white)+repeat(5,i=>bloom(0,270+i*58,.54,red)):
    lift(p('M65 128L153 157Q119 305 -147 402L-164 283Q-12 240 65 128Z',white)+line('M90 144Q57 247 -146 315',gold,21)+line('M110 151Q79 258 -144 334',gold,5));
   }
-  return g(x,y,s,a,body+lift(face(k,fun))+(!dad&&!kid?repeat(6,i=>bloom(116+10*Math.sin(i),-69+i*17,.42,white,6)):''));
+  return g(x,y,s,a,body+lift(face(k,fun,s))+(!dad&&!kid?repeat(6,i=>bloom(116+10*Math.sin(i),-69+i*17,.42,white,6)):''));
  }
  return {black,dark,white,gold,red,leaf,rose,repeat,g,p,e,line,lift,hatch,defs,bloom,person};
 }
+
 

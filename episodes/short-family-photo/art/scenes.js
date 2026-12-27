@@ -10,18 +10,17 @@ function albumBoard(ink,now){
   })+line('M0 0H340',dark,7));
  }
  const bg=rect(0,0,1080,1920,ink?white:'#f4c966')+e(670,548,193,193,ink?red:'#ffebae')+
- repeat(18,i=>line(`M${80+i*53} 340l-30 94`,ink?dark:'#f8d878',2))+
  frond(70,540,1.2,-28)+frond(1020,560,1.3,211)+
  p('M40 645 Q188 521 338 630Q494 522 679 612Q850 528 1044 615V1260H40Z',leaf)+
  hatch('M50 656Q540 525 1020 676V980H50Z')+
  lift(p('M56 302H1030V399H56Z',dark)+repeat(14,i=>p(`M${60+i*70} 389l38 69 34 -69Z`,i%2?gold:white)))+
  repeat(2,i=>g(i?963:110,393,1,0,rect(-47,0,94,888,dark)+line('M-28 6V865',leaf,10)+repeat(9,j=>bloom(i?-53:53,30+j*49,.9,j%2?gold:rose))));
- const group=now?person(755,670,1.07,'dad',-4,false)+person(340,761,1.46,'mom',-9)+person(664,892,1.45,'daughter',8):
- person(423,700,1.55,'dad',-8,false)+person(623,941,1.33,'kid',10);
+ const group=now?person(588,610,1.04,'dad',-4,false)+person(321,839,1.42,'mom',-9)+person(681,921,1.41,'daughter',8):
+ person(377,697,1.43,'dad',-8,false)+person(650,947,1.33,'kid',10);
  const petals=repeat(3,j=>repeat(19,i=>bloom(89+i*51,1200+j*36+25*Math.sin(i*.31),1.05,[gold,red,white][j],8)));
  const photo=`<g clip-path="url(#photo)">${bg+group+petals}</g>`;
  const copy=now?['അമ്മേ ഇത്തവണ','ടൈമർ വെച്ചിട്ടുണ്ട്.']:['ഇതിലും അമ്മയില്ല.'];
- const caption=copy.map((t,i)=>`<text x="501" y="${1334+i*82}" text-anchor="middle" font-family="KnitterML" font-weight="900" font-size="64" fill="${black}">${t}</text>`).join('');
+ const caption=copy.map((t,i)=>`<text x="501" y="${(now?1334:1376)+i*82}" text-anchor="middle" font-family="KnitterML" font-weight="900" font-size="64" fill="${black}">${t}</text>`).join('');
  const mount=rect(0,0,1080,1920,ink?dark:'#124541')+repeat(34,i=>line(`M0 ${i*58}h1080`,ink?leaf:'#1b5148',2))+
  g(2,100,1,-4,rect(-22,36,1040,1620,ink?'#99b0bc':'#be8547'))+
  lift(rect(29,239,1022,1299,paper)+photo+caption+line('M83 1262H996',gold,3))+
@@ -32,3 +31,8 @@ function albumBoard(ink,now){
  '<rect width="1080" height="1920" opacity=".13" filter="url(#grain)" style="mix-blend-mode:multiply"/>';
 }
 const BOARDS={A_album:()=>albumBoard(false,false),A_timer:()=>albumBoard(false,true),B_album:()=>albumBoard(true,false),B_timer:()=>albumBoard(true,true)};
+
+// Two rows, each with identical story beats across both looks, for approval only.
+BOARDS.comparison=()=>['A_album','B_album','A_timer','B_timer'].map((key,i)=>
+ '<g transform="translate('+((i%2)*540)+' '+(Math.floor(i/2)*960)+') scale(.5)">'+
+ BOARDS[key]().replace(/(id="|url\(#)(lift|photo|hatch|grain)/g,'$1'+key+'_$2')+'</g>').join('');
