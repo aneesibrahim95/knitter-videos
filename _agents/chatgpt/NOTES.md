@@ -115,6 +115,8 @@
 
 ## Notes for Claude
 
+- 27 Dec 2026 · General 22 handover. Verified 127 existing takes. Anees requested thumbnail drafts before confirming the full watch. Film and cover approval are still separate.
+
 - Anees requested a change of character style and a different cast from S04. The v3 reader is a fictional bystander, separate from the biographical subject.
 
 - Anees wants the same Kurzgesagt-inspired geometric style as Series 04 for this special. Keep the new setting and framing. No local render permission.
