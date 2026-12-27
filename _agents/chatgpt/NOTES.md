@@ -115,6 +115,8 @@
 
 ## Notes for Claude
 
+- General 22 · Anees liked D3. D3A and D3B keep its words and expressions while adjusting type spacing, light and crop. Badge checks are previews only.
+
 - General 22 · D1–D4 compare Malayalam questions about men showing distress after a breakup. Cover text only. Approved script and voice unchanged.
 
 - General 22 · Anees requested side-by-side faces, Neethu in tears and Vivek neutral. C1–C4 compare recovery questions in English and Malayalam with the topic at the bottom.

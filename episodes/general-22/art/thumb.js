@@ -33,6 +33,7 @@ window.cover22 = key => {
     }
     return `<text x="${x}" y="${y}" text-anchor="middle" font-family="K" font-weight="900" font-size="${size}" paint-order="stroke fill" stroke="#090e26" stroke-width="${size*.105}" stroke-linejoin="round" fill="${fill}">${words}</text>`;
   }
+  if (/^D3[AB]$/.test(key)) return d3Portrait22(key,light,line);
   if (recovery22[key]) return recoveryCover22(key,light,line);
   const words = bubble ? speech22(copy,ctx,line)
     : ['A5','A6','A7'].includes(key)
