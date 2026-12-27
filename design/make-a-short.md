@@ -5,7 +5,9 @@ For any agent (ChatGPT / Codex, Antigravity, Claude). One 1080x1920 MP4 serves Y
 
 **Anees's two demands (27 Dec 2026):** Shorts must not all look the same, because YouTube may treat them as mass-produced and that would hurt monetization. And people must find them very interesting.
 
-**The rule that follows:** every Short needs its own story, its own way of telling it and its own picture idea. Changing only colours is not enough. Never try to hide anything from YouTube.
+**And a third, the same day:** "the channel style should not be lost and should not go like a different kinda channel video entirely".
+
+**The rule that follows:** same channel, new video. The drawing style stays Knitter. The story, the way of telling it, the place, the picture idea and the cover change every time. Changing only colours is not enough. Never try to hide anything from YouTube.
 
 ## 1. What YouTube says, and what is only our guess
 
@@ -38,13 +40,34 @@ Read on 27 Dec 2026. These pages change, so read them again before each new batc
 
 **An honest look at them.** `design/shorts-ledger.csv` lists all 35.
 - Good: 35 different situations and ten ways of telling. This is what YouTube's rule is mostly about.
-- Weak: all 35 share the same drawing style, the same captions, the same cover recipe and a narrator who reads everything. 14 of 35 end on a moral, and two end on exactly the same sentence. Side by side, the covers look like one template.
+- Fine: all 35 share one drawing style and one voice. That is the channel. YouTube allows a series when each video has its own storyline.
+- Weak: all 35 share the same caption spot, the same cover recipe and a narrator who reads everything. 14 of 35 end on a moral, and two end on exactly the same sentence. Side by side, the covers look like one template.
 - Weak: the pace. A reviewer who opens the newest videos would see mostly these.
 - Not known: which of them people liked. Nobody has compared their numbers yet.
 
 So: do not delete them, and do not make the next ones this way.
 
-## 3. Choose how this Short will differ
+## 3. What stays Knitter, and what must differ
+
+### Always the same: the channel style
+
+Open `design/channel-style-reference.jpg` first. The frames come from long videos and Shorts that are already public. A new Short must look as if it belongs in that picture.
+
+- **People:** clean flat vector figures with adult proportions, warm brown skin, solid dark eyes, one small nose, soft cheeks, simple hair shapes and a darker side for shadow. Not faceless figures, line drawings, paper dolls, puppets, 3D or realistic faces.
+- **Places:** simple Kerala or Gulf places in the same flat shapes, with few objects.
+- **Colour:** rich and clear. Bright day, or blue and violet night with one warm light. Never dull, neon or black and white.
+- **Words:** Noto Sans Malayalam 900 in captions, signs and covers.
+- **Voice and sound:** Amal Suresh - Calm, quiet motivated effects, no music.
+- **Heart:** a real home situation, both people understandable, honest facts, something useful at the end.
+
+**Do not switch to another art medium** (chalk, puppets, paper cut-outs, ink sketch, print dots, live footage). An earlier version of this guide suggested that, and it was wrong for this channel. Only Anees can ask for such an experiment.
+
+**Two tests before you show anything:**
+1. Put your stills beside the reference picture. Would a subscriber know it is Knitter with the title hidden? If not, bring it back.
+2. Put them beside the last 9 Shorts. Could it be mistaken for one of those? If so, change the story, the place or the picture idea, not the drawing style.
+
+### Different every time
+
 
 Copy `tools/make-short/plan.csv` to `scripts/short-<slug>/plan.csv` and fill in all fields. Then run:
 
@@ -60,16 +83,15 @@ The check fails when the plan shares more than 3 of 8 choices with any of the la
 | Choice | Used | Other ways to try |
 |---|---|---|
 | **format** | one-story, two-sides, same-scene-twice, how-to, myth-check, study, metaphor, habit-explained, inside-the-mind, history | screen-story (all on one phone screen), one-unbroken-shot, object-tells-it (the lunch box, the spare key), one-day-in-six-moments, viewer-guesses-then-answer, overheard-talk (dialogue only), letter-or-voice-note, backwards (the result first, then how it began), one-number-made-visible |
-| **look** | flat-vector-kit | ink-line-on-paper, cut-paper layers with real shadows, shadow puppets behind a cloth, chalk on a dark board, top-down view of a table, hand-drawn map or house plan, large type that acts, small figures in one huge place, newspaper print dots |
+| **look** (light, colours and camera, inside the channel style) | flat-vector-kit | rainy-blue-with-one-lamp, hot-noon-cream, golden-evening, early-morning-mist, top-down view of a table, very close on hands and objects, small figures in one huge place, seen through a window or door, cutaway house, one long street that the camera follows |
 | **setting** | homes, mostly at night | bus stop, ration shop, hospital corridor, wedding hall kitchen, train berth, school gate, temple or church or mosque yard, barber shop, paddy field, Gulf lift or labour room |
 | **opening** | story-fact, question, dialogue, study-setup, claim, action | sound-and-action before any word, an object that is out of place, a choice the viewer must make, the last moment first |
 | **ending** | moral, words-to-say, advice, story-image, fact, question | a small action with no comment, the opening picture again with a new meaning, a line that the other person says |
-| **caption** | white-outline-low | dark text on a light plate, top left like a note, beside the speaker, word by word as spoken, on an object in the scene |
+| **caption** (same typeface) | white-outline-low | dark text on a light plate, speech bubble beside the speaker, higher up when the action is low, on an object in the scene |
 | **cover** | frame-dark-fade-two-lines | one object close up, a phone screen only, one word very large, a question written inside the scene (sign, note, calendar), two hands, a wide empty place with one small figure, no words |
 | **teller** | narrator-reads-all | the character speaks as "I", two people talk and nobody explains, the narrator talks to the character |
 
-The other ways are ideas. Most are untested with viewers. Show Anees two stills in the new look before building it.
-Keep three or four looks alive and rotate them, so that Knitter is still recognised by its voice, its honesty and its stories.
+The other ways are ideas. Most are untested with viewers. Show Anees two stills before building it. A caption style or teller may repeat; the check allows three shared choices.
 
 ## 4. Make it interesting
 
@@ -90,7 +112,7 @@ These are craft rules from what Anees accepted and rejected. They are not yet pr
 |---|---|---|
 | 1 | Story, puzzle and `plan.csv`; the check passes | Yes: story and plan in five lines |
 | 2 | `scripts/short-<slug>/script.tsv`, claims in `script.md`, then `python tools/voice-cues/build_cues.py scripts/short-<slug>` | **Yes: Anees reads it aloud** |
-| 3 | `python tools/make-short/new_short.py short-<slug>`, then boards in two treatments | **Yes: pick a look** |
+| 3 | `python tools/make-short/new_short.py short-<slug>`, then boards in two treatments, both in the channel style | **Yes: pick a look** |
 | 4 | Voice, with `tools/make-video/voice_takes.py` | **Yes: exact text and exact credits** |
 | 5 | Film, sound, cover | **Yes: watch with sound, see the cover** |
 | 6 | Post, then `check_variety.py short-<slug> --add` | **Yes: never publish on your own** |
@@ -104,7 +126,7 @@ A new voice for one Short costs about 600 to 700 credits (counted on our two dra
 `episodes/short-<slug>/` and `scripts/short-<slug>/` must have the same name. `new_short.py` makes only the plumbing; the drawing files are empty on purpose.
 
 - `art/look.js`: colours, people and places of this Short, and the caption style. `art/scenes.js`: the shots, tied to line ids, and still boards. `art/thumb.js`: covers. `sfx.py`: quiet sounds tied to line ids, no music.
-- Write the look new. Plain shape helpers are in `K` (`episodes/shorts/native-v2/kit.js`). Its ready-made people are the look of the first 35.
+- Draw in the channel style of section 3. `K` (`episodes/shorts/native-v2/kit.js`) has shape helpers and ready-made people in that style: use them, but give each Short its own characters (age, hair, clothes) and its own place. The newest faces are `face4()` in `episodes/pravasi-04/art/cast.js` and the cast of `episodes/general-22/art/cast.js`; to use them, copy the functions and their helpers into `look.js` (not tried in a Short yet).
 - Never draw on Anees's laptop. Commit, then send it to the cloud:
 
 ```
@@ -119,6 +141,7 @@ The first two need no paid voice. The log prints `OUTSIDE THE SAFE ZONE` for wor
 ### The cover
 
 - Use this Short's own people and place, never a new face. 2 to 5 everyday words, or none. One open question that is clear without the story.
+- It stays in the channel style: the same kind of people, rich colours, Noto Sans Malayalam 900. What changes is the composition and the idea.
 - Do not reuse the dark fade with white and yellow lines. The first 35 have it.
 - Keep words and faces inside y 240 to 1680, or Instagram's profile grid cuts them. It must read at 130 px wide.
 - **Put it beside the last 9 covers.** If you could swap the words between two of them and nobody would notice, draw it again.
@@ -135,4 +158,4 @@ The first two need no paid voice. The log prints `OUTSIDE THE SAFE ZONE` for wor
 
 ## 8. Not tested yet
 
-The starter was tested in Claude's cloud with beeps instead of a voice: boards, cover, stills and a full MP4 came out right. It has not run on GitHub's machines or with a real voice.
+The starter was tested in Claude's cloud with beeps instead of a voice: boards, cover, stills and a full MP4 came out right. It has not run on GitHub's machines or with a real voice. The channel-style rules were added after that test.
