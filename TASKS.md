@@ -13,7 +13,7 @@ Anees can ask any agent for any episode. Add a row before you start.
 
 | # | Task | Owner | Status | Files / folders allowed | Assigned | Updated | Notes |
 |---|------|-------|--------|-------------------------|----------|---------|-------|
-| 10 | General 22, who needs love more (test video for men) | Claude, or whoever Anees asks | script waits for Anees's read-aloud and credits | scripts/general-22*, episodes/general-22, videos/general-22 | 2026-12-27 | 2026-12-27 | No voice, art or cover yet |
+| 10 | General 22, who needs love more (test video for men) | Claude, or whoever Anees asks | look stills drawn, wait for Anees with script and voice credits | scripts/general-22*, episodes/general-22, videos/general-22 | 2026-12-27 | 2026-12-27 | Stills: episodes/general-22/art. No voice or cover yet |
 | 11 | Series 05, when an apology turns into reassurance | ChatGPT | proposed | scripts/series-05_apology, episodes/series-05, videos/series-05 | 2026-12-27 | 2026-12-27 | Awaiting topic approval |
 | 3 | Read AGENTS.md; write 3 task proposals for the Series set in NOTES.md; commit and push only `_agents/chatgpt/` | ChatGPT | assigned | _agents/chatgpt/ | 2026-12-20 | 2026-12-20 | Smoke test. Use local Codex on this folder, not Codex cloud |
 | 4 | Take over the Series set: S01 and S02 redo (G03/G06 pattern) and S03. Read code and scripts, write state + next steps in NOTES.md | ChatGPT | assigned | scripts/series-*, episodes/series-*, videos/series-* | 2026-12-20 | 2026-12-20 | Handover from Claude. Code: episodes/series-01-redo, series-02-redo (src-extracted/), series-03. S03 is public. No renders or narration: "Ready for Claude" |
