@@ -4,7 +4,7 @@
 
 - **Title:** സ്നേഹം കൂടുതൽ വേണ്ടത് ആണിനോ പെണ്ണിനോ?
 - **Thumbnail words (suggestion):** "എനിക്ക് കുഴപ്പമൊന്നുമില്ല"
-- **Length:** about 8.5 minutes, estimated from an earlier video
+- **Length:** about 9 minutes, estimated from an earlier video
 - **People:** Vivek and Neethu from Thrissur, his friend Joby, his father, her friend Shahana and her sister. All are invented.
 - **The answer the video gives:** both need love, but many men have only one person they can open up to.
 
@@ -130,11 +130,16 @@ Bold marks the word to stress, only where the wrong stress would change the mean
 | g_06 | N | - | രണ്ടാമത്തേത് കൂട്ടുകാരോടാണ്, ഒരാൾ കുഴപ്പമില്ലെന്ന് പറഞ്ഞാൽ കുറച്ച് കഴിഞ്ഞ് **രണ്ടാമതും** ചോദിക്കുക. | The word second carries the step. |
 | g_07 | ഉദാഹരണം (ജോബി) | gently | ശരിക്കും നിനക്ക് എങ്ങനെയുണ്ട്? പറയാൻ തോന്നുമ്പോൾ പറഞ്ഞാൽ മതി, ഞാനിവിടെയുണ്ട്. | No pressure in it. |
 | g_08 | N | - | അത് ചോദിക്കാൻ മടിയാണെങ്കിൽ, ഒരു ചായ കുടിക്കാൻ വിളിച്ചാലും മതി. | A smaller step. |
-| g_09 | N | gently | മൂന്നാമത്തേത് ഇപ്പോൾ ഒന്നിച്ചുള്ളവരോടാണ്, പങ്കാളി മാത്രം പോരാ, രണ്ടുപേർക്കും സ്വന്തം കൂട്ടുകാരും വേണം. | To couples. No blame on either. |
-| g_10 | ഉദാഹരണം (പങ്കാളി) | warmly | ജോബിയെ കണ്ടിട്ട് കുറേ ആയില്ലേ? ഇന്ന് ഒന്ന് പോയിട്ട് വാ. | Loving, with a little push. |
-| g_11 | N | serious | പിരിഞ്ഞുപോയ ആളാണെങ്കിൽ, എത്ര സങ്കടമുണ്ടെങ്കിലും അവർ വേണ്ടെന്ന് പറഞ്ഞാൽ പിന്നെ പുറകെ പോവരുത്. | Firm and calm. |
-| g_12 | N | gently | ആഴ്ചകളോളം ഉറക്കവും ഭക്ഷണവും ജോലിയും ശരിയാവുന്നില്ലെങ്കിൽ, അല്ലെങ്കിൽ ജീവിക്കണ്ടെന്ന് തോന്നുന്നുണ്ടെങ്കിൽ, അത് ഒറ്റയ്ക്ക് സഹിക്കരുത്. |  |
-| g_13 | N | gently | അടുത്തുള്ള ഒരാളോട് ഉടനെ പറയുക, ഒന്ന് നാല് നാല് ഒന്ന് ആറ് എന്ന ടെലി മനസ്സ് നമ്പറിൽ ഏത് സമയത്തും വിളിക്കാം. | Say each digit clearly. |
+| g_09 | N | gently | മൂന്നാമത്തേത് കല്യാണം കഴിഞ്ഞവരോടും പ്രണയത്തിലുള്ളവരോടുമാണ്. | To couples. No blame on either. |
+| g_10 | N | serious | നിങ്ങളുടെ ബന്ധം എത്ര നല്ലതാണെങ്കിലും, അതിന് പുറത്ത് മനസ്സ് തുറന്ന് സംസാരിക്കാൻ പറ്റുന്ന അടുത്ത കൂട്ടുകാർ **നിർബന്ധമായും** വേണം. | The main point of this step. |
+| g_11 | N | - | പൊതുവേ നമ്മൾ വിചാരിക്കുന്നത്, നല്ല കൂട്ടുകെട്ടുള്ളത് പുരുഷന്മാർക്കാണെന്നാണ്. | What everyone assumes. Light. |
+| g_12 | N | - | പക്ഷേ സങ്കടവും പേടിയുമൊക്കെ കൂട്ടുകാരോട് തുറന്നുപറയുന്നത് കൂടുതലും സ്ത്രീകളാണ്. അതുകൊണ്ട് അവരുടെ സൗഹൃദങ്ങളിൽ മനസ്സുകൊണ്ടുള്ള അടുപ്പവും കൂടുതലായിരിക്കും. | The turn. Calm, no scolding. |
+| g_13 | N | warmly | അങ്ങനെയുള്ള സൗഹൃദം പുരുഷന്മാരും സ്വന്തം ജീവിതത്തിൽ ഉണ്ടാക്കാൻ നോക്കണം. കൂട്ടുകാരോട് കളിയും സിനിമയും മാത്രമല്ല, മനസ്സിലുള്ളതും പറയണം. | An invitation to men. |
+| g_14 | N | gently | ഭാര്യയ്ക്കും കാമുകിക്കും ഇതിൽ സഹായിക്കാം, ഇങ്ങനെ പറഞ്ഞാൽ മതി. | Leads into the example. |
+| g_15 | ഉദാഹരണം (പങ്കാളി) | warmly | ജോബിയെ കണ്ടിട്ട് കുറേ ആയില്ലേ? ഇന്ന് ഒന്ന് പോയിട്ട് വാ. | Loving, with a little push. |
+| g_16 | N | serious | പിരിഞ്ഞുപോയ ആളാണെങ്കിൽ, എത്ര സങ്കടമുണ്ടെങ്കിലും അവർ വേണ്ടെന്ന് പറഞ്ഞാൽ പിന്നെ പുറകെ പോവരുത്. | Firm and calm. |
+| g_17 | N | gently | ആഴ്ചകളോളം ഉറക്കവും ഭക്ഷണവും ജോലിയും ശരിയാവുന്നില്ലെങ്കിൽ, അല്ലെങ്കിൽ ജീവിക്കണ്ടെന്ന് തോന്നുന്നുണ്ടെങ്കിൽ, അത് ഒറ്റയ്ക്ക് സഹിക്കരുത്. |  |
+| g_18 | N | gently | അടുത്തുള്ള ഒരാളോട് ഉടനെ പറയുക, ഒന്ന് നാല് നാല് ഒന്ന് ആറ് എന്ന ടെലി മനസ്സ് നമ്പറിൽ ഏത് സമയത്തും വിളിക്കാം. | Say each digit clearly. |
 
 ## 8. Close
 
@@ -155,6 +160,7 @@ Bold marks the word to stress, only where the wrong stress would change the mean
 | w_16, w_17 | Some studies find no difference, and most are from abroad | The Wahring review above | It cites a German study with no gender difference after a breakup | Verified from the paper |
 | g_05 | People value being contacted more than the sender expects | [American Psychological Association, 2022](https://www.apa.org/news/press/releases/2022/07/friends-enjoy-being-reached) | More than 5,900 people. It tested short messages and small gifts, not sharing a sorrow | Verified from the summary |
 | g_02, g_03 | Being heard without judgement helps | [Interviews with 47 men](https://pmc.ncbi.nlm.nih.gov/articles/PMC9411703/) | Men in Canada and Australia after a breakup, recruited online | Verified from the paper |
-| g_13 | Tele-MANAS 14416 | [JIPMER page](https://jipmer.edu.in/Tele-MANAS) | For viewers in India | Recheck on upload day |
+| g_11, g_12 | Women open up to friends more, and expect more closeness from friendship | [Pew Research Center, 2025](https://www.pewresearch.org/social-trends/2025/01/16/men-women-and-social-connections/) and [Hall, 2011](https://www.sciencegate.app/document/10.1177/0265407510386192), a review of 37 studies | Pew is from the United States: men and women are about equally likely to have at least one close friend, but women turn to friends more. Hall measured what people expect from friends, not how close they are. That women's friendships are closer is our reading | Pew verified; Hall from the abstract |
+| g_18 | Tele-MANAS 14416 | [JIPMER page](https://jipmer.edu.in/Tele-MANAS) | For viewers in India | Recheck on upload day |
 
 I found no Kerala study on this question. The story and the three steps are our own, not proven treatment.
