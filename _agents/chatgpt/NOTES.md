@@ -46,6 +46,8 @@
 
 ## Done
 
+- 28 Dec 2026 · Pradeep proof v2 adjusts adult proportions only, with Aadi’s reach realigned. Same approved local carousel, zero credits. Other families unchanged.
+
 - 28 Dec 2026 · Pradeep family proof only, using Pravasi 03 faces. Same approved local carousel, zero credits. Waiting for review before the other portraits.
 
 - 28 Dec 2026 · Shortened all 14 family updates to one sentence using Anees’s Aadi line. Same approved local carousel, zero credits. Viewer in community-1k/album-short-lines.

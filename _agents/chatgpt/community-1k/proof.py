@@ -4,8 +4,9 @@ import sys
 here=Path(__file__).resolve().parent
 source=(here/'album.py').read_text(encoding='utf8')
 exec(source[:source.index('chrome=')])
-html+= '<script>'+read(here/'pradeep-portrait.js')+'</script>'
-outdir=here/'pradeep-proof'
+v2='--v2' in sys.argv
+html+= '<script>'+read(here/('pradeep-v2.js' if v2 else 'pradeep-portrait.js'))+'</script>'
+outdir=here/('pradeep-proof-v2' if v2 else 'pradeep-proof')
 outdir.mkdir(exist_ok=True)
 chrome=Path(os.environ['ProgramFiles'])/'Google/Chrome/Application/chrome.exe'
 with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as folder:
