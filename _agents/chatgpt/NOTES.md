@@ -46,6 +46,8 @@
 
 ## Done
 
+- 28 Dec 2026 · Corrected head proportions in 13 portraits and added local comparison in family-originals. Earlier silhouette faces remain interpretations. Approved local carousel, zero credits.
+
 - 28 Dec 2026 · Family album combines B evening, C sofa and original outfits in 14 portraits. Existing gathering unchanged. Same approved local carousel, zero credits, unpublished.
 
 - 28 Dec 2026 · Pradeep only, three seating and palette proofs in seating-proofs. Same approved local carousel, zero credits. No selection yet.
