@@ -46,6 +46,8 @@
 
 ## Done
 
+- 28 Dec 2026 · Family-scale uses common seated proportions for 13 portraits, preserving Pradeep and the cover. Same approved local carousel, zero credits.
+
 - 28 Dec 2026 · Revised arm reach, hand shapes and contact in 13 portraits. Viewer in family-reach. Same local carousel approval, zero credits.
 
 - 28 Dec 2026 · Corrected head proportions in 13 portraits and added local comparison in family-originals. Earlier silhouette faces remain interpretations. Approved local carousel, zero credits.

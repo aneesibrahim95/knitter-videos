@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Knitter · Portrait review</title>
+<style>
+body{background:#16172d;color:#fff4cf;font:16px system-ui;margin:0 auto;width:min(96vw,148vh,1450px)}
+nav,main{display:flex;align-items:center;justify-content:center;gap:1.2vw}nav{padding:16px 0}figure{margin:0;width:49%}figcaption{text-align:center;margin:6px 0 12px}img{width:100%;display:block}a{color:#ffdc8b}button,select{padding:8px 12px;background:#333558;color:white;border:1px solid #888ab0;border-radius:8px;font:inherit}button{cursor:pointer}p{text-align:center}@media(max-width:650px){main{display:block}figure{width:100%}}
+</style><nav><button id="prev" aria-label="Previous family">←</button><select id="family" aria-label="Family"></select><button id="next" aria-label="Next family">→</button></nav>
+<main><figure><figcaption>Previous portrait</figcaption><img id="before" alt="Prior version"></figure>
+<figure><figcaption>Consistent scale</figcaption><img id="after" alt="Revised version"></figure></main>
+<p id="note"></p><p><a href="index.html">View the revised carousel</a></p><script>const names=['The gathering','Pradeep','Anju','Reena','Nazeera','Jose','Alan','Manu','Vivek & Neethu','Arun','Nikhil','Faisal','Leela Teacher','Bindu','Rajan'];
+const ids=['Knitter families','Pravasi 03','Pravasi 02','Pravasi 01','Pravasi 04','Pravasi 05','Kerala 02','Series 04','General 22','General 04','General 05','General 06','Kerala 01','Mind Toolkit 01','Series 01'];
+
+const el=id=>document.getElementById(id);
+for(let j=2;j<names.length;j++) el('family').add(new Option(names[j],j));
+let i=2;
+function show(j){
+ i=j>14?2:j<2?14:j;
+ el('family').value=i;
+ const path=(i<10?'01-post/':'02-more/')+'F'+String(i).padStart(2,'0')+'.png';
+ el('before').src='../family-reach/'+path;
+ el('after').src=path;
+ el('note').textContent=ids[i]+(i>=9?' · The episode used simplified figures. These faces are interpretations.':' · Episode character artwork');
+}
+el('family').onchange=e=>show(+e.target.value);
+el('prev').onclick=()=>show(i-1);
+el('next').onclick=()=>show(i+1);
+document.onkeydown=e=>{if(e.target.tagName!=='SELECT'&&['ArrowLeft','ArrowRight'].includes(e.key))show(i+(e.key==='ArrowRight'?1:-1))};
+show(2);
+</script></html>

@@ -8,9 +8,9 @@ styles=read(here/'seating.js')
 furniture=styles[:styles.index('const sofaArt=')]
 rig=read(here/'rope.js')
 legs=between(rig,' const lower=child',' const armPose=')
-art=proof+"const variant='dusk';\n"+furniture+"\n"+read(here/('family-reach.js' if '--reach' in sys.argv else 'family-originals.js' if '--originals' in sys.argv else 'family-photos.js')).replace('/*LEGS*/',legs)+'\n})();'
+art=proof+"const variant='dusk';\n"+furniture+"\n"+read(here/('family-scale.js' if '--scale' in sys.argv else 'family-reach.js' if '--reach' in sys.argv else 'family-originals.js' if '--originals' in sys.argv else 'family-photos.js')).replace('/*LEGS*/',legs)+'\n})();'
 html+='<script>'+art+'</script>'
-dest=here/('family-reach' if '--reach' in sys.argv else 'family-originals' if '--originals' in sys.argv else 'family-album')
+dest=here/('family-scale' if '--scale' in sys.argv else 'family-reach' if '--reach' in sys.argv else 'family-originals' if '--originals' in sys.argv else 'family-album')
 chrome=Path(os.environ['ProgramFiles'])/'Google/Chrome/Application/chrome.exe'
 with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as folder:
     page=Path(folder)/'family.html'
