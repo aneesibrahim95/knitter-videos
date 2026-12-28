@@ -46,6 +46,8 @@
 
 ## Done
 
+- 28 Dec 2026 · Pradeep only, three seating and palette proofs in seating-proofs. Same approved local carousel, zero credits. No selection yet.
+
 - 28 Dec 2026 · Pradeep v3 continues both tails of the original Knitter knot to the edges. Approved local carousel proof only, zero credits.
 
 - 28 Dec 2026 · Pradeep proof v2 adjusts adult proportions only, with Aadi’s reach realigned. Same approved local carousel, zero credits. Other families unchanged.
