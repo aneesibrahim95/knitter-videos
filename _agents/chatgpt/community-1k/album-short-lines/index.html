@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Knitter • Where are they now?</title>
+<style>
+*{box-sizing:border-box}body{background:#112a2a;color:#fff3d6;margin:0;font:16px system-ui}main{max-width:min(94vw,76vh,850px);margin:2vh auto}header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:8px}header{margin-bottom:12px}b{font-family:Georgia,serif;font-size:24px}#view{aspect-ratio:1;background:#203535}img{display:block;width:100%;touch-action:pan-y pinch-zoom;user-select:none}nav{margin-top:12px}button,select,a{font:inherit;background:#254043;color:inherit;border:1px solid #52716d;border-radius:10px;padding:9px 14px;cursor:pointer;text-decoration:none}button:hover,a:hover{background:#34615a}select{max-width:65%}footer,p{color:#d4d9cb;font-size:14px;margin:10px auto}button:disabled{opacity:.4}summary{cursor:pointer;color:#ffd892}details{font-size:14px;line-height:1.5;padding-bottom:20px}
+</style><main><header><b>Knitter</b><span id="part"></span><span id="count"></span></header>
+<div id="view"><img id="slide" draggable="false"></div>
+<nav><button id="prev" aria-label="Previous">←</button><select aria-label="Go to portrait" id="pick"></select><button id="next" aria-label="Next">→</button></nav>
+<footer><span id="episode"></span><a id="link">Open PNG</a></footer>
+<details><summary>Who’s at the gathering?</summary>
+<p>Only long-form episodes are represented. The gold lines revisit the endings or imagine a hopeful next chapter.</p><p>From left to right in each group</p>
+<p><strong>Near the veranda</strong> · a groom from General 01, Arun, Leela Teacher, Rajan, Bindu, Nikhil, Asha reading and Faisal.</p>
+<p><strong>Middle</strong> · Lissy, Jose and Alan from Kerala 02, Vivek, Jose from Pravasi 05, Meera and Manu from Series 04, Saji and Reena.</p>
+<p><strong>Front</strong> · Nazeera, Vinod’s mother, Vinod, Anju, Malu, Aadi, Divya, Pradeep and Muthashi.</p>
+<p>The older videos used silhouettes or line drawings. Their faces and costume details here are new interpretations. The original family art informed the other portraits. General 01 and the Kerala special have guests on the cover only.</p>
+</details></main>
+<script>
+const names=['The gathering','Pradeep','Anju','Reena','Nazeera','Jose','Alan','Manu','Vivek & Neethu','Arun','Nikhil','Faisal','Leela Teacher','Bindu','Rajan'];
+const ids=['Knitter families','Pravasi 03','Pravasi 02','Pravasi 01','Pravasi 04','Pravasi 05','Kerala 02','Series 04','General 22','General 04','General 05','General 06','Kerala 01','Mind Toolkit 01','Series 01'];
+const by=id=>document.getElementById(id);
+let i=0,x;
+names.forEach((n,j)=>by('pick').add(new Option((j+1)+' · '+n,j)));
+function go(j){
+ i=Math.min(14,Math.max(0,j));const file=(i<10?'01-post/':'02-more/')+(i?'F'+String(i).padStart(2,'0'):'00')+'.png';
+ by('slide').src=by('link').href=file;by('slide').alt=names[i];by('prev').disabled=!i;by('next').disabled=i===14;
+ by('pick').value=i;by('part').textContent=i<10?'First post':'More portraits';by('count').textContent=(i+1)+' / 15';by('episode').textContent=ids[i];}
+by('prev').onclick=()=>go(i-1);by('next').onclick=()=>go(i+1);by('pick').onchange=e=>go(+e.target.value);
+document.onkeydown=e=>{if(e.target.id!=='pick'&&['ArrowLeft','ArrowRight'].includes(e.key))go(i+(e.key==='ArrowLeft'?-1:1))};
+by('slide').onpointerdown=e=>{x=e.clientX;e.target.setPointerCapture(e.pointerId)};
+by('slide').onpointerup=e=>{if(Math.abs(e.clientX-x)>33)go(i+(e.clientX<x?1:-1))};
+go(0);
+</script></html>

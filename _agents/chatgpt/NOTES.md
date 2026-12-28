@@ -46,6 +46,8 @@
 
 ## Done
 
+- 28 Dec 2026 · Shortened all 14 family updates to one sentence using Anees’s Aadi line. Same approved local carousel, zero credits. Viewer in community-1k/album-short-lines.
+
 - 28 Dec 2026 · Revised 1K gathering and 14 portraits with hopeful long-form updates. Same approved local carousel, zero credits, unpublished. Viewer in community-1k/album-rope.
 
 - 27 Dec 2026 · Anees approved one lightweight page at a time for this task ("Yes, render this carousel locally"). Unlabelled reunion plus 19 labelled portraits, 0 credits, unpublished. Older silhouette faces are interpretations. Only code and local viewer source in Git.

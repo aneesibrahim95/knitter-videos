@@ -44,11 +44,11 @@ with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as folder:
     for arg in sys.argv[1:]:
         if arg.startswith('--'):continue
         if arg.startswith('check'):
-            files=sorted((here/'album-rope'/('01-post' if arg=='check1' else '02-more')).glob('*.png'))
+            files=sorted((here/'album-short-lines'/('01-post' if arg=='check1' else '02-more')).glob('*.png'))
             assert len(files)==(10 if arg=='check1' else 5)
             page.write_text('<style>body{margin:0;display:grid;grid-template-columns:repeat(3,1fr)}img{width:100%}</style>'+''.join('<img src="'+f.as_uri()+'">' for f in files))
         size=1800 if final else 750
-        dest=here/'album-rope'/('01-post' if arg=='00' or int(arg[1:])<=9 else '02-more') if final else here/'album-rope'
+        dest=here/'album-short-lines'/('01-post' if arg=='00' or int(arg[1:])<=9 else '02-more') if final else here/'album-short-lines'
         dest.mkdir(exist_ok=True,parents=True)
         out=dest/((arg+'.png') if final else 'review-'+arg+'.png')
         cmd=[str(chrome),'--headless','--disable-gpu','--no-first-run','--disable-background-networking','--user-data-dir='+folder+'/profile','--hide-scrollbars','--force-device-scale-factor=1',('--window-size=1050,1400' if arg.startswith('check') else f'--window-size={size},{size}'),'--virtual-time-budget=1500','--screenshot='+str(out),page.as_uri()+'#'+arg]

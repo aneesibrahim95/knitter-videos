@@ -82,7 +82,7 @@ function groupPhoto(n){
  R(0,back.length?889:913,1080,back.length?191:167,'#1c3e3c')+R(0,back.length?888:912,1080,3,'#e49a5b')+
  (back.length?label(76,921,21,'പിന്നിൽ')+label(76,961,21,'മുന്നിൽ')+back.map((i,j)=>label(bx[j],921,28,people[list[i]].name)).join(''):'')+
  front.map((i,j)=>label(fx[j],back.length?961:962,back.length?29:35,people[list[i]].name)).join('')+
- now[n-1].map((line,i)=>title(540,(back.length?1011:1007)+i*(back.length?42:46),back.length?30:34,'#ffcf8b',line)).join('');
+ title(540,1034,36,'#ffcf8b',now[n-1]);
 }
 function cake(){
  return E(0,5,64,9,'#9d4b37',attrs(.32))+L('M-48 0L-41 -62M48 0L41 -62','#60342c',10)+R(-70,-68,140,14,'#834831',6)+E(0,-69,71,11,'#c6804c')+
