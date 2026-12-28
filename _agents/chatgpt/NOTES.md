@@ -46,6 +46,8 @@
 
 ## Done
 
+- 28 Dec 2026 · Pradeep family proof only, using Pravasi 03 faces. Same approved local carousel, zero credits. Waiting for review before the other portraits.
+
 - 28 Dec 2026 · Shortened all 14 family updates to one sentence using Anees’s Aadi line. Same approved local carousel, zero credits. Viewer in community-1k/album-short-lines.
 
 - 28 Dec 2026 · Revised 1K gathering and 14 portraits with hopeful long-form updates. Same approved local carousel, zero credits, unpublished. Viewer in community-1k/album-rope.

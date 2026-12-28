@@ -1,0 +1,16 @@
+"""One-family proof. Reuse the album's episode imports and lightweight exporter."""
+from pathlib import Path
+import sys
+here=Path(__file__).resolve().parent
+source=(here/'album.py').read_text(encoding='utf8')
+exec(source[:source.index('chrome=')])
+html+= '<script>'+read(here/'pradeep-portrait.js')+'</script>'
+outdir=here/'pradeep-proof'
+outdir.mkdir(exist_ok=True)
+chrome=Path(os.environ['ProgramFiles'])/'Google/Chrome/Application/chrome.exe'
+with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as folder:
+    page=Path(folder)/'proof.html'
+    page.write_text(html,encoding='utf8')
+    size=1800 if '--final' in sys.argv else 900
+    out=outdir/('Pradeep.png' if size==1800 else 'preview.png')
+    subprocess.run([str(chrome),'--headless','--disable-gpu','--no-first-run','--disable-background-networking','--user-data-dir='+folder+'/profile','--hide-scrollbars','--window-size='+str(size)+','+str(size),'--virtual-time-budget=1200','--screenshot='+str(out),page.as_uri()+'#proof'],check=True,timeout=25,creationflags=subprocess.CREATE_NO_WINDOW)
