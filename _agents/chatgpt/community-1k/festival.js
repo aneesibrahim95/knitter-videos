@@ -64,7 +64,7 @@ function festiveTitle(n){
  '<text x="540" y="158" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-weight="bold" font-size="41" fill="#ffce7c">'+line+'</text>';
 }
 function groupPhoto(n){
- const [tip,list]=pages[n-1],N=list.length;
+ const [,list]=pages[n-1],N=list.length;
  const back=N===6?[1,4]:N===5?[1,3]:N===4?[0,2]:[];
  if([1,3].includes(n))back.splice(0,2,2);
  if(n===4)back.splice(0,2,1);
@@ -79,9 +79,10 @@ function groupPhoto(n){
  const peopleBehind=back.map((i,j)=>backPerson(list[i],bx[j],n===13||n===14?344:358,back.length===2?(n===13||n===14?.46:.51):.495,j>=back.length/2,j)).join('');
  return styleDefs(palettes[0])+veranda()+festiveTitle(n)+peopleBehind+settee()+
  front.map((i,j)=>seatOld(list[i],fx[j],back.length?(front.length===4?.413:front.length===2?.467:.478):front.length===2?.568:.527,j>=front.length/2,j)).join('')+
- R(0,928,1080,152,'#1c3e3c')+R(0,927,1080,4,'#e49a5b')+
- (back.length?label(76,983,22,'പിന്നിൽ')+label(76,1040,22,'മുന്നിൽ')+back.map((i,j)=>label(bx[j],983,34,people[list[i]].name)).join(''):'')+
- front.map((i,j)=>label(fx[j],back.length?1040:993,34,people[list[i]].name)).join('')+(back.length?'':title(540,1049,28,'#ffce87',tip));
+ R(0,back.length?889:913,1080,back.length?191:167,'#1c3e3c')+R(0,back.length?888:912,1080,3,'#e49a5b')+
+ (back.length?label(76,921,21,'പിന്നിൽ')+label(76,961,21,'മുന്നിൽ')+back.map((i,j)=>label(bx[j],921,28,people[list[i]].name)).join(''):'')+
+ front.map((i,j)=>label(fx[j],back.length?961:962,back.length?29:35,people[list[i]].name)).join('')+
+ now[n-1].map((line,i)=>title(540,(back.length?1011:1007)+i*(back.length?42:46),back.length?30:34,'#ffcf8b',line)).join('');
 }
 function cake(){
  return E(0,5,64,9,'#9d4b37',attrs(.32))+L('M-48 0L-41 -62M48 0L41 -62','#60342c',10)+R(-70,-68,140,14,'#834831',6)+E(0,-69,71,11,'#c6804c')+
@@ -91,6 +92,6 @@ function cake(){
 }
 if(index==='00'){
  let scene=gathering();
- display(scene+lights(-5,110,1090,16,25)+place(550,808,.80,false,cake()));
+ display(scene+place(535,752,1.58,false,cake()));
 }
 if(index.startsWith('F'))display(groupPhoto(+index.slice(1)));
