@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Knitter • Where are they now?</title>
+<style>
+*{box-sizing:border-box}body{background:#141631;color:#fff3d6;margin:0;font:16px system-ui}main{max-width:min(94vw,76vh,850px);margin:2vh auto}header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:8px}header{margin-bottom:12px}b{font-family:Georgia,serif;font-size:24px}#view{aspect-ratio:1;background:#25284b}img{display:block;width:100%;touch-action:pan-y pinch-zoom;user-select:none}nav{margin-top:12px}button,select,a{font:inherit;background:#2a2e51;color:inherit;border:1px solid #64648b;border-radius:10px;padding:9px 14px;cursor:pointer;text-decoration:none}button:hover,a:hover{background:#444675}select{max-width:65%}footer,p{color:#d4d9cb;font-size:14px;margin:10px auto}button:disabled{opacity:.4}summary{cursor:pointer;color:#ffd892}details{font-size:14px;line-height:1.5;padding-bottom:20px}
+#gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}#gallery button{padding:3px;border-radius:6px;font-size:13px;line-height:1.7}#gallery button[aria-current=true]{outline:2px solid #ffc47d}summary{margin-top:16px}#slide{border-radius:5px}footer{margin-bottom:18px}button{cursor:pointer}header{align-items:center}@media(max-width:550px){#gallery{grid-template-columns:repeat(2,1fr)}}
+</style><main><header><b>Knitter</b><span id="part"></span><span id="count"></span></header>
+<div id="view"><img id="slide" draggable="false"></div>
+<nav><button id="prev" aria-label="Previous">←</button><select aria-label="Go to portrait" id="pick"></select><button id="next" aria-label="Next">→</button></nav>
+<footer><span id="episode"></span><a id="watch" target="_blank" rel="noopener">Watch episode</a><a id="link">Open PNG</a></footer>
+<div id="gallery" aria-label="All portraits"></div><details><summary>Who’s at the gathering?</summary>
+<p>Only long-form episodes are represented. The Malayalam captions revisit the endings or imagine a hopeful next chapter.</p><p>From left to right in each group</p>
+<p><strong>Near the veranda</strong> · a groom from General 01, Arun, Leela Teacher, Rajan, Bindu, Nikhil, Asha reading and Faisal.</p>
+<p><strong>Middle</strong> · Lissy, Jose and Alan from Kerala 02, Vivek, Jose from Pravasi 05, Meera and Manu from Series 04, Saji and Reena.</p>
+<p><strong>Front</strong> · Nazeera, Vinod’s mother, Vinod, Anju, Malu, Aadi, Divya, Pradeep and Muthashi.</p>
+<p>The older videos used silhouettes or line drawings. Their faces and costume details here are new interpretations. The original family art informed the other portraits. General 01 and the Kerala special have guests on the cover only.</p>
+</details>
+<details><summary>Episode notes and additional portraits</summary>
+<p>Vivek and Neethu are former partners. Alan in Reena’s portrait is Saji’s son. The other Alan belongs to the Kerala 02 household. Arjun and Divya in Series 02 are a separate couple from the children in Bindu’s and Leela Teacher’s portraits.</p>
+<p>Two unnamed married couples from General 02 appear separately here. The narration identifies them by their doors.</p>
+<div style="display:flex;gap:8px"><a href="optional/F20.png"><img src="optional/F20.png" loading="lazy" alt="">Green door</a><a href="optional/F21.png"><img src="optional/F21.png" loading="lazy" alt="">Red door</a></div></details></main>
+<script>
+const names=["The gathering", "Pradeep, Divya & Aadi", "Anju, Vinod & Malu", "Reena, Saji & Alan", "Nazeera, Shafeeq & Minnu", "Jose, Lissy & Anna", "Jose, Lissy & Alan", "Manu & Meera", "Vivek & Neethu", "Arun, Meera & Amma", "Nikhil, Asha & daughter", "Faisal & Sajna’s family", "Leela Teacher, Anoop & Divya", "Bindu, Suresh, Ammu & Arjun", "Rajan, Leela & children", "Arjun & Divya", "Sneha & Rahul", "Anu & Jithin", "Sreeja, Manoj & Kannan", "Ramya, Anil, Chinnu & Amma"];
+const ids=['Knitter families','Pravasi 03','Pravasi 02','Pravasi 01','Pravasi 04','Pravasi 05','Kerala 02','Series 04','General 22','General 04','General 05','General 06','Kerala 01','Mind Toolkit 01','Series 01','Series 02','Series 03','General 03','Pravasi 06','Pravasi 07'];
+const by=id=>document.getElementById(id);
+let i=0,x;
+const fileFor=j=>(j<10?'01-post/':'02-more/')+(j?'F'+String(j).padStart(2,'0'):'00')+'.png';
+const thumbs=names.map((name,j)=>{
+ const button=document.createElement('button'),pic=document.createElement('img');
+ pic.loading='lazy';pic.src=fileFor(j);pic.alt='';button.append(pic,(j+1)+' · '+name);
+ button.onclick=()=>{go(j);window.scrollTo(0,0)};by('gallery').append(button);return button;
+});
+names.forEach((n,j)=>by('pick').add(new Option((j+1)+' · '+n,j)));
+const videos={15:'NwzYnxO2Vzc',16:'Z4vm8tV7i6k',18:'wIWp7ZwlyCI',19:'JFhQ-jFR3Ec'};
+function go(j){
+ i=Math.min(names.length-1,Math.max(0,j));const file=fileFor(i);thumbs.forEach((b,k)=>b.setAttribute('aria-current',k===i));
+ by('slide').src=by('link').href=file;by('slide').alt=names[i];by('prev').disabled=!i;by('next').disabled=i===names.length-1;
+ by('watch').hidden=!videos[i];by('watch').href=videos[i]?'https://www.youtube.com/watch?v='+videos[i]:'';by('pick').value=i;by('part').textContent=i===0?'Gathering':'Family portraits';by('count').textContent=(i+1)+' / '+names.length;by('episode').textContent=ids[i];}
+by('prev').onclick=()=>go(i-1);by('next').onclick=()=>go(i+1);by('pick').onchange=e=>go(+e.target.value);
+document.onkeydown=e=>{if(e.target.id!=='pick'&&['ArrowLeft','ArrowRight'].includes(e.key))go(i+(e.key==='ArrowLeft'?-1:1))};
+by('slide').onpointerdown=e=>{x=e.clientX;e.target.setPointerCapture(e.pointerId)};
+by('slide').onpointerup=e=>{if(Math.abs(e.clientX-x)>33)go(i+(e.clientX<x?1:-1))};
+go(Number(location.hash.slice(1))||0);
+</script></html>
