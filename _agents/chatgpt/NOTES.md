@@ -198,3 +198,4 @@
 - 23 Dec 2026 — Anees authorised 35 native Shorts and Reels. Both accounts and 35 file pairs checked. See SHORTS_SCHEDULE.md for status and the s01_missing_line visibility exception.
 - 30 Dec 2026 · 1K family-channel gallery. Kept the original 15 PNGs, added five named households and two optional General 02 portraits. Same exception "Yes, render this carousel locally", one page at a time, zero credits, unpublished.
 - 30 Dec 2026 · 1K gathering at 5 pm. Three cover designs with original v7 emblem, A in family-red preview. Same "Yes, render this carousel locally" exception. Zero credits, unpublished.
+- 30 Dec 2026 · Trimmed 1K carousel to F01–08 and F18–19 with new 5 pm gathering, no extras. Same "Yes, render this carousel locally" approval, zero credits, unpublished.
