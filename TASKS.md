@@ -13,7 +13,7 @@ Anees can ask any agent for any episode. Add a row before you start.
 
 | # | Task | Owner | Status | Files / folders allowed | Assigned | Updated | Notes |
 |---|------|-------|--------|-------------------------|----------|---------|-------|
-| 12 | One test Short and cover | ChatGPT / Codex | in-progress | scripts/short-{family-photo,free-delivery,first-interview}/plan.csv and chosen Short only | 2026-12-27 | 2026-12-27 | short-family-photo script approved. Revised Knitter-style plan awaiting approval before drawing. No voice or publishing approval. |
+| 12 | Short "അമ്മ എവിടെ?" and cover | Claude (taken over from ChatGPT, Anees 2026-12-30) | in-progress | scripts/short-family-photo, episodes/short-family-photo, videos/short-family-photo | 2026-12-27 | 2026-12-30 | Script from ChatGPT unchanged. Two looks drawn, waiting for Anees to pick. No voice or publishing approval. |
 | 10 | General 22, who needs love more (test video for men) | ChatGPT / Codex | Published publicly with D3B and Malayalam captions | scripts/general-22*, episodes/general-22, videos/general-22 | 2026-12-27 | 2026-12-27 | https://youtu.be/UgCM7edRcz8 |
 | 11 | Series 05, when an apology turns into reassurance | ChatGPT | proposed | scripts/series-05_apology, episodes/series-05, videos/series-05 | 2026-12-27 | 2026-12-27 | Awaiting topic approval |
 | 3 | Read AGENTS.md; write 3 task proposals for the Series set in NOTES.md; commit and push only `_agents/chatgpt/` | ChatGPT | assigned | _agents/chatgpt/ | 2026-12-20 | 2026-12-20 | Smoke test. Use local Codex on this folder, not Codex cloud |

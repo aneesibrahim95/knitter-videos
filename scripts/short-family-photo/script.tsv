@@ -1,0 +1,9 @@
+id	who	tone	stress	pause	cue	text
+a_01	മകൾ (ചിന്ത)	quietly+curious	ഇതിലും	0.65	Under her breath. Let the surprise fall on the first word.	ഇതിലും അമ്മയില്ല.
+a_02	N	warm	-	0.55	Tell a friend what you were looking through.	ഇന്ന് രാവിലെ പഴയ ആൽബത്തിലെ ഓണഫോട്ടോകളൊക്കെ നോക്കുകയായിരുന്നു ഞാൻ.
+a_03	N	amused	-	0.9	Let a little laugh creep in at the missing teeth.	മുന്നിലെ രണ്ട് പല്ലും പോയിട്ടും എന്റെ ചിരി കണ്ടോ?
+a_04	N	thoughtful	ആരെ	0.85	Drop the volume as the memory comes back.	ഞാൻ ആരെ നോക്കിയാ ചിരിച്ചതെന്ന് അപ്പോഴാ ഓർത്തത്.
+a_05	N	playful	-	0.8	Let the familiar joke land without imitating Amma.	ഫോട്ടോ എടുക്കുമ്പോൾ അമ്മ ക്യാമറയ്ക്ക് പിന്നിൽ നിന്ന് കൊഞ്ഞനം കാട്ടും.
+a_06	N	warm	-	0.55	Bring us back to today in one breath.	ഇന്ന് ഞങ്ങൾ പൂക്കളത്തിന് മുന്നിൽ നിന്നപ്പോഴും അമ്മ പതിവുപോലെ ഫോൺ ചോദിച്ചു.
+a_07	മകൾ	gently	-	0.45	Call just loud enough for Amma to hear.	ഇങ്ങോട്ട് വാ, എന്റെ അടുത്ത് നിൽക്ക്.
+a_08	മകൾ	warm+playful	ഇത്തവണ	2.5	Let her in on the surprise. Leave the last beat to the family.	അമ്മേ ഇത്തവണ ടൈമർ വെച്ചിട്ടുണ്ട്.

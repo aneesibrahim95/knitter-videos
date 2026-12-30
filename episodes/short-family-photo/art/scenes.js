@@ -1,38 +1,33 @@
-const SHOTS=[], TAIL=2.5;
-function albumBoard(ink,now){
- const {black,dark,white,gold,red,leaf,rose,repeat,g,p,e,line,lift,hatch,defs,bloom,person}=albumArt(ink);
- const paper=ink?'#fff6dc':'#fff1c9';
- const rect=(x,y,w,h,c)=>p(`M${x} ${y}h${w}v${h}h-${w}Z`,c);
- function frond(x,y,s,r){
-  return g(x,y,s,r,repeat(15,i=>{
-   const j=i*20, h=120*Math.sin(.3+i*.19);
-   return p(`M${j} 0q15 -${h*.8} 69 -${h}l-47 ${h}Z`,leaf)+p(`M${j} 0q38 28 55 ${h}l-36 -${h}Z`,dark);
-  })+line('M0 0H340',dark,7));
- }
- const bg=rect(0,0,1080,1920,ink?white:'#f4c966')+e(670,548,193,193,ink?red:'#ffebae')+
- frond(70,540,1.2,-28)+frond(1020,560,1.3,211)+
- p('M40 645 Q188 521 338 630Q494 522 679 612Q850 528 1044 615V1260H40Z',leaf)+
- hatch('M50 656Q540 525 1020 676V980H50Z')+
- lift(p('M56 302H1030V399H56Z',dark)+repeat(14,i=>p(`M${60+i*70} 389l38 69 34 -69Z`,i%2?gold:white)))+
- repeat(2,i=>g(i?963:110,393,1,0,rect(-47,0,94,888,dark)+line('M-28 6V865',leaf,10)+repeat(9,j=>bloom(i?-53:53,30+j*49,.9,j%2?gold:rose))));
- const group=now?person(588,610,1.04,'dad',-4,false)+person(321,839,1.42,'mom',-9)+person(681,921,1.41,'daughter',8):
- person(377,697,1.43,'dad',-8,false)+person(650,947,1.33,'kid',10);
- const petals=repeat(3,j=>repeat(19,i=>bloom(89+i*51,1200+j*36+25*Math.sin(i*.31),1.05,[gold,red,white][j],8)));
- const photo=`<g clip-path="url(#photo)">${bg+group+petals}</g>`;
- const copy=now?['അമ്മേ ഇത്തവണ','ടൈമർ വെച്ചിട്ടുണ്ട്.']:['ഇതിലും അമ്മയില്ല.'];
- const caption=copy.map((t,i)=>`<text x="501" y="${(now?1334:1376)+i*82}" text-anchor="middle" font-family="KnitterML" font-weight="900" font-size="64" fill="${black}">${t}</text>`).join('');
- const mount=rect(0,0,1080,1920,ink?dark:'#124541')+repeat(34,i=>line(`M0 ${i*58}h1080`,ink?leaf:'#1b5148',2))+
- g(2,100,1,-4,rect(-22,36,1040,1620,ink?'#99b0bc':'#be8547'))+
- lift(rect(29,239,1022,1299,paper)+photo+caption+line('M83 1262H996',gold,3))+
- repeat(2,i=>g(i?876:157,i?301:312,1,i?32:-31,rect(-124,-27,248,54,ink?red:'#e5a944')+repeat(7,j=>line(`M${-117+j*35} -24l21 48`,ink?white:'#ffd47a',4))));
- return defs+mount+frond(-40,1770,1.4,-28)+frond(1110,1730,1.55,197)+
- repeat(6,i=>lift(bloom(160+i*158,1698+70*Math.cos(i),2.22,i%2?white:gold,12)))+
- repeat(8,i=>bloom(50+i*143,28+68*Math.sin(i),1.75,i%2?gold:rose))+
- '<rect width="1080" height="1920" opacity=".13" filter="url(#grain)" style="mix-blend-mode:multiply"/>';
-}
-const BOARDS={A_album:()=>albumBoard(false,false),A_timer:()=>albumBoard(false,true),B_album:()=>albumBoard(true,false),B_timer:()=>albumBoard(true,true)};
+const SHOTS = [], TAIL = 2.5;   // filled in after Anees has chosen a look
 
-// Two rows, each with identical story beats across both looks, for approval only.
-BOARDS.comparison=()=>['A_album','B_album','A_timer','B_timer'].map((key,i)=>
- '<g transform="translate('+((i%2)*540)+' '+(Math.floor(i/2)*960)+') scale(.5)">'+
- BOARDS[key]().replace(/(id="|url\(#)(lift|photo|hatch|grain)/g,'$1'+key+'_$2')+'</g>').join('');
+const phoneBack = (k = 1) => at(0, 0, k, r(-34, -76, 68, 140, INK, 14) + r(-28, -70, 56, 128, '#3f7fd0', 10) + o(-12, -52, 9, INK) + o(-12, -28, 9, INK));
+const strip = (lines, y = 1330) => { const h = 74 + lines.length * 76; return g(`rotate(-1.2 495 ${y})`, r(66, y - 74 + 10, 858, h, 'rgba(50,16,46,.3)', 12) + r(66, y - 74, 858, h, '#fffdf6', 12) + margin(lines, y + 8)); };
+/** Today's yard: she and Achan behind the flower carpet. */
+const today = s => yard({ now: 1, ground: 800 }) + s;
+
+const BOARDS = {
+  // A: the camera starts inside the album. Each print's white margin carries the words; in the yard they sit on a slip of the same paper.
+  A1_album: () => page() + print(330, 60, 640, 500, yard({ ground: 1010 }) + pookkalam(560, 1300, 430, .38), { a: 4, dy: 700, margin: 110 }) +
+    print(524, 740, 836, 1000, oldPhoto(), { a: -2, dx: 20, dy: 416, k: .8, margin: 230 }) + margin(['ഇതിലും അമ്മയില്ല.'], 1392, 68) + print(560, 1880, 640, 460, yard({ now: 1 }) + pookkalam(540, 700, 420, .6), { a: 5, dy: 300, margin: 90 }) +
+    p('1160 1800L1010 1530', NILA.skin, 96) + p('1200 1870L1110 1710', NILA.top[0], 150) + rep(4, i => p(`${1020 + i * 14} ${1500 + i * 34}L${1090 + i * 6} ${1440 + i * 40}`, NILA.sh, 34)) + p('1006 1540L914 1486', NILA.skin, 42) + e(912, 1484, 13, 11, '#f7c9a8'),
+  A2_grin: () => page() + print(520, 700, 960, 1130, oldPhoto(), { a: -2, dx: 372, dy: 610, k: 1.98, margin: 300 }) + margin(['മുന്നിലെ രണ്ട് പല്ലും പോയിട്ടും', 'എന്റെ ചിരി കണ്ടോ?'], 1356) + print(560, 1960, 760, 460, yard({ now: 1 }) + pookkalam(540, 700, 420, .6), { a: 4, dy: 300, margin: 90 }),
+  A3_behind_camera: () => r(0, 0, 1080, 1920, grad('#ffcf73', '#f0935a')) + glow(540, 700, 760, '#fff3c0', .8) + palm(90, 440, 2.0, '#8f8a35', -5) + palm(1000, 500, 1.7, '#7c8f3c', 6) + p('-20 1040Q300 960 560 1000T1100 980V1920H-20Z', '#c9a04a') + r(-20, 1100, 1120, 860, grad('#eab56a', '#b9683f')) +
+    fig(500, 700, 1.12, AMMA, 'happy', { l: [[-190, 210], [-128, 34], -70, 'open'], q: [[176, 260], [96, 300], 200, 'fist'], mouth: sillyFace(AMMA), tilt: -9, front: at(66, 296, 1, r(-86, -58, 172, 112, INK, 18) + r(-86, -30, 172, 14, '#c9ccd8') + o(0, 6, 43, '#c9ccd8') + o(0, 6, 32, '#2c2350') + o(-10, -6, 10, '#8fd6ee') + r(38, -76, 40, 24, INK, 6) + r(-70, -50, 34, 16, '#ffd23c', 4)) }) +
+    pookkalam(480, 1800, 520, .24) + at(850, 1400, 1.5, p('-112 420Q-130 130 -40 104H40Q130 130 112 420Z', '#1fa37c') + p('-112 420Q-130 130 -40 104Q-84 240 -70 420Z', '#12705f') + r(-26, 70, 52, 50, NILA.sh, 14) + o(0, 0, 92, NILA.hair) + p('-96 -30Q-172 -30 -156 74M96 -30Q172 -30 156 74', NILA.hair, 46) + o(-98, -34, 19, '#fff8ea') + o(98, -34, 19, '#fff8ea') + p('0 -88V70', '#d98f5f', 6)) + strip(['അമ്മ ക്യാമറയ്ക്ക് പിന്നിൽ നിന്ന്', 'കൊഞ്ഞനം കാട്ടും.'], 330),
+  A4_today: () => today(pookkalam(560, 1690, 430, .3) + fig(860, 590, 1, ACHAN_NOW, 'happy', { lookX: -.8, l: [[-140, 240], [-116, 366], 85], q: [[140, 236], [120, 366], 95] }) + fig(620, 640, .98, NILA, 'happy', { lookX: -1, l: [[-176, 250], [-190, 200], 190, 'fist'], q: [[136, 246], [104, 366], 95] }) + at(432, 806, .95, rot(-8, 0, 0, phoneBack())) + rep(3, i => p(`${470} ${816 + i * 17}h-22`, NILA.skin, 15)) +
+    fig(190, 670, 1, AMMA_NOW, 'happy', { lookX: 1, l: [[-140, 246], [-112, 370], 85], q: [[140, 226], [168, 190], -20, 'open'] })) + strip(['അമ്മ പതിവുപോലെ', 'ഫോൺ ചോദിച്ചു.'], 290),
+  A5_timer: () => today(pookkalam(400, 1690, 400, .26) + fig(230, 590, 1, ACHAN_NOW, 'happy', { lookX: .9, l: [[-140, 240], [-116, 366], 85], q: [[140, 236], [120, 366], 95] }) + fig(480, 650, 1, NILA, 'laugh', { l: [[-140, 230], [-104, 360], 85], tilt: 5 }) + p('572 786L760 812', NILA.skin, 40) + p('570 784L680 800', NILA.top[0], 58) + fig(740, 680, 1, AMMA_NOW, 'shock', { l: [[-128, 250], [-60, 316], 20], q: [[142, 246], [112, 370], 95], lookX: .3, lookY: .8, lip: .5 }) + at(846, 822, .9, hand(0, 0, 80, 'rest', NILA.skin, NILA.sh))) +
+    r(560, 1590, 420, 34, '#a85a42', 10) + p('610 1620L580 1930M930 1620L960 1930', '#7a3b34', 30) + at(770, 1428, 1, r(-104, -170, 208, 336, INK, 28) + r(-92, -156, 184, 308, grad('#8edbe8', '#f3cf96'), 18) + p('-60 150V60Q-60 20 -30 20Q0 20 0 60V150Z', '#1fa37c') + o(-30, -2, 26, NILA.skin) + p('0 150V70Q0 30 32 30Q62 30 62 70V150Z', '#d23a55') + o(32, 8, 25, AMMA.skin) + text(0, -34, '3', 130, '#fffdf6', { stroke: INK, sw: 14 })) + strip(['അമ്മേ ഇത്തവണ', 'ടൈമർ വെച്ചിട്ടുണ്ട്.'], 290),
+  A6_together: () => page() + print(330, 130, 600, 460, oldPhoto(), { a: -5, dx: 30, dy: 420, k: .6, margin: 90 }) + print(520, 960, 880, 1060, together(), { a: 2, dx: 60, dy: 430, k: .92, margin: 170 }) + print(300, 1940, 640, 460, yard({ now: 1 }) + pookkalam(540, 700, 420, .6), { a: -4, dy: 300, margin: 90 }),
+  // B: the camera starts on the veranda with today's yard already in the picture, and ends inside the phone.
+  B1_veranda: () => today(fig(210, 440, .75, ACHAN_NOW, 'happy', { lookX: .8, l: [[-140, 240], [-116, 366], 85], q: [[140, 236], [120, 366], 95] })) + pookkalam(330, 1190, 330, .24) + r(0, 1290, 1080, 640, grad('#a8483f', '#5f2440')) + r(0, 1276, 1080, 26, '#d9705a') + r(960, 0, 110, 1300, '#1f7f78') + r(940, 1230, 150, 70, INK, 6) +
+    at(690, 930, 1.3, fig(0, 0, 1, NILA, 'soft', { half: 1, lookX: -.6, lookY: 1, tilt: -6, l: [[-170, 250], [-150, 370], 60], q: [[170, 250], [130, 372], 120] })) + g('translate(600 1470) rotate(-3)', r(-440, -120, 880, 560, INK, 18) + r(-424, -134, 420, 556, '#fff3d2', 8) + r(4, -134, 420, 556, '#fff3d2', 8)) + print(396, 1560, 330, 330, oldPhoto(), { a: -4, dx: 60, dy: 440, k: .34, margin: 60 }) + print(808, 1540, 330, 330, oldPhoto(), { a: 1, dx: 372, dy: 620, k: .66, margin: 60 }) +
+    K.bubble(690, 600, ['ഇതിലും', 'അമ്മയില്ല.'], { size: 60 }) + o(700, 726, 15, '#fffdf2') + o(694, 762, 9, '#fffdf2'),
+  B5_in_the_phone: () => yard({ now: 1, ground: 1250 }) + pookkalam(500, 1840, 620, .2) + fig(230, 720, 1.5, ACHAN_NOW, 'happy', { lookX: .8, l: [[-140, 240], [-116, 366], 85], q: [[140, 236], [120, 366], 95] }) + fig(560, 850, 1.55, NILA, 'laugh', { l: [[-140, 230], [-104, 360], 85], tilt: 6 }) + p('700 1062L950 1090', NILA.skin, 60) + p('700 1060L850 1080', NILA.top[0], 88) + fig(880, 830, 1.5, AMMA_NOW, 'shock', { l: [[-128, 250], [-60, 316], 20], q: [[142, 246], [112, 370], 95], tilt: -7, lookX: -.4, lip: .5 }) + at(1016, 1068, 1.4, hand(0, 0, 80, 'rest', NILA.skin, NILA.sh)) +
+    [[60, 170, 1, 1], [1020, 170, -1, 1], [1020, 1750, -1, -1], [60, 1750, 1, -1]].map(([x, y, i, j]) => g(`translate(${x} ${y}) scale(${i} ${j})`, p('0 110V0H110', '#fffdf6', 12))).join('') + op(.92, o(810, 330, 92, INK)) + p('810 250A80 80 0 1 1 730 330', '#ffd23c', 14) + text(810, 372, '3', 118, '#fffdf6') + K.bubble(390, 360, ['അമ്മേ ഇത്തവണ', 'ടൈമർ വെച്ചിട്ടുണ്ട്.'], { size: 50, tail: 1 }),
+};
+/** The last photo: Amma pulls the old face, and no shadow of a photographer lies on the ground. */
+function together() {
+  return yard({ now: 1, ground: 900 }) + pookkalam(540, 1540, 430, .3) + fig(290, 560, .92, ACHAN_NOW, 'laugh', { l: [[-140, 240], [-116, 366], 85], q: [[140, 236], [120, 366], 95], tilt: 5 }) + fig(530, 600, .92, NILA, 'laugh', { l: [[-140, 230], [-70, 310], 30], q: [[130, 240], [40, 300], 200], tilt: 9 }) +
+    fig(770, 620, .92, AMMA_NOW, 'happy', { l: [[-168, 200], [-96, 20], -70, 'open'], q: [[168, 200], [96, 20], 250, 'open'], mouth: sillyFace(AMMA), tilt: 7 });
+}
