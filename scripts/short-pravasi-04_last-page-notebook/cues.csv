@@ -1,0 +1,8 @@
+﻿id,chapter,who,tone,stress,cue,pause_after_s,display,spoken,take,cost_credits,approval,start_s,end_s,heard_by
+h_01,h,നസീറ,softly,,Start directly on fingers opening the worn blue notebook on the shelf.,0.75,ആ നോട്ടുബുക്കിന്റെ അവസാനത്തെ പേജിൽ ഉമ്മ ഇങ്ങനെ എഴുതിയിരുന്നു.,ആ നോട്ടുബുക്കിന്റെ അവസാനത്തെ പേജിൽ ഉമ്മ ഇങ്ങനെ എഴുതിയിരുന്നു.,,,,,,
+h_02a,h,ഉമ്മ,"tired, softly",,Read softly as handwritten ink appears on the page. Hold the silence.,0.85,"മിന്നുവിന്റെ മരുന്ന്, മുന്നൂറ് രൂപ.","മിന്നുവിന്റെ മരുന്ന്, മുന്നൂറ് രൂപ.",,,,,,
+h_02b,h,ഉമ്മ,"tired, softly",അടുത്ത,Read softly as handwritten ink appears on the page. Hold the silence.,0.95,എന്റെ പ്രഷറിന്റെ മരുന്ന് അടുത്ത മാസം വാങ്ങാം.,എന്റെ പ്രഷറിന്റെ മരുന്ന് അടുത്ത മാസം വാങ്ങാം.,,,,,,
+t_01,t,നസീറ,regretful,,Backwards turn: show the snapped chappal held by a safety pin.,0.6,എല്ലാ മാസവും ഇക്ക മസ്കറ്റിൽ നിന്ന് ഇരുപത്തയ്യായിരം രൂപ അയക്കുന്നുണ്ട്.,എല്ലാ മാസവും ഇക്ക മസ്കറ്റിൽ നിന്ന് ഇരുപത്തയ്യായിരം രൂപ അയക്കുന്നുണ്ട്.,,,,,,
+t_02,t,നസീറ,"hurt, quietly",,Quick memory of asking for ₹300 and feeling watched.,0.65,"പക്ഷേ എന്റെ ചെരുപ്പിന്റെ വാറ് പൊട്ടിയപ്പോൾ പോലും, ഞാൻ ഒരു സേഫ്റ്റി പിൻ കുത്തിയാണ് വീട്ടിലേക്ക് നടന്നത്.","പക്ഷേ എന്റെ ചെരുപ്പിന്റെ വാറ് പൊട്ടിയപ്പോൾ പോലും, ഞാൻ ഒരു സേഫ്റ്റി പിൻ കുത്തിയാണ് വീട്ടിലേക്ക് നടന്നത്.",,,,,,
+t_03,t,നസീറ,"sad, softly",,Realization landing cleanly.,0.75,"എന്നെ സംശയിക്കാനല്ല, അവനോട് ചോദിക്കാൻ മടിയുള്ളതുകൊണ്ടാണ് ഉമ്മ ആ കണക്കൊക്കെ എഴുതിവെച്ചത്.","എന്നെ സംശയിക്കാനല്ല, അവനോട് ചോദിക്കാൻ മടിയുള്ളതുകൊണ്ടാണ് ഉമ്മ ആ കണക്കൊക്കെ എഴുതിവെച്ചത്.",,,,,,
+e_01,e,Narration,quietly,,Open question pulling straight to the full story of the three-way split & new chappal.,1.0,പൈസ അയച്ചിട്ടും മൂന്നുപേരും എന്തുകൊണ്ടാ മിണ്ടാതെയിരുന്നത്?,പൈസ അയച്ചിട്ടും മൂന്നുപേരും എന്തുകൊണ്ടാ മിണ്ടാതെയിരുന്നത്?,,,,,,

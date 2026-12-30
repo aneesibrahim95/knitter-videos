@@ -1,0 +1,7 @@
+id	who	tone	stress	pause	cue	text	spoken
+h_01	നസീറ	softly	-	0.75	Start directly on fingers opening the worn blue notebook on the shelf.	ആ നോട്ടുബുക്കിന്റെ അവസാനത്തെ പേജിൽ ഉമ്മ ഇങ്ങനെ എഴുതിയിരുന്നു.	
+h_02	ഉമ്മ	tired+softly	-/അടുത്ത	0.95	Read softly as handwritten ink appears on the page. Hold the silence.	മിന്നുവിന്റെ മരുന്ന്, മുന്നൂറ് രൂപ. എന്റെ പ്രഷറിന്റെ മരുന്ന് അടുത്ത മാസം വാങ്ങാം.	
+t_01	നസീറ	regretful	-	0.6	Backwards turn: show the snapped chappal held by a safety pin.	എല്ലാ മാസവും ഇക്ക മസ്കറ്റിൽ നിന്ന് ഇരുപത്തയ്യായിരം രൂപ അയക്കുന്നുണ്ട്.	
+t_02	നസീറ	hurt+quietly	-	0.65	Quick memory of asking for ₹300 and feeling watched.	പക്ഷേ എന്റെ ചെരുപ്പിന്റെ വാറ് പൊട്ടിയപ്പോൾ പോലും, ഞാൻ ഒരു സേഫ്റ്റി പിൻ കുത്തിയാണ് വീട്ടിലേക്ക് നടന്നത്.	
+t_03	നസീറ	sad+softly	-	0.75	Realization landing cleanly.	എന്നെ സംശയിക്കാനല്ല, അവനോട് ചോദിക്കാൻ മടിയുള്ളതുകൊണ്ടാണ് ഉമ്മ ആ കണക്കൊക്കെ എഴുതിവെച്ചത്.	
+e_01	N	quietly	-	1.0	Open question pulling straight to the full story of the three-way split & new chappal.	പൈസ അയച്ചിട്ടും മൂന്നുപേരും എന്തുകൊണ്ടാ മിണ്ടാതെയിരുന്നത്?	

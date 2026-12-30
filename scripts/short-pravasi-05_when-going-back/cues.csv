@@ -1,0 +1,10 @@
+﻿id,chapter,who,tone,stress,cue,pause_after_s,display,spoken,take,cost_credits,approval,start_s,end_s,heard_by
+h_01,h,നാട്ടുകാരൻ,casual,,"Start cold on the gate question, smiling too lightly.",0.6,"ജോസേ, ഇനി എന്നാ തിരിച്ചു പോകുന്നത്?","ജോസേ, ഇനി എന്നാ തിരിച്ചു പോകുന്നത്?",,,,,,
+h_02a,h,Narration,quietly,,Quick beat over the dinner table from straight above.,0.7,പ്രവാസം നിർത്തി വന്നിട്ട് രണ്ട് മാസമായി.,പ്രവാസം നിർത്തി വന്നിട്ട് രണ്ട് മാസമായി.,,,,,,
+h_02b,h,Narration,quietly,,Quick beat over the dinner table from straight above.,0.6,നാട്ടുകാർ ചോദിച്ചാൽ അവൻ ചിരിച്ചുതള്ളും.,നാട്ടുകാർ ചോദിച്ചാൽ അവൻ ചിരിച്ചുതള്ളും.,,,,,,
+h_03,h,Narration,softly,,Lower. The plate stops.,0.55,പക്ഷേ ഇന്ന് ചോറുണ്ണുമ്പോൾ അത് ചോദിച്ചത് ഭാര്യ ലിസിയാണ്.,പക്ഷേ ഇന്ന് ചോറുണ്ണുമ്പോൾ അത് ചോദിച്ചത് ഭാര്യ ലിസിയാണ്.,,,,,,
+d_01,d,ലിസി,hesitant,,"Worried, not cruel. Long silence after — plate left half full.",0.95,ജോസേട്ടൻ ഇനി എന്നാ തിരിച്ചു പോകുന്നത്?,ജോസേട്ടൻ ഇനി എന്നാ തിരിച്ചു പോകുന്നത്?,,,,,,
+t_01,t,Narration,sad,,Jose quietly pulls the old Bahrain suitcase down from the almirah.,0.7,ബംഗാളിലെ മുന്നൂറ്റിമുപ്പത് പ്രവാസികളിൽ പകുതിയിലധികം പേർക്കും തിരിച്ചുവന്നപ്പോൾ വീട്ടിൽ വേണ്ടാതായതുപോലെ തോന്നി.,ബംഗാളിലെ മുന്നൂറ്റിമുപ്പത് പ്രവാസികളിൽ പകുതിയിലധികം പേർക്കും തിരിച്ചുവന്നപ്പോൾ വീട്ടിൽ വേണ്ടാതായതുപോലെ തോന്നി.,,,,,,
+t_02a,t,Narration,warmly,,Flip the lens cleanly to Lissy's phone screen showing no SMS on the 5th.,0.7,പക്ഷേ ലിസി ചോദിച്ചത് അവൻ പോവാൻ വേണ്ടിയല്ല.,പക്ഷേ ലിസി ചോദിച്ചത് അവൻ പോവാൻ വേണ്ടിയല്ല.,,,,,,
+t_02b,t,Narration,warmly,,Flip the lens cleanly to Lissy's phone screen showing no SMS on the 5th.,0.75,ആ മാസം അഞ്ചാം തീയതി ബാങ്കിന്റെ മെസ്സേജ് വന്നില്ല.,ആ മാസം അഞ്ചാം തീയതി ബാങ്കിന്റെ മെസ്സേജ് വന്നില്ല.,,,,,,
+e_01,e,Narration,curious,,Open pull to the hidden layoff truth & how Lissy answers the neighbour in the full video.,1.0,പതിനെട്ട് വർഷം കാത്തിരുന്ന അവൾ അങ്ങനെ ചോദിച്ചതെന്തുകൊണ്ടാ?,പതിനെട്ട് വർഷം കാത്തിരുന്ന അവൾ അങ്ങനെ ചോദിച്ചതെന്തുകൊണ്ടാ?,,,,,,

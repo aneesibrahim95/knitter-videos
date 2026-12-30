@@ -1,0 +1,8 @@
+id	who	tone	stress	pause	cue	text	spoken
+h_01	അശോകൻ	tired+quietly	-	0.7	First-person voice over crisp ATM slip printing: BAL ₹40,000.	ഇരുപത്തിമൂന്ന് വർഷം ഷാർജയിൽ നിന്നിട്ടും എന്റെ കയ്യിൽ ബാക്കിയുള്ളത് നാൽപ്പതിനായിരം രൂപയാണ്.	
+h_02	അശോകൻ	softly	-	0.6	Ashokan folds the slip as Babu taps his shoulder at the Vadakara ATM door.	വടകരയിലെ ATM-ൽ ആ സ്ലിപ്പും നോക്കി നിന്നപ്പോഴാണ് ബന്ധുവായ ബാബു പുറകിൽ നിന്ന് വിളിച്ചത്.	വടകരയിലെ എ ടി എമ്മിൽ ആ സ്ലിപ്പും നോക്കി നിന്നപ്പോഴാണ് ബന്ധുവായ ബാബു പുറകിൽ നിന്ന് വിളിച്ചത്.
+d_01	ബാബു	cheerful	അമ്പതിനായിരം/-	0.75	Casual, assuming Gulf = endless cash.	അശോകേട്ടാ, ഒരു അമ്പതിനായിരം കടം തരുമോ? ഗൾഫുകാരന് അതൊക്കെ ഒരു തുകയാണോ?	
+h_03	അശോകൻ	quietly	-	0.7	He slips the receipt into his pocket and smiles thinly.	ഞാൻ സ്ലിപ്പ് പോക്കറ്റിലിട്ട് ഒന്ന് ചിരിച്ചു. നോക്കട്ടെ ബാബൂ.	
+t_01	N	serious	അഞ്ച്	0.75	Clean reveal over the visual bar chart of 23 stacked wall calendars peeling away.	കേരളത്തിൽ തിരിച്ചെത്തിയ പ്രവാസികളിൽ വിചാരിച്ച ലക്ഷ്യം നേടി മടങ്ങിയവർ നൂറിൽ അഞ്ച് പേർ പോലുമില്ല.	
+t_02	അശോകൻ	softly	-	0.65	Back to Ashokan's quiet voice: 1998→2021 calendar nail.	ഓരോ ലീവിനും ഒരു വർഷം കൂടി എന്നാണ് ഞാൻ പറഞ്ഞത്.	
+e_01	അശോകൻ	curious	-	1.0	Open pull directly to Ashokan's 23 calendars & Shobha's choice in the full episode.	എന്റെ ആ പണം മുഴുവൻ എവിടെപ്പോയെന്ന് അറിയാമോ?	

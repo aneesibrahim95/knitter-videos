@@ -1,0 +1,10 @@
+﻿id,chapter,who,tone,stress,cue,pause_after_s,display,spoken,take,cost_credits,approval,start_s,end_s,heard_by
+h_01a,h,അയൽക്കാരി,amused,,Loud enough for the whole lane to hear; chatter suddenly stops as Ramya steps out.,1.1,ഭർത്താവ് ഗൾഫിലല്ലേ രമ്യേ?,ഭർത്താവ് ഗൾഫിലല്ലേ രമ്യേ?,,,,,,
+h_01b,h,അയൽക്കാരി,amused,കാണിക്കാനാ,Loud enough for the whole lane to hear; chatter suddenly stops as Ramya steps out.,0.8,പിന്നെ ആരെ കാണിക്കാനാ ഈ ഒരുക്കം?,പിന്നെ ആരെ കാണിക്കാനാ ഈ ഒരുക്കം?,,,,,,
+h_02a,h,Narration,quietly,,Ramya forces a thin smile and keeps walking down the lane.,0.7,കൂടെ നിന്നവർ ചിരിച്ചു.,കൂടെ നിന്നവർ ചിരിച്ചു.,,,,,,
+h_02b,h,Narration,quietly,,Ramya forces a thin smile and keeps walking down the lane.,0.65,അന്ന് വൈകിട്ട് രമ്യ ആ പുതിയ ചുരിദാർ അലമാരയുടെ ഏറ്റവും അടിയിൽ വെച്ചു.,അന്ന് വൈകിട്ട് രമ്യ ആ പുതിയ ചുരിദാർ അലമാരയുടെ ഏറ്റവും അടിയിൽ വെച്ചു.,,,,,,
+t_01,t,Narration,serious,,Close-up on the folded churidar inside the dark cupboard.,0.65,"നാല് ദിവസം കഴിഞ്ഞപ്പോൾ, ഒരു ദിവസത്തെ ഓട്ടോ യാത്ര നാട്ടുകാർ എന്നും കൂടെ വരുന്ന ഒരാളായി മാറ്റി ഷാർജയിലെത്തിച്ചു.","നാല് ദിവസം കഴിഞ്ഞപ്പോൾ, ഒരു ദിവസത്തെ ഓട്ടോ യാത്ര നാട്ടുകാർ എന്നും കൂടെ വരുന്ന ഒരാളായി മാറ്റി ഷാർജയിലെത്തിച്ചു.",,,,,,
+t_02a,t,Narration,curious,,Quick pause before revealing who actually picked the colour.,0.7,പക്ഷേ ഒരു കാര്യം മാത്രം ആരും ചോദിച്ചില്ല.,പക്ഷേ ഒരു കാര്യം മാത്രം ആരും ചോദിച്ചില്ല.,,,,,,
+t_02b,t,Narration,curious,,Quick pause before revealing who actually picked the colour.,0.75,രമ്യയുടെ പിറന്നാളിന് വീഡിയോ കോളിൽ നോക്കി അതിന്റെ കളർ തിരഞ്ഞെടുത്തത് ആരാണ്?,രമ്യയുടെ പിറന്നാളിന് വീഡിയോ കോളിൽ നോക്കി അതിന്റെ കളർ തിരഞ്ഞെടുത്തത് ആരാണ്?,,,,,,
+t_03,t,Narration,softly,,"Clean, devastating reveal.",0.8,ഷാർജയിലുള്ള അവളുടെ ഭർത്താവ് അനിൽ തന്നെയായിരുന്നു.,ഷാർജയിലുള്ള അവളുടെ ഭർത്താവ് അനിൽ തന്നെയായിരുന്നു.,,,,,,
+e_01,e,Narration,quietly,,Leaves Omanachechi's unexpected return & Anil's speakerphone call for the full video.,1.0,ആ ചുരിദാറിന്റെ കളർ തിരഞ്ഞെടുത്തത് ആരാണെന്ന് ആരും ചോദിച്ചില്ല.,ആ ചുരിദാറിന്റെ കളർ തിരഞ്ഞെടുത്തത് ആരാണെന്ന് ആരും ചോദിച്ചില്ല.,,,,,,

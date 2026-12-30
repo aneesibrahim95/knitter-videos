@@ -1,0 +1,12 @@
+id	who	tone	stress	pause	cue	text	spoken
+h_01	സജി	tired	-	0.65	Habitual, worn out after shift. Call timer starts at 01:18.	പിന്നെന്താ?	
+h_02	റീന	flatly	-	0.75	Too quick. She swallows what she wanted to tell him.	ഒന്നുമില്ല.	
+h_03	സജി	distracted	-	0.65	Already looking toward ending the call.	വേറെന്താ?	
+h_04	റീന	hesitant	-	0.8	Tiny breath before saying it, quieter.	ഒന്നുമില്ല.	
+h_05	സജി	tired	-	0.95	Gentle, not cold. Call disconnects after this.	എന്നാ ശരി, വെക്കട്ടെ.	
+t_01	N	quietly	-	0.65	Plain number, let 1:40 sit on the dark phone screen.	ഒരു മിനിറ്റ് നാൽപ്പത് സെക്കൻഡിൽ ഫോൺ കട്ടായി.	
+t_02	N	warmly	-	0.65	No blame; reveal the hidden day on both sides.	ഇവർ തമ്മിൽ ഒരു വഴക്കുമില്ല. പക്ഷേ അന്ന് രാവിലെ റീന പേടി മാറ്റിവെച്ച് ആദ്യമായി സ്കൂട്ടർ ഓടിച്ചു.	
+t_03	N	sad	-	0.7	Mirror turn: Kuwait room, empty bunk beside Saji.	കുവൈറ്റിൽ ആറ് വർഷം കൂടെ താമസിച്ച ബിജു നാട്ടിലേക്ക് പോയതിനാൽ സജിയും ഒറ്റയ്ക്കായിരുന്നു.	
+e_01	സജി (ചിന്ത)	worried+quietly	-	0.6	Thought bubble inside the silent room.	വെറുതെ അവളെക്കൂടി വിഷമിപ്പിക്കണ്ട.	
+e_02	റീന (ചിന്ത)	concerned+softly	-	0.85	Mirror thought bubble over the dark phone.	ക്ഷീണിച്ചിരിക്കുന്ന ആളോടിതൊക്കെ പറയണ്ട.	
+e_03	N	curious	-	1.0	Open pull to the full story: family group photo & the call that changes.	രണ്ടുപേർക്കും പറയാനുണ്ടായിരുന്ന ആ കാര്യം എന്തായിരുന്നു?	
