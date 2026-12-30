@@ -1,0 +1,6 @@
+﻿id,chapter,who,tone,stress,cue,pause_after_s,display,spoken,take,cost_credits,approval,start_s,end_s,heard_by
+h_01,h,നാട്ടുകാരൻ,curious,,Casual evening remark across the wall.,0.65,ഇത്രയും കാലം ഗൾഫിൽ നിന്നിട്ട് മുകളിലൊരു നില എടുത്തില്ലേ അശോകാ?,ഇത്രയും കാലം ഗൾഫിൽ നിന്നിട്ട് മുകളിലൊരു നില എടുത്തില്ലേ അശോകാ?,,,,,,
+h_02a,h,അശോകൻ,softly,,"Calm, regretful reflection.",0.85,ഞാൻ എട്ട് ലക്ഷം കൊടുത്ത് ആ നില പണിതു.,ഞാൻ എട്ട് ലക്ഷം കൊടുത്ത് ആ നില പണിതു.,,,,,,
+h_02b,h,അശോകൻ,softly,,"Calm, regretful reflection.",0.65,പക്ഷേ ആരും താമസിച്ചില്ല.,പക്ഷേ ആരും താമസിച്ചില്ല.,,,,,,
+t_01,t,Narration,serious,നാല്,The gut-punch reframe.,0.75,"ആ നിലയ്ക്ക് ശരിക്കും കൊടുത്ത വില എട്ട് ലക്ഷമല്ല, അശോകന്റെ ജീവിതത്തിലെ നാല് വർഷമാണ്.","ആ നിലയ്ക്ക് ശരിക്കും കൊടുത്ത വില എട്ട് ലക്ഷമല്ല, അശോകന്റെ ജീവിതത്തിലെ നാല് വർഷമാണ്.",,,,,,
+e_01,e,അമ്മു,"sad, softly",,Little Ammu holding eraser at circled calendar.,1.0,അപ്പോ ഞാനിത് മായ്ക്കണോ അച്ഛാ?,അപ്പോ ഞാനിത് മായ്ക്കണോ അച്ഛാ?,,,,,,

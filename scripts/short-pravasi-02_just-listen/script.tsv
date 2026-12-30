@@ -1,0 +1,5 @@
+id	who	tone	stress	pause	cue	text	spoken
+h_01	വിനോദ്	frustrated	-	0.75	Helpless, not angry.	ഞാനിവിടെയിരുന്ന് എന്ത് ചെയ്യാനാ? ജോലി കളഞ്ഞിട്ട് വരണോ?	
+h_02	N	softly	-	0.65	Show Anju shutting down silently.	വിനോദ് വിഷമം കൊണ്ട് പറഞ്ഞതാ. പക്ഷേ അന്നുമുതൽ അഞ്ജു എല്ലാം സുഖമെന്ന് പറഞ്ഞു.	
+t_01	N	warmly	-	0.65	Kuhn listening study.	വിഷമം പറയുമ്പോൾ ശ്രദ്ധിച്ച് കേൾക്കുന്ന പങ്കാളികൾക്കാണ് ബന്ധത്തിൽ സംതൃപ്തി കൂടുതലെന്നാണ് പഠനം.	
+e_01	വിനോദ്	gently	-	1.0	Exact words to save and reuse.	ഞാൻ എന്തെങ്കിലും ചെയ്യണോ, അതോ കേട്ടാൽ മതിയോ?	

@@ -1,0 +1,5 @@
+id	who	tone	stress	pause	cue	text	spoken
+h_01	നാട്ടുകാരൻ	curious	-	0.65	Casual evening remark across the wall.	ഇത്രയും കാലം ഗൾഫിൽ നിന്നിട്ട് മുകളിലൊരു നില എടുത്തില്ലേ അശോകാ?	
+h_02	അശോകൻ	softly	-	0.65	Calm, regretful reflection.	ഞാൻ എട്ട് ലക്ഷം കൊടുത്ത് ആ നില പണിതു. പക്ഷേ ആരും താമസിച്ചില്ല.	
+t_01	N	serious	നാല്	0.75	The gut-punch reframe.	ആ നിലയ്ക്ക് ശരിക്കും കൊടുത്ത വില എട്ട് ലക്ഷമല്ല, അശോകന്റെ ജീവിതത്തിലെ നാല് വർഷമാണ്.	
+e_01	അമ്മു	sad+softly	-	1.0	Little Ammu holding eraser at circled calendar.	അപ്പോ ഞാനിത് മായ്ക്കണോ അച്ഛാ?	

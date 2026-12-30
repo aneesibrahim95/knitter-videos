@@ -1,0 +1,6 @@
+id	who	tone	stress	pause	cue	text	spoken
+h_01	ദിവ്യ	tired	-	0.7	Worn out, every parent has said it.	അച്ഛനിങ്ങോട്ട് വരട്ടെ, ഞാൻ പറഞ്ഞുകൊടുക്കുന്നുണ്ട്.	
+h_02	N	softly	-	0.65	Show the child's mind filing "dad = scolding".	ക്ഷീണം കൊണ്ട് പറഞ്ഞുപോകുന്നതാ. പക്ഷേ കുഞ്ഞിന്റെ മനസ്സിൽ അച്ഛൻ ഒരു പേടിയായി മാറും.	
+t_01	N	warmly	-	0.65	Plain study link.	അമ്മമാർ പ്രോത്സാഹിപ്പിക്കുന്ന വീടുകളിൽ അച്ഛന്മാർ കുഞ്ഞിന്റെ കാര്യങ്ങളിൽ കൂടുതൽ ചേരുമെന്നാണ് പഠനം.	
+t_02	N	gently	-	0.55	Swap the sentence right in the scene.	പകരം കുട്ടി വരയ്ക്കുമ്പോൾ ഇങ്ങനെ പറഞ്ഞുനോക്കൂ.	
+e_01	ദിവ്യ	warmly	-	1.0	Memorable takeaway line.	ഇത് നമുക്ക് രാത്രി അച്ഛനെ കാണിക്കാം.	

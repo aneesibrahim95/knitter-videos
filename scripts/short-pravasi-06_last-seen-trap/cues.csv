@@ -1,0 +1,7 @@
+﻿id,chapter,who,tone,stress,cue,pause_after_s,display,spoken,take,cost_credits,approval,start_s,end_s,heard_by
+h_01,h,Narration,quietly,,Rhythm of needle stopping + phone tap.,0.55,പത്ത് മിനിറ്റ് കൂടുമ്പോൾ അവൾ ലാസ്റ്റ് സീൻ നോക്കും.,പത്ത് മിനിറ്റ് കൂടുമ്പോൾ അവൾ ലാസ്റ്റ് സീൻ നോക്കും.,,,,,,
+h_02,h,Narration,softly,,Visible cost: undone stitches.,0.6,"ശ്രദ്ധ മുഴുവൻ ഫോണിലായതുകൊണ്ട് തയ്യൽ തെറ്റി, പാതിരാത്രി മുഴുവൻ അഴിച്ചു.","ശ്രദ്ധ മുഴുവൻ ഫോണിലായതുകൊണ്ട് തയ്യൽ തെറ്റി, പാതിരാത്രി മുഴുവൻ അഴിച്ചു.",,,,,,
+t_01,t,Narration,serious,,Show the toggle switch snapping OFF.,0.65,ചോദ്യം പേടിച്ച് മനോജ് ലാസ്റ്റ് സീൻ മറച്ചുവെച്ചു.,ചോദ്യം പേടിച്ച് മനോജ് ലാസ്റ്റ് സീൻ മറച്ചുവെച്ചു.,,,,,,
+t_02a,t,Narration,softly,,74-study cycle.,0.7,"ഒരാൾ ചോദിക്കും, മറ്റേയാൾ ഒളിക്കും.","ഒരാൾ ചോദിക്കും, മറ്റേയാൾ ഒളിക്കും.",,,,,,
+t_02b,t,Narration,softly,,74-study cycle.,0.7,എഴുപത്തിനാല് പഠനങ്ങളിലും ഈ ശീലം സന്തോഷം കുറച്ചു.,എഴുപത്തിനാല് പഠനങ്ങളിലും ഈ ശീലം സന്തോഷം കുറച്ചു.,,,,,,
+e_01,e,Narration,quietly,,Pulls straight to the voice message turnaround.,1.0,"ഒളിച്ചപ്പോൾ സംശയം കുറയുകയല്ല, ഇരട്ടിക്കുകയാണ് ചെയ്തത്.","ഒളിച്ചപ്പോൾ സംശയം കുറയുകയല്ല, ഇരട്ടിക്കുകയാണ് ചെയ്തത്.",,,,,,

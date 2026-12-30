@@ -1,0 +1,10 @@
+﻿id,chapter,who,tone,stress,cue,pause_after_s,display,spoken,take,cost_credits,approval,start_s,end_s,heard_by
+h_01a,h,Narration,curious,,One glowing bank-note visual splitting three ways.,0.7,ഒരേ ഇരുപത്തയ്യായിരം രൂപ.,ഒരേ ഇരുപത്തയ്യായിരം രൂപ.,,,,,,
+h_01b,h,Narration,curious,,One glowing bank-note visual splitting three ways.,0.65,പക്ഷേ വീട്ടിൽ മൂന്നുപേർക്കും അതിന് മൂന്ന് അർത്ഥമാണ്.,പക്ഷേ വീട്ടിൽ മൂന്നുപേർക്കും അതിന് മൂന്ന് അർത്ഥമാണ്.,,,,,,
+t_01a,t,Narration,warmly,,Three crisp beats.,0.7,നസീറയ്ക്ക് അത് സ്വന്തം വിലയാണ്.,നസീറയ്ക്ക് അത് സ്വന്തം വിലയാണ്.,,,,,,
+t_01b,t,Narration,warmly,,Three crisp beats.,0.7,ഉമ്മയ്ക്ക് മോന്റെ വിശ്വാസം.,ഉമ്മയ്ക്ക് മോന്റെ വിശ്വാസം.,,,,,,
+t_01c,t,Narration,warmly,,Three crisp beats.,0.65,ഷഫീക്കിന് തീർത്ത കടമ.,ഷഫീക്കിന് തീർത്ത കടമ.,,,,,,
+t_02a,t,Narration,serious,,IHDS survey insight.,0.7,ഭർത്താവ് ദൂരെ പോയാൽ ഭാര്യയ്ക്ക് കൂടുതൽ തീരുമാനങ്ങളുണ്ടാവും.,ഭർത്താവ് ദൂരെ പോയാൽ ഭാര്യയ്ക്ക് കൂടുതൽ തീരുമാനങ്ങളുണ്ടാവും.,,,,,,
+t_02b,t,Narration,serious,,IHDS survey insight.,0.7,പക്ഷേ വീട്ടിൽ മുതിർന്ന സ്ത്രീ കൂടിയുണ്ടെങ്കിൽ ആ മാറ്റം കാണില്ല.,പക്ഷേ വീട്ടിൽ മുതിർന്ന സ്ത്രീ കൂടിയുണ്ടെങ്കിൽ ആ മാറ്റം കാണില്ല.,,,,,,
+e_01a,e,Narration,softly,,Pulls straight to Shafeek's 3-way split in the full video.,0.7,പൈസ അയച്ചാൽ മാത്രം പോരാ.,പൈസ അയച്ചാൽ മാത്രം പോരാ.,,,,,,
+e_01b,e,Narration,softly,,Pulls straight to Shafeek's 3-way split in the full video.,1.0,അത് ആരുടേതാണെന്ന് മൂന്നുപേരും സംസാരിക്കണം.,അത് ആരുടേതാണെന്ന് മൂന്നുപേരും സംസാരിക്കണം.,,,,,,

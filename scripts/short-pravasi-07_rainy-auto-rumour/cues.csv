@@ -1,0 +1,7 @@
+﻿id,chapter,who,tone,stress,cue,pause_after_s,display,spoken,take,cost_credits,approval,start_s,end_s,heard_by
+h_01,h,Narration,serious,,Rain drop sound + auto horn.,0.65,"അമ്മ തന്നെ വിളിച്ചുകൊടുത്ത ഒരു ഓട്ടോ, നാല് ദിവസം കൊണ്ട് ഷാർജയിൽ എത്തിയത് വേറെ കഥയായാണ്.","അമ്മ തന്നെ വിളിച്ചുകൊടുത്ത ഒരു ഓട്ടോ, നാല് ദിവസം കൊണ്ട് ഷാർജയിൽ എത്തിയത് വേറെ കഥയായാണ്.",,,,,,
+h_02a,h,Narration,softly,,Show 1 dot becoming 3 dots.,0.7,ആദ്യത്തെ ദിവസം ഒരാൾ കണ്ടു.,ആദ്യത്തെ ദിവസം ഒരാൾ കണ്ടു.,,,,,,
+h_02b,h,Narration,softly,,Show 1 dot becoming 3 dots.,0.6,രണ്ടാം ദിവസം അത് എന്നുമുള്ള യാത്രയായി.,രണ്ടാം ദിവസം അത് എന്നുമുള്ള യാത്രയായി.,,,,,,
+h_03,h,ബന്ധു,whispering,,"Casual, poisonous call to Sharjah.",0.65,"അനിലേ, രമ്യയെ ഒന്ന് ശ്രദ്ധിക്കുന്നത് നല്ലതാ.","അനിലേ, രമ്യയെ ഒന്ന് ശ്രദ്ധിക്കുന്നത് നല്ലതാ.",,,,,,
+t_01,t,Narration,serious,,Short crystal-clear finding.,0.7,ഒരേ ഊഹം രണ്ടുമൂന്ന് തവണ കേട്ടാൽ അത് സത്യമാണെന്ന് നമുക്ക് തോന്നിത്തുടങ്ങും.,ഒരേ ഊഹം രണ്ടുമൂന്ന് തവണ കേട്ടാൽ അത് സത്യമാണെന്ന് നമുക്ക് തോന്നിത്തുടങ്ങും.,,,,,,
+e_01,e,Narration,quietly,,Pulls straight to the mother's confession in the full video.,1.0,രണ്ടാമത് കേൾക്കുന്ന നുണയ്ക്ക് പോലും മനസ്സിൽ സത്യത്തിന്റെ ചുവയുണ്ട്.,രണ്ടാമത് കേൾക്കുന്ന നുണയ്ക്ക് പോലും മനസ്സിൽ സത്യത്തിന്റെ ചുവയുണ്ട്.,,,,,,

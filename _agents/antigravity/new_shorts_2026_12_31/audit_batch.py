@@ -9,6 +9,7 @@ SAME_MAX = 3
 RECENT_MAX = 2
 
 SLUGS = [
+    # Round 1
     'short-kerala-special_three-masks',
     'short-pravasi-01_one-minute-forty',
     'short-pravasi-02_tap-running',
@@ -19,6 +20,28 @@ SLUGS = [
     'short-pravasi-07_new-churidar',
     'short-kerala-04_forty-thousand',
     'short-general-22_thumb-over-send',
+    # Round 2
+    'short-kerala-special_spotlight-tshirt',
+    'short-pravasi-01_group-photo-sting',
+    'short-pravasi-02_eight-people-lonely',
+    'short-pravasi-03_dad-as-threat',
+    'short-pravasi-04_three-hundred-medicine',
+    'short-pravasi-05_mustard-jar-fight',
+    'short-pravasi-06_last-seen-trap',
+    'short-pravasi-07_rainy-auto-rumour',
+    'short-kerala-04_upper-floor-cost',
+    'short-general-22_who-hurts-longer',
+    # Round 3
+    'short-kerala-special_wedding-question',
+    'short-pravasi-01_change-the-question',
+    'short-pravasi-02_just-listen',
+    'short-pravasi-03_broken-toy-car',
+    'short-pravasi-04_three-meanings-money',
+    'short-pravasi-05_layoff-confession',
+    'short-pravasi-06_six-bed-room',
+    'short-pravasi-07_omanachechi-confession',
+    'short-kerala-04_one-nail-23-calendars',
+    'short-general-22_ask-twice-chai',
 ]
 
 def read(p):
@@ -28,8 +51,8 @@ def read(p):
 ledger = read(LEDGER)
 problems = []
 total_chars = 0
-print(f"{'Short':38} {'Clips':>5} {'SpokenChars':>11} {'Pauses':>6} {'EstDur_s':>8}")
-for slug in SLUGS:
+print(f"{'#':>2} {'Short':40} {'Clips':>5} {'Chars':>6} {'Est_s':>6}")
+for idx, slug in enumerate(SLUGS, 1):
     plan = read(ROOT / 'scripts' / slug / 'plan.csv')[0]
     for r in ledger[-3:]:
         same = [t for t in TRAITS if r[t] == plan[t]]
@@ -50,12 +73,12 @@ for slug in SLUGS:
     pauses = sum(float(c['pause_after_s']) for c in cues)
     est = chars * 0.0685 / 1.25 + pauses + 1.5
     total_chars += chars
-    print(f"{slug:38} {len(cues):5d} {chars:11d} {pauses:6.1f} {est:8.1f}")
+    print(f"{idx:2d} {slug:40} {len(cues):5d} {chars:6d} {est:6.1f}")
 
-print(f"{'TOTAL (spoken, no tone tags)':38} {'':5} {total_chars:11d}")
+print(f"\nTOTAL (30 Shorts, spoken, no tone tags): {total_chars} chars")
 if problems:
     print('\nVARIETY PROBLEMS:')
     for p in problems:
         print(' ', p)
     raise SystemExit(1)
-print('\nALL 10 PASS CUMULATIVE VARIETY CHECK!')
+print('ALL 30 PASS CUMULATIVE VARIETY CHECK!')

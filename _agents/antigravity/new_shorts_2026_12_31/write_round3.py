@@ -1,0 +1,311 @@
+"""Round 3 (#21-#30): Short #3 for all 10 post-Dec-22 Knitter videos.
+Uses the exact same write_short() helper as write_round2.py.
+"""
+from write_round2 import write_short
+
+ROUND3 = [
+    # 21. kerala-special #3 — We are the nattukar + wedding question swap
+    {
+        'slug': 'short-kerala-special_wedding-question',
+        'parent': 'kerala-special',
+        'plan': {
+            'story': 'Shajir confesses he used to gossip too, then swaps the classic Kerala wedding question for a kinder one',
+            'format': 'overheard-talk',
+            'look': 'wedding-hall-gold-day',
+            'setting': 'wedding hall yard afternoon',
+            'opening': 'a-choice-the-viewer-must-make',
+            'ending': 'words-to-say',
+            'caption': 'speech-bubble-beside-speaker',
+            'cover': 'two-questions-crossed',
+            'teller': 'narrator-talks-to-character',
+            'cover_words': 'ശമ്പളം ചോദിക്കല്ലേ',
+            'first_line': 'ഞാൻ മുൻപ് ഭയങ്കരമായിട്ട് പരദൂഷണം പറയുമായിരുന്നു.',
+            'last_line': 'ജോലിയൊക്കെ എങ്ങനെ പോകുന്നു? ജോലി ഇഷ്ടപ്പെടുന്നുണ്ടോ?',
+        },
+        'puzzle': 'Who are the "നാട്ടുകാർ" we are all terrified of—and what one sentence breaks the cycle?',
+        'claims': [
+            ('h_01', 'Shajir quote: "ഞാൻ മുൻപ് ഭയങ്കരമായിട്ട് പരദൂഷണം പറയുമായിരുന്നു"', 'Mathrubhumi interview youtu.be/QB8tlTCs65A (15:02), verified in parent script.md', 'Verified'),
+            ('t_01–e_01', 'Wedding question swap', 'scripts/kerala-special_shajir-masks/script.md (w_08–w_10)', 'Practical advice'),
+        ],
+        'lines': [
+            ('h_01', 'ഷാജിർ', 'regretful', '-', '0.75', 'Blunt, disarming confession.', 'ഞാൻ മുൻപ് ഭയങ്കരമായിട്ട് പരദൂഷണം പറയുമായിരുന്നു.', ''),
+            ('h_02', 'N', 'serious', '-', '0.65', 'Clean turn to the viewer.', 'അതായത് നമ്മൾ പേടിക്കുന്ന ആ നാട്ടുകാർ വേറെ ആരുമല്ല, നമ്മൾ തന്നെയാണ്.', ''),
+            ('t_01', 'N', 'warmly', '-', '0.6', 'Classic wedding hall greeting.', 'അടുത്ത കല്യാണത്തിന് എത്ര ശമ്പളമുണ്ട് എന്ന് ചോദിക്കുന്നതിന് പകരം ഇങ്ങനെ ചോദിക്കാം.', ''),
+            ('e_01', 'N', 'warmly', '-', '1.0', 'Repeatable gold takeaway.', 'ജോലിയൊക്കെ എങ്ങനെ പോകുന്നു? ജോലി ഇഷ്ടപ്പെടുന്നുണ്ടോ?', ''),
+        ],
+    },
+    # 22. pravasi-01 #3 — Change the question + water-bottle phone stand
+    {
+        'slug': 'short-pravasi-01_change-the-question',
+        'parent': 'pravasi-01',
+        'plan': {
+            'story': 'Saji replaces "anything else?" with one specific question, leading to a 20-minute laugh and dinner on video leaning on a water bottle',
+            'format': 'one-unbroken-shot',
+            'look': 'warm-night-water-bottle',
+            'setting': 'Kuwait mess table night',
+            'opening': 'question',
+            'ending': 'story-image',
+            'caption': 'higher-up-above-table',
+            'cover': 'phone-against-bottle',
+            'teller': 'narrator-reads-all',
+            'cover_words': 'ചോദ്യം മാറ്റിക്കേ!',
+            'first_line': 'വേറെന്താ എന്ന് ചോദിച്ചാൽ എന്തുകൊണ്ടാ എപ്പോഴും ഒന്നുമില്ല എന്ന് വരുന്നത്?',
+            'last_line': 'ഇന്ന് നിന്നെ ചിരിപ്പിച്ച ഒരു കാര്യം പറ.',
+        },
+        'puzzle': 'What single question turns a 1-minute silent call into a 20-minute real conversation?',
+        'claims': [
+            ('h_01–t_01', 'Follow-up questions increase liking and perceived listening', 'Huang et al. 2017 JPSP, Harvard Kennedy School summary, verified in parent claims.md (g_06, g_07)', 'Verified from summary'),
+            ('e_01', 'Composite story payoff: Saji props phone on water bottle', 'scripts/pravasi-01_empty-daily-call/script.md (p_02, p_12)', 'Story'),
+        ],
+        'lines': [
+            ('h_01', 'N', 'curious', '-', '0.65', 'Quick viewer hook.', 'വേറെന്താ എന്ന് ചോദിച്ചാൽ എന്തുകൊണ്ടാ എപ്പോഴും ഒന്നുമില്ല എന്ന് വരുന്നത്?', ''),
+            ('h_02', 'N', 'warmly', '-', '0.6', 'One-day search problem.', 'കാരണം ആ ചോദ്യം കേൾക്കുമ്പോൾ ഒരു ദിവസം മുഴുവൻ നമ്മൾ മനസ്സിൽ തിരയണം.', ''),
+            ('t_01', 'N', 'serious', '-', '0.65', 'Huang et al. follow-up rule.', 'പകരം ഒറ്റക്കാര്യം ചോദിച്ച്, എന്നിട്ടെന്തായി എന്ന് തുടർന്ന് ചോദിച്ചാൽ അവരോടുള്ള അടുപ്പം കൂടും.', ''),
+            ('e_01', 'സജി', 'warmly', '-', '1.0', 'Warm, shareable replacement line.', 'ഇന്ന് നിന്നെ ചിരിപ്പിച്ച ഒരു കാര്യം പറ.', ''),
+        ],
+    },
+    # 23. pravasi-02 #3 — "I want to help" vs "Just listen"
+    {
+        'slug': 'short-pravasi-02_just-listen',
+        'parent': 'pravasi-02',
+        'plan': {
+            'story': 'Vinod learns to trade "what can I do from here?" for "do you want me to fix it, or just listen?"',
+            'format': 'same-scene-twice',
+            'look': 'split-amber-and-slate',
+            'setting': 'Qatar supermarket breakroom night',
+            'opening': 'the-last-moment-first',
+            'ending': 'words-to-say',
+            'caption': 'dark-text-light-plate',
+            'cover': 'two-replies-stacked',
+            'teller': 'two-people-talk',
+            'cover_words': 'കേട്ടാൽ മതിയോ?',
+            'first_line': 'ഞാനിവിടെയിരുന്ന് എന്ത് ചെയ്യാനാ? ജോലി കളഞ്ഞിട്ട് വരണോ?',
+            'last_line': 'ഞാൻ എന്തെങ്കിലും ചെയ്യണോ, അതോ കേട്ടാൽ മതിയോ?',
+        },
+        'puzzle': 'Why does a husband who tries to fix everything accidentally silence his wife?',
+        'claims': [
+            ('h_01–e_01', 'Composite story replies from Vinod', 'scripts/pravasi-02_crying-alone/script.md (d_06, g_09)', 'Story / advice'),
+            ('t_01', 'Attentive listening to a stressed partner went with higher satisfaction', 'Kuhn et al. 2018 (365 couples), verified in parent claims.md (g_10)', 'Verified from paper'),
+        ],
+        'lines': [
+            ('h_01', 'വിനോദ്', 'frustrated', '-', '0.75', 'Helpless, not angry.', 'ഞാനിവിടെയിരുന്ന് എന്ത് ചെയ്യാനാ? ജോലി കളഞ്ഞിട്ട് വരണോ?', ''),
+            ('h_02', 'N', 'softly', '-', '0.65', 'Show Anju shutting down silently.', 'വിനോദ് വിഷമം കൊണ്ട് പറഞ്ഞതാ. പക്ഷേ അന്നുമുതൽ അഞ്ജു എല്ലാം സുഖമെന്ന് പറഞ്ഞു.', ''),
+            ('t_01', 'N', 'warmly', '-', '0.65', 'Kuhn listening study.', 'വിഷമം പറയുമ്പോൾ ശ്രദ്ധിച്ച് കേൾക്കുന്ന പങ്കാളികൾക്കാണ് ബന്ധത്തിൽ സംതൃപ്തി കൂടുതലെന്നാണ് പഠനം.', ''),
+            ('e_01', 'വിനോദ്', 'gently', '-', '1.0', 'Exact words to save and reuse.', 'ഞാൻ എന്തെങ്കിലും ചെയ്യണോ, അതോ കേട്ടാൽ മതിയോ?', ''),
+        ],
+    },
+    # 24. pravasi-03 #3 — Broken toy car repair bridge
+    {
+        'slug': 'short-pravasi-03_broken-toy-car',
+        'parent': 'pravasi-03',
+        'plan': {
+            'story': 'Instead of grabbing his shy son, Pradeep sits silently fixing Aadi\'s broken toy car until Aadi hands him the screwdriver',
+            'format': 'one-unbroken-shot',
+            'look': 'warm-tile-floor-low',
+            'setting': 'hallway floor beside doorway',
+            'opening': 'sound-and-action',
+            'ending': 'a-small-action-with-no-comment',
+            'caption': 'on-an-object-in-scene',
+            'cover': 'tiny-car-and-screwdriver',
+            'teller': 'narrator-reads-all',
+            'cover_words': 'പിടിച്ചെടുക്കണ്ട!',
+            'first_line': 'കുട്ടിയെ നിർബന്ധിച്ച് എടുക്കുന്നതിന് പകരം പ്രദീപ് നിലത്തിരുന്ന് ഒരു കളിവണ്ടി നന്നാക്കി.',
+            'last_line': 'ആ വണ്ടി ഓടിയപ്പോഴേക്കും ആദി അച്ഛന്റെ തൊട്ടടുത്ത് ഇരിപ്പുണ്ടായിരുന്നു.',
+        },
+        'puzzle': 'How do you win back a 3-year-old who hides behind mom—without forcing a single hug?',
+        'claims': [
+            ('h_01–e_01', 'Composite story repair scene (broken toy car + screwdriver)', 'scripts/pravasi-03_father-stranger/script.md (t_05–t_14)', 'Story'),
+        ],
+        'lines': [
+            ('h_01', 'N', 'warmly', '-', '0.65', 'Low floor-level camera angle.', 'കുട്ടിയെ നിർബന്ധിച്ച് എടുക്കുന്നതിന് പകരം പ്രദീപ് നിലത്തിരുന്ന് ഒരു കളിവണ്ടി നന്നാക്കി.', ''),
+            ('h_02', 'N', 'softly', '-', '0.6', 'Doorway peek.', 'ആദി വാതിലിന്റെ പുറകിൽ നിന്ന് അത് നോക്കി നിന്നു.', ''),
+            ('d_01', 'ദിവ്യ', 'casual', '-', '0.55', 'No pushing.', 'മോനേ, ആ സ്ക്രൂഡ്രൈവറൊന്ന് അച്ഛന് കൊടുക്കാമോ?', ''),
+            ('d_02', 'പ്രദീപ്', 'warmly', '-', '0.6', 'Mechanic to mechanic.', 'ഈ ചക്രം എവിടെയാ മോനേ വെക്കേണ്ടത്?', ''),
+            ('d_03', 'ആദി', 'hesitant', '-', '0.75', 'First word to dad.', 'അവിടെ.', ''),
+            ('e_01', 'N', 'warmly', '-', '1.0', 'Quiet triumph.', 'ആ വണ്ടി ഓടിയപ്പോഴേക്കും ആദി അച്ഛന്റെ തൊട്ടടുത്ത് ഇരിപ്പുണ്ടായിരുന്നു.', ''),
+        ],
+    },
+    # 25. pravasi-04 #3 — One ₹25,000 note, three meanings
+    {
+        'slug': 'short-pravasi-04_three-meanings-money',
+        'parent': 'pravasi-04',
+        'plan': {
+            'story': 'One monthly ₹25,000 means dignity to the wife, trust to the mother, and duty done to the husband',
+            'format': 'object-tells-it',
+            'look': 'emerald-three-panels',
+            'setting': 'one note, three homes',
+            'opening': 'an-object-out-of-place',
+            'ending': 'moral',
+            'caption': 'white-outline-low',
+            'cover': 'one-note-three-labels',
+            'teller': 'narrator-reads-all',
+            'cover_words': 'ഒരു പൈസ, മൂന്ന് അർത്ഥം',
+            'first_line': 'ഒരേ ഇരുപത്തയ്യായിരം രൂപ. പക്ഷേ വീട്ടിൽ മൂന്നുപേർക്കും അതിന് മൂന്ന് അർത്ഥമാണ്.',
+            'last_line': 'പൈസ അയച്ചാൽ മാത്രം പോരാ. അത് ആരുടേതാണെന്ന് മൂന്നുപേരും സംസാരിക്കണം.',
+        },
+        'puzzle': 'Three loving people, zero villains—how did one monthly transfer hurt all three of them?',
+        'claims': [
+            ('h_01–t_01', 'Our reading: dignity / trust / duty meanings', 'scripts/pravasi-04_who-holds-the-money/claims.md (w_02–w_05)', 'Inference'),
+            ('t_02', 'IHDS 2005: wives of migrants have more say, hardly more when an older woman lives in the home', 'Desai & Banerji 2008, PMC2916725 (33,000 married women), parent claims.md (w_06, w_07)', 'Verified from paper'),
+        ],
+        'lines': [
+            ('h_01', 'N', 'curious', '-', '0.65', 'One glowing bank-note visual splitting three ways.', 'ഒരേ ഇരുപത്തയ്യായിരം രൂപ. പക്ഷേ വീട്ടിൽ മൂന്നുപേർക്കും അതിന് മൂന്ന് അർത്ഥമാണ്.', ''),
+            ('t_01', 'N', 'warmly', '-', '0.65', 'Three crisp beats.', 'നസീറയ്ക്ക് അത് സ്വന്തം വിലയാണ്. ഉമ്മയ്ക്ക് മോന്റെ വിശ്വാസം. ഷഫീക്കിന് തീർത്ത കടമ.', ''),
+            ('t_02', 'N', 'serious', '-', '0.7', 'IHDS survey insight.', 'ഭർത്താവ് ദൂരെ പോയാൽ ഭാര്യയ്ക്ക് കൂടുതൽ തീരുമാനങ്ങളുണ്ടാവും. പക്ഷേ വീട്ടിൽ മുതിർന്ന സ്ത്രീ കൂടിയുണ്ടെങ്കിൽ ആ മാറ്റം കാണില്ല.', ''),
+            ('e_01', 'N', 'softly', '-', '1.0', 'Pulls straight to Shafeek\'s 3-way split in the full video.', 'പൈസ അയച്ചാൽ മാത്രം പോരാ. അത് ആരുടേതാണെന്ന് മൂന്നുപേരും സംസാരിക്കണം.', ''),
+        ],
+    },
+    # 26. pravasi-05 #3 — Jose's layoff secret + 18 lakh Kerala returnees
+    {
+        'slug': 'short-pravasi-05_layoff-confession',
+        'parent': 'pravasi-05',
+        'plan': {
+            'story': 'Jose admits he did not retire—he was laid off; Kerala data shows job loss is the top reason among 18 lakh returnees',
+            'format': 'one-number-made-visible',
+            'look': 'indigo-veranda-lamplight',
+            'setting': 'house veranda night',
+            'opening': 'blunt-confession',
+            'ending': 'a-line-the-other-person-says',
+            'caption': 'speech-bubble-beside-speaker',
+            'cover': 'lissy-reply-card',
+            'teller': 'two-people-talk',
+            'cover_words': 'ജോലി പോയതാ…',
+            'first_line': 'ഞാൻ മതിയാക്കി പോന്നതല്ല ലിസീ. കമ്പനി ആളെ കുറച്ചപ്പോൾ പറഞ്ഞുവിട്ടതാ.',
+            'last_line': 'പതിനെട്ട് വർഷം ഞാൻ കാത്തിരുന്നത് ജോസേട്ടനെയാ. ബാങ്കിന്റെ മെസ്സേജല്ല.',
+        },
+        'puzzle': 'Why do so many returning Gulf men hide job loss even from their own wives?',
+        'claims': [
+            ('h_01, e_01', 'Composite story layoff confession & Lissy\'s reply', 'scripts/pravasi-05_coming-home/script.md (t_07–t_10)', 'Story'),
+            ('t_01', '~18 lakh returnees in Kerala (17.9 lakh); job loss was the largest single reason (18.4%)', 'Kerala Migration Survey 2023, tables 4.2 & 4.13, verified in parent claims.md (g_07)', 'Verified from report'),
+        ],
+        'lines': [
+            ('h_01', 'ജോസ്', 'regretful+quietly', '-', '0.8', 'Two-month secret finally spoken.', 'ഞാൻ മതിയാക്കി പോന്നതല്ല ലിസീ. കമ്പനി ആളെ കുറച്ചപ്പോൾ പറഞ്ഞുവിട്ടതാ.', ''),
+            ('t_01', 'N', 'serious', '-', '0.7', 'KMS 2023 scale.', 'കേരളത്തിൽ തിരിച്ചെത്തിയ പതിനെട്ട് ലക്ഷം പ്രവാസികളിൽ ഏറ്റവും കൂടുതൽ പേർ പറഞ്ഞ കാരണം ജോലി പോയതാണ്.', ''),
+            ('h_02', 'ജോസ്', 'sad+softly', '-', '0.65', 'His raw fear.', 'പൈസ അയക്കാൻ പറ്റാത്ത എന്നെ ഇവിടെ ആർക്കും വേണ്ടെന്ന് തോന്നി.', ''),
+            ('e_01', 'ലിസി', 'warmly', '-', '1.0', 'The most shareable line in the entire episode.', 'പതിനെട്ട് വർഷം ഞാൻ കാത്തിരുന്നത് ജോസേട്ടനെയാ. ബാങ്കിന്റെ മെസ്സേജല്ല.', ''),
+        ],
+    },
+    # 27. pravasi-06 #3 — Manoj's 6-man Dubai bunk room at 1 AM
+    {
+        'slug': 'short-pravasi-06_six-bed-room',
+        'parent': 'pravasi-06',
+        'plan': {
+            'story': 'Manoj flips the camera to show his 6-man Dubai bunk room after a 12-hour bike shift—too exhausted to talk',
+            'format': 'two-sides',
+            'look': 'teal-delivery-helmet-night',
+            'setting': 'Dubai shared bunk room 1 AM',
+            'opening': 'an-object-out-of-place',
+            'ending': 'fact',
+            'caption': 'dark-text-light-plate',
+            'cover': 'helmet-and-earphone',
+            'teller': 'the-character-speaks-as-i',
+            'cover_words': '12 മണിക്കൂർ ഡ്യൂട്ടി',
+            'first_line': 'ക്യാമറ തിരിച്ച് ഞാൻ കിടക്കുന്ന ആറ് പേരുടെ മുറി കാണിച്ചുകൊടുത്തു.',
+            'last_line': 'മിണ്ടാതിരിക്കുന്നത് സ്നേഹം കുറഞ്ഞിട്ടല്ല, ചിലപ്പോൾ തളർന്നിട്ടാണ്.',
+        },
+        'puzzle': 'Who was Manoj actually talking to at 1:00 AM in Dubai?',
+        'claims': [
+            ('h_01–h_02', 'Composite story: 6-man room, 12-hour bike shift, comedy video', 'scripts/pravasi-06_online-no-call/script.md (t_06–t_09)', 'Story'),
+            ('t_01', 'On heavy-work days, workers withdrew more at home', 'Repetti 1989 (33 air traffic controllers, 3 days), verified in parent claims.md (t_15)', 'Verified (small study)'),
+        ],
+        'lines': [
+            ('h_01', 'മനോജ്', 'tired+softly', '-', '0.65', 'Camera pans to helmet, upper bunk, earphone.', 'ക്യാമറ തിരിച്ച് ഞാൻ കിടക്കുന്ന ആറ് പേരുടെ മുറി കാണിച്ചുകൊടുത്തു.', ''),
+            ('h_02', 'മനോജ്', 'quietly', '-', '0.65', 'Raw honesty.', 'പന്ത്രണ്ട് മണിക്കൂർ വണ്ടിയോടിച്ച് വന്നാൽ പിന്നെ സംസാരിക്കാൻ പോലും എനിക്ക് വയ്യ. വെറും കോമഡി വീഡിയോ കാണുകയായിരുന്നു.', ''),
+            ('t_01', 'N', 'serious', '-', '0.65', 'Repetti small study.', 'തിരക്ക് കൂടിയ ദിവസങ്ങളിൽ മനുഷ്യർ വീട്ടിലും കൂടുതൽ ഒതുങ്ങിയിരിക്കാറുണ്ടെന്ന് ഒരു ചെറിയ പഠനം കാണിച്ചു.', ''),
+            ('e_01', 'N', 'warmly', '-', '1.0', 'Quiet, fair ending.', 'മിണ്ടാതിരിക്കുന്നത് സ്നേഹം കുറഞ്ഞിട്ടല്ല, ചിലപ്പോൾ തളർന്നിട്ടാണ്.', ''),
+        ],
+    },
+    # 28. pravasi-07 #3 — Omanachechi's 14-year saree confession
+    {
+        'slug': 'short-pravasi-07_omanachechi-confession',
+        'parent': 'pravasi-07',
+        'plan': {
+            'story': 'The neighbour who shamed Ramya returns that evening admitting she never wore a good saree during her own husband\'s 14 years abroad',
+            'format': 'letter-or-voice-note',
+            'look': 'lantern-porch-lavender',
+            'setting': 'Ramya\'s porch dusk',
+            'opening': 'evening-door-knock',
+            'ending': 'a-line-the-other-person-says',
+            'caption': 'higher-up-above-porch',
+            'cover': 'grey-saree-portrait',
+            'teller': 'two-people-talk',
+            'cover_words': '14 വർഷം, ഒരു സാരി',
+            'first_line': 'രമ്യയെ കുത്തിപ്പറഞ്ഞ അതേ ചേച്ചി അന്ന് വൈകിട്ട് വീട്ടിൽ വന്നു.',
+            'last_line': 'അന്ന് എന്നോട് ചോദിച്ച ചോദ്യമാ മോളേ ഞാൻ നിന്നോട് ചോദിച്ചത്.',
+        },
+        'puzzle': 'Why did the harshest gossip in the lane come from a woman who had lived the exact same life?',
+        'claims': [
+            ('h_01–e_01', 'Composite story: Omana chechi\'s return & 14-year saree confession', 'scripts/pravasi-07_neighbours-eyes/script.md (p_06–p_09)', 'Story'),
+        ],
+        'lines': [
+            ('h_01', 'N', 'quietly', '-', '0.6', 'Soft evening porch light.', 'രമ്യയെ കുത്തിപ്പറഞ്ഞ അതേ ചേച്ചി അന്ന് വൈകിട്ട് വീട്ടിൽ വന്നു.', ''),
+            ('d_01', 'ഓമനച്ചേച്ചി', 'regretful+softly', '-', '0.7', 'Quietly looking down at her faded grey saree.', 'എന്റെ ഭർത്താവും പതിനാല് വർഷം ഗൾഫിലായിരുന്നു.', ''),
+            ('d_02', 'ഓമനച്ചേച്ചി', 'sad+softly', '-', '0.7', 'Sting of years lost to gossip.', 'ആളുകൾ പറയുമെന്ന് പേടിച്ച് നല്ലൊരു സാരി പോലും ഞാൻ ഉടുത്തിട്ടില്ല.', ''),
+            ('e_01', 'ഓമനച്ചേച്ചി', 'regretful', '-', '1.0', 'Unforgettable generational loop line.', 'അന്ന് എന്നോട് ചോദിച്ച ചോദ്യമാ മോളേ ഞാൻ നിന്നോട് ചോദിച്ചത്.', ''),
+        ],
+    },
+    # 29. kerala-04 #3 — 23 calendars on one Sharjah nail
+    {
+        'slug': 'short-kerala-04_one-nail-23-calendars',
+        'parent': 'kerala-04',
+        'plan': {
+            'story': 'Leaving Sharjah after 23 years, Ashokan pulls 23 calendars off one nail and finds his first faded note at the bottom',
+            'format': 'object-tells-it',
+            'look': 'sharjah-dusk-calendar-wall',
+            'setting': 'Sharjah shared room wall dusk',
+            'opening': 'sound-and-action',
+            'ending': 'advice',
+            'caption': 'on-an-object-in-scene',
+            'cover': 'faded-calendar-nail',
+            'teller': 'the-character-speaks-as-i',
+            'cover_words': '1998-ലെ ആ ആണി',
+            'first_line': 'നാട്ടിലേക്ക് പോരുന്ന ദിവസം ആ ആണിയിൽ നിന്ന് ഞാൻ ഇരുപത്തിമൂന്ന് കലണ്ടർ ഒരുമിച്ച് താഴെയിറക്കി.',
+            'last_line': 'എത്ര രൂപയായാൽ, ഏത് മാസം മടങ്ങുമെന്ന് ഇന്നുതന്നെ എഴുതിവെക്കുക.',
+        },
+        'puzzle': 'He hung 23 calendars on one wall nail—what faded sentence was still hidden on the very bottom page?',
+        'claims': [
+            ('h_01–h_02', 'Composite story: 23 calendars on one Sharjah nail, faded 5-year note', 'scripts/kerala-04_one-more-year/script.md (d_05, l_10–l_12)', 'Story'),
+            ('t_01', 'Two savings envelopes beat one envelope among Indian labourers', 'Soman & Cheema 2011 (146 households, ₹414 vs ₹241), parent claims.md (g_08)', 'Verified (summary)'),
+        ],
+        'lines': [
+            ('h_01', 'അശോകൻ', 'softly', '-', '0.7', 'Paper rustle pulling heavy stack off nail.', 'നാട്ടിലേക്ക് പോരുന്ന ദിവസം ആ ആണിയിൽ നിന്ന് ഞാൻ ഇരുപത്തിമൂന്ന് കലണ്ടർ ഒരുമിച്ച് താഴെയിറക്കി.', ''),
+            ('h_02', 'അശോകൻ', 'sad+quietly', '-', '0.85', 'Reveal the faded bottom page.', 'ഏറ്റവും അടിയിൽ മഷി മങ്ങിയ എഴുത്തുണ്ടായിരുന്നു. അഞ്ച് വർഷം കഴിഞ്ഞാൽ തിരിച്ചു പോവും.', ''),
+            ('t_01', 'N', 'warmly', '-', '0.65', 'Soman & Cheema two-envelope idea.', 'മാറ്റിവെക്കുന്ന പൈസ രണ്ട് കവറിലാക്കിയവർ ഒറ്റ കവറിലിട്ടവരേക്കാൾ കൂടുതൽ സമ്പാദിച്ചെന്നാണ് പഠനം.', ''),
+            ('e_01', 'അശോകൻ', 'warmly', '-', '1.0', 'Clear, unforgettable rule for young Gulf workers.', 'എത്ര രൂപയായാൽ, ഏത് മാസം മടങ്ങുമെന്ന് ഇന്നുതന്നെ എഴുതിവെക്കുക.', ''),
+        ],
+    },
+    # 30. general-22 #3 — Ask your friend twice (chai bench)
+    {
+        'slug': 'short-general-22_ask-twice-chai',
+        'parent': 'general-22',
+        'plan': {
+            'story': 'At the thattukada bench, Joby admits he didn\'t cry when his dad died either—teaching men to ask a friend twice',
+            'format': 'overheard-talk',
+            'look': 'thattukada-warm-bulb-night',
+            'setting': 'roadside tea bench night',
+            'opening': 'sound-and-action',
+            'ending': 'words-to-say',
+            'caption': 'speech-bubble-beside-speaker',
+            'cover': 'two-tea-glasses-night',
+            'teller': 'two-people-talk',
+            'cover_words': 'രണ്ടാമതും ചോദിക്കൂ',
+            'first_line': 'എടാ, നിനക്കൊരു പത്ത് മിനിറ്റുണ്ടോ? എനിക്ക് അത്ര സുഖമില്ല.',
+            'last_line': 'ശരിക്കും നിനക്ക് എങ്ങനെയുണ്ട്? പറയാൻ തോന്നുമ്പോൾ പറഞ്ഞാൽ മതി.',
+        },
+        'puzzle': 'How do two ten-year friends finally break "കുഴപ്പമില്ല" and talk honestly for the very first time?',
+        'claims': [
+            ('h_01–d_01', 'Composite story: Vivek & Joby at thattukada bench', 'scripts/general-22_who-needs-love-more/script.md (t_11–t_19)', 'Story'),
+            ('t_01', 'People value being reached out to more than the sender expects', 'APA 2022 (5,900+ people), verified in parent claims.md (g_05)', 'Verified from summary'),
+        ],
+        'lines': [
+            ('h_01', 'വിവേക്', 'hesitant+quietly', '-', '0.7', 'Hardest line he ever typed.', 'എടാ, നിനക്കൊരു പത്ത് മിനിറ്റുണ്ടോ? എനിക്ക് അത്ര സുഖമില്ല.', ''),
+            ('d_01', 'ജോബി', 'regretful+softly', '-', '0.75', 'Staring into the glass tea cup.', 'അച്ഛൻ മരിച്ച സമയത്ത് ഞാനും ആരോടും ഒന്നും പറഞ്ഞില്ല. എല്ലാവരും കരുതി ഞാൻ സ്ട്രോങ്ങാണെന്ന്.', ''),
+            ('t_01', 'N', 'warmly', '-', '0.65', 'APA reaching-out finding.', 'നമ്മൾ വിചാരിക്കുന്നതിലും കൂടുതൽ സന്തോഷം, ഒരന്വേഷണം കിട്ടുന്ന കൂട്ടുകാരനുണ്ടാവും.', ''),
+            ('e_01', 'N', 'warmly', '-', '1.0', 'Exact phrase to keep and send.', 'ശരിക്കും നിനക്ക് എങ്ങനെയുണ്ട്? പറയാൻ തോന്നുമ്പോൾ പറഞ്ഞാൽ മതി.', ''),
+        ],
+    },
+]
+
+if __name__ == '__main__':
+    for it in ROUND3:
+        write_short(it)

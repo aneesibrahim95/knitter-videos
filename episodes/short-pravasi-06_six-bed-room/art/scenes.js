@@ -1,0 +1,25 @@
+const TAIL = 1.5;
+function bunkRoom(pal, o={}) {
+  return defs(pal) + R(0,0,1080,1920,'url(#wall)')
+    // Three stacked metal bunk beds (6-man Dubai room)
+    + rep(3,i=>R(80,320+i*250,420,16,'#8fa8d8',4)+R(92,282+i*250,396,40,'#e9dcc4',10)+R(92,262+i*250,86,26,'#c9d3ee',8))
+    + R(80,290,14,760,'#5c76b0',4) + R(486,290,14,760,'#5c76b0',4)
+    // Teal delivery helmet beside Manoj
+    + G(760,1180,.95,helmet6(0,0,1,0))
+    + G(680,745,.86,`<g transform="scale(-1 1)">${manoj(pal,{tee:1,say:o.mSay||0,lid:.36,brow:-.7})}</g>`)
+    + (o.note ? R(115,1275,760,96,'#131b3d',22)+TXT(495,1338,o.note,32,'#ffe9a8') : '');
+}
+const SHOTS = [
+  ['h_01','cam_flip',(t,c,lip)=>bunkRoom(P6_A,{mSay:lip('h_01'),note:'6 പേർ താമസിക്കുന്ന മുറി'})],
+  ['h_02a','twelve_hr',(t,c,lip)=>bunkRoom(P6_A,{mSay:lip('h_02a'),note:'12 മണിക്കൂർ ബൈക്ക് ഡ്യൂട്ടി'})],
+  ['h_02b','comedy',(t,c,lip)=>bunkRoom(P6_A,{mSay:lip('h_02b'),note:'വെറും കോമഡി വീഡിയോ'})],
+  ['t_01','repetti',(t,c,lip)=>bunkRoom(P6_B,{note:'തിരക്കുള്ള ദിവസങ്ങളിൽ ഒതുങ്ങിയിരിക്കും'})],
+  ['e_01','tired_not_cold',(t,c,lip)=>bunkRoom(P6_B,{note:'സ്നേഹം കുറഞ്ഞിട്ടല്ല, തളർന്നിട്ടാണ്'})],
+];
+const BOARDS = {
+  A_hook: wrapScene('A_hook', ()=>bunkRoom(P6_A,{note:'12 മണിക്കൂർ ഡ്യൂട്ടി'})),
+  A_turn: wrapScene('A_turn', ()=>bunkRoom(P6_A,{note:'സ്നേഹം കുറഞ്ഞിട്ടല്ല, തളർന്നിട്ടാണ്'})),
+  B_hook: wrapScene('B_hook', ()=>bunkRoom(P6_B,{note:'12 മണിക്കൂർ ഡ്യൂട്ടി'})),
+  B_turn: wrapScene('B_turn', ()=>bunkRoom(P6_B,{note:'സ്നേഹം കുറഞ്ഞിട്ടല്ല, തളർന്നിട്ടാണ്'})),
+};
+BOARDS.comparison = makeComparison(['A_hook','A_turn','B_hook','B_turn']);

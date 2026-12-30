@@ -1,0 +1,6 @@
+﻿id,chapter,who,tone,stress,cue,pause_after_s,display,spoken,take,cost_credits,approval,start_s,end_s,heard_by
+h_01,h,ഷാജിർ,regretful,,"Blunt, disarming confession.",0.75,ഞാൻ മുൻപ് ഭയങ്കരമായിട്ട് പരദൂഷണം പറയുമായിരുന്നു.,ഞാൻ മുൻപ് ഭയങ്കരമായിട്ട് പരദൂഷണം പറയുമായിരുന്നു.,,,,,,
+h_02,h,Narration,serious,,Clean turn to the viewer.,0.65,"അതായത് നമ്മൾ പേടിക്കുന്ന ആ നാട്ടുകാർ വേറെ ആരുമല്ല, നമ്മൾ തന്നെയാണ്.","അതായത് നമ്മൾ പേടിക്കുന്ന ആ നാട്ടുകാർ വേറെ ആരുമല്ല, നമ്മൾ തന്നെയാണ്.",,,,,,
+t_01,t,Narration,warmly,,Classic wedding hall greeting.,0.6,അടുത്ത കല്യാണത്തിന് എത്ര ശമ്പളമുണ്ട് എന്ന് ചോദിക്കുന്നതിന് പകരം ഇങ്ങനെ ചോദിക്കാം.,അടുത്ത കല്യാണത്തിന് എത്ര ശമ്പളമുണ്ട് എന്ന് ചോദിക്കുന്നതിന് പകരം ഇങ്ങനെ ചോദിക്കാം.,,,,,,
+e_01a,e,Narration,warmly,,Repeatable gold takeaway.,1.1,ജോലിയൊക്കെ എങ്ങനെ പോകുന്നു?,ജോലിയൊക്കെ എങ്ങനെ പോകുന്നു?,,,,,,
+e_01b,e,Narration,warmly,,Repeatable gold takeaway.,1.0,ജോലി ഇഷ്ടപ്പെടുന്നുണ്ടോ?,ജോലി ഇഷ്ടപ്പെടുന്നുണ്ടോ?,,,,,,

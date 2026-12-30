@@ -1,0 +1,5 @@
+id	who	tone	stress	pause	cue	text	spoken
+h_01	ഷാജിർ	regretful	-	0.75	Blunt, disarming confession.	ഞാൻ മുൻപ് ഭയങ്കരമായിട്ട് പരദൂഷണം പറയുമായിരുന്നു.	
+h_02	N	serious	-	0.65	Clean turn to the viewer.	അതായത് നമ്മൾ പേടിക്കുന്ന ആ നാട്ടുകാർ വേറെ ആരുമല്ല, നമ്മൾ തന്നെയാണ്.	
+t_01	N	warmly	-	0.6	Classic wedding hall greeting.	അടുത്ത കല്യാണത്തിന് എത്ര ശമ്പളമുണ്ട് എന്ന് ചോദിക്കുന്നതിന് പകരം ഇങ്ങനെ ചോദിക്കാം.	
+e_01	N	warmly	-	1.0	Repeatable gold takeaway.	ജോലിയൊക്കെ എങ്ങനെ പോകുന്നു? ജോലി ഇഷ്ടപ്പെടുന്നുണ്ടോ?	
