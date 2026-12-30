@@ -2,19 +2,20 @@
 
 ## Doing now
 
-- **31 Dec 2026 — Local render exception extended to remaining 27 Shorts + 2 polished pilots (`AGENTS.md` §4):** After watching & hearing the 3 pilots, Anees said **`"THis is good. Now build the rest"`** (0 ElevenLabs credits spent). Rendering sequentially (one Chrome CDP process at a time) via `_agents/antigravity/new_shorts_2026_12_31/run_3_pilots_local.py` into `videos/short-<slug>/`, keeping `short-pravasi-01_one-minute-forty.mp4` intact.
-- **31 Dec 2026 — Local render exception (3 pilot Shorts ONLY, `AGENTS.md` §4):** After all 30 GitHub Actions runs stayed queued/pending (`runner=None`) during GitHub's `Partially Degraded Service` event, Anees explicitly selected Option 2 (`"2."` — *"render the 3 pilots locally"*) to render ONLY the 3 pilot Shorts one at a time locally via a scratch runner under `_agents/antigravity/new_shorts_2026_12_31/` (no edits to shared `tools/`, 0 ElevenLabs credits spent): `short-pravasi-01_one-minute-forty`, `short-kerala-special_three-masks`, `short-general-22_thumb-over-send`.
-- **30 zero-credit native 9:16 Shorts (`TASKS.md` #13, 31 Dec 2026):** Per Anees's explicit chat request (*"Can you work smartly? These audios have already been generated, right? Can you use the same original audios and then build these shorts? You can cut and save in some way, right, because last time you did that only and didn't use any extra ElevenLabs audio credits"*), extracted **231 real approved `Amal Suresh - Calm` audio clips** locally (audio-only ffmpeg, logged as `AGENTS.md` §4 task exception; **0 ElevenLabs credits spent**):
-  - `general-22` (3 Shorts): direct lossless copy from `videos/general-22/voice/raw-final/*.mp3` (`1.25×` applied in cloud `voice.py`).
-  - `kerala-special` (3 Shorts): cut from dry `videos/kerala-special/voice/proc/kerala-special_voice_master.flac` (no SFX) with 20 ms fade-in / 30 ms fade-out, `speeds.json = 1.0`.
-  - `pravasi-01..07` & `kerala-04` (24 Shorts): cut from `videos/<ep>/upload/1_video.mp4` aligned to exact `3_captions_ml.srt` sentence timestamps (`min_match = 1.00` across ALL 30 Shorts!) with 20 ms fade-in / 30 ms fade-out, `speeds.json = 1.0`.
-  - Synced all 30 `scripts/short-*/script.tsv` + `cues.csv` + `scenes.js` + `sfx.py` so captions match spoken audio 100% word-for-word. Fixed 1 quote-split (`wedding-question` `s_05`). Pre-flight: **30/30 MP3s verified (`BAD=0`), durations `24.6 s – 55.7 s`, 30/30 SVG smoke tests (`BAD=0`), 30/30 cumulative variety check PASS**.
-  - Launching **3 end-to-end cloud MP4 pilots** (one per audio pipeline: `short-pravasi-01_one-minute-forty`, `short-kerala-special_three-masks`, `short-general-22_thumb-over-send`) via GitHub Actions before submitting the remaining 27. Index: `_agents/antigravity/new_shorts_2026_12_31/README.md`.
 - Kerala set handover complete (TASKS.md #2 & #5): `kerala-01` audited (script, Remotion code, local outputs), 3 Kerala-set task proposals logged below, awaiting Anees/Claude go-ahead on `kerala-03` research & script and any `kerala-01` polish/upload confirmation.
 - Built **3 true native `1080×1920` (9:16) vertical animated prototypes** (`_agents/antigravity/native_vertical_v1/` + playable hub `videos/native-shorts-v1/index.html`) — zero dead space, zero 16:9 crop, zero platform-specific buttons (same video works on YouTube Shorts & Instagram Reels), 0 ElevenLabs credits spent, 0 local MP4 renders. Awaiting Anees's review before cloud MP4 export & expanding to the remaining episodes.
 - Instagram Reels v1 (`@knit_ter__`): superseded by native 9:16 direction after Anees's 22 Dec feedback (previous 16:9-to-portrait crop had dead space top/bottom and platform-specific CTAs). Keep code archived, do not render `all`.
 
 ## Done
+
+- **30 zero-credit native 9:16 Knitter Shorts COMPLETE (`TASKS.md` #13, 31 Dec 2026):**
+  - Per Anees's chat approvals (**0 ElevenLabs credits spent**; `AGENTS.md` §4 task-specific local render exception logged after GitHub Actions stayed queued with `runner=None` during `Partially Degraded Service`): `"2."` for the 3 pilots, then `"THis is good. Now build the rest"` for the remaining 27 + 2 polished pilots.
+  - All **30/30 MP4s** (`1080×1920`, 30 fps, H.264 + AAC), **30 `.ml.srt`**, and **60 covers** (`cover_A.jpg`, `cover_B.jpg`) rendered locally via zero-dependency Chrome CDP + `ffmpeg` (`_agents/antigravity/new_shorts_2026_12_31/render_pilot_cdp.mjs`). Every MP4 passed `badSvg=0`, loudness **`-14.4` to `-15.0 LUFS`**, all temporary `videos/short-*/work/` folders cleaned (`0` remaining).
+  - Audio reused from 231 real approved `Amal Suresh - Calm` clips: `general-22` lossless copy from `raw-final/*.mp3` (1.25×), `kerala-special` dry cuts from `kerala-special_voice_master.flac`, `pravasi-01..07` & `kerala-04` cuts from `upload/1_video.mp4` aligned to `3_captions_ml.srt` (`min_match = 1.00`).
+  - Final bugfix on #30 `short-kerala-special_wedding-question`: collapsed `s_05a..d` → `s_05` in `scripts/short-kerala-special_wedding-question/tts.tsv` to match `cues.csv`/`scenes.js`/`sfx.py` (`42.83 s`, `1.62 MB`, `-14.8 LUFS`).
+  - Master index: `videos/short-batch-2026-12-31/INDEX.md` (PC only, gitignored). Redundant queued GitHub Actions runs (`render/short-*`) can be cancelled in the Actions UI.
+  - Visual QC flagged real defects worth polishing before publishing: `short-pravasi-07_new-churidar` (`cover_A` text overflows price tag, `cover_B` text clips edges + floating torsos), `short-general-22_who-hurts-longer` (both covers: yellow pill text overflows & obscured by heads; `cover_A` title clips edges; `cover_B` low contrast), `short-general-22_ask-twice-chai` (`cover_A` wide title + mirrored `01`/`10` jersey), `short-kerala-special_wedding-question` (`cover_A` heavy strikethrough over quote). Minor safe-zone text width warnings also noted on `when-going-back`, `group-photo-sting`, `eight-people-lonely`, `mustard-jar-fight`, `rainy-auto-rumour`, `upper-floor-cost`, `layoff-confession`, `omanachechi-confession`.
+  - AI agents cannot hear audio — pending Anees's full watch & listen before uploading (suggested stagger ~1/day, Round 1 → 2 → 3, set Related Video to parent episode, update ledger via `check_variety.py --add`).
 
 - **Complete `kerala-02` learnings & Anees preference handoff for Claude (21 Dec 2026):** Created `_agents/antigravity/HANDOFF_LEARNINGS_FOR_CLAUDE.md` consolidating all creative preferences, rejected approaches, approval gates, pacing/narration/thumbnail/Shorts learnings, verified technical fixes (`ബി കോം`, `alimiter=level=disabled`, `Noto Sans Malayalam` woff2 embedding, `estWidth` `1.04`, native 4K Chrome scale-3 PNGs, blank emoji stroke fix), `kerala-02` v5 + 4K thumb + 2 Shorts inventory, and `AGENTS.md` §3 reconciliation items.
 
@@ -46,6 +47,8 @@
 - `series-04` files and previous versions (`v4`, old `final`) kept untouched.
 
 ## Ready for Claude
+
+- **Native 9:16 Shorts batch (30 Shorts, `TASKS.md` #13)** — all 30/30 MP4s rendered locally (`0` ElevenLabs credits). Needs Anees's watch/listen QC before upload, plus optional cover fixes flagged under Done above. Note: redundant earlier GitHub Actions runs (`render/short-*`) can be cancelled in the Actions UI.
 
 - **Native Vertical v1 (universal YouTube Shorts + Instagram Reels)** — AFTER Anees reviews `videos/native-shorts-v1/index.html`:
   - Export 3 vector-sharp `1080×1920` 30fps H.264 MP4s via `node _agents/antigravity/native_vertical_v1/export_native_cloud.cjs all --cloud-approved`.
