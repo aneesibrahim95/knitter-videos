@@ -1,5 +1,9 @@
 id	who	tone	stress	pause	cue	text	spoken
-h_01	ഷാജിർ	regretful	-	0.75	Blunt, disarming confession.	ഞാൻ മുൻപ് ഭയങ്കരമായിട്ട് പരദൂഷണം പറയുമായിരുന്നു.	
-h_02	N	serious	-	0.65	Clean turn to the viewer.	അതായത് നമ്മൾ പേടിക്കുന്ന ആ നാട്ടുകാർ വേറെ ആരുമല്ല, നമ്മൾ തന്നെയാണ്.	
-t_01	N	warmly	-	0.6	Classic wedding hall greeting.	അടുത്ത കല്യാണത്തിന് എത്ര ശമ്പളമുണ്ട് എന്ന് ചോദിക്കുന്നതിന് പകരം ഇങ്ങനെ ചോദിക്കാം.	
-e_01	N	warmly	-	1.0	Repeatable gold takeaway.	ജോലിയൊക്കെ എങ്ങനെ പോകുന്നു? ജോലി ഇഷ്ടപ്പെടുന്നുണ്ടോ?	
+s_01	N	-	-	0.55	Reused approved kerala-special clip m_05.	ഞാൻ മുൻപ് ഭയങ്കരമായിട്ട് പരദൂഷണം പറയുമായിരുന്നു.	
+s_02	N	-	-	0.55	Reused approved kerala-special clip m_06a.	അതായത് നമ്മൾ പേടിക്കുന്ന ആ നാട്ടുകാർ വേറെ ആരുമല്ല.	
+s_03	N	-	-	0.55	Reused approved kerala-special clip m_06b.	നമ്മൾ തന്നെയാണെന്ന്.	
+s_04	N	-	-	0.55	Reused approved kerala-special clip m_06c.	ചായക്കടയിലും കല്യാണവീട്ടിലും WhatsApp ഗ്രൂപ്പിലും അതേ ചോദ്യങ്ങൾ നമ്മൾ ചോദിക്കുന്നു.	
+s_05	N	-	-	0.55	Reused approved kerala-special clip w_08.	മൂന്ന്, നമ്മളും ആ നാട്ടുകാരാകാതിരിക്കുക. അടുത്ത കല്യാണത്തിന് ഒരു ചെറുപ്പക്കാരനെ കാണുമ്പോൾ, ഇപ്പോൾ എന്ത് ചെയ്യുന്നു, എത്ര ശമ്പളം ഉണ്ട് എന്നൊക്കെ ചോദിക്കുന്നതിനുപകരം, “ജോലിയൊക്കെ എങ്ങനെ പോകുന്നു? ജോലി ഇഷ്ടപ്പെടുന്നുണ്ടോ?” എന്ന് ചോദിക്കുക.	
+s_06	N	-	-	0.55	Reused approved kerala-special clip w_10a.	ആ ചെറിയ മാറ്റം ആ ചെറുപ്പക്കാരന് ഒരു കാര്യം തോന്നിക്കും.	
+s_07	N	-	-	0.55	Reused approved kerala-special clip w_10b.	നിങ്ങൾ കാണുന്നത് അയാളുടെ ജോലിയെയല്ല, അയാളെയാണെന്ന്.	
+s_08	N	-	-	1.0	Reused approved kerala-special clip w_10c.	പഴയ ചോദ്യം അറിയാതെ വായിൽനിന്ന് വീണുപോയാൽ രണ്ടാമത്തേത് കൂടി ചോദിച്ചാൽ മതി.	

@@ -1,7 +1,8 @@
 id	who	tone	stress	pause	cue	text	spoken
-h_01	N	warmly	-	0.65	Low floor-level camera angle.	കുട്ടിയെ നിർബന്ധിച്ച് എടുക്കുന്നതിന് പകരം പ്രദീപ് നിലത്തിരുന്ന് ഒരു കളിവണ്ടി നന്നാക്കി.	
-h_02	N	softly	-	0.6	Doorway peek.	ആദി വാതിലിന്റെ പുറകിൽ നിന്ന് അത് നോക്കി നിന്നു.	
-d_01	ദിവ്യ	casual	-	0.55	No pushing.	മോനേ, ആ സ്ക്രൂഡ്രൈവറൊന്ന് അച്ഛന് കൊടുക്കാമോ?	
-d_02	പ്രദീപ്	warmly	-	0.6	Mechanic to mechanic.	ഈ ചക്രം എവിടെയാ മോനേ വെക്കേണ്ടത്?	
-d_03	ആദി	hesitant	-	0.75	First word to dad.	അവിടെ.	
-e_01	N	warmly	-	1.0	Quiet triumph.	ആ വണ്ടി ഓടിയപ്പോഴേക്കും ആദി അച്ഛന്റെ തൊട്ടടുത്ത് ഇരിപ്പുണ്ടായിരുന്നു.	
+s_01	N	-	-	0.55	Reused approved pravasi-03 clip t_05.	പിറ്റേന്ന് പ്രദീപ് ആദിയെ അടുത്തേക്ക് വിളിക്കാനോ എടുക്കാനോ പോയില്ല.	
+s_02	N	-	-	0.55	Reused approved pravasi-03 clip t_06.	പകരം, ആദിയുടെ ചക്രം ഊരിപ്പോയ പഴയ കളിവണ്ടിയെടുത്ത് നിലത്തിരുന്ന് നന്നാക്കാൻ തുടങ്ങി.	
+s_03	N	-	-	0.55	Reused approved pravasi-03 clip t_07.	ആദി വാതിലിന്റെ പുറകിൽ നിന്ന് അത് നോക്കി നിന്നു.	
+s_04	ദിവ്യ	casual	-	0.85	Reused approved pravasi-03 clip t_09.	മോനേ, ആ സ്ക്രൂഡ്രൈവറൊന്ന് അച്ഛന് കൊടുക്കാമോ?	
+s_05	പ്രദീപ്	warmly	-	0.85	Reused approved pravasi-03 clip t_12.	ഈ ചക്രം എവിടെയാ മോനേ വെക്കേണ്ടത്?	
+s_06	ആദി	hesitant	-	0.55	Reused approved pravasi-03 clip t_13.	അവിടെ.	
+s_07	N	-	-	1.0	Reused approved pravasi-03 clip t_14.	ആ വണ്ടി ഓടിത്തുടങ്ങിയപ്പോഴേക്കും ആദി അച്ഛന്റെ തൊട്ടടുത്ത് ഇരിപ്പുണ്ടായിരുന്നു.	

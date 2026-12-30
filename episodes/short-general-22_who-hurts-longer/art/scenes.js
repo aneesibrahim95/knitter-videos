@@ -11,11 +11,14 @@ function timelineScene(pal, o={}) {
     + G(715,1120,.62,`<g transform="scale(-1 1)">${vivek(pal,{brow:-.6,mouth:-4})}</g>`);
 }
 const SHOTS = [
-  ['h_01','who_more',(t,c,lip)=>timelineScene(G22_A,{show:.5})],
-  ['h_02','day1_gap',(t,c,lip)=>timelineScene(G22_A,{show:1})],
-  ['t_01','over_1yr',(t,c,lip)=>timelineScene(G22_A,{show:1,long:true})],
-  ['t_02','pew_gap',(t,c,lip)=>timelineScene(G22_B,{show:1,long:true})],
-  ['e_01','ask_twice',(t,c,lip)=>timelineScene(G22_A,{show:1,long:true})],
+  ['s_01', 'who_more_0', (t,c,lip)=>timelineScene(G22_A,{show:.5})],
+  ['s_02', 'who_more_1', (t,c,lip)=>timelineScene(G22_A,{show:.5})],
+  ['s_03', 'day1_gap_2', (t,c,lip)=>timelineScene(G22_A,{show:1})],
+  ['s_04', 'day1_gap_3', (t,c,lip)=>timelineScene(G22_A,{show:1})],
+  ['s_05', 'over_1yr_4', (t,c,lip)=>timelineScene(G22_A,{show:1,long:true})],
+  ['s_06', 'pew_gap_5', (t,c,lip)=>timelineScene(G22_B,{show:1,long:true})],
+  ['s_07', 'pew_gap_6', (t,c,lip)=>timelineScene(G22_B,{show:1,long:true})],
+  ['s_08', 'ask_twice_7', (t,c,lip)=>timelineScene(G22_A,{show:1,long:true})],
 ];
 const BOARDS = {
   A_hook: wrapScene('A_hook', ()=>timelineScene(G22_A,{show:1})),

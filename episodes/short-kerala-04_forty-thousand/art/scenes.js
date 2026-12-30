@@ -59,13 +59,14 @@ function calendarScene(t, o = {}) {
 }
 
 const SHOTS = [
-  ['h_01', 'atm_slip', (t, c, lip, u) => atmScene(t, { printOut: K.S(u, 0, .9), aSay: lip('h_01'), note: 'BAL: ₹40,000' })],
-  ['h_02', 'babu_calls', (t, c, lip, u) => atmScene(t, { printOut: 1, babu: true, aSay: lip('h_02'), note: 'വടകര ATM' })],
-  ['d_01a', 'fifty_ask', (t, c, lip, u) => atmScene(t, { printOut: 1, babu: true, bSay: lip('d_01a') })],
-  ['h_03a', 'fold_slip', (t, c, lip, u) => atmScene(t, { printOut: 0.35, aSay: lip('h_03a'), note: 'നോക്കട്ടെ ബാബൂ.' })],
-  ['t_01', 'kms_stat', (t, c, lip, u) => calendarScene(t, { mid: '100-ൽ 5 പോലുമില്ല' })],
-  ['t_02', 'one_more_yr', (t, c, lip, u) => calendarScene(t, { mid: '“ഒരു വർഷം കൂടി…”' })],
-  ['e_01', 'where_money', (t, c, lip, u) => calendarScene(t, { mid: 'ആ പണം എവിടെപ്പോയി?' })],
+  ['s_01', 'atm_slip_0', (t, c, lip, u) => atmScene(t, { printOut: K.S(u, 0, .9), aSay: lip('s_01'), note: 'BAL: ₹40,000' })],
+  ['s_02', 'atm_slip_1', (t, c, lip, u) => atmScene(t, { printOut: K.S(u, 0, .9), aSay: lip('s_02'), note: 'BAL: ₹40,000' })],
+  ['s_03', 'babu_calls_2', (t, c, lip, u) => atmScene(t, { printOut: 1, babu: true, aSay: lip('s_03'), note: 'വടകര ATM' })],
+  ['s_04', 'fifty_ask_3', (t, c, lip, u) => atmScene(t, { printOut: 1, babu: true, bSay: lip('s_04') })],
+  ['s_05', 'fold_slip_4', (t, c, lip, u) => atmScene(t, { printOut: 0.35, aSay: lip('s_05'), note: 'നോക്കട്ടെ ബാബൂ.' })],
+  ['s_06', 'kms_stat_5', (t, c, lip, u) => calendarScene(t, { mid: '100-ൽ 5 പോലുമില്ല' })],
+  ['s_07', 'one_more_yr_6', (t, c, lip, u) => calendarScene(t, { mid: '“ഒരു വർഷം കൂടി…”' })],
+  ['s_08', 'where_money_7', (t, c, lip, u) => calendarScene(t, { mid: 'ആ പണം എവിടെപ്പോയി?' })],
 ];
 
 const BOARDS = {

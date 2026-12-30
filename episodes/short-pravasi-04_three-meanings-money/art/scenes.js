@@ -8,15 +8,12 @@ function threeMoney(pal, o={}) {
     + (o.note ? R(115,1235,760,84,'#131b3d',20)+TXT(495,1290,o.note,30,'#ffe9a8') : '');
 }
 const SHOTS = [
-  ['h_01a','one_sum',(t,c,lip)=>threeMoney(P4_A,{})],
-  ['h_01b','three_mean',(t,c,lip)=>threeMoney(P4_A,{note:'3 അർത്ഥങ്ങൾ'})],
-  ['t_01a','nazeera_m',(t,c,lip)=>threeMoney(P4_A,{note:'സ്വന്തം വില'})],
-  ['t_01b','umma_m',(t,c,lip)=>threeMoney(P4_A,{note:'മോന്റെ വിശ്വാസം'})],
-  ['t_01c','shafeek_m',(t,c,lip)=>threeMoney(P4_A,{note:'തീർത്ത കടമ'})],
-  ['t_02a','ihds_1',(t,c,lip)=>threeMoney(P4_B,{note:'ഭാര്യയ്ക്ക് കൂടുതൽ തീരുമാനം'})],
-  ['t_02b','ihds_2',(t,c,lip)=>threeMoney(P4_B,{note:'മുതിർന്ന സ്ത്രീ ഉണ്ടെങ്കിൽ കുറവ് (IHDS)'})],
-  ['e_01a','not_enough',(t,c,lip)=>threeMoney(P4_A,{note:'പൈസ അയച്ചാൽ മാത്രം പോരാ'})],
-  ['e_01b','talk_three',(t,c,lip)=>threeMoney(P4_A,{note:'മൂന്നുപേരും സംസാരിക്കണം'})],
+  ['s_01', 'one_sum_0', (t,c,lip)=>threeMoney(P4_A,{})],
+  ['s_02', 'three_mean_1', (t,c,lip)=>threeMoney(P4_A,{note:'3 അർത്ഥങ്ങൾ'})],
+  ['s_03', 'nazeera_m_2', (t,c,lip)=>threeMoney(P4_A,{note:'സ്വന്തം വില'})],
+  ['s_04', 'umma_m_3', (t,c,lip)=>threeMoney(P4_A,{note:'മോന്റെ വിശ്വാസം'})],
+  ['s_05', 'shafeek_m_4', (t,c,lip)=>threeMoney(P4_A,{note:'തീർത്ത കടമ'})],
+  ['s_06', 'ihds_1_5', (t,c,lip)=>threeMoney(P4_B,{note:'ഭാര്യയ്ക്ക് കൂടുതൽ തീരുമാനം'})],
 ];
 const BOARDS = {
   A_hook: wrapScene('A_hook', ()=>threeMoney(P4_A,{})),

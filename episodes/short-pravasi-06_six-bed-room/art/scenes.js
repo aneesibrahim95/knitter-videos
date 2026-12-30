@@ -10,11 +10,13 @@ function bunkRoom(pal, o={}) {
     + (o.note ? R(115,1275,760,96,'#131b3d',22)+TXT(495,1338,o.note,32,'#ffe9a8') : '');
 }
 const SHOTS = [
-  ['h_01','cam_flip',(t,c,lip)=>bunkRoom(P6_A,{mSay:lip('h_01'),note:'6 പേർ താമസിക്കുന്ന മുറി'})],
-  ['h_02a','twelve_hr',(t,c,lip)=>bunkRoom(P6_A,{mSay:lip('h_02a'),note:'12 മണിക്കൂർ ബൈക്ക് ഡ്യൂട്ടി'})],
-  ['h_02b','comedy',(t,c,lip)=>bunkRoom(P6_A,{mSay:lip('h_02b'),note:'വെറും കോമഡി വീഡിയോ'})],
-  ['t_01','repetti',(t,c,lip)=>bunkRoom(P6_B,{note:'തിരക്കുള്ള ദിവസങ്ങളിൽ ഒതുങ്ങിയിരിക്കും'})],
-  ['e_01','tired_not_cold',(t,c,lip)=>bunkRoom(P6_B,{note:'സ്നേഹം കുറഞ്ഞിട്ടല്ല, തളർന്നിട്ടാണ്'})],
+  ['s_01', 'cam_flip_0', (t,c,lip)=>bunkRoom(P6_A,{mSay:lip('s_01'),note:'6 പേർ താമസിക്കുന്ന മുറി'})],
+  ['s_02', 'cam_flip_1', (t,c,lip)=>bunkRoom(P6_A,{mSay:lip('s_02'),note:'6 പേർ താമസിക്കുന്ന മുറി'})],
+  ['s_03', 'twelve_hr_2', (t,c,lip)=>bunkRoom(P6_A,{mSay:lip('s_03'),note:'12 മണിക്കൂർ ബൈക്ക് ഡ്യൂട്ടി'})],
+  ['s_04', 'comedy_3', (t,c,lip)=>bunkRoom(P6_A,{mSay:lip('s_04'),note:'വെറും കോമഡി വീഡിയോ'})],
+  ['s_05', 'comedy_4', (t,c,lip)=>bunkRoom(P6_A,{mSay:lip('s_05'),note:'വെറും കോമഡി വീഡിയോ'})],
+  ['s_06', 'repetti_5', (t,c,lip)=>bunkRoom(P6_B,{note:'തിരക്കുള്ള ദിവസങ്ങളിൽ ഒതുങ്ങിയിരിക്കും'})],
+  ['s_07', 'tired_not_cold_6', (t,c,lip)=>bunkRoom(P6_B,{note:'സ്നേഹം കുറഞ്ഞിട്ടല്ല, തളർന്നിട്ടാണ്'})],
 ];
 const BOARDS = {
   A_hook: wrapScene('A_hook', ()=>bunkRoom(P6_A,{note:'12 മണിക്കൂർ ഡ്യൂട്ടി'})),

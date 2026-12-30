@@ -85,14 +85,18 @@ function sceneCrowd(t, o = {}) {
 }
 
 const SHOTS = [
-  ['h_01', 'hook', (t, c, lip, u) => sceneHook(t, { say: lip('h_01'), questionTag: 'രഹസ്യ ചോദ്യം?' })],
-  ['h_02', 'shajir_masks', (t, c, lip, u) => sceneHook(t, { say: lip('h_02'), spread: 1.2 })],
-  ['h_03', 'three_beats', (t, c, lip, u) => sceneHook(t, { say: lip('h_03'), spread: 1.6, brow: -.3 })],
-  ['h_04a', 'guess_prompt', (t, c, lip, u) => sceneGuess(u, { reveal: false })],
-  ['t_01', 'reveal_87', (t, c, lip, u) => sceneGuess(u, { reveal: true })],
-  ['t_02', 'three_in_four', (t, c, lip, u) => sceneCrowd(t, {})],
-  ['t_03', 'mask_realize', (t, c, lip, u) => sceneHook(t, { say: lip('t_03'), spread: 0.4, brow: -.2, look: [4, 4] })],
-  ['e_01', 'end_question', (t, c, lip, u) => sceneHook(t, { say: lip('e_01'), spread: 0.1, smile: 1, brow: .5 })],
+  ['s_01', 'hook_0', (t, c, lip, u) => sceneHook(t, { say: lip('s_01'), questionTag: 'രഹസ്യ ചോദ്യം?' })],
+  ['s_02', 'hook_1', (t, c, lip, u) => sceneHook(t, { say: lip('s_02'), questionTag: 'രഹസ്യ ചോദ്യം?' })],
+  ['s_03', 'shajir_masks_2', (t, c, lip, u) => sceneHook(t, { say: lip('s_03'), spread: 1.2 })],
+  ['s_04', 'three_beats_3', (t, c, lip, u) => sceneHook(t, { say: lip('s_04'), spread: 1.6, brow: -.3 })],
+  ['s_05', 'three_beats_4', (t, c, lip, u) => sceneHook(t, { say: lip('s_05'), spread: 1.6, brow: -.3 })],
+  ['s_06', 'guess_prompt_5', (t, c, lip, u) => sceneGuess(u, { reveal: false })],
+  ['s_07', 'reveal_87_6', (t, c, lip, u) => sceneGuess(u, { reveal: true })],
+  ['s_08', 'reveal_87_7', (t, c, lip, u) => sceneGuess(u, { reveal: true })],
+  ['s_09', 'three_in_four_8', (t, c, lip, u) => sceneCrowd(t, {})],
+  ['s_10', 'mask_realize_9', (t, c, lip, u) => sceneHook(t, { say: lip('s_10'), spread: 0.4, brow: -.2, look: [4, 4] })],
+  ['s_11', 'mask_realize_10', (t, c, lip, u) => sceneHook(t, { say: lip('s_11'), spread: 0.4, brow: -.2, look: [4, 4] })],
+  ['s_12', 'end_question_11', (t, c, lip, u) => sceneHook(t, { say: lip('s_12'), spread: 0.1, smile: 1, brow: .5 })],
 ];
 
 const BOARDS = {

@@ -11,11 +11,12 @@ function nailWallScene(pal, o={}) {
     + G(760,1160,.62,`<g transform="scale(-1 1)">${vishnu(pal,{smile:1,brow:.4})}</g>`);
 }
 const SHOTS = [
-  ['h_01','pull_23',(t,c,lip)=>nailWallScene(K4_A,{aSay:lip('h_01')})],
-  ['h_02a','faded_note',(t,c,lip)=>nailWallScene(K4_A,{bottom:1,top:'1998 • ആദ്യ പേജ്',mid:'5 വർഷം',sub:'കഴിഞ്ഞാൽ തിരിച്ചു പോവും'})],
-  ['h_02b','five_yrs',(t,c,lip)=>nailWallScene(K4_A,{bottom:1,top:'1998 • ആദ്യ പേജ്',mid:'5 വർഷം',sub:'പക്ഷേ പോയത് 23!'})],
-  ['t_01','two_envelopes',(t,c,lip)=>nailWallScene(K4_B,{top:'2 കവർ നിയമം',mid:'കൂടുതൽ മിച്ചം',sub:'Soman & Cheema 2011'})],
-  ['e_01','write_now',(t,c,lip)=>nailWallScene(K4_B,{top:'ഇന്നുതന്നെ എഴുതൂ',mid:'എത്ര? എന്ന്?',sub:'മടങ്ങുന്ന മാസം വ്യക്തമാക്കാം'})],
+  ['s_01', 'pull_23_0', (t,c,lip)=>nailWallScene(K4_A,{aSay:lip('s_01')})],
+  ['s_02', 'pull_23_1', (t,c,lip)=>nailWallScene(K4_A,{aSay:lip('s_02')})],
+  ['s_03', 'faded_note_2', (t,c,lip)=>nailWallScene(K4_A,{bottom:1,top:'1998 • ആദ്യ പേജ്',mid:'5 വർഷം',sub:'കഴിഞ്ഞാൽ തിരിച്ചു പോവും'})],
+  ['s_04', 'five_yrs_3', (t,c,lip)=>nailWallScene(K4_A,{bottom:1,top:'1998 • ആദ്യ പേജ്',mid:'5 വർഷം',sub:'പക്ഷേ പോയത് 23!'})],
+  ['s_05', 'two_envelopes_4', (t,c,lip)=>nailWallScene(K4_B,{top:'2 കവർ നിയമം',mid:'കൂടുതൽ മിച്ചം',sub:'Soman & Cheema 2011'})],
+  ['s_06', 'write_now_5', (t,c,lip)=>nailWallScene(K4_B,{top:'ഇന്നുതന്നെ എഴുതൂ',mid:'എത്ര? എന്ന്?',sub:'മടങ്ങുന്ന മാസം വ്യക്തമാക്കാം'})],
 ];
 const BOARDS = {
   A_hook: wrapScene('A_hook', ()=>nailWallScene(K4_A,{})),

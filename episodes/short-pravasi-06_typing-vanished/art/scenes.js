@@ -45,13 +45,16 @@ function screenCornerScene(t, o = {}) {
 }
 
 const SHOTS = [
-  ['h_01', 'online_1am', (t, c, lip, u) => screenCornerScene(t, { typing: false })],
-  ['h_02', 'prev_msg', (t, c, lip, u) => screenCornerScene(t, { typing: false })],
-  ['d_01a', 'sleep_msg', (t, c, lip, u) => screenCornerScene(t, { typing: false })],
-  ['h_03a', 'typing_vanish', (t, c, lip, u) => screenCornerScene(t, { typing: u < 2.2 })],
-  ['t_01', 'myth_bust', (t, c, lip, u) => screenCornerScene(t, { typing: false, stamp: true })],
-  ['t_02a', 'fear_writes', (t, c, lip, u) => screenCornerScene(t, { typing: false, stamp: true })],
-  ['e_01', 'open_end', (t, c, lip, u) => screenCornerScene(t, { typing: true, endPrompt: true })],
+  ['s_01', 'online_1am_0', (t, c, lip, u) => screenCornerScene(t, { typing: false })],
+  ['s_02', 'online_1am_1', (t, c, lip, u) => screenCornerScene(t, { typing: false })],
+  ['s_03', 'prev_msg_2', (t, c, lip, u) => screenCornerScene(t, { typing: false })],
+  ['s_04', 'sleep_msg_3', (t, c, lip, u) => screenCornerScene(t, { typing: false })],
+  ['s_05', 'sleep_msg_4', (t, c, lip, u) => screenCornerScene(t, { typing: false })],
+  ['s_06', 'typing_vanish_5', (t, c, lip, u) => screenCornerScene(t, { typing: u < 2.2 })],
+  ['s_07', 'myth_bust_6', (t, c, lip, u) => screenCornerScene(t, { typing: false, stamp: true })],
+  ['s_08', 'myth_bust_7', (t, c, lip, u) => screenCornerScene(t, { typing: false, stamp: true })],
+  ['s_09', 'fear_writes_8', (t, c, lip, u) => screenCornerScene(t, { typing: false, stamp: true })],
+  ['s_10', 'open_end_9', (t, c, lip, u) => screenCornerScene(t, { typing: true, endPrompt: true })],
 ];
 
 const BOARDS = {

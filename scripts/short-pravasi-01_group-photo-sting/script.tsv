@@ -1,6 +1,9 @@
 id	who	tone	stress	pause	cue	text	spoken
-h_01	N	quietly	-	0.65	Open on WhatsApp photo popping up.	ഭാര്യ സ്കൂട്ടർ ഓടിച്ചു തുടങ്ങിയത് സജി അറിഞ്ഞത് ഫാമിലി ഗ്രൂപ്പിലെ ഫോട്ടോയിൽ നിന്നാണ്.	
-d_01	സജി	hurt	-	0.65	Surprise turning to sting.	എന്നിട്ടെന്നോടെന്താ പറയാഞ്ഞത്?	
-d_02	റീന	hurt+softly	-	0.6	No anger, only quiet truth.	അതിന് അച്ചായൻ ഒന്നും ചോദിച്ചില്ലല്ലോ?	
-d_03	സജി	defensive	-	0.65	He truly thinks he did.	എല്ലാ ദിവസവും ഞാൻ ചോദിക്കാറുള്ളതല്ലേ, വേറെന്താന്ന്?	
-e_01	റീന	sad+softly	വെക്കാന്നേരത്തല്ലേ	1.0	The unforgettable punchline of the whole video.	അത് ചോദിക്കുന്നത് ഫോൺ വെക്കാന്നേരത്തല്ലേ?	
+s_01	N	-	-	0.55	Reused approved pravasi-01 clip t_02.	അങ്ങനെയിരിക്കുമ്പോൾ ഒരു ഞായറാഴ്ച സജിയുടെ പെങ്ങൾ ഫാമിലി ഗ്രൂപ്പിൽ ഒരു ഫോട്ടോ ഇട്ടു.	
+s_02	N	-	-	0.55	Reused approved pravasi-01 clip t_03.	റീന സ്കൂട്ടർ ഓടിച്ച് പള്ളിയിലേക്ക് വരുന്ന ഫോട്ടോയായിരുന്നു അത്.	
+s_03	സജി	surprised	-	0.85	Reused approved pravasi-01 clip t_05a.	നീ സ്കൂട്ടർ ഓടിച്ചു തുടങ്ങിയോ?	
+s_04	സജി	hurt	-	0.85	Reused approved pravasi-01 clip t_05b.	എന്നിട്ടെന്നോടെന്താ പറയാഞ്ഞത്?	
+s_05	റീന	hurt	-	0.85	Reused approved pravasi-01 clip t_06.	അതിന് അച്ചായൻ ഒന്നും ചോദിച്ചില്ലല്ലോ?	
+s_06	സജി	defensive	-	0.85	Reused approved pravasi-01 clip t_07.	എല്ലാ ദിവസവും ഞാൻ ചോദിക്കാറുള്ളതല്ലേ, വേറെന്താന്ന്?	
+s_07	റീന	sad	-	0.85	Reused approved pravasi-01 clip t_08.	അത് ചോദിക്കുന്നത് ഫോൺ വെക്കാന്നേരത്തല്ലേ?	
+s_08	N	-	-	1.0	Reused approved pravasi-01 clip t_09.	സജിക്ക് അതിനൊരു മറുപടി ഉണ്ടായിരുന്നില്ല.	

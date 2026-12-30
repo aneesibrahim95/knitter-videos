@@ -1,5 +1,8 @@
 id	who	tone	stress	pause	cue	text	spoken
-h_01	നാട്ടുകാരൻ	curious	-	0.65	Casual evening remark across the wall.	ഇത്രയും കാലം ഗൾഫിൽ നിന്നിട്ട് മുകളിലൊരു നില എടുത്തില്ലേ അശോകാ?	
-h_02	അശോകൻ	softly	-	0.65	Calm, regretful reflection.	ഞാൻ എട്ട് ലക്ഷം കൊടുത്ത് ആ നില പണിതു. പക്ഷേ ആരും താമസിച്ചില്ല.	
-t_01	N	serious	നാല്	0.75	The gut-punch reframe.	ആ നിലയ്ക്ക് ശരിക്കും കൊടുത്ത വില എട്ട് ലക്ഷമല്ല, അശോകന്റെ ജീവിതത്തിലെ നാല് വർഷമാണ്.	
-e_01	അമ്മു	sad+softly	-	1.0	Little Ammu holding eraser at circled calendar.	അപ്പോ ഞാനിത് മായ്ക്കണോ അച്ഛാ?	
+s_01	അയൽക്കാരൻ	casual	-	0.85	Reused approved kerala-04 clip d_10.	ഇത്രയും കാലം ഗൾഫിൽ നിന്നിട്ട് മുകളിലൊരു നില എടുത്തില്ലേ അശോകാ?	
+s_02	അശോകൻ	gently	-	0.55	Reused approved kerala-04 clip d_11a.	ഒരു വർഷം കൂടി ശോഭേ.	
+s_03	അശോകൻ	gently	-	0.55	Reused approved kerala-04 clip d_11b.	ആ നില കൂടി തീർന്നാൽ ഞാനിങ്ങ് പോരും.	
+s_04	N	-	-	0.55	Reused approved kerala-04 clip d_12a.	ഇളയ മകൾ അമ്മുവിന് അന്ന് ഏഴ് വയസ്സാണ്.	
+s_05	N	-	-	0.55	Reused approved kerala-04 clip d_12b.	അച്ഛൻ തിരിച്ചുവരുന്ന മാസം അവൾ വീട്ടിലെ കലണ്ടറിൽ വട്ടമിട്ടുവെച്ചിരുന്നു.	
+s_06	അമ്മു (7)	gently	-	0.85	Reused approved kerala-04 clip d_13.	അപ്പോ ഞാനിത് മായ്ക്കണോ അച്ഛാ?	
+s_07	N	-	-	1.0	Reused approved kerala-04 clip w_12.	ആ മുകളിലത്തെ നിലയ്ക്ക് ശരിക്കും കൊടുത്ത വില എട്ട് ലക്ഷം രൂപയല്ല, അശോകന്റെ ജീവിതത്തിലെ നാല് വർഷമാണ്.	

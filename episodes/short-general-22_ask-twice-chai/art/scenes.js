@@ -10,13 +10,14 @@ function chaiBench(pal, o={}) {
     + (o.box ? bubbleBox(495,305,o.box,o.bg||'#fff6df','#131b3d',34) : '');
 }
 const SHOTS = [
-  ['h_01a','ten_min',(t,c,lip)=>chaiBench(G22_A,{vSay:lip('h_01a'),box:'“10 മിനിറ്റുണ്ടോ?”'})],
-  ['h_01b','not_well',(t,c,lip)=>chaiBench(G22_A,{vSay:lip('h_01b'),box:'“എനിക്ക് അത്ര സുഖമില്ല.”'})],
-  ['d_01a','dad_died',(t,c,lip)=>chaiBench(G22_A,{jSay:lip('d_01a'),box:'“അച്ഛൻ മരിച്ചപ്പോഴും ഞാൻ ആരോടും പറഞ്ഞില്ല.”'})],
-  ['d_01b','strong',(t,c,lip)=>chaiBench(G22_A,{jSay:lip('d_01b'),box:'“എല്ലാവരും കരുതി ഞാൻ സ്ട്രോങ്ങാണെന്ന്.”'})],
-  ['t_01','apa_reach',(t,c,lip)=>chaiBench(G22_B,{box:'വിചാരിക്കുന്നതിലും കൂടുതൽ സന്തോഷം',bg:'#ffcb47'})],
-  ['e_01a','ask_again',(t,c,lip)=>chaiBench(G22_A,{box:'“ശരിക്കും നിനക്ക് എങ്ങനെയുണ്ട്?”',bg:'#ffcb47'})],
-  ['e_01b','no_rush',(t,c,lip)=>chaiBench(G22_A,{box:'“പറയാൻ തോന്നുമ്പോൾ പറഞ്ഞാൽ മതി.”',bg:'#ffcb47'})],
+  ['s_01', 'ten_min_0', (t,c,lip)=>chaiBench(G22_A,{vSay:lip('s_01'),box:'“10 മിനിറ്റുണ്ടോ?”'})],
+  ['s_02', 'ten_min_1', (t,c,lip)=>chaiBench(G22_A,{vSay:lip('s_02'),box:'“10 മിനിറ്റുണ്ടോ?”'})],
+  ['s_03', 'not_well_2', (t,c,lip)=>chaiBench(G22_A,{vSay:lip('s_03'),box:'“എനിക്ക് അത്ര സുഖമില്ല.”'})],
+  ['s_04', 'dad_died_3', (t,c,lip)=>chaiBench(G22_A,{jSay:lip('s_04'),box:'“അച്ഛൻ മരിച്ചപ്പോഴും ഞാൻ ആരോടും പറഞ്ഞില്ല.”'})],
+  ['s_05', 'strong_4', (t,c,lip)=>chaiBench(G22_A,{jSay:lip('s_05'),box:'“എല്ലാവരും കരുതി ഞാൻ സ്ട്രോങ്ങാണെന്ന്.”'})],
+  ['s_06', 'apa_reach_5', (t,c,lip)=>chaiBench(G22_B,{box:'വിചാരിക്കുന്നതിലും കൂടുതൽ സന്തോഷം',bg:'#ffcb47'})],
+  ['s_07', 'ask_again_6', (t,c,lip)=>chaiBench(G22_A,{box:'“ശരിക്കും നിനക്ക് എങ്ങനെയുണ്ട്?”',bg:'#ffcb47'})],
+  ['s_08', 'no_rush_7', (t,c,lip)=>chaiBench(G22_A,{box:'“പറയാൻ തോന്നുമ്പോൾ പറഞ്ഞാൽ മതി.”',bg:'#ffcb47'})],
 ];
 const BOARDS = {
   A_hook: wrapScene('A_hook', ()=>chaiBench(G22_A,{box:'“10 മിനിറ്റുണ്ടോ?”'})),

@@ -72,17 +72,16 @@ function scenePhoneReveal(t, o = {}) {
 }
 
 const SHOTS = [
-  ['h_01', 'call_q1', (t, c, lip, u) => splitDoorRoom(t, { sec: 78 + Math.floor(u * 2), sSay: lip('h_01') }) + bubbleML(480, 1120, 'പിന്നെന്താ?', 'left')],
-  ['h_02', 'call_a1', (t, c, lip, u) => splitDoorRoom(t, { sec: 82 + Math.floor(u * 2), rSay: lip('h_02') }) + bubbleML(520, 270, 'ഒന്നുമില്ല.', 'right')],
-  ['h_03', 'call_q2', (t, c, lip, u) => splitDoorRoom(t, { sec: 87 + Math.floor(u * 2), sSay: lip('h_03') }) + bubbleML(480, 1120, 'വേറെന്താ?', 'left')],
-  ['h_04', 'call_a2', (t, c, lip, u) => splitDoorRoom(t, { sec: 92 + Math.floor(u * 2), rSay: lip('h_04') }) + bubbleML(520, 270, 'ഒന്നുമില്ല.', 'right')],
-  ['h_05', 'hangup', (t, c, lip, u) => splitDoorRoom(t, { sec: 98, sSay: lip('h_05') }) + bubbleML(480, 1120, 'എന്നാ ശരി, വെക്കട്ടെ.', 'left')],
-  ['t_01', 'ended_140', (t, c, lip, u) => splitDoorRoom(t, { ended: true })],
-  ['t_02a', 'reena_day', (t, c, lip, u) => scenePhoneReveal(t, { topLine: 'ആദ്യമായി സ്കൂട്ടർ ഓടിച്ചു', botLine: 'ഒരു വഴക്കുമില്ല' })],
-  ['t_03', 'saji_bunk', (t, c, lip, u) => scenePhoneReveal(t, { topLine: 'ആദ്യമായി സ്കൂട്ടർ ഓടിച്ചു', botLine: 'അടുത്ത കട്ടിൽ കാലി' })],
-  ['e_01', 'saji_thought', (t, c, lip, u) => splitDoorRoom(t, { ended: true }) + bubbleML(500, 1110, 'അവളെ വിഷമിപ്പിക്കണ്ട', 'left', '#dbe7ff')],
-  ['e_02', 'reena_thought', (t, c, lip, u) => splitDoorRoom(t, { ended: true }) + bubbleML(500, 260, 'ക്ഷീണിച്ചയാളോട് പറയണ്ട', 'right', '#ffebd2')],
-  ['e_03', 'open_end', (t, c, lip, u) => splitDoorRoom(t, { ended: true }) + R(120, 745, 760, 108, '#131b3d', 24) + TXT(500, 814, 'പറയാൻ ഉണ്ടായിരുന്ന ആ കാര്യം?', 36, '#ffe89c')],
+  ['s_01', 'call_q1_0', (t, c, lip, u) => splitDoorRoom(t, { sec: 78 + Math.floor(u * 2), sSay: lip('s_01') }) + bubbleML(480, 1120, 'പിന്നെന്താ?', 'left')],
+  ['s_02', 'call_a1_1', (t, c, lip, u) => splitDoorRoom(t, { sec: 82 + Math.floor(u * 2), rSay: lip('s_02') }) + bubbleML(520, 270, 'ഒന്നുമില്ല.', 'right')],
+  ['s_03', 'call_q2_2', (t, c, lip, u) => splitDoorRoom(t, { sec: 87 + Math.floor(u * 2), sSay: lip('s_03') }) + bubbleML(480, 1120, 'വേറെന്താ?', 'left')],
+  ['s_04', 'call_a2_3', (t, c, lip, u) => splitDoorRoom(t, { sec: 92 + Math.floor(u * 2), rSay: lip('s_04') }) + bubbleML(520, 270, 'ഒന്നുമില്ല.', 'right')],
+  ['s_05', 'hangup_4', (t, c, lip, u) => splitDoorRoom(t, { sec: 98, sSay: lip('s_05') }) + bubbleML(480, 1120, 'എന്നാ ശരി, വെക്കട്ടെ.', 'left')],
+  ['s_06', 'ended_140_5', (t, c, lip, u) => splitDoorRoom(t, { ended: true })],
+  ['s_07', 'reena_day_6', (t, c, lip, u) => scenePhoneReveal(t, { topLine: 'ആദ്യമായി സ്കൂട്ടർ ഓടിച്ചു', botLine: 'ഒരു വഴക്കുമില്ല' })],
+  ['s_08', 'saji_bunk_7', (t, c, lip, u) => scenePhoneReveal(t, { topLine: 'ആദ്യമായി സ്കൂട്ടർ ഓടിച്ചു', botLine: 'അടുത്ത കട്ടിൽ കാലി' })],
+  ['s_09', 'saji_thought_8', (t, c, lip, u) => splitDoorRoom(t, { ended: true }) + bubbleML(500, 1110, 'അവളെ വിഷമിപ്പിക്കണ്ട', 'left', '#dbe7ff')],
+  ['s_10', 'reena_thought_9', (t, c, lip, u) => splitDoorRoom(t, { ended: true }) + bubbleML(500, 260, 'ക്ഷീണിച്ചയാളോട് പറയണ്ട', 'right', '#ffebd2')],
 ];
 
 const BOARDS = {

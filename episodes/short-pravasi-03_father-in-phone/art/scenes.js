@@ -52,14 +52,13 @@ function scenePhoneSplit(t, o = {}) {
 }
 
 const SHOTS = [
-  ['h_01', 'gift_bag', (t, c, lip, u) => sceneGate(t, { drop: 0, pSay: lip('h_01') })],
-  ['h_02', 'hides', (t, c, lip, u) => sceneGate(t, { drop: 0.25, pSay: lip('h_02') })],
-  ['d_01', 'divya_says', (t, c, lip, u) => sceneGate(t, { drop: 0.4, dSay: lip('d_01') })],
-  ['d_02', 'father_phone', (t, c, lip, u) => sceneGate(t, { drop: K.S(u, 0, .8), aSay: lip('d_02') })],
-  ['t_01', 'not_face_only', (t, c, lip, u) => scenePhoneSplit(t, {})],
-  ['t_02', 'play_matters', (t, c, lip, u) => scenePhoneSplit(t, {})],
-  ['t_03', 'night_hallway', (t, c, lip, u) => sceneGate(t, { drop: 1.0, pSay: lip('t_03') })],
-  ['e_01', 'maman_leave', (t, c, lip, u) => sceneGate(t, { drop: 1.0, aSay: lip('e_01') }) + R(115, 310, 740, 106, '#fff2d2', 24) + TXT(485, 378, '“ആ മാമനോട് പോവാൻ പറ.”', 40, '#241838')],
+  ['s_01', 'gift_bag_0', (t, c, lip, u) => sceneGate(t, { drop: 0, pSay: lip('s_01') })],
+  ['s_02', 'hides_1', (t, c, lip, u) => sceneGate(t, { drop: 0.25, pSay: lip('s_02') })],
+  ['s_03', 'divya_says_2', (t, c, lip, u) => sceneGate(t, { drop: 0.4, dSay: lip('s_03') })],
+  ['s_04', 'father_phone_3', (t, c, lip, u) => sceneGate(t, { drop: K.S(u, 0, .8), aSay: lip('s_04') })],
+  ['s_05', 'not_face_only_4', (t, c, lip, u) => scenePhoneSplit(t, {})],
+  ['s_06', 'play_matters_5', (t, c, lip, u) => scenePhoneSplit(t, {})],
+  ['s_07', 'night_hallway_6', (t, c, lip, u) => sceneGate(t, { drop: 1.0, pSay: lip('s_07') })],
 ];
 
 const BOARDS = {

@@ -1,5 +1,6 @@
 id	who	tone	stress	pause	cue	text	spoken
-h_01	N	quietly	-	0.6	Soft evening porch light.	രമ്യയെ കുത്തിപ്പറഞ്ഞ അതേ ചേച്ചി അന്ന് വൈകിട്ട് വീട്ടിൽ വന്നു.	
-d_01	ഓമനച്ചേച്ചി	regretful+softly	-	0.7	Quietly looking down at her faded grey saree.	എന്റെ ഭർത്താവും പതിനാല് വർഷം ഗൾഫിലായിരുന്നു.	
-d_02	ഓമനച്ചേച്ചി	sad+softly	-	0.7	Sting of years lost to gossip.	ആളുകൾ പറയുമെന്ന് പേടിച്ച് നല്ലൊരു സാരി പോലും ഞാൻ ഉടുത്തിട്ടില്ല.	
-e_01	ഓമനച്ചേച്ചി	regretful	-	1.0	Unforgettable generational loop line.	അന്ന് എന്നോട് ചോദിച്ച ചോദ്യമാ മോളേ ഞാൻ നിന്നോട് ചോദിച്ചത്.	
+s_01	N	-	-	0.55	Reused approved pravasi-07 clip p_06.	അന്ന് വൈകുന്നേരം ഓമനച്ചേച്ചി രമ്യയുടെ വീട്ടിൽ വന്നു.	
+s_02	ഓമനച്ചേച്ചി	regretful	-	0.55	Reused approved pravasi-07 clip p_07a.	എന്റെ ഭർത്താവും പതിനാല് വർഷം ഗൾഫിലായിരുന്നു.	
+s_03	ഓമനച്ചേച്ചി	regretful	-	0.55	Reused approved pravasi-07 clip p_07b.	ആളുകൾ പറയുമെന്ന് പേടിച്ച്, നല്ലൊരു സാരി പോലും ഞാൻ ഉടുത്തിട്ടില്ല.	
+s_04	ഓമനച്ചേച്ചി	regretful	-	0.55	Reused approved pravasi-07 clip p_08.	അന്ന് എല്ലാവരും എന്നോട് ചോദിച്ച ചോദ്യമാ മോളേ, ഞാൻ നിന്നോട് ചോദിച്ചത്.	
+s_05	N	-	-	1.0	Reused approved pravasi-07 clip p_09.	അതുകൊണ്ട് ആ ചോദ്യം ശരിയാവുന്നില്ല, പക്ഷേ അത് എവിടെ നിന്ന് വന്നെന്ന് രമ്യയ്ക്ക് അപ്പോൾ മനസ്സിലായി.	

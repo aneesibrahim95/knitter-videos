@@ -4,8 +4,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'tools/make-short'))
 from sound import Sound
 
-s = Sound(sys.argv[1], tail=1.6)
-s.bed(0, s.total, 70, 260, -47)
-s.tap(s.start('d_01'), 760, -33)            # steel plate set down gently
-s.whoosh(s.start('t_01'), 0.45, 200, 1200)  # cut to dark almirah room
+s = Sound(sys.argv[1], tail=1.5)
+s.bed(0, s.total, 85, 340, -47)
+s.whoosh(s.start('s_05'), 0.4, 240, 1400)
 s.save()

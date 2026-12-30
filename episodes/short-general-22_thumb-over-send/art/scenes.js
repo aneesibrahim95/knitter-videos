@@ -60,13 +60,15 @@ function oneBondScene(t, o = {}) {
 }
 
 const SHOTS = [
-  ['h_01', 'draft_ready', (t, c, lip, u) => sendDeskScene(t, { draft: 'എനിക്ക് കിട്ടിയെടീ!' })],
-  ['h_02', 'thumb_freezes', (t, c, lip, u) => sendDeskScene(t, { draft: 'എനിക്ക് കിട്ടിയെടീ!' })],
-  ['d_01a', 'station_memory', (t, c, lip, u) => sendDeskScene(t, { flashback: true })],
-  ['t_01', 'why_stuck', (t, c, lip, u) => sendDeskScene(t, { flashback: false })],
-  ['t_02', 'uk_study', (t, c, lip, u) => oneBondScene(t, {})],
-  ['t_03', 'erase_one', (t, c, lip, u) => sendDeskScene(t, { draft: 'എനിക്ക് കിട്ടി…' })],
-  ['e_01', 'open_end', (t, c, lip, u) => sendDeskScene(t, { draft: 'എനിക്ക് കി' })],
+  ['s_01', 'draft_ready_0', (t, c, lip, u) => sendDeskScene(t, { draft: 'എനിക്ക് കിട്ടിയെടീ!' })],
+  ['s_02', 'draft_ready_1', (t, c, lip, u) => sendDeskScene(t, { draft: 'എനിക്ക് കിട്ടിയെടീ!' })],
+  ['s_03', 'thumb_freezes_2', (t, c, lip, u) => sendDeskScene(t, { draft: 'എനിക്ക് കിട്ടിയെടീ!' })],
+  ['s_04', 'station_memory_3', (t, c, lip, u) => sendDeskScene(t, { flashback: true })],
+  ['s_05', 'why_stuck_4', (t, c, lip, u) => sendDeskScene(t, { flashback: false })],
+  ['s_06', 'why_stuck_5', (t, c, lip, u) => sendDeskScene(t, { flashback: false })],
+  ['s_07', 'uk_study_6', (t, c, lip, u) => oneBondScene(t, {})],
+  ['s_08', 'erase_one_7', (t, c, lip, u) => sendDeskScene(t, { draft: 'എനിക്ക് കിട്ടി…' })],
+  ['s_09', 'open_end_8', (t, c, lip, u) => sendDeskScene(t, { draft: 'എനിക്ക് കി' })],
 ];
 
 const BOARDS = {

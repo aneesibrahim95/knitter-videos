@@ -12,12 +12,12 @@ function lastSeenScene(pal, o={}) {
     + (o.stat ? R(135,1275,720,96,'#ffcb47',20)+TXT(495,1338,o.stat,32,'#131b3d') : '');
 }
 const SHOTS = [
-  ['h_01','ten_min',(t,c,lip)=>lastSeenScene(P6_A,{})],
-  ['h_02','undone',(t,c,lip)=>lastSeenScene(P6_A,{stat:'ശ്രദ്ധ പോയപ്പോൾ തയ്യൽ തെറ്റി'})],
-  ['t_01','hid_toggle',(t,c,lip)=>lastSeenScene(P6_A,{hidden:true})],
-  ['t_02a','ask_hide',(t,c,lip)=>lastSeenScene(P6_A,{hidden:true,stat:'ചോദിക്കും ↔ ഒളിക്കും'})],
-  ['t_02b','study_74',(t,c,lip)=>lastSeenScene(P6_A,{hidden:true,stat:'74 പഠനങ്ങളിലും സന്തോഷം കുറഞ്ഞു'})],
-  ['e_01','doubled',(t,c,lip)=>lastSeenScene(P6_B,{hidden:true,stat:'സംശയം ഇരട്ടിക്കുകയാണ് ചെയ്തത്'})],
+  ['s_01', 'ten_min_0', (t,c,lip)=>lastSeenScene(P6_A,{})],
+  ['s_02', 'undone_1', (t,c,lip)=>lastSeenScene(P6_A,{stat:'ശ്രദ്ധ പോയപ്പോൾ തയ്യൽ തെറ്റി'})],
+  ['s_03', 'hid_toggle_2', (t,c,lip)=>lastSeenScene(P6_A,{hidden:true})],
+  ['s_04', 'ask_hide_3', (t,c,lip)=>lastSeenScene(P6_A,{hidden:true,stat:'ചോദിക്കും ↔ ഒളിക്കും'})],
+  ['s_05', 'study_74_4', (t,c,lip)=>lastSeenScene(P6_A,{hidden:true,stat:'74 പഠനങ്ങളിലും സന്തോഷം കുറഞ്ഞു'})],
+  ['s_06', 'doubled_5', (t,c,lip)=>lastSeenScene(P6_B,{hidden:true,stat:'സംശയം ഇരട്ടിക്കുകയാണ് ചെയ്തത്'})],
 ];
 const BOARDS = {
   A_hook: wrapScene('A_hook', ()=>lastSeenScene(P6_A,{})),

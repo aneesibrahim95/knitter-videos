@@ -1,5 +1,8 @@
 id	who	tone	stress	pause	cue	text	spoken
-h_01	ജോസ്	regretful+quietly	-	0.8	Two-month secret finally spoken.	ഞാൻ മതിയാക്കി പോന്നതല്ല ലിസീ. കമ്പനി ആളെ കുറച്ചപ്പോൾ പറഞ്ഞുവിട്ടതാ.	
-t_01	N	serious	-	0.7	KMS 2023 scale.	കേരളത്തിൽ തിരിച്ചെത്തിയ പതിനെട്ട് ലക്ഷം പ്രവാസികളിൽ ഏറ്റവും കൂടുതൽ പേർ പറഞ്ഞ കാരണം ജോലി പോയതാണ്.	
-h_02	ജോസ്	sad+softly	-	0.65	His raw fear.	പൈസ അയക്കാൻ പറ്റാത്ത എന്നെ ഇവിടെ ആർക്കും വേണ്ടെന്ന് തോന്നി.	
-e_01	ലിസി	warmly	-	1.0	The most shareable line in the entire episode.	പതിനെട്ട് വർഷം ഞാൻ കാത്തിരുന്നത് ജോസേട്ടനെയാ. ബാങ്കിന്റെ മെസ്സേജല്ല.	
+s_01	ജോസ്	regretful	-	0.55	Reused approved pravasi-05 clip t_07a.	ഞാൻ മതിയാക്കി പോന്നതല്ല ലിസീ.	
+s_02	ജോസ്	regretful	-	0.55	Reused approved pravasi-05 clip t_07b.	കമ്പനി ആളെ കുറച്ചപ്പോൾ എന്നെ പറഞ്ഞുവിട്ടതാ.	
+s_03	ലിസി	gently	-	0.85	Reused approved pravasi-05 clip t_08.	അതെന്താ ജോസേട്ടൻ എന്നോട് പറയാഞ്ഞത്?	
+s_04	ജോസ്	hurt	-	0.55	Reused approved pravasi-05 clip t_09.	പൈസ അയക്കാൻ പറ്റാത്ത എന്നെ ഇവിടെ ആർക്കും വേണ്ടിവരില്ലെന്ന് തോന്നി.	
+s_05	ലിസി	warmly	-	0.55	Reused approved pravasi-05 clip t_10a.	പതിനെട്ട് വർഷം ഞാൻ കാത്തിരുന്നത് ജോസേട്ടനെയാ.	
+s_06	ലിസി	warmly	-	0.55	Reused approved pravasi-05 clip t_10b.	ബാങ്കിന്റെ മെസ്സേജല്ല.	
+s_07	N	-	-	1.0	Reused approved pravasi-05 clip g_07.	ഇതിൽ നാണിക്കാൻ ഒന്നുമില്ല, കേരളത്തിൽ തിരിച്ചെത്തിയ പതിനെട്ട് ലക്ഷത്തോളം പ്രവാസികളിൽ ഏറ്റവും കൂടുതൽ പേർ പറഞ്ഞ കാരണം ജോലി പോയതാണ്.	

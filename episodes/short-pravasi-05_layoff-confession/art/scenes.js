@@ -9,12 +9,13 @@ function verandaScene(pal, o={}) {
     + (o.stat ? R(115,1290,760,130,'#ffcb47',22)+TXT(495,1346,'18 ലക്ഷം തിരിച്ചെത്തിയ പ്രവാസികൾ',32,'#131b3d')+TXT(495,1394,'ജോലി പോയത് ഏറ്റവും വലിയ കാരണം (KMS 2023)',26,'#131b3d') : '');
 }
 const SHOTS = [
-  ['h_01a','not_quit',(t,c,lip)=>verandaScene(P5_A,{jSay:lip('h_01a'),box:'“ഞാൻ മതിയാക്കി പോന്നതല്ല ലിസീ.”'})],
-  ['h_01b','laid_off',(t,c,lip)=>verandaScene(P5_A,{jSay:lip('h_01b'),box:'“കമ്പനി പറഞ്ഞുവിട്ടതാ.”'})],
-  ['t_01','kms_18l',(t,c,lip)=>verandaScene(P5_A,{stat:1})],
-  ['h_02','fear_unwanted',(t,c,lip)=>verandaScene(P5_A,{jSay:lip('h_02'),box:'“ആർക്കും വേണ്ടെന്ന് തോന്നി.”'})],
-  ['e_01a','lissy_wait',(t,c,lip)=>verandaScene(P5_B,{lSay:lip('e_01a'),warm:1,box:'“18 വർഷം ഞാൻ കാത്തിരുന്നത് ജോസേട്ടനെയാ.”',bg:'#ffcb47'})],
-  ['e_01b','not_sms',(t,c,lip)=>verandaScene(P5_B,{lSay:lip('e_01b'),warm:1,box:'“ബാങ്കിന്റെ മെസ്സേജല്ല.”',bg:'#ffcb47'})],
+  ['s_01', 'not_quit_0', (t,c,lip)=>verandaScene(P5_A,{jSay:lip('s_01'),box:'“ഞാൻ മതിയാക്കി പോന്നതല്ല ലിസീ.”'})],
+  ['s_02', 'not_quit_1', (t,c,lip)=>verandaScene(P5_A,{jSay:lip('s_02'),box:'“ഞാൻ മതിയാക്കി പോന്നതല്ല ലിസീ.”'})],
+  ['s_03', 'laid_off_2', (t,c,lip)=>verandaScene(P5_A,{jSay:lip('s_03'),box:'“കമ്പനി പറഞ്ഞുവിട്ടതാ.”'})],
+  ['s_04', 'kms_18l_3', (t,c,lip)=>verandaScene(P5_A,{stat:1})],
+  ['s_05', 'fear_unwanted_4', (t,c,lip)=>verandaScene(P5_A,{jSay:lip('s_05'),box:'“ആർക്കും വേണ്ടെന്ന് തോന്നി.”'})],
+  ['s_06', 'lissy_wait_5', (t,c,lip)=>verandaScene(P5_B,{lSay:lip('s_06'),warm:1,box:'“18 വർഷം ഞാൻ കാത്തിരുന്നത് ജോസേട്ടനെയാ.”',bg:'#ffcb47'})],
+  ['s_07', 'not_sms_6', (t,c,lip)=>verandaScene(P5_B,{lSay:lip('s_07'),warm:1,box:'“ബാങ്കിന്റെ മെസ്സേജല്ല.”',bg:'#ffcb47'})],
 ];
 const BOARDS = {
   A_hook: wrapScene('A_hook', ()=>verandaScene(P5_A,{box:'ജോലി പോയതാ…'})),

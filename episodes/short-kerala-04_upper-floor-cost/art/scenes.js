@@ -9,11 +9,13 @@ function terraceScene(pal, o={}) {
     + G(285,840,.72,ash(pal,{age:o.age??2,say:o.aSay||0,brow:-.8}));
 }
 const SHOTS = [
-  ['h_01','neighbour_q',(t,c,lip)=>terraceScene(K4_A,{age:1,tag:'₹8 ലക്ഷം?'})],
-  ['h_02a','built_floor',(t,c,lip)=>terraceScene(K4_A,{age:1,empty:1,tag:'₹8 ലക്ഷം',aSay:lip('h_02a')})],
-  ['h_02b','nobody_lived',(t,c,lip)=>terraceScene(K4_B,{age:2,empty:1,tag:'ആരുമില്ല'})],
-  ['t_01','four_years',(t,c,lip)=>terraceScene(K4_B,{age:2,empty:1,tag:'വില: 4 വർഷം'})],
-  ['e_01','ammu_erase',(t,c,lip)=>terraceScene(K4_B,{age:2,empty:1,tag:'മായ്ക്കണോ അച്ഛാ?'})],
+  ['s_01', 'neighbour_q_0', (t,c,lip)=>terraceScene(K4_A,{age:1,tag:'₹8 ലക്ഷം?'})],
+  ['s_02', 'neighbour_q_1', (t,c,lip)=>terraceScene(K4_A,{age:1,tag:'₹8 ലക്ഷം?'})],
+  ['s_03', 'built_floor_2', (t,c,lip)=>terraceScene(K4_A,{age:1,empty:1,tag:'₹8 ലക്ഷം',aSay:lip('s_03')})],
+  ['s_04', 'nobody_lived_3', (t,c,lip)=>terraceScene(K4_B,{age:2,empty:1,tag:'ആരുമില്ല'})],
+  ['s_05', 'nobody_lived_4', (t,c,lip)=>terraceScene(K4_B,{age:2,empty:1,tag:'ആരുമില്ല'})],
+  ['s_06', 'four_years_5', (t,c,lip)=>terraceScene(K4_B,{age:2,empty:1,tag:'വില: 4 വർഷം'})],
+  ['s_07', 'ammu_erase_6', (t,c,lip)=>terraceScene(K4_B,{age:2,empty:1,tag:'മായ്ക്കണോ അച്ഛാ?'})],
 ];
 const BOARDS = {
   A_hook: wrapScene('A_hook', ()=>terraceScene(K4_A,{age:1,tag:'₹8 ലക്ഷം?'})),

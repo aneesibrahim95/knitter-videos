@@ -51,12 +51,15 @@ function chappalScene(t, o = {}) {
 }
 
 const SHOTS = [
-  ['h_01', 'open_book', (t, c, lip, u) => notebookScene(t, { open: 1, reveal: false, note: 'ഉമ്മ എഴുതിയത്…' })],
-  ['h_02a', 'last_page', (t, c, lip, u) => notebookScene(t, { open: 1, reveal: true, note: 'അടുത്ത മാസം വാങ്ങാം' })],
-  ['t_01', 'twenty_five_k', (t, c, lip, u) => chappalScene(t, { note: 'മാസം ₹25,000 മസ്കറ്റിൽ നിന്ന്', bot: 'അക്കൗണ്ട് ഉമ്മയുടേത്' })],
-  ['t_02', 'safety_pin', (t, c, lip, u) => chappalScene(t, { note: 'ചെരുപ്പിന്റെ വാറ് പൊട്ടി', bot: 'ചോദിക്കാൻ മടിച്ച് പിൻ കുത്തി' })],
-  ['t_03', 'umma_shy', (t, c, lip, u) => notebookScene(t, { open: 1, reveal: true, note: 'അവനോട് ചോദിക്കാൻ ഉമ്മയ്ക്കും മടി' })],
-  ['e_01', 'silent_three', (t, c, lip, u) => notebookScene(t, { open: 1, reveal: true, note: 'മൂന്നുപേരും മിണ്ടാഞ്ഞതെന്തുകൊണ്ട്?' })],
+  ['s_01', 'open_book_0', (t, c, lip, u) => notebookScene(t, { open: 1, reveal: false, note: 'ഉമ്മ എഴുതിയത്…' })],
+  ['s_02', 'open_book_1', (t, c, lip, u) => notebookScene(t, { open: 1, reveal: false, note: 'ഉമ്മ എഴുതിയത്…' })],
+  ['s_03', 'last_page_2', (t, c, lip, u) => notebookScene(t, { open: 1, reveal: true, note: 'അടുത്ത മാസം വാങ്ങാം' })],
+  ['s_04', 'twenty_five_k_3', (t, c, lip, u) => chappalScene(t, { note: 'മാസം ₹25,000 മസ്കറ്റിൽ നിന്ന്', bot: 'അക്കൗണ്ട് ഉമ്മയുടേത്' })],
+  ['s_05', 'twenty_five_k_4', (t, c, lip, u) => chappalScene(t, { note: 'മാസം ₹25,000 മസ്കറ്റിൽ നിന്ന്', bot: 'അക്കൗണ്ട് ഉമ്മയുടേത്' })],
+  ['s_06', 'safety_pin_5', (t, c, lip, u) => chappalScene(t, { note: 'ചെരുപ്പിന്റെ വാറ് പൊട്ടി', bot: 'ചോദിക്കാൻ മടിച്ച് പിൻ കുത്തി' })],
+  ['s_07', 'umma_shy_6', (t, c, lip, u) => notebookScene(t, { open: 1, reveal: true, note: 'അവനോട് ചോദിക്കാൻ ഉമ്മയ്ക്കും മടി' })],
+  ['s_08', 'umma_shy_7', (t, c, lip, u) => notebookScene(t, { open: 1, reveal: true, note: 'അവനോട് ചോദിക്കാൻ ഉമ്മയ്ക്കും മടി' })],
+  ['s_09', 'silent_three_8', (t, c, lip, u) => notebookScene(t, { open: 1, reveal: true, note: 'മൂന്നുപേരും മിണ്ടാഞ്ഞതെന്തുകൊണ്ട്?' })],
 ];
 
 const BOARDS = {

@@ -53,13 +53,15 @@ function almirahRoom(t, o = {}) {
 }
 
 const SHOTS = [
-  ['h_01', 'neighbour_q', (t, c, lip, u) => defs(P5_A) + R(0, 0, 1080, 1920, 'url(#sky)') + R(0, 1180, 1080, 740, '#c2835b') + G(495, 760, 1.15, mathai(P5_A, { say: lip('h_01'), smile: 1 })) + bubbleTop(490, 320, 'ജോസേ, ഇനി എന്നാ തിരിച്ചു പോകുന്നത്?', '#fff5dc')],
-  ['h_02a', 'two_months', (t, c, lip, u) => topDownDinner(t, { pushed: 0 })],
-  ['h_03', 'lissy_turn', (t, c, lip, u) => topDownDinner(t, { pushed: 0.2 })],
-  ['d_01', 'lissy_asks', (t, c, lip, u) => topDownDinner(t, { pushed: 1.0, lSay: lip('d_01') }) + bubbleTop(495, 265, 'ജോസേട്ടൻ ഇനി എന്നാ പോകുന്നത്?', '#ffebd2')],
-  ['t_01', 'suitcase', (t, c, lip, u) => almirahRoom(t, {})],
-  ['t_02a', 'no_sms', (t, c, lip, u) => almirahRoom(t, { smsCard: true })],
-  ['e_01', 'open_end', (t, c, lip, u) => almirahRoom(t, { smsCard: true }) + bubbleTop(495, 1400, '18 വർഷം കാത്തിരുന്ന അവൾ ചോദിച്ചതെന്താ?', '#ffcb47', '#131b3d')],
+  ['s_01', 'neighbour_q_0', (t, c, lip, u) => defs(P5_A) + R(0, 0, 1080, 1920, 'url(#sky)') + R(0, 1180, 1080, 740, '#c2835b') + G(495, 760, 1.15, mathai(P5_A, { say: lip('s_01'), smile: 1 })) + bubbleTop(490, 320, 'ജോസേ, ഇനി എന്നാ തിരിച്ചു പോകുന്നത്?', '#fff5dc')],
+  ['s_02', 'neighbour_q_1', (t, c, lip, u) => defs(P5_A) + R(0, 0, 1080, 1920, 'url(#sky)') + R(0, 1180, 1080, 740, '#c2835b') + G(495, 760, 1.15, mathai(P5_A, { say: lip('s_02'), smile: 1 })) + bubbleTop(490, 320, 'ജോസേ, ഇനി എന്നാ തിരിച്ചു പോകുന്നത്?', '#fff5dc')],
+  ['s_03', 'two_months_2', (t, c, lip, u) => topDownDinner(t, { pushed: 0 })],
+  ['s_04', 'lissy_turn_3', (t, c, lip, u) => topDownDinner(t, { pushed: 0.2 })],
+  ['s_05', 'lissy_asks_4', (t, c, lip, u) => topDownDinner(t, { pushed: 1.0, lSay: lip('s_05') }) + bubbleTop(495, 265, 'ജോസേട്ടൻ ഇനി എന്നാ പോകുന്നത്?', '#ffebd2')],
+  ['s_06', 'lissy_asks_5', (t, c, lip, u) => topDownDinner(t, { pushed: 1.0, lSay: lip('s_06') }) + bubbleTop(495, 265, 'ജോസേട്ടൻ ഇനി എന്നാ പോകുന്നത്?', '#ffebd2')],
+  ['s_07', 'suitcase_6', (t, c, lip, u) => almirahRoom(t, {})],
+  ['s_08', 'no_sms_7', (t, c, lip, u) => almirahRoom(t, { smsCard: true })],
+  ['s_09', 'open_end_8', (t, c, lip, u) => almirahRoom(t, { smsCard: true }) + bubbleTop(495, 1400, '18 വർഷം കാത്തിരുന്ന അവൾ ചോദിച്ചതെന്താ?', '#ffcb47', '#131b3d')],
 ];
 
 const BOARDS = {

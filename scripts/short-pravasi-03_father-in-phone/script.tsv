@@ -1,9 +1,8 @@
 id	who	tone	stress	pause	cue	text	spoken
-h_01	പ്രദീപ്	regretful+quietly	-	0.65	First-person father's voice; visual starts on a giant Riyadh gift bag left untouched on the veranda.	രണ്ട് വർഷം ഞാൻ എല്ലാ രാത്രിയും വിളിച്ചു.	
-h_02	പ്രദീപ്	sad+softly	-	0.75	Quiet disbelief, looking down at his own waiting hands.	എന്നിട്ടും ഗേറ്റിൽ വെച്ച് എന്നെ കണ്ടപ്പോൾ മൂന്ന് വയസ്സുള്ള ആദി അമ്മയുടെ പുറകിൽ ഒളിച്ചു.	
-d_01	ദിവ്യ	gently	-	0.45	Coaxing, slightly embarrassed.	മോനേ, ഇത് നിന്റെ അച്ഛനാ.	
-d_02	ആദി	complaining	ഫോണിലാ	0.9	Small, matter-of-fact child line. Hold silence right after.	അല്ല, എന്റെ അച്ഛൻ ഫോണിലാ.	
-t_01	N	warmly	-	0.65	Step in cleanly with the plain explanation.	മുഖം കാണിച്ചതുകൊണ്ട് മാത്രം കുഞ്ഞുങ്ങൾക്ക് അടുപ്പം വരില്ല.	
-t_02	N	-	-	0.7	One crystal-clear science finding.	വീഡിയോ കോളിൽ കൂടെ കളിച്ചാൽ മാത്രമേ, കുട്ടികൾക്ക് ആളെ തിരിച്ചറിയാൻ പറ്റൂ.	
-t_03	പ്രദീപ്	sad+quietly	-	0.65	Back to his voice, remembering the hallway night.	ആ രാത്രി അവൻ അമ്മയോട് പതുക്കെ പറഞ്ഞത് ഇതാണ്.	
-e_01	ആദി	complaining	-	1.0	Devastating quiet close — leaves viewers desperate to see how Pradeep wins Aadi back in the full video!	അമ്മേ, ആ മാമനോട് പോവാൻ പറ.	
+s_01	N	-	-	0.55	Reused approved pravasi-03 clip h_01.	രണ്ട് വർഷം കഴിഞ്ഞ് ഗൾഫിൽ നിന്ന് വന്ന അച്ഛനെ കണ്ടപ്പോൾ മൂന്ന് വയസ്സുള്ള ആദി അമ്മയുടെ പുറകിൽ ഒളിച്ചു.	
+s_02	ദിവ്യ	gently	-	0.55	Reused approved pravasi-03 clip h_02.	മോനേ, ഇത് നിന്റെ അച്ഛനാ.	
+s_03	ആദി	complaining	-	0.55	Reused approved pravasi-03 clip h_03.	അല്ല, എന്റെ അച്ഛൻ ഫോണിലാ.	
+s_04	N	-	-	0.55	Reused approved pravasi-03 clip h_04.	മോനെ എടുക്കാൻ നീട്ടിയ കൈ പ്രദീപ് പതുക്കെ താഴ്ത്തി.	
+s_05	N	-	-	0.55	Reused approved pravasi-03 clip w_07.	വെറുതെയല്ല, ഒന്നും രണ്ടും വയസ്സുള്ള കുട്ടികളോട് ഒരാൾ ഒരാഴ്ച വീഡിയോ കോളിൽ സംസാരിച്ചും കളിച്ചും നോക്കിയപ്പോൾ, പിന്നീട് ആ കുട്ടികൾ അയാളെ തിരിച്ചറിഞ്ഞു.	
+s_06	N	-	-	0.55	Reused approved pravasi-03 clip w_08.	പക്ഷേ റെക്കോർഡ് ചെയ്ത വീഡിയോ മാത്രം കണ്ട കുട്ടികൾക്ക് അയാളെ അങ്ങനെ തിരിച്ചറിയാൻ പറ്റിയില്ല.	
+s_07	ആദി	complaining	-	1.0	Reused approved pravasi-03 clip l_06.	അമ്മേ, ആ മാമനോട് പോവാൻ പറ.	

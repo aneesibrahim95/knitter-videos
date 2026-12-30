@@ -10,13 +10,13 @@ function kitchenSteam(pal, t, o={}) {
     + G(745,835,.72,`<g transform="scale(-1 1)">${jose(pal,{brow:-.6,look:[7,2]})}</g>`);
 }
 const SHOTS = [
-  ['h_01a','smoke',(t,c,lip)=>kitchenSteam(P5_A,t,{top:'എണ്ണ ചൂടായി പുക ഉയർന്നു!'})],
-  ['h_01b','no_jar',(t,c,lip)=>kitchenSteam(P5_A,t,{top:'കടുകിന്റെ ഡബ്ബ കാണാനില്ല!'})],
-  ['h_02','warehouse',(t,c,lip)=>kitchenSteam(P5_A,t,{top:'ഗോഡൗൺ പോലെ അടുക്കിവെച്ചു'})],
-  ['d_01','lisy_18',(t,c,lip)=>kitchenSteam(P5_A,t,{lSay:lip('d_01'),top:'18 വർഷം ഞാനീ വീട് നടത്തിയതാ!'})],
-  ['t_01a','his_place',(t,c,lip)=>kitchenSteam(P5_B,t,{top:'അയാൾക്ക് വീട്ടിലൊരു സ്ഥാനം വേണം'})],
-  ['t_01b','her_place',(t,c,lip)=>kitchenSteam(P5_B,t,{top:'അവൾക്ക് സ്ഥാനം പോവുമോ എന്ന് പേടി'})],
-  ['e_01','end_q',(t,c,lip)=>kitchenSteam(P5_A,t,{top:'ആരുടെ സ്ഥാനമാണ് മാറിയത്?'})],
+  ['s_01', 'smoke_0', (t,c,lip)=>kitchenSteam(P5_A,t,{top:'എണ്ണ ചൂടായി പുക ഉയർന്നു!'})],
+  ['s_02', 'no_jar_1', (t,c,lip)=>kitchenSteam(P5_A,t,{top:'കടുകിന്റെ ഡബ്ബ കാണാനില്ല!'})],
+  ['s_03', 'warehouse_2', (t,c,lip)=>kitchenSteam(P5_A,t,{top:'ഗോഡൗൺ പോലെ അടുക്കിവെച്ചു'})],
+  ['s_04', 'lisy_18_3', (t,c,lip)=>kitchenSteam(P5_A,t,{lSay:lip('s_04'),top:'18 വർഷം ഞാനീ വീട് നടത്തിയതാ!'})],
+  ['s_05', 'his_place_4', (t,c,lip)=>kitchenSteam(P5_B,t,{top:'അയാൾക്ക് വീട്ടിലൊരു സ്ഥാനം വേണം'})],
+  ['s_06', 'her_place_5', (t,c,lip)=>kitchenSteam(P5_B,t,{top:'അവൾക്ക് സ്ഥാനം പോവുമോ എന്ന് പേടി'})],
+  ['s_07', 'end_q_6', (t,c,lip)=>kitchenSteam(P5_A,t,{top:'ആരുടെ സ്ഥാനമാണ് മാറിയത്?'})],
 ];
 const BOARDS = {
   A_hook: wrapScene('A_hook', ()=>kitchenSteam(P5_A,1.2,{})),

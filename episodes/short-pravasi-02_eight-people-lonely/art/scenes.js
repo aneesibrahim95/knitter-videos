@@ -9,11 +9,14 @@ function houseEight(pal, o={}) {
     + (o.tag ? bubbleBox(495,255,o.tag,o.bg||'#ffcb47','#131b3d',44) : '');
 }
 const SHOTS = [
-  ['h_01a','rel_says',(t,c,lip)=>defs(P2_B)+R(0,0,1080,1920,'url(#wall)')+G(495,780,1.15,relative(P2_B,{smile:1,say:lip('h_01a')}))+bubbleBox(495,270,'“നിനക്കെന്താ ഒരു കുറവ്?”','#fff6df','#131b3d',44)],
-  ['t_01a','eight_house',(t,c,lip)=>houseEight(P2_A,{tag:'8 പേരുള്ള വീട്'})],
-  ['t_01b','lonely_feel',(t,c,lip)=>houseEight(P2_A,{tag:'എന്നിട്ടും വല്ലാത്ത ഒറ്റപ്പെടൽ',cry:.9})],
-  ['t_02','nine_of_15',(t,c,lip)=>houseEight(P2_A,{tag:'15-ൽ 9 പഠനങ്ങളിലും ഉയർന്ന റിസ്ക്'})],
-  ['e_01','not_ungrateful',(t,c,lip)=>houseEight(P2_A,{tag:'നന്ദിയില്ലാത്തതുകൊണ്ടല്ല',cry:.3})],
+  ['s_01', 'rel_says_0', (t,c,lip)=>defs(P2_B)+R(0,0,1080,1920,'url(#wall)')+G(495,780,1.15,relative(P2_B,{smile:1,say:lip('s_01')}))+bubbleBox(495,270,'“നിനക്കെന്താ ഒരു കുറവ്?”','#fff6df','#131b3d',44)],
+  ['s_02', 'rel_says_1', (t,c,lip)=>defs(P2_B)+R(0,0,1080,1920,'url(#wall)')+G(495,780,1.15,relative(P2_B,{smile:1,say:lip('s_02')}))+bubbleBox(495,270,'“നിനക്കെന്താ ഒരു കുറവ്?”','#fff6df','#131b3d',44)],
+  ['s_03', 'eight_house_2', (t,c,lip)=>houseEight(P2_A,{tag:'8 പേരുള്ള വീട്'})],
+  ['s_04', 'eight_house_3', (t,c,lip)=>houseEight(P2_A,{tag:'8 പേരുള്ള വീട്'})],
+  ['s_05', 'lonely_feel_4', (t,c,lip)=>houseEight(P2_A,{tag:'എന്നിട്ടും വല്ലാത്ത ഒറ്റപ്പെടൽ',cry:.9})],
+  ['s_06', 'nine_of_15_5', (t,c,lip)=>houseEight(P2_A,{tag:'15-ൽ 9 പഠനങ്ങളിലും ഉയർന്ന റിസ്ക്'})],
+  ['s_07', 'nine_of_15_6', (t,c,lip)=>houseEight(P2_A,{tag:'15-ൽ 9 പഠനങ്ങളിലും ഉയർന്ന റിസ്ക്'})],
+  ['s_08', 'not_ungrateful_7', (t,c,lip)=>houseEight(P2_A,{tag:'നന്ദിയില്ലാത്തതുകൊണ്ടല്ല',cry:.3})],
 ];
 const BOARDS = {
   A_hook: wrapScene('A_hook', ()=>houseEight(P2_A,{tag:'8 പേരുണ്ട്, എന്നിട്ടും…'})),

@@ -1,9 +1,13 @@
 id	who	tone	stress	pause	cue	text	spoken
-h_01	N	curious	-	0.65	Direct, leaning in to the viewer like a tea-shop bet.	രഹസ്യമായി ഒരു ചോദ്യം ചോദിച്ചാൽ നിങ്ങളുടെ നാട്ടിലെ എത്ര പേർ സത്യം പറയും?	
-h_02	N	warmly	-	0.45	Fast, vivid setup.	വർക്കലയിലെ ഷാജിർ പറഞ്ഞത് നമ്മൾ മൂന്ന് മുഖംമൂടി ഇട്ടാണ് ജീവിക്കുന്നത് എന്നാണ്.	
-h_03	N	-	-	0.65	Three crisp beats: friends, home, outside.	കൂട്ടുകാർക്ക് ഒന്ന്, വീട്ടിൽ ഒന്ന്, പുറത്തിറങ്ങുമ്പോൾ വേറൊന്ന്.	
-h_04	N	curious	-	0.85	Pause for the viewer to silently pick a number.	സൗദിയിലെ അഞ്ഞൂറ് പുരുഷന്മാരോട് സ്ത്രീകൾ ജോലിക്ക് പോകുന്നത് ശരിയാണോ എന്ന് രഹസ്യമായി ചോദിച്ചു. എത്ര പേർ സമ്മതിച്ചിട്ടുണ്ടാവും?	
-t_01	N	surprised	എൺപത്തിയേഴ്	0.75	Clean reveal, let the number hang.	നൂറിൽ എൺപത്തിയേഴ് പേരും യോജിച്ചു.	
-t_02	N	-	-	0.65	Contrast immediately.	പക്ഷേ മറ്റുള്ളവർ യോജിക്കുമെന്ന് ഊഹിച്ചത് നാലിൽ മൂന്നുപേരും കുറച്ചാണ്.	
-t_03	N	softly	-	0.7	Quiet turn to Shajir and the viewer.	ആരും ഉള്ളിൽ വിചാരിക്കാത്ത വാക്ക് പേടിച്ചാണ് നമ്മൾ ഈ മുഖംമൂടി ഇട്ട് നടക്കുന്നത്.	
-e_01	N	quietly	-	1.0	Simple question, no begging, leaves viewers wanting Shajir's 4 steps.	നിങ്ങൾ പേടിക്കുന്ന ആ കൂട്ടത്തിൽ ശരിക്കും എത്ര പേരുണ്ട്?	
+s_01	N	-	-	0.55	Reused approved kerala-special clip h_01a.	തെങ്ങ് കയറുന്ന ഒരു ചെറുപ്പക്കാരൻ നമ്മളെക്കുറിച്ച് ഒരു സത്യം പറഞ്ഞു.	
+s_02	N	-	-	0.55	Reused approved kerala-special clip h_01b.	നമ്മൾ എല്ലാവരും മൂന്ന് മുഖംമൂടി ഇട്ടാണ് ജീവിക്കുന്നത്.	
+s_03	N	-	-	0.55	Reused approved kerala-special clip h_02.	കൂട്ടുകാരുടെ മുന്നിൽ ഒന്ന്, വീട്ടിൽ ഒന്ന്, പുറത്തിറങ്ങുമ്പോൾ വേറൊന്ന്.	
+s_04	N	-	-	0.55	Reused approved kerala-special clip h_04.	ഈ മുഖംമൂടികൾക്കെല്ലാം പിന്നിൽ ഒരൊറ്റ ചോദ്യമാണെന്നാണ് അയാൾ പറയുന്നത്: നാട്ടുകാർ എന്തു വിചാരിക്കും എന്ന ചോദ്യം.	
+s_05	N	-	-	0.55	Reused approved kerala-special clip d_02a.	കല്യാണം കഴിഞ്ഞ അഞ്ഞൂറ് ചെറുപ്പക്കാരോട് അവിടെ ഒരു ചോദ്യം രഹസ്യമായി ചോദിച്ചു.	
+s_06	N	-	-	0.85	Reused approved kerala-special clip d_02b.	സ്ത്രീകൾ വീടിന് പുറത്ത് ജോലിക്ക് പോകുന്നതിനോട് നിങ്ങൾക്ക് യോജിപ്പുണ്ടോ?	
+s_07	N	-	-	0.55	Reused approved kerala-special clip d_03.	നൂറിൽ എൺപത്തിയേഴ് പേരും യോജിപ്പുണ്ട് എന്നാണ് പറഞ്ഞത്.	
+s_08	N	-	-	0.55	Reused approved kerala-special clip d_04.	പക്ഷേ മറ്റ് പുരുഷന്മാർ എന്ത് വിചാരിക്കും എന്ന് ഊഹിക്കാൻ പറഞ്ഞപ്പോൾ നാലിൽ മൂന്നുപേരും യോജിക്കുന്നവരുടെ എണ്ണം യഥാർത്ഥത്തിലുള്ളതിലും കുറച്ചാണ് പറഞ്ഞത്.	
+s_09	N	-	-	0.55	Reused approved kerala-special clip d_14a.	ഷാജിറിനോടും ഇപ്പോഴും ചോദിക്കുന്നവരുണ്ട്.	
+s_10	N	-	-	0.55	Reused approved kerala-special clip d_14b.	ആ കൂട്ടം ഇല്ലാതാകില്ല.	
+s_11	N	-	-	0.55	Reused approved kerala-special clip d_14c.	പക്ഷേ നമ്മൾ വിചാരിക്കുന്നതിലും ചെറുതാണ് അത്.	
+s_12	N	-	-	1.0	Reused approved kerala-special clip d_14d.	അതിലെ പലരും ഉള്ളിൽ നമ്മുടെ കൂടെയുമാണ്.	

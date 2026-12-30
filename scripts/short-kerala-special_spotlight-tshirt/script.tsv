@@ -1,7 +1,8 @@
 id	who	tone	stress	pause	cue	text	spoken
-h_01	N	amused	-	0.6	Light, relatable tea-shop sting.	ചായ കുടിക്കുമ്പോൾ ഒരു പുസ്തകം തുറന്നാൽ നാട്ടുകാർ പറയും, ബുജി.	
-h_02	N	softly	-	0.65	Quick setup of the T-shirt test.	ഒരു പരീക്ഷണത്തിൽ ചമ്മലുള്ള ടീഷർട്ട് ഇട്ട് കുറച്ചുപേരെ ഒരു മുറിയിലേക്ക് വിട്ടു.	
-h_03	N	curious	-	0.8	Beat so viewer guesses.	പകുതി പേരെങ്കിലും അത് ശ്രദ്ധിച്ചിട്ടുണ്ടാവും എന്നാണ് ഇട്ടവർ കരുതിയത്.	
-t_01	N	surprised	നാലിൽ	0.75	Sharp flip.	പക്ഷേ ശരിക്കും ശ്രദ്ധിച്ചത് നാലിൽ ഒന്നിൽ താഴെ പേർ മാത്രം.	
-t_02	N	warmly	-	0.7	Quiet relief.	നമ്മൾ നമ്മളെത്തന്നെ ശ്രദ്ധിക്കുന്നത്ര, ചുറ്റുമുള്ളവർ നമ്മളെ ശ്രദ്ധിക്കുന്നില്ല.	
-e_01	N	quietly	-	1.0	Pulls straight to Shajir's full story.	നിങ്ങൾ പേടിച്ച ആ നോട്ടങ്ങൾ പകുതിയോളം പോലും അവിടെ ഉണ്ടായിരുന്നില്ല.	
+s_01	N	-	-	0.55	Reused approved kerala-special clip s_09a.	ചായ കുടിക്കുമ്പോൾ ഒരു പുസ്തകം തുറന്നുവെച്ചാൽ ആളുകൾ പറയും, ബുജി.	
+s_02	N	-	-	0.85	Reused approved kerala-special clip s_09b.	വീട്ടിലിരുന്നാൽ ചോദിക്കും, നീ എവിടെയും പോകുന്നില്ലേ?	
+s_03	N	-	-	0.55	Reused approved kerala-special clip d_11a.	നമ്മളെ മറ്റുള്ളവർ ശ്രദ്ധിക്കുന്നതും നമ്മൾ വിചാരിക്കുന്നതിലും കുറവാണ്.	
+s_04	N	-	-	0.55	Reused approved kerala-special clip d_11b.	ഒരു ചമ്മലുള്ള ടീഷർട്ട് ഇട്ടുവന്ന കുട്ടികൾ, ചുറ്റുമുള്ള പകുതി പേരും അത് ശ്രദ്ധിക്കുമെന്ന് കരുതി.	
+s_05	N	-	-	0.55	Reused approved kerala-special clip d_11c.	ശ്രദ്ധിച്ചത് നാലിൽ ഒന്നിൽ താഴെ പേർ മാത്രം.	
+s_06	N	-	-	0.55	Reused approved kerala-special clip d_10a.	അതായത്, ആളുകൾ എന്ത് പറയും എന്ന പേടിയുടെ വലിയൊരു ഭാഗം, ആളുകൾ എന്ത് പറയും എന്നതിനെക്കുറിച്ചുള്ള നമ്മുടെ ധാരണയാണ്.	
+s_07	N	-	-	1.0	Reused approved kerala-special clip d_10b.	അത് കുറച്ചുകൂടി ഒപ്റ്റിമിസ്റ്റിക്കായി തിരുത്തിയാൽ, പരിഹരിക്കാവുന്ന പ്രശ്നങ്ങളേ ഉള്ളൂ പലപ്പോഴും നമ്മൾക്ക്.	

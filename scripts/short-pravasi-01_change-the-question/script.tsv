@@ -1,5 +1,8 @@
 id	who	tone	stress	pause	cue	text	spoken
-h_01	N	curious	-	0.65	Quick viewer hook.	വേറെന്താ എന്ന് ചോദിച്ചാൽ എന്തുകൊണ്ടാ എപ്പോഴും ഒന്നുമില്ല എന്ന് വരുന്നത്?	
-h_02	N	warmly	-	0.6	One-day search problem.	കാരണം ആ ചോദ്യം കേൾക്കുമ്പോൾ ഒരു ദിവസം മുഴുവൻ നമ്മൾ മനസ്സിൽ തിരയണം.	
-t_01	N	serious	-	0.65	Huang et al. follow-up rule.	പകരം ഒറ്റക്കാര്യം ചോദിച്ച്, എന്നിട്ടെന്തായി എന്ന് തുടർന്ന് ചോദിച്ചാൽ അവരോടുള്ള അടുപ്പം കൂടും.	
-e_01	സജി	warmly	-	1.0	Warm, shareable replacement line.	ഇന്ന് നിന്നെ ചിരിപ്പിച്ച ഒരു കാര്യം പറ.	
+s_01	N	-	-	0.85	Reused approved pravasi-01 clip w_01.	വേറെന്താ എന്ന് ചോദിച്ചാൽ മിക്കപ്പോഴും ഒന്നുമില്ല എന്ന് പറഞ്ഞുപോകുന്നത് എന്തുകൊണ്ടാ?	
+s_02	N	-	-	0.55	Reused approved pravasi-01 clip w_02.	ആ ചോദ്യം കേൾക്കുമ്പോൾ ഒരു ദിവസം മുഴുവൻ നമ്മൾ മനസ്സിൽ തിരയണം.	
+s_03	N	-	-	0.55	Reused approved pravasi-01 clip g_02.	ഒന്നാമത്തെ കാര്യം, വേറെന്താ എന്ന് ചോദിക്കുന്നതിന് പകരം ഇന്നത്തെ ഒരു കാര്യം എടുത്തു ചോദിക്കുക.	
+s_04	ഉദാഹരണം	curious	-	0.85	Reused approved pravasi-01 clip g_03a.	ഇന്ന് ആരെയൊക്കെയാ കണ്ടത്?	
+s_05	ഉദാഹരണം	playful	-	0.55	Reused approved pravasi-01 clip g_03b.	ഇന്ന് നിന്നെ ചിരിപ്പിച്ച ഒരു കാര്യം പറ.	
+s_06	ഉദാഹരണം	curious	-	0.85	Reused approved pravasi-01 clip g_05.	എന്നിട്ടെന്തായി?	
+s_07	N	-	-	1.0	Reused approved pravasi-01 clip g_06.	ഇങ്ങനെ തുടർന്ന് ചോദിക്കുന്നവരെ മറ്റുള്ളവർക്ക് കൂടുതൽ ഇഷ്ടപ്പെടാറുണ്ടെന്ന് പഠനങ്ങളിൽ കണ്ടിട്ടുണ്ട്.	

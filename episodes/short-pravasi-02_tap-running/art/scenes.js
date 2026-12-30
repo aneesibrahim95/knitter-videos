@@ -39,17 +39,16 @@ function bathMirrorScene(t, o = {}) {
 }
 
 const SHOTS = [
-  ['h_01', 'tap_cry', (t, c, lip, u) => bathMirrorScene(t, { cry: 1.0 })],
-  ['h_02', 'hide_cry', (t, c, lip, u) => bathMirrorScene(t, { cry: 1.0, lookY: 8 })],
-  ['h_03', 'call_in', (t, c, lip, u) => bathMirrorScene(t, { cry: 0.9, phone: true })],
-  ['h_04', 'wash_face', (t, c, lip, u) => bathMirrorScene(t, { cry: 0.45, smile: 0, phone: true })],
-  ['d_01', 'vinod_asks', (t, c, lip, u) => bathMirrorScene(t, { cry: 0.35, smile: 1, phone: true, vSay: lip('d_01') })],
-  ['d_02', 'anju_fine', (t, c, lip, u) => bathMirrorScene(t, { cry: 0.3, smile: 1, phone: true, aSay: lip('d_02') })],
-  ['d_03', 'red_eyes', (t, c, lip, u) => bathMirrorScene(t, { cry: 0.55, smile: 0, phone: true, vSay: lip('d_03') })],
-  ['d_04', 'soap_excuse', (t, c, lip, u) => bathMirrorScene(t, { cry: 0.55, smile: 1, phone: true, aSay: lip('d_04') })],
-  ['t_01a', 'eight_people', (t, c, lip, u) => bathMirrorScene(t, { cry: 0.8, phone: false }) + R(120, 1345, 680, 82, '#131b3d', 20) + TXT(460, 1400, '8 പേരുള്ള വീട് • ഒറ്റയ്ക്ക്', 32, '#ffe89c')],
-  ['t_02', 'both_tense', (t, c, lip, u) => bathMirrorScene(t, { cry: 0.65, phone: true })],
-  ['e_01', 'open_end', (t, c, lip, u) => bathMirrorScene(t, { cry: 0.5, phone: true, smile: 0 }) + R(90, 1345, 700, 84, '#131b3d', 20) + TXT(440, 1400, 'വിനോദ് സത്യം അറിഞ്ഞതെങ്ങനെ?', 32, '#ffe89c')],
+  ['s_01', 'tap_cry_0', (t, c, lip, u) => bathMirrorScene(t, { cry: 1.0 })],
+  ['s_02', 'hide_cry_1', (t, c, lip, u) => bathMirrorScene(t, { cry: 1.0, lookY: 8 })],
+  ['s_03', 'call_in_2', (t, c, lip, u) => bathMirrorScene(t, { cry: 0.9, phone: true })],
+  ['s_04', 'wash_face_3', (t, c, lip, u) => bathMirrorScene(t, { cry: 0.45, smile: 0, phone: true })],
+  ['s_05', 'vinod_asks_4', (t, c, lip, u) => bathMirrorScene(t, { cry: 0.35, smile: 1, phone: true, vSay: lip('s_05') })],
+  ['s_06', 'anju_fine_5', (t, c, lip, u) => bathMirrorScene(t, { cry: 0.3, smile: 1, phone: true, aSay: lip('s_06') })],
+  ['s_07', 'red_eyes_6', (t, c, lip, u) => bathMirrorScene(t, { cry: 0.55, smile: 0, phone: true, vSay: lip('s_07') })],
+  ['s_08', 'soap_excuse_7', (t, c, lip, u) => bathMirrorScene(t, { cry: 0.55, smile: 1, phone: true, aSay: lip('s_08') })],
+  ['s_09', 'eight_people_8', (t, c, lip, u) => bathMirrorScene(t, { cry: 0.8, phone: false }) + R(120, 1345, 680, 82, '#131b3d', 20) + TXT(460, 1400, '8 പേരുള്ള വീട് • ഒറ്റയ്ക്ക്', 32, '#ffe89c')],
+  ['s_10', 'both_tense_9', (t, c, lip, u) => bathMirrorScene(t, { cry: 0.65, phone: true })],
 ];
 
 const BOARDS = {

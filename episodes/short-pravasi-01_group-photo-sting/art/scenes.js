@@ -11,11 +11,14 @@ function photoScene(pal, o={}) {
     + (o.line ? bubbleBox(495,1045,o.line,o.bg||'#fff6df','#131b3d',36) : '');
 }
 const SHOTS = [
-  ['h_01','photo_pop',(t,c,lip)=>photoScene(P1_A,{line:'ഫാമിലി ഗ്രൂപ്പിലെ ഫോട്ടോ!'})],
-  ['d_01','saji_hurt',(t,c,lip)=>photoScene(P1_A,{sSay:lip('d_01'),line:'എന്നിട്ടെന്നോടെന്താ പറയാഞ്ഞത്?',bg:'#dbe7ff'})],
-  ['d_02','reena_ans',(t,c,lip)=>photoScene(P1_A,{rSay:lip('d_02'),line:'അച്ചായൻ ഒന്നും ചോദിച്ചില്ലല്ലോ?',bg:'#ffebd2'})],
-  ['d_03','saji_def',(t,c,lip)=>photoScene(P1_A,{sSay:lip('d_03'),line:'ദിവസവും ചോദിക്കാറില്ലേ, വേറെന്താന്ന്?',bg:'#dbe7ff'})],
-  ['e_01','punchline',(t,c,lip)=>photoScene(P1_A,{rSay:lip('e_01'),line:'ഫോൺ വെക്കാന്നേരത്തല്ലേ?',bg:'#ffcb47'})],
+  ['s_01', 'photo_pop_0', (t,c,lip)=>photoScene(P1_A,{line:'ഫാമിലി ഗ്രൂപ്പിലെ ഫോട്ടോ!'})],
+  ['s_02', 'photo_pop_1', (t,c,lip)=>photoScene(P1_A,{line:'ഫാമിലി ഗ്രൂപ്പിലെ ഫോട്ടോ!'})],
+  ['s_03', 'saji_hurt_2', (t,c,lip)=>photoScene(P1_A,{sSay:lip('s_03'),line:'എന്നിട്ടെന്നോടെന്താ പറയാഞ്ഞത്?',bg:'#dbe7ff'})],
+  ['s_04', 'saji_hurt_3', (t,c,lip)=>photoScene(P1_A,{sSay:lip('s_04'),line:'എന്നിട്ടെന്നോടെന്താ പറയാഞ്ഞത്?',bg:'#dbe7ff'})],
+  ['s_05', 'reena_ans_4', (t,c,lip)=>photoScene(P1_A,{rSay:lip('s_05'),line:'അച്ചായൻ ഒന്നും ചോദിച്ചില്ലല്ലോ?',bg:'#ffebd2'})],
+  ['s_06', 'saji_def_5', (t,c,lip)=>photoScene(P1_A,{sSay:lip('s_06'),line:'ദിവസവും ചോദിക്കാറില്ലേ, വേറെന്താന്ന്?',bg:'#dbe7ff'})],
+  ['s_07', 'saji_def_6', (t,c,lip)=>photoScene(P1_A,{sSay:lip('s_07'),line:'ദിവസവും ചോദിക്കാറില്ലേ, വേറെന്താന്ന്?',bg:'#dbe7ff'})],
+  ['s_08', 'punchline_7', (t,c,lip)=>photoScene(P1_A,{rSay:lip('s_08'),line:'ഫോൺ വെക്കാന്നേരത്തല്ലേ?',bg:'#ffcb47'})],
 ];
 const BOARDS = {
   A_hook: wrapScene('A_hook', ()=>photoScene(P1_A,{line:'എന്നിട്ടെന്നോടെന്താ പറയാഞ്ഞത്?'})),

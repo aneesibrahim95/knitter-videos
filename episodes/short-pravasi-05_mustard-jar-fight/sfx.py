@@ -1,8 +1,10 @@
+"""Quiet, motivated sounds for short-pravasi-05_mustard-jar-fight. No music."""
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'tools/make-short'))
 from sound import Sound
+
 s = Sound(sys.argv[1], tail=1.5)
-s.bed(0, s.total, 650, 2900, -40)   # gentle pan sizzle
-s.tap(s.start('d_01'), 580, -33)
+s.bed(0, s.total, 85, 340, -47)
+s.whoosh(s.start('s_04'), 0.4, 240, 1400)
 s.save()

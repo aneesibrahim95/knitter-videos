@@ -12,12 +12,13 @@ function toyCarScene(pal, o={}) {
     + (o.note ? R(115,310,760,96,'#fff6df',22)+TXT(495,374,o.note,34,'#131b3d') : '');
 }
 const SHOTS = [
-  ['h_01','fix_car',(t,c,lip)=>toyCarScene(P3_A,{wheelOff:32,close:0,note:'പിടിച്ചെടുക്കാതെ നിലത്തിരുന്നു'})],
-  ['h_02','door_peek',(t,c,lip)=>toyCarScene(P3_A,{wheelOff:32,close:0.15,note:'വാതിലിന്റെ പുറകിൽ നിന്ന് നോക്കി'})],
-  ['d_01','screwdriver',(t,c,lip)=>toyCarScene(P3_A,{wheelOff:26,close:0.4,note:'“ആ സ്ക്രൂഡ്രൈവർ കൊടുക്കാമോ?”'})],
-  ['d_02','where_wheel',(t,c,lip)=>toyCarScene(P3_A,{wheelOff:16,close:0.65,pSay:lip('d_02'),note:'“ഈ ചക്രം എവിടെയാ വെക്കേണ്ടത്?”'})],
-  ['d_03','avide',(t,c,lip)=>toyCarScene(P3_A,{wheelOff:6,close:0.8,aSay:lip('d_03'),note:'“അവിടെ.”'})],
-  ['e_01','beside_dad',(t,c,lip)=>toyCarScene(P3_A,{wheelOff:0,close:1.0,note:'വണ്ടി ഓടിയപ്പോൾ തൊട്ടടുത്തിരുന്നു'})],
+  ['s_01', 'fix_car_0', (t,c,lip)=>toyCarScene(P3_A,{wheelOff:32,close:0,note:'പിടിച്ചെടുക്കാതെ നിലത്തിരുന്നു'})],
+  ['s_02', 'fix_car_1', (t,c,lip)=>toyCarScene(P3_A,{wheelOff:32,close:0,note:'പിടിച്ചെടുക്കാതെ നിലത്തിരുന്നു'})],
+  ['s_03', 'door_peek_2', (t,c,lip)=>toyCarScene(P3_A,{wheelOff:32,close:0.15,note:'വാതിലിന്റെ പുറകിൽ നിന്ന് നോക്കി'})],
+  ['s_04', 'screwdriver_3', (t,c,lip)=>toyCarScene(P3_A,{wheelOff:26,close:0.4,note:'“ആ സ്ക്രൂഡ്രൈവർ കൊടുക്കാമോ?”'})],
+  ['s_05', 'where_wheel_4', (t,c,lip)=>toyCarScene(P3_A,{wheelOff:16,close:0.65,pSay:lip('s_05'),note:'“ഈ ചക്രം എവിടെയാ വെക്കേണ്ടത്?”'})],
+  ['s_06', 'avide_5', (t,c,lip)=>toyCarScene(P3_A,{wheelOff:6,close:0.8,aSay:lip('s_06'),note:'“അവിടെ.”'})],
+  ['s_07', 'beside_dad_6', (t,c,lip)=>toyCarScene(P3_A,{wheelOff:0,close:1.0,note:'വണ്ടി ഓടിയപ്പോൾ തൊട്ടടുത്തിരുന്നു'})],
 ];
 const BOARDS = {
   A_hook: wrapScene('A_hook', ()=>toyCarScene(P3_A,{wheelOff:30,close:.15,note:'പിടിച്ചെടുക്കണ്ട!'})),

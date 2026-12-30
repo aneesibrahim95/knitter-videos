@@ -12,12 +12,13 @@ function bookTeaBench(pal, o={}) {
       : bubbleBox(495,310,'“ബുജി!”','#fff6e0','#d95338',58));
 }
 const SHOTS = [
-  ['h_01','buji',(t,c,lip)=>bookTeaBench(SH_A,{say:lip('h_01')})],
-  ['h_02','tshirt_test',(t,c,lip)=>bookTeaBench(SH_A,{grid:1,noticed:50,label:'ഇട്ടവർ ഊഹിച്ചത്',sub:'~50% ശ്രദ്ധിക്കും'})],
-  ['h_03','half_guess',(t,c,lip)=>bookTeaBench(SH_A,{grid:1,noticed:50,label:'പകുതി പേർ?',sub:'~50%'})],
-  ['t_01','only_23',(t,c,lip)=>bookTeaBench(SH_A,{grid:1,noticed:23,label:'ശരിക്കും ശ്രദ്ധിച്ചത്',sub:'23% (4-ൽ 1-ൽ താഴെ)'})],
-  ['t_02','relief',(t,c,lip)=>bookTeaBench(SH_A,{grid:1,noticed:23,label:'ആരും അത്ര നോക്കില്ല',sub:'23% മാത്രം'})],
-  ['e_01','end_q',(t,c,lip)=>bookTeaBench(SH_A,{say:lip('e_01')})],
+  ['s_01', 'buji_0', (t,c,lip)=>bookTeaBench(SH_A,{say:lip('s_01')})],
+  ['s_02', 'buji_1', (t,c,lip)=>bookTeaBench(SH_A,{say:lip('s_02')})],
+  ['s_03', 'tshirt_test_2', (t,c,lip)=>bookTeaBench(SH_A,{grid:1,noticed:50,label:'ഇട്ടവർ ഊഹിച്ചത്',sub:'~50% ശ്രദ്ധിക്കും'})],
+  ['s_04', 'half_guess_3', (t,c,lip)=>bookTeaBench(SH_A,{grid:1,noticed:50,label:'പകുതി പേർ?',sub:'~50%'})],
+  ['s_05', 'only_23_4', (t,c,lip)=>bookTeaBench(SH_A,{grid:1,noticed:23,label:'ശരിക്കും ശ്രദ്ധിച്ചത്',sub:'23% (4-ൽ 1-ൽ താഴെ)'})],
+  ['s_06', 'relief_5', (t,c,lip)=>bookTeaBench(SH_A,{grid:1,noticed:23,label:'ആരും അത്ര നോക്കില്ല',sub:'23% മാത്രം'})],
+  ['s_07', 'end_q_6', (t,c,lip)=>bookTeaBench(SH_A,{say:lip('s_07')})],
 ];
 const BOARDS = {
   A_hook: wrapScene('A_hook', ()=>bookTeaBench(SH_A,{})),

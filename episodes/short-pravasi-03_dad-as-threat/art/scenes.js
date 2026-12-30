@@ -11,12 +11,12 @@ function warningScene(pal, o={}) {
     + G(700,1040,.68,`<g transform="scale(-1 1)">${aadi(pal,{smile:good?1:0,brow:good?.6:-1,mouth:good?8:-8})}</g>`);
 }
 const SHOTS = [
-  ['h_01','warn',(t,c,lip)=>warningScene(P3_A,{dSay:lip('h_01')})],
-  ['h_02a','tired',(t,c,lip)=>warningScene(P3_A,{})],
-  ['h_02b','fear',(t,c,lip)=>warningScene(P3_B,{})],
-  ['t_01','study',(t,c,lip)=>warningScene(P3_A,{good:true})],
-  ['t_02','swap',(t,c,lip)=>warningScene(P3_A,{good:true})],
-  ['e_01','good_line',(t,c,lip)=>warningScene(P3_A,{good:true,dSay:lip('e_01')})],
+  ['s_01', 'warn_0', (t,c,lip)=>warningScene(P3_A,{dSay:lip('s_01')})],
+  ['s_02', 'tired_1', (t,c,lip)=>warningScene(P3_A,{})],
+  ['s_03', 'fear_2', (t,c,lip)=>warningScene(P3_B,{})],
+  ['s_04', 'study_3', (t,c,lip)=>warningScene(P3_A,{good:true})],
+  ['s_05', 'swap_4', (t,c,lip)=>warningScene(P3_A,{good:true})],
+  ['s_06', 'good_line_5', (t,c,lip)=>warningScene(P3_A,{good:true,dSay:lip('s_06')})],
 ];
 const BOARDS = {
   A_hook: wrapScene('A_hook', ()=>warningScene(P3_A,{})),

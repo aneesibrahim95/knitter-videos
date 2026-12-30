@@ -69,12 +69,14 @@ function sceneCupboardReveal(t, o = {}) {
 }
 
 const SHOTS = [
-  ['h_01a', 'lane_whisper', (t, c, lip, u) => sceneLane(t, { nSay: lip('h_01a'), rumour: '“പിന്നെ ആരെ കാണിക്കാനാ?”' })],
-  ['h_02a', 'puts_away', (t, c, lip, u) => sceneLane(t, { moving: true, rumour: 'ആ ചുരിദാർ അലമാരയിലായി.' })],
-  ['t_01', 'gossip_sharjah', (t, c, lip, u) => sceneCupboardReveal(t, { showAnil: false })],
-  ['t_02a', 'who_picked', (t, c, lip, u) => sceneCupboardReveal(t, { showAnil: false })],
-  ['t_03', 'anil_reveal', (t, c, lip, u) => sceneCupboardReveal(t, { showAnil: true })],
-  ['e_01', 'nobody_asked', (t, c, lip, u) => sceneCupboardReveal(t, { showAnil: true })],
+  ['s_01', 'lane_whisper_0', (t, c, lip, u) => sceneLane(t, { nSay: lip('s_01'), rumour: '“പിന്നെ ആരെ കാണിക്കാനാ?”' })],
+  ['s_02', 'lane_whisper_1', (t, c, lip, u) => sceneLane(t, { nSay: lip('s_02'), rumour: '“പിന്നെ ആരെ കാണിക്കാനാ?”' })],
+  ['s_03', 'puts_away_2', (t, c, lip, u) => sceneLane(t, { moving: true, rumour: 'ആ ചുരിദാർ അലമാരയിലായി.' })],
+  ['s_04', 'gossip_sharjah_3', (t, c, lip, u) => sceneCupboardReveal(t, { showAnil: false })],
+  ['s_05', 'who_picked_4', (t, c, lip, u) => sceneCupboardReveal(t, { showAnil: false })],
+  ['s_06', 'who_picked_5', (t, c, lip, u) => sceneCupboardReveal(t, { showAnil: false })],
+  ['s_07', 'anil_reveal_6', (t, c, lip, u) => sceneCupboardReveal(t, { showAnil: true })],
+  ['s_08', 'nobody_asked_7', (t, c, lip, u) => sceneCupboardReveal(t, { showAnil: true })],
 ];
 
 const BOARDS = {

@@ -1,5 +1,8 @@
 id	who	tone	stress	pause	cue	text	spoken
-h_01	വിനോദ്	frustrated	-	0.75	Helpless, not angry.	ഞാനിവിടെയിരുന്ന് എന്ത് ചെയ്യാനാ? ജോലി കളഞ്ഞിട്ട് വരണോ?	
-h_02	N	softly	-	0.65	Show Anju shutting down silently.	വിനോദ് വിഷമം കൊണ്ട് പറഞ്ഞതാ. പക്ഷേ അന്നുമുതൽ അഞ്ജു എല്ലാം സുഖമെന്ന് പറഞ്ഞു.	
-t_01	N	warmly	-	0.65	Kuhn listening study.	വിഷമം പറയുമ്പോൾ ശ്രദ്ധിച്ച് കേൾക്കുന്ന പങ്കാളികൾക്കാണ് ബന്ധത്തിൽ സംതൃപ്തി കൂടുതലെന്നാണ് പഠനം.	
-e_01	വിനോദ്	gently	-	1.0	Exact words to save and reuse.	ഞാൻ എന്തെങ്കിലും ചെയ്യണോ, അതോ കേട്ടാൽ മതിയോ?	
+s_01	അഞ്ജു	tired	-	0.55	Reused approved pravasi-02 clip d_05.	ഏട്ടാ, എനിക്കിതെല്ലാം കൂടി ഒറ്റയ്ക്ക് വയ്യ.	
+s_02	വിനോദ്	frustrated	-	0.85	Reused approved pravasi-02 clip d_06a.	ഞാനിവിടെയിരുന്ന് എന്ത് ചെയ്യാനാ?	
+s_03	വിനോദ്	defensive	-	0.85	Reused approved pravasi-02 clip d_06b.	ജോലി കളഞ്ഞിട്ട് വരണോ?	
+s_04	N	-	-	0.55	Reused approved pravasi-02 clip d_08.	പക്ഷേ ഇനി ഇങ്ങനെയുള്ള കാര്യങ്ങൾ പറയണ്ട എന്നാണ് അഞ്ജുവിന് തോന്നിയത്.	
+s_05	N	-	-	0.55	Reused approved pravasi-02 clip g_08.	ഞാൻ എന്ത് ചെയ്യാനാ എന്ന് പറയുന്നതിന് പകരം ഇങ്ങനെ ചോദിച്ചുനോക്കാം.	
+s_06	ഉദാഹരണം (വിനോദ്)	warmly	-	0.85	Reused approved pravasi-02 clip g_09.	ഞാൻ എന്തെങ്കിലും ചെയ്യണോ, അതോ കേട്ടാൽ മതിയോ?	
+s_07	N	-	-	1.0	Reused approved pravasi-02 clip g_10.	വിഷമം പറയുമ്പോൾ പങ്കാളി ശ്രദ്ധിച്ച് കേൾക്കുന്ന ദമ്പതികൾക്ക് ബന്ധത്തിൽ സംതൃപ്തിയും കൂടുതലാണെന്ന് ഒരു പഠനത്തിൽ കണ്ടിട്ടുണ്ട്.	

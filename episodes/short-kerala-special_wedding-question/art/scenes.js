@@ -12,11 +12,14 @@ function weddingScene(pal, o={}) {
     + G(720,835,.72,`<g transform="scale(-1 1)">${shopUncle(pal,{smile:1})}</g>`);
 }
 const SHOTS = [
-  ['h_01','gossip_confess',(t,c,lip)=>weddingScene(SH_A,{sSay:lip('h_01')})],
-  ['h_02','we_are_them',(t,c,lip)=>weddingScene(SH_B,{})],
-  ['t_01','old_q',(t,c,lip)=>weddingScene(SH_A,{})],
-  ['e_01a','new_q1',(t,c,lip)=>weddingScene(SH_A,{good:true})],
-  ['e_01b','new_q2',(t,c,lip)=>weddingScene(SH_A,{good:true})],
+  ['s_01', 'gossip_confess_0', (t,c,lip)=>weddingScene(SH_A,{sSay:lip('s_01')})],
+  ['s_02', 'gossip_confess_1', (t,c,lip)=>weddingScene(SH_A,{sSay:lip('s_02')})],
+  ['s_03', 'gossip_confess_2', (t,c,lip)=>weddingScene(SH_A,{sSay:lip('s_03')})],
+  ['s_04', 'we_are_them_3', (t,c,lip)=>weddingScene(SH_B,{})],
+  ['s_05', 'we_are_them_4', (t,c,lip)=>weddingScene(SH_B,{})],
+  ['s_06', 'new_q1_8', (t,c,lip)=>weddingScene(SH_A,{good:true})],
+  ['s_07', 'new_q2_9', (t,c,lip)=>weddingScene(SH_A,{good:true})],
+  ['s_08', 'new_q2_10', (t,c,lip)=>weddingScene(SH_A,{good:true})],
 ];
 const BOARDS = {
   A_hook: wrapScene('A_hook', ()=>weddingScene(SH_A,{})),

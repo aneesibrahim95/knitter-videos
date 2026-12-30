@@ -11,10 +11,13 @@ function bottleCall(pal, o={}) {
     + (o.card ? bubbleBox(495,540,o.card,'#ffcb47','#131b3d',36) : '');
 }
 const SHOTS = [
-  ['h_01','why_nothing',(t,c,lip)=>bottleCall(P1_A,{card:'വേറെന്താ? → ഒന്നുമില്ല'})],
-  ['h_02','whole_day',(t,c,lip)=>bottleCall(P1_A,{card:'ദിവസം മുഴുവൻ തിരയണം'})],
-  ['t_01','follow_up',(t,c,lip)=>bottleCall(P1_A,{card:'“എന്നിട്ടെന്തായി?”'})],
-  ['e_01','smile_q',(t,c,lip)=>bottleCall(P1_B,{sSay:lip('e_01'),card:'ഇന്ന് ചിരിപ്പിച്ച കാര്യം?'})],
+  ['s_01', 'why_nothing_0', (t,c,lip)=>bottleCall(P1_A,{card:'വേറെന്താ? → ഒന്നുമില്ല'})],
+  ['s_02', 'why_nothing_1', (t,c,lip)=>bottleCall(P1_A,{card:'വേറെന്താ? → ഒന്നുമില്ല'})],
+  ['s_03', 'whole_day_2', (t,c,lip)=>bottleCall(P1_A,{card:'ദിവസം മുഴുവൻ തിരയണം'})],
+  ['s_04', 'whole_day_3', (t,c,lip)=>bottleCall(P1_A,{card:'ദിവസം മുഴുവൻ തിരയണം'})],
+  ['s_05', 'follow_up_4', (t,c,lip)=>bottleCall(P1_A,{card:'“എന്നിട്ടെന്തായി?”'})],
+  ['s_06', 'follow_up_5', (t,c,lip)=>bottleCall(P1_A,{card:'“എന്നിട്ടെന്തായി?”'})],
+  ['s_07', 'smile_q_6', (t,c,lip)=>bottleCall(P1_B,{sSay:lip('s_07'),card:'ഇന്ന് ചിരിപ്പിച്ച കാര്യം?'})],
 ];
 const BOARDS = {
   A_hook: wrapScene('A_hook', ()=>bottleCall(P1_A,{card:'ചോദ്യം മാറ്റിക്കേ!'})),

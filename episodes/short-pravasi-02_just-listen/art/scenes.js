@@ -9,12 +9,13 @@ function twoReplies(pal, o={}) {
     + G(715,840,.72,`<g transform="scale(-1 1)">${anju(pal,{brow:good?.3:-1,cry:good?0:.7})}</g>`);
 }
 const SHOTS = [
-  ['h_01a','what_do',(t,c,lip)=>twoReplies(P2_A,{vSay:lip('h_01a')})],
-  ['h_01b','quit_job',(t,c,lip)=>twoReplies(P2_A,{vSay:lip('h_01b')})],
-  ['h_02a','pain_said',(t,c,lip)=>twoReplies(P2_B,{})],
-  ['h_02b','went_silent',(t,c,lip)=>twoReplies(P2_B,{})],
-  ['t_01','listen_study',(t,c,lip)=>twoReplies(P2_A,{good:true})],
-  ['e_01','save_line',(t,c,lip)=>twoReplies(P2_A,{good:true,vSay:lip('e_01')})],
+  ['s_01', 'what_do_0', (t,c,lip)=>twoReplies(P2_A,{vSay:lip('s_01')})],
+  ['s_02', 'what_do_1', (t,c,lip)=>twoReplies(P2_A,{vSay:lip('s_02')})],
+  ['s_03', 'quit_job_2', (t,c,lip)=>twoReplies(P2_A,{vSay:lip('s_03')})],
+  ['s_04', 'pain_said_3', (t,c,lip)=>twoReplies(P2_B,{})],
+  ['s_05', 'went_silent_4', (t,c,lip)=>twoReplies(P2_B,{})],
+  ['s_06', 'listen_study_5', (t,c,lip)=>twoReplies(P2_A,{good:true})],
+  ['s_07', 'save_line_6', (t,c,lip)=>twoReplies(P2_A,{good:true,vSay:lip('s_07')})],
 ];
 const BOARDS = {
   A_hook: wrapScene('A_hook', ()=>twoReplies(P2_A,{})),

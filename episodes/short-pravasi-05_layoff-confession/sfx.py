@@ -1,8 +1,10 @@
+"""Quiet, motivated sounds for short-pravasi-05_layoff-confession. No music."""
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'tools/make-short'))
 from sound import Sound
+
 s = Sound(sys.argv[1], tail=1.5)
-s.bed(0, s.total, 75, 290, -47)
-s.whoosh(s.start('t_01'), 0.4, 220, 1300)
+s.bed(0, s.total, 85, 340, -47)
+s.whoosh(s.start('s_04'), 0.4, 240, 1400)
 s.save()

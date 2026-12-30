@@ -12,12 +12,13 @@ function rumourScene(pal, t, o={}) {
     + TXT(495,568,o.label||'1 മഴ, 1 ഓട്ടോ → 4 ദിവസത്തിൽ ഷാർജ',32,'#ffe9a8');
 }
 const SHOTS = [
-  ['h_01','rain_auto',(t,c,lip)=>rumourScene(P7_A,t,{step:1,label:'അമ്മ വിളിച്ച ഒരു ഓട്ടോ'})],
-  ['h_02a','day1',(t,c,lip)=>rumourScene(P7_A,t,{step:2,label:'ദിവസം 1: ഒരാൾ കണ്ടു'})],
-  ['h_02b','day2',(t,c,lip)=>rumourScene(P7_A,t,{step:3,label:'ദിവസം 2: എന്നുമുള്ള യാത്രയായി!'})],
-  ['h_03','sharjah_call',(t,c,lip)=>rumourScene(P7_A,t,{step:4,label:'ദിവസം 4: ഷാർജയിലേക്ക് കോൾ!'})],
-  ['t_01','illusory',(t,c,lip)=>rumourScene(P7_A,t,{step:4,label:'2-3 തവണ കേട്ടാൽ സത്യമെന്ന് തോന്നും'})],
-  ['e_01','end_line',(t,c,lip)=>rumourScene(P7_B,t,{step:4,label:'രണ്ടാമത് കേൾക്കുന്ന നുണയും സത്യം പോലെയാണ്'})],
+  ['s_01', 'rain_auto_0', (t,c,lip)=>rumourScene(P7_A,t,{step:1,label:'അമ്മ വിളിച്ച ഒരു ഓട്ടോ'})],
+  ['s_02', 'rain_auto_1', (t,c,lip)=>rumourScene(P7_A,t,{step:1,label:'അമ്മ വിളിച്ച ഒരു ഓട്ടോ'})],
+  ['s_03', 'day1_2', (t,c,lip)=>rumourScene(P7_A,t,{step:2,label:'ദിവസം 1: ഒരാൾ കണ്ടു'})],
+  ['s_04', 'day2_3', (t,c,lip)=>rumourScene(P7_A,t,{step:3,label:'ദിവസം 2: എന്നുമുള്ള യാത്രയായി!'})],
+  ['s_05', 'sharjah_call_4', (t,c,lip)=>rumourScene(P7_A,t,{step:4,label:'ദിവസം 4: ഷാർജയിലേക്ക് കോൾ!'})],
+  ['s_06', 'illusory_5', (t,c,lip)=>rumourScene(P7_A,t,{step:4,label:'2-3 തവണ കേട്ടാൽ സത്യമെന്ന് തോന്നും'})],
+  ['s_07', 'end_line_6', (t,c,lip)=>rumourScene(P7_B,t,{step:4,label:'രണ്ടാമത് കേൾക്കുന്ന നുണയും സത്യം പോലെയാണ്'})],
 ];
 const BOARDS = {
   A_hook: wrapScene('A_hook', ()=>rumourScene(P7_A,1.2,{step:2})),
