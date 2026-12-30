@@ -6,5 +6,5 @@ from sound import Sound
 
 s = Sound(sys.argv[1], tail=1.5)
 s.bed(0, s.total, 85, 340, -47)
-s.whoosh(s.start('s_05b'), 0.4, 240, 1400)
+s.whoosh(s.start('s_05'), 0.4, 240, 1400)
 s.save()
