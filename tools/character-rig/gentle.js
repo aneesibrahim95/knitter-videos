@@ -12,8 +12,8 @@ const warpHead=(s,o,hair,uid)=>{const a=o.face??1,fl=a<0,A=-(1-Math.min(1,Math.a
 let hid=0;const nee0=neeHead,viv0=vivHead;
 // the eyes stay shut while the head changes side
 const shutMid=o=>o.face!==undefined&&Math.abs(o.face)<.7?{...o,lid:1}:o;
-neeHead=(t,o={})=>warpHead(nee0(t,shutMid(o)),o,['#231a2c','#5a4668'],'n'+hid++);
-vivHead=(t,o={})=>(o.gulp!==undefined?L(`M20 ${150-o.gulp*16}q9 7 0 14`,'#5f2c22',5,`opacity="${(.8*o.gulp).toFixed(2)}"`):'')+warpHead(viv0(t,shutMid(o)),o,['#1b1a2e'],'v'+hid++);
+neeHead=(t,o={})=>warpHead(nee0(t,shutMid(o)),o,['#231a2c','#5a4668','#372840'],'n'+hid++);
+vivHead=(t,o={})=>(o.gulp!==undefined?L(`M20 ${150-o.gulp*16}q9 7 0 14`,'#5f2c22',5,`opacity="${(.8*o.gulp).toFixed(2)}"`):'')+warpHead(viv0(t,shutMid(o)),o,['#1b1a2e','#2b2a48'],'v'+hid++);
 // timing helpers
 const trail=(f,u)=>{let s=0;for(let k=0;k<45;k++){const w=k/30;s-=(f(u-w)-f(u-w-1/30))*Math.exp(-3.8*w)*Math.cos(9*w);}return s;};
 const turn=ks=>u=>key(u,ks);
