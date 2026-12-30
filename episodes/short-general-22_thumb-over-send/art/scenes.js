@@ -12,34 +12,34 @@ function sendDeskScene(t, o = {}) {
     + R(0, 620, 1080, 1300, 'url(#wall)')
     // Shop window dusk glow
     + C(540, 620, 560, 'url(#glow)', 'style="mix-blend-mode:screen"')
-    // Vivek peeking gently behind the phone in dusk light
-    + G(225, 650, .74, vivek(pal, { brow: -.7, mouth: -5, look: [6, 5], nod: 6 }))
-    // Giant crisp smartphone held steady by two brown hands
-    + R(155, 540, 680, 880, '#141a33', 56, 'stroke="#7868a6" stroke-width="8"')
-    + R(182, 582, 626, 796, '#1a243d', 36)
+    // Vivek clearly visible in warm dusk light beside/above the phone
+    + G(265, 595, .62, vivek(pal, { brow: -.7, mouth: -5, look: [6, 5], nod: 5 }))
+    // Giant crisp smartphone held steady by two brown hands (shifted right & lower so Vivek reads cleanly)
+    + R(185, 650, 680, 790, '#141a33', 56, 'stroke="#7868a6" stroke-width="8"')
+    + R(212, 692, 626, 706, '#1a243d', 36)
     // Header: Neethu (chat)
-    + R(182, 582, 626, 104, '#243459', 28)
-    + `<clipPath id="nh"><circle cx="250" cy="634" r="34"/></clipPath>`
-    + `<g clip-path="url(#nh)">${G(250, 646, .22, neethu(pal, { smile: 1 }))}</g>`
-    + TXT(395, 646, 'നീതു', 38, '#fff7e8')
-    + TXT(685, 644, '8 മാസം മുമ്പ്', 22, '#aab8dc')
+    + R(212, 692, 626, 102, '#243459', 28)
+    + `<clipPath id="nh"><circle cx="280" cy="743" r="33"/></clipPath>`
+    + `<g clip-path="url(#nh)">${G(280, 755, .21, neethu(pal, { smile: 1 }))}</g>`
+    + TXT(420, 755, 'നീതു', 38, '#fff7e8')
+    + TXT(715, 753, '8 മാസം മുമ്പ്', 22, '#aab8dc')
     // Optional railway station flashback inset
     + (o.flashback
-      ? R(220, 720, 550, 320, '#3a2d5c', 26)
-        + TXT(495, 818, 'തൃശ്ശൂർ സ്റ്റേഷൻ • 8 മാസം മുമ്പ്', 28, '#ffd27a')
-        + TXT(495, 902, '“എനിക്ക് കുഴപ്പമൊന്നുമില്ല.”', 38, '#fff7e8')
-        + TXT(495, 976, 'അവൾ കരഞ്ഞു. അവൻ ചിരിച്ചു.', 28, '#d5c8f0')
-      : R(220, 825, 550, 170, '#2a3c63', 24)
-        + TXT(495, 916, 'PSC റാങ്ക് ലിസ്റ്റ്: പേരുണ്ട്!', 32, '#ffd27a'))
-    // Draft message box + green Send button
-    + R(214, 1170, 440, 120, '#f7f4eb', 60)
-    + TXT(425, 1246, draft, 40, '#1a243d')
-    + C(sendX, sendY, 56, '#27b875')
-    + P(`M${sendX - 18} ${sendY - 16}L${sendX + 24} ${sendY}L${sendX - 18} ${sendY + 16}L${sendX - 8} ${sendY}Z`, '#ffffff')
-    // Hovering trembling thumb right above Send
-    + L(`M960 1560Q850 1380 ${sendX + 8} ${sendY + 34 + hover}`, '#bd7850', 96)
-    + C(sendX + 2, sendY + 26 + hover, 48, '#bd7850')
-    + E(sendX - 4, sendY + 14 + hover, 22, 16, '#df9a72', 'opacity=".5"');
+      ? R(250, 825, 550, 300, '#3a2d5c', 26)
+        + TXT(525, 916, 'തൃശ്ശൂർ സ്റ്റേഷൻ • 8 മാസം മുമ്പ്', 27, '#ffd27a')
+        + TXT(525, 996, '“എനിക്ക് കുഴപ്പമൊന്നുമില്ല.”', 36, '#fff7e8')
+        + TXT(525, 1068, 'അവൾ കരഞ്ഞു. അവൻ ചിരിച്ചു.', 27, '#d5c8f0')
+      : R(250, 895, 550, 162, '#2a3c63', 24)
+        + TXT(525, 986, 'PSC റാങ്ക് ലിസ്റ്റ്: പേരുണ്ട്!', 31, '#ffd27a'))
+    // Draft message box + green Send button (generous padding for Malayalam glyphs)
+    + R(238, 1200, 444, 114, '#f7f4eb', 57)
+    + TXT(460, 1270, draft, 31, '#1a243d')
+    + C(754, 1257, 54, '#27b875')
+    + P('M736 1241L778 1257L736 1273L746 1257Z', '#ffffff')
+    // Curved brown hand + thumb with nail highlight & knuckle crease hovering over Send
+    + P(`M1060 1690Q940 1560 ${792} ${1356 + hover}Q748 ${1316 + hover} 740 ${1286 + hover}Q754 ${1250 + hover} 790 ${1272 + hover}Q858 ${1316 + hover} 945 1445Q1020 1510 1120 1580Z`, '#bd7850')
+    + E(764, 1280 + hover, 22, 14, '#e6b292', 'transform="rotate(32 764 ' + (1280 + hover) + ')" opacity=".85"')
+    + L(`M804 ${1342 + hover}Q824 ${1328 + hover} 838 ${1346 + hover}`, '#8a4c32', 4, 'opacity=".65"');
 }
 
 function oneBondScene(t, o = {}) {

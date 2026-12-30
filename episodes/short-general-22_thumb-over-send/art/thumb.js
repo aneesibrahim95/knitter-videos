@@ -10,6 +10,6 @@ const COVERS = {
     + R(0, 0, 1080, 1920, 'url(#wall)')
     + C(540, 860, 560, 'url(#glow)', 'opacity=".45"')
     + G(540, 960, 1.45, vivek(G22_B, { brow: -.75, mouth: -5, look: [5, 5], nod: 6 }))
-    + TXT(540, 420, 'അയക്കണോ?', 122, '#ffd27a', 'stroke="#1a1430" stroke-width="20" paint-order="stroke"')
+    + TXT(540, 420, 'അയക്കണോ?', 98, '#ffd27a', 'stroke="#1a1430" stroke-width="18" paint-order="stroke"')
   ),
 };

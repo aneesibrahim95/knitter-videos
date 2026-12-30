@@ -79,13 +79,13 @@ function sceneCrowd(t, o = {}) {
   const pal = o.alt ? SH_B : SH_A;
   return teaShopBg(pal, o.alt ? 1 : 0)
     + G(495, 790, 1.08, shajir(pal, { brow: -.1, smile: 1, look: [4, 2] }))
-    + G(230, 880, .62, shopUncle(pal, { cloth: '#e9f2f7', clothS: '#b5c6d6', smile: 1 }))
-    + G(790, 890, .62, `<g transform="scale(-1 1)">${shopUncle(pal, { cloth: '#f5e4d2', clothS: '#d2b494', smile: 1 })}</g>`)
+    + G(225, 965, .64, shopUncle(pal, { cloth: '#e9f2f7', clothS: '#b5c6d6', smile: 1 }))
+    + G(785, 965, .64, `<g transform="scale(-1 1)">${shopUncle(pal, { cloth: '#f5e4d2', clothS: '#d2b494', smile: 1 })}</g>`)
     + R(165, 290, 660, 118, '#131b3d', 24) + TXT(495, 366, '4-ൽ 3 പേരും കുറച്ചു ഊഹിച്ചു', 38, '#ffe89c');
 }
 
 const SHOTS = [
-  ['s_01', 'hook_0', (t, c, lip, u) => sceneHook(t, { say: lip('s_01'), questionTag: 'രഹസ്യ ചോദ്യം?' })],
+  ['s_01', 'hook_0', (t, c, lip, u) => sceneHook(t, { say: lip('s_01'), questionTag: 'മൂന്ന് മുഖംമൂടി?' })],
   ['s_02', 'hook_1', (t, c, lip, u) => sceneHook(t, { say: lip('s_02'), questionTag: 'രഹസ്യ ചോദ്യം?' })],
   ['s_03', 'shajir_masks_2', (t, c, lip, u) => sceneHook(t, { say: lip('s_03'), spread: 1.2 })],
   ['s_04', 'three_beats_3', (t, c, lip, u) => sceneHook(t, { say: lip('s_04'), spread: 1.6, brow: -.3 })],

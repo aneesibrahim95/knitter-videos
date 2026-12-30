@@ -2,7 +2,7 @@
 const COVERS = {
   A: () => nsIds('covA',
     teaShopBg(SH_A, 0)
-    + TXT(540, 495, 'നാട്ടുകാർ?', 154, '#131b3d')
+    + TXT(540, 495, 'നാട്ടുകാർ?', 148, '#131b3d', 'stroke="#fff7e5" stroke-width="22" stroke-linejoin="round" paint-order="stroke"')
     + R(180, 535, 720, 14, '#d95338', 7)
     + G(540, 880, 1.32, shajir(SH_A, { brow: -.1, smile: 0, look: [4, 1], mouth: -2 }))
     + maskShape(255, 865, 1.15, '#ffdf9a', '#e0983b', true)
