@@ -10,3 +10,6 @@ Heads that turn, hair and cloth that trail, hands with fingers, light from one s
 Acting order that works: eyes, then a blink during the head turn, then the new expression, then hair and stole settle.
 Head turns look right up to about 42 degrees. No side profile, walk or hug yet.
 Blurred layers: `film.cjs` replaces the whole SVG and waits two paints, otherwise Chromium leaves broken tiles in single frames.
+
+## Version 2: 70% Knitter, 30% new acting (31 Dec 2026)
+Anees found version 1 (`rig.js`, `people.js`, `sample.js`) too close to the reference video and asked for about 30% influence. `gentle.js` keeps general-22's own drawings, colours, sets, bubbles and cuts, and only adds acting: `face` (turns the head, eyes shut while it changes side), `tilt`, `swing` (hair trails), `gulp`, and a few simple hands. Draw it with `node film-gentle.cjs <general-22 timings.json> <out dir> [stills]`. Also a test, not yet approved.
