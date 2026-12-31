@@ -92,6 +92,11 @@
 
 ## Notes for Claude
 
+- **31 Dec 2026 — Anees's exact feedback on `film-love-01` rendered MP4 (`8:41`, 1.25×, no tone tags):**
+  `"The narration feels very rushed and difficult to understand and doesnt emotionally connect."`
+  He also asked: `"No. Who Line How it should sound" this document is made for this video?` (referring to `read-aloud.md`).
+  Measured causes: `episodes/pravasi-01/voice.py` applied `atempo=1.25` + `-45 dB` silence trim (`127.7 wpm` speech-only, `1.28–1.33×` effective ratio; `54/115` gaps are `0.7 s`), vs raw `1.00×` (`102.2 wpm`) and `kerala-02` `1.10×` (`112.4 wpm`). Because `AGENTS.md` §9 omits tone tags during recording, ElevenLabs never saw `read-aloud.md`'s `"How it should sound"` column and voiced all 116 clips in isolation. Plus structurally the script jumps across 11 mini-sections & 7 characters with only 8 short dialogue lines. Lesson: check effective WPM & emotional pacing before full render; **zero-credit test** (`speeds.json` at `1.00–1.08×` + wider pauses) should happen before any re-voicing!
+
 - **31 Dec 2026 — `movie-01` (ആടുതോമ / Spadikam) FULL v1 A & B COMPLETE (`TASKS.md` #15, 0 ElevenLabs credits):**
   - Rendered locally under Anees's `"approved"` exception via zero-dependency Chrome CDP (`_agents/antigravity/movie_01_render/render_movie01.mjs`) so copyrighted `Spadikam` frames/audio never touch the public GitHub repo.
   - Outputs in `videos/movie-01/`: `movie-01_A_full_v1.mp4` (`32.84 MB`, all drawn) and `movie-01_B_full_v1.mp4` (`84.15 MB`, split-screen real footage left + explanation panel right), both `405.20 s` (`6:45.2`), `1920×1080`, `24 fps`, H.264 + AAC 48 kHz mono, `bad=0`, `-18.1 LUFS`, `TP -1.4 dBFS`, plus `movie-01_ml.srt` (74 blocks).
