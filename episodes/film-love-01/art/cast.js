@@ -208,10 +208,10 @@ function flNoraHead(t,o={}){
 function flNora(t,o={}){
   return P('M-204 640V296Q-194 184 -70 158H64Q184 182 194 300V640Z',t.top[0])
   +P('M64 158Q184 182 194 300V640H116Q144 334 64 158Z',t.top[1])
-  // cream turtleneck inner
+  // cream turtleneck inner (smooth curved collar)
   +P('M-52 150Q6 226 56 150L44 640H-38Z',t.trim)
   +P('M-42 74H52V172Q6 218 -46 172Z',t.skinS)
-  +R(-46,120,98,52,t.trim,14)
+  +P('M-46 118Q6 134 52 118L56 176Q6 196 -48 176Z',t.trim)
   // blazer lapels
   +P('M-84 158L-44 150L-24 380L-86 290Z','#2d2f3a')
   +P('M86 158L52 150L34 380L88 290Z','#1f2029')

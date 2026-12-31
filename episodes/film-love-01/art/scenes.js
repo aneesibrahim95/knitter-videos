@@ -62,28 +62,32 @@ function flCarScene(t, u, o = {}) {
     + P('M1280 0L1196 0L1148 456L1280 456Z', '#0b1620')
     + P('M628 70L652 70L648 128L632 128Z', '#0e1b26')
     + R(566, 118, 148, 38, '#0d1924', 10, 'stroke="#263f52" stroke-width="3"')
-    + flRainMove(120, 88, 1040, 290, 36, u, .28)
-    + L(`M240 438L${470 + 38 * Math.sin(u * 2.1)} 250`, '#09121a', 9)
-    + L(`M700 438L${935 + 38 * Math.sin(u * 2.1)} 245`, '#09121a', 9)
-    + R(180, 250, 310, 360, '#172936', 44) + R(228, 176, 214, 90, '#1e3342', 28)
-    + R(740, 250, 310, 360, '#172936', 44) + R(788, 176, 214, 90, '#1e3342', 28)
-    + C(180, 290, 320, 'url(#fl_warm)', 'style="mix-blend-mode:screen"')
-    + (jPhone ? C(900, 340, 250, 'url(#fl_pg)', 'style="mix-blend-mode:screen"') : '')
-    + G(340, 304, .90, flRam(t, { look: rLook, lid: Math.max(.26, flBlink(u)), brow: rBrow, mouth: o.rMouth ?? -4, nod: o.rNod ?? 4, say: o.rTalk ?? 0 }))
-    + flArm([212, 516], [252, 586], [324, 522], t.shirt[0], t.sskin, { ws: 68, wf: 40, cut: .68 })
-    + flArm([468, 512], [448, 582], [386, 522], t.shirtS, t.sskinS, { ws: 64, wf: 38, cut: .68 })
-    + P('M0 440Q640 412 1280 440V720H0Z', '#0d1822')
-    + L('M0 446Q640 418 1280 446', '#243c4e', 4)
-    + R(574, 478, 132, 54, '#070f17', 10, 'stroke="#264052" stroke-width="2"')
-    + FL_TXT(640, 515, clock, 28, '#ffbc5e')
-    + `<ellipse cx="355" cy="542" rx="124" ry="86" fill="none" stroke="#182530" stroke-width="22"/>`
-    + L('M240 546H470M355 546V626', '#141f28', 16) + C(355, 546, 28, '#1b2a36')
-    + L('M216 420L456 640', '#1f2d38', 24) + L('M998 420L764 640', '#1f2d38', 24)
-    + G(895, 300, .92, flipX(flJaanu(t, { look: jLook, lid: Math.max(.22, flBlink(u + 1.3)), brow: jBrow, mouth: o.jMouth ?? -4, say: jTalk, nod: o.jNod ?? 6, smile: o.jSmile })))
+    + flRainMove(120, 88, 1040, 360, 36, u, .28)
+    + L(`M240 516L${430 + 34 * Math.sin(u * 2.1)} 368`, '#09121a', 9)
+    + L(`M700 516L${890 + 34 * Math.sin(u * 2.1)} 362`, '#09121a', 9)
+    + R(180, 232, 310, 340, '#172936', 44) + R(228, 158, 214, 90, '#1e3342', 28)
+    + R(740, 232, 310, 340, '#172936', 44) + R(788, 158, 214, 90, '#1e3342', 28)
+    + C(180, 270, 320, 'url(#fl_warm)', 'style="mix-blend-mode:screen"')
+    + (jPhone ? C(900, 320, 250, 'url(#fl_pg)', 'style="mix-blend-mode:screen"') : '')
+    // RAM & JAANU raised cleanly so shirts, shoulders & saree read clearly ABOVE the dashboard
+    + G(340, 276, .90, flRam(t, { look: rLook, lid: Math.max(.26, flBlink(u)), brow: rBrow, mouth: o.rMouth ?? -4, nod: o.rNod ?? 4, say: o.rTalk ?? 0 }))
+    + L('M216 424L448 630', '#18242e', 20, 'opacity=".78"')
+    + G(895, 272, .92, flipX(flJaanu(t, { look: jLook, lid: Math.max(.22, flBlink(u + 1.3)), brow: jBrow, mouth: o.jMouth ?? -4, say: jTalk, nod: o.jNod ?? 6, smile: o.jSmile })))
+    + L('M1004 420L772 630', '#18242e', 20, 'opacity=".72"')
+    // Steering wheel arms gripping wheel behind/along dashboard
+    + flArm([212, 476], [248, 554], [308, 540], t.shirt[0], t.sskin, { ws: 64, wf: 38, cut: .64 })
+    + flArm([468, 472], [446, 550], [404, 540], t.shirtS, t.sskinS, { ws: 60, wf: 36, cut: .64 })
+    // Lower dashboard deck (below shirts!) + clock + steering wheel
+    + P('M0 518Q640 494 1280 518V720H0Z', '#0d1822')
+    + L('M0 524Q640 500 1280 524', '#243c4e', 4)
+    + R(574, 544, 132, 52, '#070f17', 10, 'stroke="#264052" stroke-width="2"')
+    + FL_TXT(640, 580, clock, 28, '#ffbc5e')
+    + `<ellipse cx="355" cy="576" rx="116" ry="70" fill="none" stroke="#182530" stroke-width="20"/>`
+    + L('M246 580H464M355 580V646', '#141f28', 15) + C(355, 580, 26, '#1b2a36')
     + (jPhone
-      ? flArm([1032, 510], [1038, 424], [964, 344], t.trim, t.skin, { ws: 58, wf: 34, h: 23, cut: .50 })
-        + G(948, 332, 1, R(-16, -40, 32, 74, '#121926', 8) + R(-11, -34, 22, 60, '#7ec0f5', 5), 16)
-        + C(958, 348, 14, t.skin)
+      ? flArm([1032, 480], [1038, 396], [964, 316], t.trim, t.skin, { ws: 56, wf: 32, h: 22, cut: .48 })
+        + G(948, 304, 1, R(-16, -40, 32, 74, '#121926', 8) + R(-11, -34, 22, 60, '#7ec0f5', 5), 16)
+        + C(958, 320, 14, t.skin)
       : '')
     + R(0, 0, 1280, 720, 'url(#fl_vign)');
 }
@@ -113,7 +117,7 @@ function flCafeScene(t, u, o = {}) {
     + R(750, 504, 44, 44, '#efe9df', 6) + L('M794 514Q812 522 794 534', '#efe9df', 6)
     + R(690, 508, 42, 40, '#efe9df', 6) + L('M732 518Q748 524 732 534', '#efe9df', 6)
     + L(`M772 496q${-7 * Math.sin(u * 1.5)} -16 0 -30M711 500q${7 * Math.cos(u * 1.3)} -14 0 -28`, '#f5ebe0', 3, 'opacity=".35"')
-    + flArm([956, 496], [920, 564], [810, 552], t.trim, t.skin, { ws: 46, wf: 28, h: 19, cut: .5 })
+    + flArm([948, 444], [926, 530], [822, 544], t.trim, t.skin, { ws: 46, wf: 28, h: 19, cut: .48 })
     + R(0, 0, 1280, 720, 'url(#fl_vign)');
 }
 
@@ -134,15 +138,18 @@ function flSingaporeScene(t, u, o = {}) {
     + R(86, 396, 680, 192, '#364060', 14) + R(64, 344, 34, 264, '#2b334f', 10) + R(100, 478, 660, 126, '#4b587d', 18)
     + R(124, 438, 166, 64, '#c9d4ea', 22)
     + G(216, 442, .68, flChildSleep(t))
+    // Husband standing softly beside bed BEHIND the duvet lip, with continuous shoulder-to-hand arm
+    + G(520, 268, .78, flipX(flHus(t, { look: o.look || [7, 6], lid: Math.max(.30, flBlink(u)), brow: o.brow ?? .2, mouth: 2, smile: o.smile ?? 1, nod: o.nod ?? 10 })))
+    + flArm([418, 424], [386, 490], [298, 488 + 3 * Math.sin(u * 1.4)], t.shirtS, t.sskinS, { ws: 44, wf: 28, h: 19, cut: .44 })
+    // Soft duvet covers child + lower edge of husband cleanly (no floating torso!)
     + P('M240 468Q420 434 756 472V600H202Q210 510 240 468Z', '#7d90b8')
     + P('M240 468Q420 440 756 476Q600 500 240 508Z', '#9badcf', 'opacity=".65"')
     + C(318, 452, 20, '#5d739e') + E(302, 448, 14, 18, '#788db5')
-    + G(520, 260, .78, flipX(flHus(t, { look: o.look || [7, 6], lid: Math.max(.30, flBlink(u)), brow: o.brow ?? .2, mouth: 2, smile: o.smile ?? 1, nod: o.nod ?? 10 })))
-    + flArm([430, 456], [390, 512], [298, 488 + 4 * Math.sin(u * 1.4)], t.shirt[0], t.sskin, { ws: 50, wf: 30, h: 20, cut: .64 })
     + R(850, 486, 270, 152, '#343c58', 10) + R(842, 478, 286, 18, '#4a5578', 6)
     + R(874, 518, 222, 52, '#282f48', 6) + C(985, 544, 7, '#a6b6d8')
     + R(1038, 434, 12, 48, '#606d91', 4) + P('M1012 396H1076L1088 438H1000Z', '#ffdca0')
-    + G(928, 454, 1.15, flPhoneFlat(0, 0, 76, 120, o.clock || '11:42', '', false))
+    // Smaller realistic phone resting on nightstand surface (NOT giant standing tablet)
+    + G(924, 462, .72, flPhoneFlat(0, 0, 74, 108, o.clock || '11:42', '', false), -10)
     + R(20, 20, 1240, 680, 'none', 18, 'stroke="#9fb2d8" stroke-width="2.5" stroke-dasharray="10 10" stroke-opacity=".42"')
     + imaginedTag(42, 40);
 }
@@ -165,9 +172,9 @@ function flBarScene(t, u, o = {}) {
     + P('M360 510H400L392 558H368Z', '#d8e6f2', 'opacity=".55"') + R(366, 532, 28, 22, '#e0a44c', 2, 'opacity=".85"')
     + P('M618 476H658L638 524Z', '#e6eef5', 'opacity=".55"') + L('M638 524V566M620 566H656', '#d0dae6', 4)
     + P('M894 512H936L928 560H902Z', '#d8e6f2', 'opacity=".55"') + R(900, 536, 30, 20, '#c46d42', 2, 'opacity=".85"')
-    + R(484, 522, 32, 36, '#ffd580', 6, 'opacity=".85"') + C(500, 520, 54 + 4 * Math.sin(u * 5), 'url(#fl_glow)', 'style="mix-blend-mode:screen"')
+    + R(740, 522, 30, 34, '#ffd580', 6, 'opacity=".85"') + C(755, 520, 52 + 4 * Math.sin(u * 5), 'url(#fl_glow)', 'style="mix-blend-mode:screen"')
     + flArm([1120, 480], [1076, 562], [944, 540], '#3e635a', t.askin, { ws: 46, wf: 27, h: 19, cut: .56 })
-    + flArm([508, 496], [478, 554], [432, 542], '#262832', t.skin, { ws: 44, wf: 26, h: 19, cut: .58 })
+    + flArm([500, 482], [476, 548], [442, 540], '#262832', t.skin, { ws: 42, wf: 25, h: 18, cut: .52 })
     + R(0, 0, 1280, 720, 'url(#fl_vign)');
 }
 
@@ -175,8 +182,10 @@ function flBarScene(t, u, o = {}) {
 function flKitchenScene(t, u, o = {}) {
   return R(0, 0, 1280, 720, 'url(#fl_wall)')
     + R(0, 410, 1280, 190, '#e8e2d8') + rep(10, i => L(`M${i * 140} 410V600`, '#d6cec0', 2))
-    + R(480, 82, 320, 248, t.frame, 8) + R(496, 98, 288, 216, 'url(#fl_sky)', 4)
-    + palm(590, 170, .7, t.palm) + C(720, 148, 28, t.moon) + L('M640 98V314', t.frame, 8)
+    + R(480, 82, 320, 248, t.frame, 8)
+    + `<clipPath id="fl_kw"><rect x="496" y="98" width="288" height="216" rx="4"/></clipPath>`
+    + `<g clip-path="url(#fl_kw)">` + R(496, 98, 288, 216, 'url(#fl_sky)', 4) + palm(590, 170, .7, t.palm) + C(720, 148, 28, t.moon) + `</g>`
+    + L('M640 98V314', t.frame, 8)
     + (o.only === 'right' ? '' : G(340, 298, .92, flGuideWife(t, { look: [8, 2], smile: o.wSmile ?? 0, brow: o.wBrow ?? .3, mouth: o.wMouth ?? 1, say: o.wTalk ?? 0, nod: o.wNod ?? 2 })))
     + (o.only === 'left' ? '' : G(940, 298, .92, flipX(flGuideHus(t, { look: [8, 2], smile: o.hSmile ?? 0, brow: o.hBrow ?? .2, mouth: o.hMouth ?? 1, say: o.hTalk ?? 0, nod: o.hNod ?? 3 }))))
     + R(-10, 582, 1300, 150, '#a67554') + R(-10, 572, 1300, 16, '#c49472')
@@ -226,9 +235,12 @@ function flCollegeLane(t, u, o = {}) {
       return R(lx, ly, 12, 360 - i * 20, '#0f1722') + C(lx + 6, ly, 20 - i * 3, '#ffd285') + C(lx + 6, ly + 10, 140 - i * 25, 'url(#fl_warm)', 'style="mix-blend-mode:screen"'); })
     // Woman walking right foreground looking nervously back over her shoulder
     + G(820, 312, .80, flipX(flJaanu(t, { look: [-7, 2], lid: .16, brow: -1.1, mouth: -5, nod: 4 })))
-    // Distant figure following behind (kept respectful/clear — conveys unease & fear, NOT romance!)
-    + G(340, 336, .48, flRam(t, { look: [8, 0], lid: .25, brow: -.3, mouth: -2, nod: 2 }))
-    + flLabel(40, 34, o.tag || 'കോളേജ് കാലം • അറിയാതെ പിന്നാലെ', 340, '#162436', '#e9eff7', '#8ca4c4')
+    // Distant figure STANDING solidly on the street with trousers, shoes & subtle shadow
+    + E(340, 624, 58, 12, '#09111a', 'opacity=".6"')
+    + R(304, 498, 32, 122, '#1e2736', 8) + R(344, 498, 32, 122, '#19212e', 8)
+    + E(320, 620, 22, 9, '#11161f') + E(360, 620, 22, 9, '#11161f')
+    + G(340, 320, .38, flRam(t, { look: [8, 0], lid: .25, brow: -.3, mouth: -2, nod: 2 }))
+    + flLabel(40, 34, o.tag || 'കോളേജ് കാലം • അറിയാതെ പിന്നാലെ', 450, '#162436', '#e9eff7', '#8ca4c4')
     + R(0, 0, 1280, 720, 'url(#fl_vign)');
 }
 
@@ -253,7 +265,7 @@ function flStoopHug(t, u) {
     + R(1060, 120, 16, 520, '#141924') + C(1068, 120, 32, '#ffdf9e') + C(1068, 140, 210, 'url(#fl_glow)', 'style="mix-blend-mode:screen"')
     + G(520, 286, .94, flArthur(t, { look: [4, 5], lid: .75, brow: -.5, mouth: -1, nod: 10 }))
     + G(690, 326, .88, flipX(flNora(t, { look: [2, 6], lid: .88, brow: -.9, mouth: -3, nod: 16, cry: .4 })))
-    + flArm([418, 486], [536, 568], [620, 498], '#3e635a', t.askin, { ws: 56, wf: 34, h: 24, cut: .64 })
+    + flArm([412, 444], [486, 540], [624, 494], '#3e635a', t.askin, { ws: 52, wf: 32, h: 22, cut: .46 })
     + R(0, 0, 1280, 720, 'url(#fl_vign)');
 }
 
@@ -269,8 +281,8 @@ function flEndingWindow(t, u) {
     + C(160, 520, 250, 'url(#fl_glow)', 'style="mix-blend-mode:screen"')
     + R(0, 596, 310, 124, '#4d5c82', 20) + R(0, 564, 132, 56, '#c5d1e8', 18)
     + G(348, 300, .84, flHus(t, { look: [7, 0], lid: Math.max(.26, flBlink(u)), brow: -.1, mouth: 1, nod: 3 }))
-    + flArm([252, 516], [298, 582], [386, 548], t.shirt[0], t.sskin, { ws: 52, wf: 30, h: 21, cut: .6 })
-    + G(408, 534, .68, flPhoneFlat(0, 0, 58, 92, '11:42', '', false))
+    + flArm([248, 448], [282, 548], [386, 526], t.shirt[0], t.sskin, { ws: 48, wf: 28, h: 20, cut: .48 })
+    + G(406, 514, .62, flPhoneFlat(0, 0, 58, 92, '11:42', '', false))
     + imaginedTag(38, 32)
     + R(0, 0, 1280, 720, 'url(#fl_vign)', 0, 'opacity=".5"');
 }

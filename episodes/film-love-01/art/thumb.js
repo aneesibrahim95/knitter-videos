@@ -8,14 +8,14 @@ const strokeTxt = (x, y, s, sz, fill, stroke = '#071019', sw = 18, anc = 'start'
   `<text x="${x}" y="${y}" text-anchor="${anc}" font-family="K" font-weight="900" font-size="${sz}" fill="${fill}" stroke="${stroke}" stroke-width="${sw}" stroke-linejoin="round" paint-order="stroke fill">${s}</text>`;
 
 const botFade = (col = '#060e16') =>
-  `<defs><linearGradient id="flt_fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".42" stop-color="${col}" stop-opacity="0"/><stop offset=".78" stop-color="${col}" stop-opacity=".68"/><stop offset="1" stop-color="${col}" stop-opacity=".92"/></linearGradient></defs>` +
+  `<defs><linearGradient id="flt_fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".50" stop-color="${col}" stop-opacity="0"/><stop offset=".80" stop-color="${col}" stop-opacity=".68"/><stop offset="1" stop-color="${col}" stop-opacity=".92"/></linearGradient></defs>` +
   R(0, 0, 1280, 720, 'url(#flt_fade)');
 
 const coverA = () =>
   flDefs(FL_CN)
   + flCarScene(FL_CN, 1.2, { jPhone: true, jBrow: -1.3, rBrow: -.8, rLook: [6, 2], clock: '10:48' })
   + botFade('#060f18')
-  + strokeTxt(68, 634, 'ഞാൻ റൂമിലുണ്ട്', 96, '#ffffff', '#050c14', 22, 'start');
+  + strokeTxt(68, 650, 'ഞാൻ റൂമിലുണ്ട്', 90, '#ffffff', '#050c14', 20, 'start');
 
 const coverB = () =>
   flDefs(FL_SG)
