@@ -23,16 +23,16 @@ Backup titles:
 സിനിമയിലെ ദൃശ്യങ്ങൾ ഞങ്ങൾ സ്വന്തമായി വരച്ചതാണ് (നടീനടന്മാരുടെ ചിത്രങ്ങളോ ഫിലിം സ്റ്റില്ലുകളോ ഉപയോഗിച്ചിട്ടില്ല). സിംഗപ്പൂരിലെ വീട് സിനിമ കാണിക്കാത്ത സങ്കൽപ്പ ദൃശ്യമാണ്.
 
 00:00 ആ ഫോൺ കോൾ
-00:30 റാമും ജാനുവും
-01:12 തെറ്റല്ലാത്ത കാര്യങ്ങൾ
-02:00 തെറ്റ് 1: ആ ഫോൺ കോൾ
-02:55 തെറ്റ് 2: റെസ്റ്റോറന്റിലെ സീൻ
-03:26 തെറ്റ് 3: നമ്മൾ കാണാത്ത ഭർത്താവ്
-04:07 റാമിന്റെ ഭാഗത്തെ തെറ്റ്
-04:28 Past Lives
-05:48 ഞങ്ങളുടെ അഭിപ്രായം
-06:29 ഇത് നമ്മുടെ ജീവിതത്തിലാണെങ്കിലോ?
-08:18 സിംഗപ്പൂരിലെ ആ രാത്രി
+00:37 റാമും ജാനുവും
+01:27 തെറ്റല്ലാത്ത കാര്യങ്ങൾ
+02:27 തെറ്റ് 1: ആ ഫോൺ കോൾ
+03:32 തെറ്റ് 2: റെസ്റ്റോറന്റിലെ സീൻ
+04:10 തെറ്റ് 3: നമ്മൾ കാണാത്ത ഭർത്താവ്
+05:00 റാമിന്റെ ഭാഗത്തെ തെറ്റ്
+05:26 Past Lives
+07:02 ഞങ്ങളുടെ അഭിപ്രായം
+07:51 ഇത് നമ്മുടെ ജീവിതത്തിലാണെങ്കിലോ?
+10:04 സിംഗപ്പൂരിലെ ആ രാത്രി
 
 സഹായത്തിന് (കേരളത്തിൽ, 24×7 ടോൾ-ഫ്രീ): **Mitra 181** (Women Helpline, KSWDC — `kswdc.org`).
 
@@ -58,5 +58,5 @@ Backup titles:
 ## On upload day
 - Recheck **Mitra 181** number and 24×7 availability on `kswdc.org` (last checked 31 Dec 2026).
 - Confirm exact timestamps from final `timings.json`.
-- End screen (08:34 to 08:41, last 6 seconds): right side is deliberately kept empty for 1 playlist + 1 video (Best for viewer) + 1 Subscribe button.
+- End screen (10:24 to 10:31, last 6.3 seconds): right side is deliberately kept empty for 1 playlist + 1 video (Best for viewer) + 1 Subscribe button.
 - Leave YouTube's AI-content question for Anees.
