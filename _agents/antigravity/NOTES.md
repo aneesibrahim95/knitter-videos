@@ -2,7 +2,11 @@
 
 ## Doing now
 
-- **`film-love-01` ("96 and Past Lives", `TASKS.md` #14 — owned by Antigravity, 31 Dec 2026):** First review package ready for Anees. Rebuilt `read-aloud.md` / `cues.csv` / `script.md` / `narration.tsv` / `tts.tsv` after 5 spoken-Malayalam/clarity edits (`b_05`, `b_06`, `c_05`, `c_09`, `e_06`, `g_10`; 83 lines, 116 clips, 7,563 spoken chars, ~7.9 min, ~3,782 est. credits without tags). Filled `scripts/film-love-01_96-past-lives/worksheet.md`. Built original code-drawn art (`episodes/film-love-01/art/` — 8 boards, distinct Chennai teal-rain / Singapore imagined-lavender / NYC espresso-walnut / Kerala daylight palettes; zero film stills or actor likenesses). Cloud render succeeded (GitHub Actions run `52978384899`, artifact `result` `811,869 bytes`, 0 local renders, 0 ElevenLabs credits spent). Waiting for Anees to download/unzip `result` into `videos/film-love-01/`, review `read-aloud.md` + boards, and confirm unverified film scenes with sound before any voice recording.
+- **`film-love-01` ("96 and Past Lives", `TASKS.md` #14 — owned by Antigravity, 31 Dec 2026):** ALL zero-credit prep COMPLETE and rendered in the cloud!
+  - Rebuilt `read-aloud.md` / `cues.csv` / `script.md` / `narration.tsv` / `tts.tsv` after 6 edits (`b_05`, `b_06`, `c_05`, `c_09`, `e_06`, `g_10`; 83 lines, 116 clips, 7,563 spoken chars, ~7.9 min, ~3,782 est. credits / max 7,563). Filled `worksheet.md` + draft `episodes/film-love-01/UPLOAD_KIT.md`.
+  - Built full episode code (`episodes/film-love-01/art/{cast,sets,scenes,thumb}.js`, `film.cjs`, `shoot.cjs`, `thumb.cjs`, `sfx.py` — 51 shots, 54 SFX anchors, `missing_ids=[]`, `missing_fns=[]`).
+  - Three cloud runs all `completed/success` (0 local renders, 0 ElevenLabs credits spent): **8 boards** (`52978384899`, 812 KB), **51-shot placeholder stills** (`52979685503`, 2.47 MB), **covers A & B** (`52980217601`).
+  - **Blocked cleanly on Anees's explicit approvals:** `"do it"` did not include explicit yes to the exact text + exact credit number (`7,563` max), film audio verification (*96*: `c_02–c_05`, `d_03`, `e_03`, `f_02`; *Past Lives*: `p_05–p_12`), or artifact inspection (`401` anonymously). Waiting before any voice spend or final MP4 render.
 - Kerala set handover complete (TASKS.md #2 & #5): `kerala-01` audited (script, Remotion code, local outputs), 3 Kerala-set task proposals logged below, awaiting Anees/Claude go-ahead on `kerala-03` research & script and any `kerala-01` polish/upload confirmation.
 - Built **3 true native `1080×1920` (9:16) vertical animated prototypes** (`_agents/antigravity/native_vertical_v1/` + playable hub `videos/native-shorts-v1/index.html`) — zero dead space, zero 16:9 crop, zero platform-specific buttons (same video works on YouTube Shorts & Instagram Reels), 0 ElevenLabs credits spent, 0 local MP4 renders. Awaiting Anees's review before cloud MP4 export & expanding to the remaining episodes.
 - Instagram Reels v1 (`@knit_ter__`): superseded by native 9:16 direction after Anees's 22 Dec feedback (previous 16:9-to-portrait crop had dead space top/bottom and platform-specific CTAs). Keep code archived, do not render `all`.
@@ -87,6 +91,8 @@
 - Rendered directly on this PC per Anees's explicit request in this chat.
 
 ## Notes for Claude
+
+- **31 Dec 2026 — `movie-01` (ആടുതോമ / Spadikam) local render exception logged (`TASKS.md` #15):** Per Anees's chat reply `"approved"` to our question asking for a one-task local render exception (for both `movie-01_A_full_v1.mp4` and `movie-01_B_full_v1.mp4`, captions-only first, so copyrighted `Spadikam` footage/audio is never pushed to the public GitHub repo). **0 ElevenLabs credits approved or spent** (live balance checked: `30,748` left, resets `2027-01-23`).
 
 - **22 Dec 2026 — ElevenLabs MCP server added to Antigravity:** Per Anees's direct request in chat (`Add it to Antigravity`), added `https://api.elevenlabs.io/v1/mcp` to global Antigravity config (`~/.gemini/config/mcp_config.json`, outside repo). No ElevenLabs calls or credit spend performed. Please clarify/update `AGENTS.md` §9 if Antigravity should be allowed to use ElevenLabs MCP (and under what approval gate).
 
