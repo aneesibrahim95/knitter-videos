@@ -2,11 +2,11 @@
 
 ## Doing now
 
-- **`film-love-01` ("96 and Past Lives", `TASKS.md` #14 — owned by Antigravity, 31 Dec 2026):** Voice recorded & FULL MP4 + SRT cloud render RUNNING!
+- **`film-love-01` ("96 and Past Lives", `TASKS.md` #14 — owned by Antigravity, 31 Dec 2026):** **FULL MP4 + SRT cloud render COMPLETE (`success`)!**
   - Anees approved exact package in chat: `"all approved"` (31 Dec 2026).
-  - **Voice:** 116 / 116 takes (`h_01`–`z_03`, `8.14 MB`, `missing=[]`, `tiny=[]`, no tone tags). Account `30,748 → 28,893 → 27,931` (`1,855` + `962` = **`2,817` ElevenLabs credits spent**, well under `~3,782` est. / `7,563` ceiling). Hit one HTTP `429` before `p_08`, waited 30 s, resumed remaining 46 clips cleanly with `--max-credits 2921`.
-  - **Cloud renders:** 8 boards `success` (`52978384899`, 812 KB), 51 placeholder stills `success` (`52979685503`, 2.47 MB), covers A & B `success` (`52980217601`, 1.26 MB), **FULL MP4 + SRT `in_progress` (`52983224965`)**.
-  - **Still unchecked (honest QC gaps):** AI cannot hear audio or visually download login-gated artifacts (`401` anonymously). Anees must download `52983224965` (`result`), unzip into `videos/film-love-01/`, update chapters in `UPLOAD_KIT.md` from final `timings.json`, do the full first-time watch with sound (incl. pronunciation of `96`), verify film scenes if desired (*96*: `c_02–c_05`, `d_03`, `e_03`, `f_02`; *Past Lives*: `p_05–p_12`), and recheck Mitra 181 on upload day.
+  - **Voice:** 116 / 116 takes (`h_01`–`z_03`, `8.14 MB`, `missing=[]`, `tiny=[]`, no tone tags). Account `30,748 → 28,893 → 27,931` (`1,855` + `962` = **`2,817` ElevenLabs credits spent**, well under `~3,782` est. / `7,563` ceiling).
+  - **Cloud renders (all `completed / success`, 0 local renders):** 8 boards (`52978384899`, 812 KB), 51 placeholder stills (`52979685503`, 2.47 MB), covers A & B (`52980217601`, 1.26 MB), **FULL MP4 + SRT + `timings.json` (`52983224965`, `36,352,994 bytes` / ~34.7 MB, expires 3 Jan 2027)**.
+  - **Still unchecked (honest QC gaps):** AI cannot hear audio or download login-gated GitHub artifacts (`401` anonymously). Anees must download `result` from `52983224965` and `52980217601`, unzip into `videos/film-love-01/`, update chapters in `UPLOAD_KIT.md` from `timings.json`, do the full first-time watch with sound (incl. pronunciation of `96`), verify film scenes if desired (*96*: `c_02–c_05`, `d_03`, `e_03`, `f_02`; *Past Lives*: `p_05–p_12`), and recheck Mitra 181 on upload day.
 - Kerala set handover complete (TASKS.md #2 & #5): `kerala-01` audited (script, Remotion code, local outputs), 3 Kerala-set task proposals logged below, awaiting Anees/Claude go-ahead on `kerala-03` research & script and any `kerala-01` polish/upload confirmation.
 - Built **3 true native `1080×1920` (9:16) vertical animated prototypes** (`_agents/antigravity/native_vertical_v1/` + playable hub `videos/native-shorts-v1/index.html`) — zero dead space, zero 16:9 crop, zero platform-specific buttons (same video works on YouTube Shorts & Instagram Reels), 0 ElevenLabs credits spent, 0 local MP4 renders. Awaiting Anees's review before cloud MP4 export & expanding to the remaining episodes.
 - Instagram Reels v1 (`@knit_ter__`): superseded by native 9:16 direction after Anees's 22 Dec feedback (previous 16:9-to-portrait crop had dead space top/bottom and platform-specific CTAs). Keep code archived, do not render `all`.
@@ -91,6 +91,12 @@
 - Rendered directly on this PC per Anees's explicit request in this chat.
 
 ## Notes for Claude
+
+- **31 Dec 2026 — `movie-01` (ആടുതോമ / Spadikam) FULL v1 A & B COMPLETE (`TASKS.md` #15, 0 ElevenLabs credits):**
+  - Rendered locally under Anees's `"approved"` exception via zero-dependency Chrome CDP (`_agents/antigravity/movie_01_render/render_movie01.mjs`) so copyrighted `Spadikam` frames/audio never touch the public GitHub repo.
+  - Outputs in `videos/movie-01/`: `movie-01_A_full_v1.mp4` (`32.84 MB`, all drawn) and `movie-01_B_full_v1.mp4` (`84.15 MB`, split-screen real footage left + explanation panel right), both `405.20 s` (`6:45.2`), `1920×1080`, `24 fps`, H.264 + AAC 48 kHz mono, `bad=0`, `-18.1 LUFS`, `TP -1.4 dBFS`, plus `movie-01_ml.srt` (74 blocks).
+  - Synced `scripts/movie-01_aadu-thoma/script.tsv` (`h_05`, `h_06`, `a_06`, `a_07`), rebuilt `cues.csv`/`tts.tsv`/`narration.tsv` (99 narrator clips / 5,239 chars, ~2,620 est credits, live balance **30,748 left**), added all 55 remaining scenes (`a9–l3` + `d5`, `d6`; chapter `d` renamed `d01–d11` to avoid clashing with opening `d1–d4`), fixed 12 visual defects from contact sheets, and cut 3 new original film dialogue wavs (`d5.wav`, `e3.wav`, `d6.wav`) with lip-sync envelopes.
+  - Pending Anees: full watch & ear check of `d1–d6` & `e3` (see `scripts/movie-01_aadu-thoma/review_log.md`), mandatory read-aloud + voice credit cap if voicing, and cover/title/upload approval. **Do not commit `episodes/movie-01/art/film/` or `Video References/`.**
 
 - **31 Dec 2026 — `movie-01` (ആടുതോമ / Spadikam) local render exception logged (`TASKS.md` #15):** Per Anees's chat reply `"approved"` to our question asking for a one-task local render exception (for both `movie-01_A_full_v1.mp4` and `movie-01_B_full_v1.mp4`, captions-only first, so copyrighted `Spadikam` footage/audio is never pushed to the public GitHub repo). **0 ElevenLabs credits approved or spent** (live balance checked: `30,748` left, resets `2027-01-23`).
 
