@@ -2,11 +2,11 @@
 
 ## Doing now
 
-- **`film-love-01` ("96 and Past Lives", `TASKS.md` #14 — owned by Antigravity, 31 Dec 2026):** **FULL MP4 + SRT cloud render COMPLETE (`success`)!**
-  - Anees approved exact package in chat: `"all approved"` (31 Dec 2026).
-  - **Voice:** 116 / 116 takes (`h_01`–`z_03`, `8.14 MB`, `missing=[]`, `tiny=[]`, no tone tags). Account `30,748 → 28,893 → 27,931` (`1,855` + `962` = **`2,817` ElevenLabs credits spent**, well under `~3,782` est. / `7,563` ceiling).
-  - **Cloud renders (all `completed / success`, 0 local renders):** 8 boards (`52978384899`, 812 KB), 51 placeholder stills (`52979685503`, 2.47 MB), covers A & B (`52980217601`, 1.26 MB), **FULL MP4 + SRT + `timings.json` (`52983224965`, `36,352,994 bytes` / ~34.7 MB, expires 3 Jan 2027)**.
-  - **Still unchecked (honest QC gaps):** AI cannot hear audio or download login-gated GitHub artifacts (`401` anonymously). Anees must download `result` from `52983224965` and `52980217601`, unzip into `videos/film-love-01/`, update chapters in `UPLOAD_KIT.md` from `timings.json`, do the full first-time watch with sound (incl. pronunciation of `96`), verify film scenes if desired (*96*: `c_02–c_05`, `d_03`, `e_03`, `f_02`; *Past Lives*: `p_05–p_12`), and recheck Mitra 181 on upload day.
+- **`film-love-01` ("96 and Past Lives", `TASKS.md` #14 — owned by Antigravity, 31 Dec 2026):** **v2 (Option 1 — 0 extra ElevenLabs credits) RUNNING!**
+  - Built `videos/film-love-01/voice/raw-final/speeds.json` (**52 emotional/dialogue/question/ending clips at `1.00×`**, **64 narration clips at `1.08×`**, replacing `1.25×`), widened pauses in `script.tsv` (`113 s → 144 s`, **zero text changes**), and fixed all 7 visual bugs (`bdf4e79`).
+  - **v2 Covers A & B (`52994077909`, `success`, `1.24 MB`):** Downloaded & **visually verified** in `videos/film-love-01/thumbs/` — HUGE upgrade (Ram's overshirt/seatbelts/steering wheel visible above dashboard; Singapore husband behind duvet, realistic tilted `11:42` phone, zero floating capsule). Tiny Cover A polish note: `10:48` slightly touches `റൂ` top stroke (not in video).
+  - **v2 Full MP4 + SRT (`52994396824`, `in_progress`, step 5 `Draw`, 117 voice files incl. `speeds.json`).** Total credits spent remains **`2,817`** (0 new credits).
+  - v1 archive: `52983224965` (`8:41`, `-16.0 LUFS`, `TP -1.9 dBFS`) already extracted in `videos/film-love-01/` (will save v2 alongside or update after verification).
 - Kerala set handover complete (TASKS.md #2 & #5): `kerala-01` audited (script, Remotion code, local outputs), 3 Kerala-set task proposals logged below, awaiting Anees/Claude go-ahead on `kerala-03` research & script and any `kerala-01` polish/upload confirmation.
 - Built **3 true native `1080×1920` (9:16) vertical animated prototypes** (`_agents/antigravity/native_vertical_v1/` + playable hub `videos/native-shorts-v1/index.html`) — zero dead space, zero 16:9 crop, zero platform-specific buttons (same video works on YouTube Shorts & Instagram Reels), 0 ElevenLabs credits spent, 0 local MP4 renders. Awaiting Anees's review before cloud MP4 export & expanding to the remaining episodes.
 - Instagram Reels v1 (`@knit_ter__`): superseded by native 9:16 direction after Anees's 22 Dec feedback (previous 16:9-to-portrait crop had dead space top/bottom and platform-specific CTAs). Keep code archived, do not render `all`.
