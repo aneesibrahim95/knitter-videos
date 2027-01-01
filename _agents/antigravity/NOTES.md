@@ -2,6 +2,11 @@
 
 ## Doing now
 
+- **`film-love-01` ("96 and Past Lives", `TASKS.md` #14 — owned by Antigravity, 31 Dec 2026):** **v2 COMPLETE, DOWNLOADED & VISUALLY VERIFIED (`0` new credits)!**
+  - Cloud run `52994396824` (`success`, `40.9 MB` zip) extracted to `videos/film-love-01/v2/`: `film-love-01.mp4` (`630.96 s` / `10:31`, `42.31 MB`, `1920×1080`, `30 fps`, `TP -2.0 dBFS`, `LRA 3.9 LU`), `film-love-01_ml.srt`, `timings.json`.
+  - **Pacing fix (vs v1 `127.7 wpm`):** `speeds.json` (**52 clips at `1.00×`**, **64 at `1.08×`**) + wider pauses (`111.3 s → 142.4 s`) → **`106.8 wpm` speech-only** (`81.6 wpm` overall). Zero text edits, **total credits remain `2,817`**.
+  - **Visual QC (all 8 v2 frames + v2 Covers A & B inspected pixel-for-pixel):** all 7 v1 bugs fixed (car dashboard/Ram's shirt/seatbelts, kitchen palm clipped inside window, Singapore husband behind duvet + tilted `11:42` phone, college lane pill width + Ram's trousers/shadow, bar candle clear, Nora turtleneck collar + hug arm, restaurant sleeve). Tiny non-blocking micro-notes: `10:48` touches `റൂ` on Cover A only; ending shot sleeve arc peeks slightly high.
+  - Updated `episodes/film-love-01/UPLOAD_KIT.md` with exact v2 chapter timestamps (`00:00`–`10:04`, end screen `10:24–10:31`). **Pending Anees's full listen/watch QC of v2 by ear** (AI cannot hear audio; decide if slower pace fixes readability/emotion or if any key lines need re-recording/rewrite) + film-scene checks + Mitra 181 recheck on upload day.
 - Kerala set handover complete (TASKS.md #2 & #5): `kerala-01` audited (script, Remotion code, local outputs), 3 Kerala-set task proposals logged below, awaiting Anees/Claude go-ahead on `kerala-03` research & script and any `kerala-01` polish/upload confirmation.
 - Built **3 true native `1080×1920` (9:16) vertical animated prototypes** (`_agents/antigravity/native_vertical_v1/` + playable hub `videos/native-shorts-v1/index.html`) — zero dead space, zero 16:9 crop, zero platform-specific buttons (same video works on YouTube Shorts & Instagram Reels), 0 ElevenLabs credits spent, 0 local MP4 renders. Awaiting Anees's review before cloud MP4 export & expanding to the remaining episodes.
 - Instagram Reels v1 (`@knit_ter__`): superseded by native 9:16 direction after Anees's 22 Dec feedback (previous 16:9-to-portrait crop had dead space top/bottom and platform-specific CTAs). Keep code archived, do not render `all`.
@@ -86,6 +91,23 @@
 - Rendered directly on this PC per Anees's explicit request in this chat.
 
 ## Notes for Claude
+
+- **31 Dec 2026 — Anees's exact feedback on `film-love-01` rendered MP4 (`8:41`, 1.25×, no tone tags):**
+  `"The narration feels very rushed and difficult to understand and doesnt emotionally connect."`
+  He also asked: `"No. Who Line How it should sound" this document is made for this video?` (referring to `read-aloud.md`).
+  Measured causes: `episodes/pravasi-01/voice.py` applied `atempo=1.25` + `-45 dB` silence trim (`127.7 wpm` speech-only, `1.28–1.33×` effective ratio; `54/115` gaps are `0.7 s`), vs raw `1.00×` (`102.2 wpm`) and `kerala-02` `1.10×` (`112.4 wpm`). Because `AGENTS.md` §9 omits tone tags during recording, ElevenLabs never saw `read-aloud.md`'s `"How it should sound"` column and voiced all 116 clips in isolation. Plus structurally the script jumps across 11 mini-sections & 7 characters with only 8 short dialogue lines. Lesson: check effective WPM & emotional pacing before full render; **zero-credit test** (`speeds.json` at `1.00–1.08×` + wider pauses) should happen before any re-voicing!
+
+- **31 Dec 2026 — Anees decision on `movie-01`:** `"I am proceeding with just the A version"` (all drawn + original film dialogue; dropping Version B split-screen). Next: tighter `script_v3.md` (unbroken Thoma & Chacko emotional spine, no *Spirit*/*Kireedam* detours) + ~55 s cinematic climax proof (`proof_A_v2.mp4`: `e2 → e3 "നീ വരണം." → d6/e5 formal invitation → f2/f3 attic lantern`) to prove visual/emotional bar before rebuilding the full video. **0 ElevenLabs credits spent.**
+
+- **31 Dec 2026 — Anees feedback on `movie-01` v1 (A & B):** `"The storytelling and visuals looks pretty bad. An emotional connect is not felt"`. Root causes diagnosed honestly: `a9–l3` drifted into floating slide-deck icons/UI props on flat navy walls instead of lived human scenes with expressive close-ups, hands, lighting contrast, and micro-acting; rapid jumps (*Spirit*, *Kireedam*, Israeli study, disclaimers) broke the emotional thread of Thoma & Chacko; key moments (salt punishment, `"നീ വരണം."`, formal invitation, attic lantern) were rushed instead of played out; captions-only silent runtime (350+ s without Amal's voice) magnified the flatness. Do NOT rebuild 7 min blindly — propose surgical script + visual overhaul starting with a 1-scene benchmark.
+
+- **31 Dec 2026 — `movie-01` (ആടുതോമ / Spadikam) FULL v1 A & B COMPLETE (`TASKS.md` #15, 0 ElevenLabs credits):**
+  - Rendered locally under Anees's `"approved"` exception via zero-dependency Chrome CDP (`_agents/antigravity/movie_01_render/render_movie01.mjs`) so copyrighted `Spadikam` frames/audio never touch the public GitHub repo.
+  - Outputs in `videos/movie-01/`: `movie-01_A_full_v1.mp4` (`32.84 MB`, all drawn) and `movie-01_B_full_v1.mp4` (`84.15 MB`, split-screen real footage left + explanation panel right), both `405.20 s` (`6:45.2`), `1920×1080`, `24 fps`, H.264 + AAC 48 kHz mono, `bad=0`, `-18.1 LUFS`, `TP -1.4 dBFS`, plus `movie-01_ml.srt` (74 blocks).
+  - Synced `scripts/movie-01_aadu-thoma/script.tsv` (`h_05`, `h_06`, `a_06`, `a_07`), rebuilt `cues.csv`/`tts.tsv`/`narration.tsv` (99 narrator clips / 5,239 chars, ~2,620 est credits, live balance **30,748 left**), added all 55 remaining scenes (`a9–l3` + `d5`, `d6`; chapter `d` renamed `d01–d11` to avoid clashing with opening `d1–d4`), fixed 12 visual defects from contact sheets, and cut 3 new original film dialogue wavs (`d5.wav`, `e3.wav`, `d6.wav`) with lip-sync envelopes.
+  - Pending Anees: full watch & ear check of `d1–d6` & `e3` (see `scripts/movie-01_aadu-thoma/review_log.md`), mandatory read-aloud + voice credit cap if voicing, and cover/title/upload approval. **Do not commit `episodes/movie-01/art/film/` or `Video References/`.**
+
+- **31 Dec 2026 — `movie-01` (ആടുതോമ / Spadikam) local render exception logged (`TASKS.md` #15):** Per Anees's chat reply `"approved"` to our question asking for a one-task local render exception (for both `movie-01_A_full_v1.mp4` and `movie-01_B_full_v1.mp4`, captions-only first, so copyrighted `Spadikam` footage/audio is never pushed to the public GitHub repo). **0 ElevenLabs credits approved or spent** (live balance checked: `30,748` left, resets `2027-01-23`).
 
 - **22 Dec 2026 — ElevenLabs MCP server added to Antigravity:** Per Anees's direct request in chat (`Add it to Antigravity`), added `https://api.elevenlabs.io/v1/mcp` to global Antigravity config (`~/.gemini/config/mcp_config.json`, outside repo). No ElevenLabs calls or credit spend performed. Please clarify/update `AGENTS.md` §9 if Antigravity should be allowed to use ElevenLabs MCP (and under what approval gate).
 
