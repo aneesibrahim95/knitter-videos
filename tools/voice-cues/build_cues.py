@@ -12,6 +12,7 @@ Edit only script.tsv in that folder. Columns:
          "/" gives each sentence its own.
   cue    how the line should land, for whoever voices, edits or animates it. Never spoken, never sent to ElevenLabs.
   text   the approved words, as captions show them.
+  take   optional: "line" records the whole line as one clip, so a speaker's mood carries across its sentences. Empty = one clip per sentence.
   spoken optional: the same words respelled for the voice, only when they must differ.
 
 Writes:
@@ -54,7 +55,8 @@ def build(folder):
         assert r['tone'], f'{cid}: empty tone, use "-" for the normal voice'
         assert r['who'] == 'N' or '-' not in r['tone'].split('/'), f'{cid}: a spoken line needs a tone'
         assert r['who'] == 'N' or r['cue'], f'{cid}: a spoken line needs a cue'
-        text, spoken = split(r['text']), split(r.get('spoken') or r['text'])
+        cut = (lambda t: [t]) if r.get('take') == 'line' else split
+        text, spoken = cut(r['text']), cut(r.get('spoken') or r['text'])
         assert len(text) == len(spoken), f'{cid}: display and spoken text have different sentence counts'
         n = len(text)
         tones, pauses = share(r['tone'], n, cid, 'tone'), share(r['pause'], n, cid, 'pause')

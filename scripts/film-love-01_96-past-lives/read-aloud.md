@@ -1,161 +1,169 @@
-# Relationships through movies 1: 96 and Past Lives
+# Relationships through movies 1: 96 and Past Lives (script v3)
 
 **Read this aloud once, at normal speed, and change any line you would not say yourself.**
 
 - **Title:** 96-ൽ ജാനു ചെയ്തത് ചതിയാണോ?
 - **Thumbnail words:** "ഞാൻ റൂമിലുണ്ട്"
-- **Length:** about 8 minutes, estimated from NRI video 4
-- **People:** Ram, Jaanu, her unseen husband and her friend (96); Nora, Hae Sung and Arthur (Past Lives). Film dialogue is our own Malayalam wording, not a quotation. A wife and a husband in the guide are invented.
+- **Length:** about 6.5 minutes, estimated from NRI video 4
+- **People:** Ram, Jaanu, her unseen husband and her friend (96); Nora, Hae Sung and Arthur (Past Lives). Film dialogue is our own Malayalam wording, not a quotation. Smitha, Rajesh and Kiran are invented, and so is the message from Singapore.
 
 Bold marks the word to stress, only where the wrong stress would change the meaning. The last column is direction for the voice and is never spoken. N is the narrator. Verdict, clip list and rights: `plan.md`.
 
-## 1. Hook
+## 1. Hook: the lie in the car
 
 | No. | Who | Line | How it should sound |
 |-----|-------|-----------------------------|-----------------|
-| h_01 | N | രാത്രി കൂട്ടുകാരി ഫോൺ വിളിച്ചപ്പോൾ, ഞാൻ എന്റെ റൂമിലുണ്ടെന്ന് ജാനു പറഞ്ഞു. | Say it plainly, as if nothing is wrong yet. |
-| h_02 | N | പക്ഷേ അപ്പോൾ ജാനു ഇരുന്നത് **റാമിന്റെ** കാറിലാണ്, അവന്റെ തൊട്ടടുത്ത സീറ്റിൽ. | The reveal. Leave a beat after it. |
-| h_03 | N | 96 എന്ന സിനിമ കണ്ട് കരഞ്ഞ നമ്മളിൽ പലരും, ഈ ചെറിയ കള്ളം ശ്രദ്ധിച്ചിട്ടുണ്ടാവില്ല. | Warmly. No blame. We all missed it. |
-| h_04 | N | ജാനുവിന്റെ കല്യാണം കഴിഞ്ഞതാണ്, ഭർത്താവും മോളും സിംഗപ്പൂരിലുണ്ട്. |  |
-| h_05 | N | ആ ഭർത്താവിന്റെ സ്ഥാനത്ത് **നമ്മളായിരുന്നെങ്കിൽ**, ഈ രാത്രി നമുക്ക് ഇത്ര മനോഹരമായി തോന്നുമായിരുന്നോ? | Curious. Ask it for real, then wait. |
-| h_06 | N | അവർ തമ്മിൽ ശാരീരികമായി ഒരു ബന്ധവും ഉണ്ടായില്ല, പിന്നെ ഇതിൽ **എവിടെയാണ്** തെറ്റ്? | Curious. The question of the whole video. |
+| h_01 | കൂട്ടുകാരി | എടീ, നീ എവിടെയാ? | Casual. Only a friend checking on her. |
+| h_02 | ജാനു | ഞാൻ, ഞാൻ റൂമിലുണ്ട്. | Nervous. Too quick. She hears herself lie. |
+| h_03 | N | പക്ഷേ ജാനു അപ്പോൾ ഇരുന്നത് **റാമിന്റെ** കാറിലായിരുന്നു, അവന്റെ തൊട്ടടുത്ത സീറ്റിൽ. | Quietly. The reveal. No blame in it. |
+| h_04 | N | 96 എന്ന സിനിമ കണ്ട് കരഞ്ഞ നമ്മളിൽ പലരും, ഈ ചെറിയ കള്ളം ശ്രദ്ധിച്ചിട്ടുണ്ടാവില്ല. | Warmly. No blame. We all missed it. |
+| h_05 | N | ആ സമയത്ത് സിംഗപ്പൂരിലെ വീട്ടിൽ, ജാനുവിന്റെ ഭർത്താവും മോളും ഉണ്ട്. | Softly. Let the other house enter the room. |
+| h_06 | N | അവർ തമ്മിൽ ശാരീരികമായി ഒരു ബന്ധവും ഉണ്ടായില്ല, പിന്നെ **എന്തിനാണ്** ജാനു കള്ളം പറഞ്ഞത്? | Curious. The question that carries the video. Then wait. |
 
-## 2. Ram and Jaanu
-
-| No. | Who | Line | How it should sound |
-|-----|-------|-----------------------------|-----------------|
-| a_01 | N | റാമും ജാനുവും പത്താം ക്ലാസ്സിൽ ഒരുമിച്ച് പഠിച്ചവരാണ്, അന്നേ രണ്ടുപേർക്കും ഇഷ്ടമായിരുന്നു. | Warmly. Clear step back to school days. |
-| a_02 | N | പക്ഷേ ഒരു ദിവസം റാമിന്റെ കുടുംബം ആരോടും പറയാതെ നാടുവിട്ടു, ജാനു സ്കൂളിൽ വന്നപ്പോൾ അവന്റെ സീറ്റ് ഒഴിഞ്ഞുകിടന്നു. | Softly. |
-| a_03 | N | വർഷങ്ങൾ കഴിഞ്ഞ് വീട്ടുകാർ ജാനുവിന്റെ കല്യാണം ഉറപ്പിച്ചു. എതിർത്ത് ഒരു വാക്ക് പറയാൻ പോലും അവൾക്ക് പറ്റിയില്ല. | Fair to her. She had no real say. |
-| a_04 | N | പിന്നെ ഇരുപത്തിരണ്ട് വർഷത്തിന് ശേഷം, സ്കൂൾ റീയൂണിയനിലാണ് അവർ വീണ്ടും കാണുന്നത്. | Time jump. Make it clear by voice. |
-| a_05 | N | പിറ്റേന്ന് രാവിലെ ജാനുവിന് തിരിച്ചുപോവണം, അതുകൊണ്ട് ആ ഒരു രാത്രി അവർ ഒരുമിച്ച് ചെലവഴിച്ചു. |  |
-| a_06 | N | കാറിൽ കറങ്ങി, ഹോട്ടൽ റൂമിലിരുന്ന് സംസാരിച്ചു, മഴ നനഞ്ഞപ്പോൾ റാമിന്റെ വീട്ടിലുമെത്തി. |  |
-| a_07 | N | ഇതിൽ **ഏത്** നിമിഷത്തിലാണ് ഒരു സാധാരണ കൂടിക്കാഴ്ച തെറ്റായി മാറിയത്? | Curious. |
-
-## 3. What is not wrong
+## 2. The empty seat
 
 | No. | Who | Line | How it should sound |
 |-----|-------|-----------------------------|-----------------|
-| b_01 | N | ആദ്യം തെറ്റല്ലാത്ത കാര്യങ്ങൾ പറയാം. | New section. Light and clear. |
-| b_02 | N | പഴയ കൂട്ടുകാരനെ കാണുന്നത് തെറ്റല്ല, അയാളെ പണ്ട് **സ്നേഹിച്ചിരുന്നെങ്കിൽ** പോലും. |  |
-| b_03 | N | കണ്ടപ്പോൾ പഴയ ഇഷ്ടം ഓർമ്മ വന്നതും തെറ്റല്ല. |  |
-| b_04 | N | കല്യാണം കഴിഞ്ഞാൽ പഴയ ഓർമ്മകൾ മനസ്സിൽ നിന്ന് മാഞ്ഞുപോവില്ല, അത് നമ്മൾ വിചാരിച്ചാൽ നിർത്താൻ പറ്റുന്ന കാര്യവുമല്ല. | Gently. Someone watching has felt guilty for this. Speak to them. |
-| b_05 | N | കൊറിയയിൽ പ്രണയത്തിലുള്ള കുറച്ചു ചെറുപ്പക്കാരോട്, പഴയ ബന്ധത്തിലെ ഒരു നല്ല ഓർമ്മ എഴുതാൻ പറഞ്ഞ ഒരു പഠനമുണ്ടായിരുന്നു. അങ്ങനെ എഴുതിയതുകൊണ്ട്, അവരുടെ ഇപ്പോഴത്തെ ബന്ധത്തിലെ സന്തോഷം കുറഞ്ഞില്ലെന്നാണ് അതിൽ കണ്ടത്. | One finding, simple. |
-| b_06 | N | അതായത് പണ്ട് ഇഷ്ടമായിരുന്ന ആളെ ഓർത്തുപോയതുകൊണ്ട് **മാത്രം** ആരും പങ്കാളിയെ ചതിക്കുന്നില്ല. |  |
-| b_07 | N | ജാനുവും റാമും പരസ്പരം പറയാതെ പോയ കാര്യങ്ങൾ പറഞ്ഞതും മനസ്സിലാക്കാം. |  |
-| b_08 | N | റാം കോളേജിൽ തന്നെ കാണാൻ വന്നിരുന്നെന്ന് ജാനു അറിയുന്നത് അന്ന് രാത്രിയാണ്. ഇരുപത് വർഷത്തോളം അവളുടെ മനസ്സിൽ കിടന്ന ഒരു ചോദ്യത്തിന് അന്ന് ഉത്തരം കിട്ടി. | Softly. Real tenderness. This part of the film is honest. |
+| a_01 | N | അത് മനസ്സിലാക്കാൻ നമുക്ക് ഇരുപത്തിരണ്ട് വർഷം പിന്നോട്ട് പോവണം. | Clear step back in time. |
+| a_02 | N | റാമും ജാനുവും പത്താം ക്ലാസ്സിൽ ഒരുമിച്ച് പഠിച്ചവരാണ്, അന്നേ രണ്ടുപേർക്കും ഇഷ്ടമായിരുന്നു. | Warmly. |
+| a_03 | N | അവസാന പരീക്ഷ കഴിഞ്ഞ് പിരിയുമ്പോൾ, എന്നെ മറക്കരുതെന്ന് ജാനു റാമിനോട് പറഞ്ഞു. | Softly. |
+| a_04 | N | പക്ഷേ അവധി കഴിഞ്ഞ് സ്കൂൾ തുറന്നപ്പോൾ, റാമിന്റെ സീറ്റിൽ ആരുമില്ലായിരുന്നു. | Quietly. The empty seat. Hold it. |
+| a_05 | N | പണത്തിന്റെ ബുദ്ധിമുട്ട് കാരണം റാമിന്റെ കുടുംബം നാടുവിട്ടിരുന്നു, ജാനു അതൊന്നും അറിഞ്ഞില്ല. |  |
+| a_06 | N | വർഷങ്ങൾ കഴിഞ്ഞ് ജാനുവിന്റെ കല്യാണം കഴിഞ്ഞു, സിംഗപ്പൂരിൽ ഭർത്താവും മോളുമായി ജീവിതം തുടങ്ങി. | Time jump. Make it clear by voice. |
+| a_07 | N | പിന്നെ ഒരു സ്കൂൾ റീയൂണിയനിൽ വെച്ച്, റാമും ജാനുവും വീണ്ടും കണ്ടു. |  |
+| a_08 | N | അപ്പോൾ പഴയ ഇഷ്ടം ഓർമ്മ വന്നെങ്കിൽ, അത് തെറ്റാണോ? | Curious. Ask it for real. |
+| a_09 | N | തെറ്റല്ല. കല്യാണം കഴിഞ്ഞതുകൊണ്ട് മാത്രം, പഴയ ഓർമ്മകൾ മനസ്സിൽ നിന്ന് മാഞ്ഞുപോവില്ല. | Gently. Someone watching has felt guilty for this. Speak to them. |
+| a_10 | N | പഴയൊരു പാട്ട് കേൾക്കുമ്പോൾ, നമുക്കും ഇങ്ങനെ ആരെയെങ്കിലും ഓർമ്മ വരാറില്ലേ? | Warmly. |
 
-## 4. Wrong 1: the phone call
-
-| No. | Who | Line | How it should sound |
-|-----|-------|-----------------------------|-----------------|
-| c_01 | N | ഇനി തെറ്റ് തുടങ്ങുന്നത് എവിടെയാണെന്ന് നോക്കാം. | Serious. Turn. Calm, not a judge. |
-| c_02 | N | ഒന്നാമത്തേത് ആ ഫോൺ കോളാണ്. |  |
-| c_03 | കൂട്ടുകാരി | എടീ, നീ എവിടെയാ? | Casual. Only a friend checking on her. |
-| c_04 | ജാനു | ഞാൻ... ഞാൻ റൂമിലുണ്ട്. | Nervous. Too quick. She hears herself lie. |
-| c_05 | N | ജാനുവിനെ ഇറക്കിവിട്ടെന്നും താൻ പോവുകയാണെന്നും റാമും ഇതേ കൂട്ടുകാരിയോട് കള്ളം പറഞ്ഞു. |  |
-| c_06 | N | തെറ്റൊന്നും ചെയ്യുന്നില്ലെന്ന് ഉറപ്പുണ്ടെങ്കിൽ, അവർക്ക് **എന്തിനാണ്** ഇത് മറച്ചുവെക്കേണ്ടി വന്നത്? | Curious. |
-| c_06b | N | സിനിമയിലെ കൂട്ടുകാർ പോലും പേടിക്കുന്നത്, ഇത് ജാനുവിന്റെ ഭർത്താവ് **അറിഞ്ഞാൽ** എന്താവും എന്നാണ്. | The film itself knows. Point it out lightly. |
-| c_07 | N | ജാനു ഭർത്താവിനോട് ഇത് പറഞ്ഞോ എന്ന് സിനിമ നമുക്ക് കാണിച്ചുതരുന്നില്ല. | Be exact. The film leaves this open. |
-| c_08 | N | പക്ഷേ ഉറ്റ കൂട്ടുകാരിയോട് പോലും പറയാൻ പറ്റാത്ത കാര്യം, ഭർത്താവിനോട് പറഞ്ഞിട്ടുണ്ടാവുമെന്ന് കരുതാൻ പ്രയാസമാണ്. |  |
-| c_09 | N | പുതുതായി കല്യാണം കഴിഞ്ഞ ദമ്പതികളിൽ നടന്ന ഒരു പഠനമുണ്ട്. പങ്കാളി എന്തോ മറച്ചുവെക്കുന്നുണ്ടെന്ന് തോന്നിയാൽ, അവരുടെ വിശ്വാസം പതുക്കെ കുറയുമെന്നും വഴക്ക് കൂടുമെന്നുമാണ് അതിൽ കണ്ടത്. | One finding, unhurried. |
-| c_10 | N | കാരണം മറച്ചുവെക്കുമ്പോൾ പങ്കാളിക്ക് തോന്നുന്നത്, എന്നെ **പുറത്തുനിർത്തി** എന്നാണ്. | Softly. |
-
-## 5. Wrong 2: playing his wife
+## 3. "Was that you?"
 
 | No. | Who | Line | How it should sound |
 |-----|-------|-----------------------------|-----------------|
-| d_01 | N | രണ്ടാമത്തേത് റെസ്റ്റോറന്റിലെ സീനാണ്. |  |
-| d_02 | N | റാമിന്റെ സ്റ്റുഡന്റ്സ് ജാനുവിനെ കണ്ട്, സാറിന്റെ ഭാര്യയാണെന്ന് തെറ്റിദ്ധരിച്ചു. | Warmly. |
-| d_03 | N | ജാനു അത് തിരുത്തിയില്ല. പകരം തങ്ങളുടേത് ലവ് മാര്യേജാണെന്ന് പറഞ്ഞ്, നടക്കാതെ പോയ ജീവിതം ഒരു കഥയാക്കി പറഞ്ഞുകൊടുത്തു. |  |
-| d_04 | ജാനു | അന്ന് എനിക്ക് എല്ലാം അവനായിരുന്നു. **ഇപ്പോഴും** അങ്ങനെത്തന്നെ. | Softly. The second sentence is not part of the made-up story. Let it fall quietly. |
-| d_05 | N | കേൾക്കുമ്പോൾ നമുക്ക് സങ്കടം വരും, പക്ഷേ ആ കഥയിൽ അവളുടെ ഭർത്താവ് **ഇല്ല**. |  |
-| d_06 | N | അതുകൊണ്ട് ഇത് പഴയ ഓർമ്മ പറയുന്നതല്ല. **ഇപ്പോഴും** സ്നേഹമുണ്ടെന്ന് തുറന്നുപറയുന്നതാണ്. |  |
+| b_01 | N | അന്ന് രാത്രി സംസാരിച്ചിരിക്കുമ്പോൾ, റാം ഇത്രയും കാലം പറയാത്ത ഒരു കാര്യം പറഞ്ഞു. | Quietly. Same night. Lower the voice. |
+| b_02 | റാം | ഞാൻ നിന്നെ കാണാൻ കോളേജിൽ വന്നിരുന്നു ജാനു. | Quietly. He has carried this for years. |
+| b_03 | N | ജാനുവിന് അന്ന് ഒരു പയ്യൻ കാണാൻ വന്നെന്ന് മാത്രമേ അറിയാമായിരുന്നുള്ളൂ. ശല്യം ചെയ്യുന്ന ആരോ ആണെന്ന് കരുതി, കാണണ്ടെന്ന് പറഞ്ഞുവിട്ടതാണ്. | Plain. Let the fact do the work. |
+| b_04 | ജാനു | അത്, അത് **നീയായിരുന്നോ**? | Shocked and hurt. The breath goes out of her. Leave silence after it. |
+| b_05 | റാം | നിന്റെ കല്യാണത്തിനും ഞാൻ വന്നിരുന്നു. ഏറ്റവും പിന്നിൽ നിന്നു. | Softly. No complaint in it. |
+| b_06 | N | രണ്ടുപേർക്കും ഇഷ്ടമായിരുന്നു, പക്ഷേ ഒരു തെറ്റിദ്ധാരണ കാരണം രണ്ട് ജീവിതങ്ങൾ രണ്ട് വഴിക്കായി. | Softly. |
+| b_07 | N | ഇത് കേട്ട് ജാനു കരഞ്ഞുപോയാൽ, അവളെ കുറ്റം പറയാൻ നമുക്ക് പറ്റുമോ? | Gently. Full sympathy here. This is the honest part of the night. |
 
-## 6. Wrong 3: the husband we never see
-
-| No. | Who | Line | How it should sound |
-|-----|-------|-----------------------------|-----------------|
-| e_01 | N | മൂന്നാമത്തെ കാര്യമാണ് ഏറ്റവും വിഷമിപ്പിക്കുന്നത്. | Quietly. |
-| e_02 | N | സന്തോഷമാണോ എന്ന് റാം ചോദിക്കുമ്പോൾ, ജാനു ഭർത്താവിനെക്കുറിച്ച് പറയുന്നുണ്ട്. |  |
-| e_03 | ജാനു | അദ്ദേഹം ഒരുപാട് നല്ല മനുഷ്യനാണ്. ഞാൻ ഒന്നും പറയാതെതന്നെ എന്നെ മനസ്സിലാക്കും. | Warmly. She means it. No bitterness at all. |
-| e_04 | N | ആ നല്ല മനുഷ്യന് പക്ഷേ ഇവിടെ ഒന്നും ചോദിക്കാൻ പറ്റില്ല, കാരണം ഇങ്ങനെ ഒരു രാത്രി നടക്കുന്നത് അദ്ദേഹം അറിയുന്നതായി സിനിമ കാണിക്കുന്നില്ല. |  |
-| e_05 | N | ഭർത്താവിനെ നമ്മൾ ഒരിക്കലും കാണാത്തതുകൊണ്ടാണ്, ആ വേദന നമ്മുടെ മനസ്സിൽ വരാതെ പോവുന്നത്. | The key insight about how the film works on us. |
-| e_06 | N | അമേരിക്കയിൽ നടന്ന ഒരു സർവേയിൽ, വിവാഹിതരിൽ മിക്കവരും പറഞ്ഞത്, പങ്കാളി അറിയാതെ വേറൊരാളോട് മനസ്സുകൊണ്ട് അടുപ്പം സൂക്ഷിക്കുന്നതും ചതി തന്നെയാണെന്നാണ്. |  |
-| e_07 | N | അതായത് ശരീരം കൊണ്ട് മാത്രമല്ല, **രഹസ്യം** കൊണ്ടും ഒരാളെ വേദനിപ്പിക്കാൻ പറ്റും. | The line to remember. Slow and simple. |
-
-## 7. Ram's part
+## 4. Why hide it?
 
 | No. | Who | Line | How it should sound |
 |-----|-------|-----------------------------|-----------------|
-| f_01 | N | റാമിന്റെ ഭാഗത്തുമുണ്ട് തെറ്റ്, പക്ഷേ അത് നമ്മൾ സ്നേഹമായിട്ടാണ് കണ്ടത്. |  |
-| f_02 | N | ജാനു കോളേജിൽ നിന്ന് വീട്ടിലെത്തുന്നത് വരെ, അവൾ **അറിയാതെ** പിന്നാലെ പോവാറുണ്ടായിരുന്നെന്ന് റാം തന്നെ പറയുന്നുണ്ട്. |  |
-| f_03 | N | സിനിമയിൽ അതിന് ഒരു ഭംഗി തോന്നും. പക്ഷേ ശരിക്കും ഒരു പെൺകുട്ടിയുടെ പിന്നാലെ അവളറിയാതെ നടന്നാൽ, അത് സ്നേഹമായിട്ടല്ല പേടിയായിട്ടാണ് അവൾക്ക് തോന്നുക. | Firmly. Clear moral line, no shouting. |
+| c_01 | N | പക്ഷേ ആ ഫോൺ കോൾ ഒന്നുകൂടി ഓർത്തുനോക്കൂ. | Serious. Turn. Calm, not a judge. |
+| c_02 | N | വിളിച്ചത് അവരുടെ അടുത്ത കൂട്ടുകാരിയാണ്, ചോദിച്ചത് എവിടെയാണെന്ന് മാത്രമാണ്. |  |
+| c_03 | N | ജാനു മാത്രമല്ല, **റാമും** ആ കൂട്ടുകാരിയോട് കള്ളം പറഞ്ഞു, ജാനുവിനെ ഇറക്കിവിട്ട് ഞാൻ പോവുകയാണെന്ന്. |  |
+| c_04 | N | തെറ്റൊന്നും ചെയ്യുന്നില്ലെന്ന് ഉറപ്പുണ്ടെങ്കിൽ, അവർക്ക് **എന്തിനാണ്** ഇത് മറച്ചുവെക്കേണ്ടി വന്നത്? | Curious. |
+| c_05 | N | ഇത് അറിഞ്ഞാൽ ആർക്കോ വേദനിക്കുമെന്ന്, അവർക്ക് തന്നെ തോന്നിയിട്ടുണ്ടാവും. | Gently. |
+| c_06 | N | ഒരു മെസ്സേജ് വന്നപ്പോൾ, അടുത്തിരിക്കുന്ന ആൾ കാണാതിരിക്കാൻ നമ്മളും ഫോൺ കമഴ്ത്തിവെച്ചിട്ടില്ലേ? | Warmly. Smile a little. Everybody has done it. |
+| c_07 | N | പുതുതായി കല്യാണം കഴിഞ്ഞവരിൽ നടത്തിയ ഒരു പഠനത്തിൽ, പങ്കാളി എന്തോ മറച്ചുവെക്കുന്നുണ്ടെന്ന് തോന്നിയവർക്ക് പതുക്കെ വിശ്വാസം കുറഞ്ഞു, വഴക്കും കൂടി. |  |
+| c_08 | N | കാരണം മറച്ചുവെച്ചെന്ന് അറിയുമ്പോൾ പങ്കാളിക്ക് തോന്നുന്നത്, എന്നെ പുറത്തുനിർത്തി എന്നാണ്. | Quietly. |
 
-## 8. Past Lives
-
-| No. | Who | Line | How it should sound |
-|-----|-------|-----------------------------|-----------------|
-| p_01 | N | ഇനി ഇതേ കഥ വേറൊരു രീതിയിൽ പറഞ്ഞ ഒരു സിനിമ നോക്കാം, പാസ്റ്റ് ലൈവ്സ്. | Fresh energy. New film. |
-| p_02 | N | നോറയും ഹേ സങ്ങും കൊറിയയിൽ കുട്ടിക്കാലത്ത് ഇഷ്ടപ്പെട്ടവരാണ്. നോറയുടെ കുടുംബം വിദേശത്തേക്ക് പോയതോടെ അവർ പിരിഞ്ഞു. |  |
-| p_03 | N | വർഷങ്ങൾ കഴിഞ്ഞ് ഹേ സങ് നോറയെ കാണാൻ ന്യൂയോർക്കിൽ വരുമ്പോൾ, നോറയുടെയും കല്യാണം കഴിഞ്ഞിട്ടുണ്ട്. ഭർത്താവിന്റെ പേര് ആർതർ. |  |
-| p_04 | N | ഹേ സങ്ങിനെ കണ്ട് വീട്ടിലെത്തിയ നോറ, ആർതറിനോട് കാര്യം **തുറന്നുപറഞ്ഞു**. |  |
-| p_05 | നോറ | നീ പറഞ്ഞത് ശരിയാ. അവൻ വന്നത് **എന്നെ** കാണാനാ. | Quietly. Hard to say, and she says it anyway. |
-| p_06 | N | അവനോട് ആകർഷണം തോന്നുന്നുണ്ടോ എന്ന് ആർതർ നേരെ ചോദിച്ചു. ഇല്ലെന്നാണ് തോന്നുന്നത്, പക്ഷേ എനിക്ക് ഉറപ്പില്ലെന്ന് നോറയും നേരെ പറഞ്ഞു. | Both are brave here. Even tone for both. |
-| p_07 | N | അത് കേട്ട് ആർതറിന് വേദനിച്ചില്ലെന്നാണോ? നന്നായി വേദനിച്ചു. | Gently. |
-| p_08 | ആർതർ | ഈ കഥയിലെ വില്ലൻ ഞാനാണല്ലോ. | Playful and sad. A joke with a real fear under it. |
-| p_09 | N | പിന്നീട് മൂന്നുപേരും ഒരുമിച്ച് ഒരു ബാറിലിരുന്നു. നോറയും ഹേ സങ്ങും കൊറിയനിൽ സംസാരിക്കുമ്പോൾ, ആർതർ ഒന്നും മിണ്ടാതെ അടുത്തിരുന്നു. |  |
-| p_10 | N | അതും അത്ര എളുപ്പമുള്ള കാര്യമല്ല, ആർതറിനെ കുറച്ചുകൂടി കൂടെക്കൂട്ടാമായിരുന്നു എന്ന് നമുക്ക് തോന്നും. | Nora is not perfect either. |
-| p_11 | N | പക്ഷേ ഹേ സങ് ആരാണെന്നും എന്തിനാണ് വന്നതെന്നും ആർതറിന് **അറിയാം**. നോറ അത് ഒളിച്ചുവെച്ചില്ല. |  |
-| p_12 | N | അവസാനം ഹേ സങ്ങിനെ യാത്രയാക്കി നോറ തിരിച്ചുനടന്നു. വീടിന് മുന്നിൽ കാത്തുനിന്ന ആർതറിന്റെ നെഞ്ചിൽ ചാരിനിന്ന് അവൾ കരഞ്ഞു. | Softly. Hold the silence after this. |
-| p_13 | N | ജാനുവിന് ആ കരച്ചിൽ **വീട്ടിൽ** ചെന്ന് കരയാൻ പറ്റുമോ? | Quietly. The comparison that carries the video. Almost a whisper. |
-
-## 9. The verdict
+## 5. "Even now"
 
 | No. | Who | Line | How it should sound |
 |-----|-------|-----------------------------|-----------------|
-| q_01 | N | അപ്പോൾ രണ്ട് സിനിമയിലും പഴയ പ്രണയമുണ്ട്, കണ്ണീരുണ്ട്, പിരിയലുമുണ്ട്. |  |
-| q_02 | N | വ്യത്യാസം **ഒന്നേയുള്ളൂ**, ഒരിടത്ത് പങ്കാളി അറിഞ്ഞു, മറ്റേടത്ത് അറിഞ്ഞതായി നമ്മൾ കാണുന്നില്ല. |  |
-| q_03 | N | അതുകൊണ്ട് ഞങ്ങളുടെ അഭിപ്രായം ഇതാണ്, ജാനു റാമിനെ **കണ്ടത്** തെറ്റല്ല. ഭർത്താവിനോട് അത് **മറച്ചുവെച്ചെങ്കിൽ**, അവിടെയാണ് തെറ്റ്. | Firmly. The verdict. An opinion, said clearly. |
-| q_04 | N | ഇത് ജാനു ഒരു സ്ത്രീയായതുകൊണ്ട് പറയുന്നതല്ല. ഒരു **ഭർത്താവ്** പഴയ കാമുകിയോടൊപ്പം ഇങ്ങനെ ഒരു രാത്രി ചെലവഴിച്ച് ഭാര്യയോട് മറച്ചുവെച്ചാലും, തെറ്റ് തെറ്റുതന്നെയാണ്. |  |
-| q_05 | N | എന്നാൽ എല്ലാം തുറന്നുപറഞ്ഞാൽ പിന്നെ **എന്തും** ചെയ്യാമെന്നും ഇതിന് അർത്ഥമില്ല. |  |
-| q_06 | N | പങ്കാളിക്ക് വേദനയുണ്ടെന്ന് പറഞ്ഞിട്ടും ആ ബന്ധം തുടർന്നുകൊണ്ടുപോയാൽ, സത്യം പറഞ്ഞതുകൊണ്ട് മാത്രം അത് ശരിയാവില്ല. |  |
+| d_01 | N | അതേ രാത്രി റാമിന്റെ സ്റ്റുഡന്റ്സ് അവരെ ഒരുമിച്ച് കണ്ടു, ജാനു സാറിന്റെ ഭാര്യയാണെന്ന് വിചാരിച്ചു. |  |
+| d_02 | N | അല്ലെന്ന് പറയാമായിരുന്നു. പക്ഷേ നടക്കാതെ പോയ ആ ജീവിതം, ശരിക്കും നടന്നതുപോലെ ജാനു അവർക്ക് പറഞ്ഞുകൊടുത്തു. | Quietly. |
+| d_03 | ജാനു | അന്ന് എനിക്ക് എല്ലാം അവനായിരുന്നു. **ഇപ്പോഴും** അങ്ങനെത്തന്നെ. | Softly. She means it. Do not act it big. |
+| d_04 | N | കേൾക്കുമ്പോൾ നമുക്ക് സങ്കടം വരും, പക്ഷേ ആ കഥയിൽ അവളുടെ ഭർത്താവ് ഇല്ല. | Softly. |
+| d_05 | N | **ഇപ്പോഴും** എന്ന് പറയുമ്പോൾ അത് പഴയ ഓർമ്മയല്ല, ഇന്നും ആ സ്നേഹം ഉണ്ടെന്ന് സമ്മതിക്കുകയാണ്. |  |
 
-## 10. If this is your life
+## 6. The house the film never shows
 
 | No. | Who | Line | How it should sound |
 |-----|-------|-----------------------------|-----------------|
-| g_01 | N | ഇനി ഇത് നമ്മുടെ ജീവിതത്തിലാണെങ്കിലോ? നാളെ ഒരു റീയൂണിയനുണ്ട്, പണ്ട് ഇഷ്ടമായിരുന്ന ആളും വരുന്നുണ്ട്. | Warmly. Explicit turn to the viewer. |
-| g_02 | N | ഒന്നാമത്തേത്, പോവുന്നതിന് **മുമ്പുതന്നെ** വീട്ടിൽ പറയുക. പിന്നീട് വേറെ ആരെങ്കിലും പറഞ്ഞറിഞ്ഞാൽ, **പറയാതിരുന്നതാവും** കൂടുതൽ വേദനിപ്പിക്കുക. |  |
-| g_03 | ഭാര്യ | നാളെ അവനും വരുന്നുണ്ട്, സ്കൂളിൽ വെച്ച് എനിക്ക് ഇഷ്ടമായിരുന്ന ആളാ. നിന്നോട് പറയാതെ പോവാൻ തോന്നിയില്ല. | Warmly. Ordinary kitchen voice. Not a confession. |
-| g_04 | N | മനസ്സിൽ വന്നുപോവുന്ന **എല്ലാ** ഓർമ്മയും പറയണമെന്നല്ല. കാണാൻ പോവുന്നുണ്ടെങ്കിൽ, സ്ഥിരമായി മെസേജ് അയക്കുന്നുണ്ടെങ്കിൽ, അത് പറയണം. |  |
-| g_05 | N | രണ്ടാമത്തേത് ഒരു ചോദ്യമാണ്. പങ്കാളി അടുത്തിരിക്കുന്നുണ്ടെങ്കിൽ, **ഇതേ** വാക്കുകൾ ഇതേ രീതിയിൽ ഞാൻ പറയുമോ? | Normal, then curious. |
-| g_06 | N | പറയില്ലെന്നാണ് ഉത്തരമെങ്കിൽ അവിടെ നിർത്തണം. ആ മെസേജ് അയക്കാതെ ഫോൺ മാറ്റിവെക്കുക, കൂടിക്കാഴ്ചയാണെങ്കിൽ എനിക്ക് ഇറങ്ങാനായി എന്ന് പറഞ്ഞ് ഇറങ്ങുക. |  |
-| g_07 | N | മൂന്നാമത്തേത് ഇത് കേൾക്കുന്ന ആളോടാണ്. പങ്കാളി തുറന്നുപറയുമ്പോൾ നമ്മൾ പൊട്ടിത്തെറിച്ചാൽ, അടുത്ത തവണ അവർ പറയാൻ പേടിക്കും. |  |
-| g_08 | ഭർത്താവ് | കേട്ടപ്പോൾ എനിക്ക് വിഷമം തോന്നി, പക്ഷേ നീ പറഞ്ഞത് നന്നായി. എനിക്ക് കുറച്ച് സമയം വേണം, രാത്രി നമുക്ക് സംസാരിക്കാം. | Hurt and gently. He is hurt and does not hide it. No sarcasm. |
-| g_09 | N | വിഷമം പറയാം, ചോദ്യം ചോദിക്കാം. പക്ഷേ ഫോൺ പിടിച്ചുവാങ്ങുന്നതും വീട്ടിൽ പൂട്ടിയിടുന്നതും **സ്നേഹമല്ല**. |  |
-| g_10 | N | നാലാമത്തേത്, ഇതിനകം മറച്ചുവെച്ചുപോയവരോടാണ്. ആദ്യം ആ രഹസ്യ സംസാരം നിർത്തുക, എന്നിട്ട് പങ്കാളിയോട് സത്യം പറയുക. കാരണം ഒളിച്ചുവെച്ചു തുടർന്നാൽ, ചെയ്ത തെറ്റിനേക്കാൾ ആ കള്ളമാവും ബന്ധത്തെ തകർക്കുക. | Gently. |
-| g_11 | ഭർത്താവ് | ഞാൻ നിന്നോട് ഒരു കാര്യം മറച്ചുവെച്ചു, അത് തെറ്റായിപ്പോയി. നിനക്ക് ചോദിക്കാനുള്ളതെല്ലാം ചോദിച്ചോ. | Serious and softly. No excuse, no "but". Steady. |
-| g_12 | N | നേരിട്ട് പറയാൻ പറ്റുന്നില്ലെങ്കിൽ, ഒരു കൗൺസിലറുടെ മുന്നിലിരുന്ന് പറയാം. |  |
-| g_13 | N | എന്നാൽ സത്യം പറഞ്ഞാൽ പങ്കാളി ഉപദ്രവിക്കുമെന്ന് പേടിയുണ്ടെങ്കിൽ, ആദ്യം നോക്കേണ്ടത് സ്വന്തം **സുരക്ഷയാണ്**. കേരളത്തിൽ സ്ത്രീകൾക്ക് ഒന്ന് എട്ട് ഒന്ന് എന്ന മിത്ര നമ്പറിൽ എപ്പോഴും വിളിക്കാം. | Serious. Safety line. Plain and slow. |
+| e_01 | N | കുറച്ച് കഴിഞ്ഞ് റാം ജാനുവിനോട് ചോദിച്ചു, നിനക്ക് അവിടെ സന്തോഷമാണോ എന്ന്. |  |
+| e_02 | ജാനു | അദ്ദേഹം ഒരുപാട് നല്ല മനുഷ്യനാണ്. ഞാൻ ഒന്നും പറയാതെതന്നെ എന്നെ മനസ്സിലാക്കും. | Calmly and warmly. Honest. She respects him. |
+| e_03 | N | ഇനി സിനിമ കാണിക്കാത്ത ആ വീട് നമുക്കൊന്ന് സങ്കൽപ്പിച്ചുനോക്കാം. | Quietly. Invite the viewer in. It is imagined. |
+| e_04 | N | മോളെ ഉറക്കിക്കഴിഞ്ഞ് ആ നല്ല മനുഷ്യൻ ഫോണെടുത്ത്, ജാനുവിന് ഒരു മെസ്സേജ് അയക്കുന്നു. | Softly. |
+| e_05 | ഭർത്താവ് (സങ്കൽപ്പം) | മോള് ഉറങ്ങി. നീ കഴിച്ചോ? | Warmly. Ordinary and tender. He suspects nothing. Silence after it. |
+| e_06 | N | റാമിന്റെ കാറിലിരുന്ന് ജാനു അതിന് **എന്ത്** മറുപടി കൊടുക്കും? | Quietly. |
+| e_07 | N | ഭർത്താവ് ഈ രാത്രിയെക്കുറിച്ച് അറിഞ്ഞോ എന്ന് സിനിമ പറയുന്നില്ല. | Be exact. The film leaves this open. |
+| e_08 | N | അമേരിക്കയിൽ നടത്തിയ ഒരു സർവേയിൽ വിവാഹിതരിൽ മിക്കവരും പറഞ്ഞത്, പങ്കാളി അറിയാതെ വേറൊരാളോട് ഇങ്ങനെ ഒരു അടുപ്പം സൂക്ഷിക്കുന്നതും ചതിയാണെന്നാണ്. |  |
+| e_09 | N | ശരീരം കൊണ്ട് മാത്രമല്ല, രഹസ്യം കൊണ്ടും ഒരാളെ വേദനിപ്പിക്കാൻ പറ്റും. | Serious. The line to remember. |
+
+## 7. Nora tells Arthur
+
+| No. | Who | Line | How it should sound |
+|-----|-------|-----------------------------|-----------------|
+| p_01 | N | ഇനി ഇതേ അവസ്ഥയിലായ വേറൊരു ഭാര്യയെ നോക്കാം, പാസ്റ്റ് ലൈവ്സ് എന്ന സിനിമയിലെ നോറ. | Fresh energy. New film. |
+| p_02 | N | കൊറിയയിൽ കുട്ടിക്കാലത്ത് ഇഷ്ടമായിരുന്ന ഹേ സങ്, വർഷങ്ങൾ കഴിഞ്ഞ് അവളെ കാണാൻ ന്യൂയോർക്കിൽ വന്നു. |  |
+| p_03 | N | ഹേ സങ്ങിനെ കണ്ട് വീട്ടിൽ തിരിച്ചെത്തിയ നോറ, ഭർത്താവ് ആർതറിനോട് അത് നേരെ പറഞ്ഞു. | Quietly. |
+| p_04 | നോറ | നീ പറഞ്ഞത് ശരിയാ. അവൻ വന്നത് **എന്നെ** കാണാനാ. | Softly. Not proud, not guilty. Just true. |
+| p_05 | ആർതർ | നിനക്ക് അവനോട് എന്തെങ്കിലും തോന്നുന്നുണ്ടോ? | Quietly. He is afraid of the answer. |
+| p_06 | നോറ | ഇല്ലെന്നാ തോന്നുന്നത്. എനിക്കറിയില്ല. | Quietly. She could have said a simple no. |
+| p_07 | N | ആർതർ വഴക്കിട്ടില്ല. പക്ഷേ അന്ന് രാത്രി ലൈറ്റണച്ച് കിടന്നപ്പോൾ, മനസ്സിലുള്ളത് പറഞ്ഞു. | Softly. |
+| p_08 | ആർതർ | ഉറക്കത്തിൽ നീ സംസാരിക്കുന്നത് കൊറിയനിലാ. എനിക്ക് മനസ്സിലാവാത്ത എന്തോ നിന്റെയുള്ളിലുണ്ടെന്ന് തോന്നുമ്പോൾ, എനിക്ക് പേടിയാവും. | Hurt and softly. In the dark, half a whisper. |
+| p_09 | N | സത്യം കേട്ടാലും വേദനിക്കും. പക്ഷേ ആ വേദന ആർതറിന് ഒറ്റയ്ക്ക് കൊണ്ടുനടക്കേണ്ടി വന്നില്ല. | Gently. |
+| p_10 | N | അവസാനം ഹേ സങ്ങിനെ യാത്രയാക്കി, നോറ കരഞ്ഞുകൊണ്ട് വീട്ടിലേക്ക് നടന്നു. | Softly. |
+| p_11 | N | വീടിന് മുന്നിൽ ആർതർ കാത്തുനിൽപ്പുണ്ടായിരുന്നു, അവൻ അവളെ ചേർത്തുപിടിച്ചു. | Softly. The warmest moment. Slow down. |
+| p_12 | N | നോറ കരയുന്നത് എന്തിനാണെന്ന് ആർതറിന് അറിയാം. **ജാനുവിന്** വീട്ടിൽ ചെന്ന് ഇങ്ങനെ കരയാൻ പറ്റുമോ? | Quietly. Leave it open. |
+
+## 8. Our answer
+
+| No. | Who | Line | How it should sound |
+|-----|-------|-----------------------------|-----------------|
+| q_01 | N | അപ്പോൾ തെറ്റ് എവിടെയാണ്? ഞങ്ങളുടെ അഭിപ്രായം പറയാം. | Steady. |
+| q_02 | N | പഴയ ആളെ വീണ്ടും കണ്ടത് തെറ്റല്ല, പഴയ ഇഷ്ടം ഓർമ്മ വന്നതും തെറ്റല്ല. | Gently. |
+| q_03 | N | പങ്കാളിക്ക് വേദനിക്കുമെന്ന് അറിഞ്ഞിട്ടും അത് **മറച്ചുവെക്കുമ്പോഴാണ്** തെറ്റാവുന്നത്. | Serious. The verdict. |
+| q_04 | N | ജാനുവിന്റെ സ്ഥാനത്ത് ഒരു ഭർത്താവും അയാളുടെ പഴയ കാമുകിയുമാണെങ്കിലും, ഉത്തരം ഇതുതന്നെയാണ്. |  |
+| q_05 | N | എല്ലാം തുറന്നുപറഞ്ഞാൽ പിന്നെ എന്തും ചെയ്യാമെന്നല്ല. പങ്കാളിക്ക് വേദനിക്കുന്നത് കണ്ടിട്ടും തുടർന്നാൽ, അതും തെറ്റാണ്. |  |
+
+## 9. Smitha turns the phone over
+
+| No. | Who | Line | How it should sound |
+|-----|-------|-----------------------------|-----------------|
+| k_01 | N | ഇനി നമ്മുടെ നാട്ടിലെ ഒരു വീട്ടിലേക്ക് വരാം. സ്മിതയുടെയും രാജേഷിന്റെയും കല്യാണം കഴിഞ്ഞിട്ട് ഒമ്പത് വർഷമായി. | Warmly. Home ground. Lighter. |
+| k_02 | N | ഒരു വൈകുന്നേരം സ്മിതയുടെ സ്കൂൾ ഗ്രൂപ്പിൽ മെസ്സേജ് വന്നു, ശനിയാഴ്ച റീയൂണിയനാണ്, കിരണും വരുന്നുണ്ട്. |  |
+| k_03 | N | സ്കൂളിൽ വെച്ച് സ്മിതയ്ക്ക് ഒരുപാട് ഇഷ്ടമായിരുന്ന ആളാണ് കിരൺ. | Softly. |
+| k_04 | N | അപ്പോഴാണ് രാജേഷ് അടുക്കളയിലേക്ക് വന്നത്, സ്മിത പെട്ടെന്ന് ഫോൺ കമഴ്ത്തിവെച്ചു. | Quietly. The same small secret as Jaanu's. |
+| k_05 | രാജേഷ് | ആരാ മെസ്സേജ് അയച്ചത്? | Casual. No suspicion at all. |
+| k_06 | N | ആരുമില്ലെന്ന് പറഞ്ഞാൽ അവിടെ തീരുമായിരുന്നു. പക്ഷേ സ്മിത ആ ഫോൺ നേരെ വെച്ചു. | Quietly. |
+| k_07 | സ്മിത | ശനിയാഴ്ച റീയൂണിയനുണ്ട്, കിരണും വരും. സ്കൂളിൽ വെച്ച് എനിക്ക് ഇഷ്ടമായിരുന്ന ആളാ. രാജേഷേട്ടനോട് പറയാതെ പോവാൻ തോന്നിയില്ല. | Nervous. Her voice steadies as she goes. |
+| k_08 | N | രാജേഷ് കുറച്ചുനേരം ഒന്നും മിണ്ടിയില്ല. | Quietly. |
+| k_09 | രാജേഷ് | കേട്ടപ്പോൾ എനിക്ക് ചെറിയൊരു വിഷമം തോന്നി. പക്ഷേ നീ പറഞ്ഞത് നന്നായി. | Hurt and quietly. It hurts, and he says so without anger. |
+| k_10 | N | ശനിയാഴ്ച രാത്രി സ്മിത തിരിച്ചെത്തിയപ്പോൾ, രാജേഷ് രണ്ട് ഗ്ലാസ് ചായയുമായി കാത്തിരിപ്പുണ്ടായിരുന്നു. | Warmly. |
+| k_11 | രാജേഷ് | എങ്ങനെയുണ്ടായിരുന്നു? പറ, കേൾക്കട്ടെ. | Gently. Real interest. This is the repair. |
+
+## 10. Three things
+
+| No. | Who | Line | How it should sound |
+|-----|-------|-----------------------------|-----------------|
+| g_01 | N | നമ്മുടെ ജീവിതത്തിലും ഇങ്ങനെ ഒരു ദിവസം വന്നാൽ, മൂന്ന് കാര്യങ്ങൾ ഓർത്തുവെക്കാം. | Clear and practical. |
+| g_02 | N | ഒന്നാമത്തേത് പഴയ ആളെ കാണാൻ പോവുന്നവരോടാണ്. പോവുന്നതിന് മുമ്പുതന്നെ വീട്ടിൽ പറയുക, കാരണം പിന്നീട് വേറെ ആരെങ്കിലും പറഞ്ഞറിഞ്ഞാൽ കൂടുതൽ വേദനിക്കും. |  |
+| g_03 | N | രണ്ടാമത്തേത് പഴയ ആൾക്ക് മെസ്സേജ് അയക്കുന്നവരോടാണ്. പങ്കാളി അടുത്തിരിക്കുന്നുണ്ടെങ്കിൽ ഇതേ മെസ്സേജ് ഞാൻ അയക്കുമോ എന്ന് സ്വയം ചോദിക്കുക. |  |
+| g_04 | N | ഇല്ലെന്നാണ് ഉത്തരമെങ്കിൽ, അത് അയക്കാതെ ഫോൺ മാറ്റിവെക്കുക. |  |
+| g_05 | N | മൂന്നാമത്തേത് ഇത് കേൾക്കുന്ന പങ്കാളിയോടാണ്. വിഷമമുണ്ടെങ്കിൽ പറയാം, ചോദ്യം ചോദിക്കാം. പക്ഷേ ഫോൺ പിടിച്ചുവാങ്ങരുത്, പേടിപ്പിക്കരുത്. | Gently. |
+| g_06 | N | ഇതിനകം മറച്ചുവെച്ചുപോയി, ഇനി എങ്ങനെ പറയുമെന്ന് അറിയില്ലെങ്കിൽ, ഒരു കൗൺസിലറുടെ മുന്നിലിരുന്ന് പറയാം. |  |
+| g_07 | N | സത്യം പറഞ്ഞാൽ പങ്കാളി ഉപദ്രവിക്കുമെന്ന് പേടിയുണ്ടെങ്കിൽ, ആദ്യം നോക്കേണ്ടത് സ്വന്തം സുരക്ഷയാണ്. കേരളത്തിൽ സ്ത്രീകൾക്ക് ഒന്ന് എട്ട് ഒന്ന് എന്ന മിത്ര നമ്പറിൽ എപ്പോഴും വിളിക്കാം. | Serious. Direct and kind. |
 
 ## 11. Ending
 
 | No. | Who | Line | How it should sound |
 |-----|-------|-----------------------------|-----------------|
-| z_01 | N | 96 ഇഷ്ടപ്പെട്ടതിൽ ഒരു തെറ്റുമില്ല, മനസ്സിൽ തൊടുന്ന ഒരു സിനിമ തന്നെയാണത്. | Warmly. Release the tension. |
-| z_02 | N | പക്ഷേ അടുത്ത തവണ കാണുമ്പോൾ, ആ രാത്രി സിംഗപ്പൂരിൽ ഉറങ്ങുന്ന ആ മനുഷ്യനെ **കൂടി** ഒന്ന് ഓർക്കണം. | Softly. The mirrored moment. The missing man is finally seen. |
-| z_03 | N | ജാനുവിന്റെ സ്ഥാനത്ത് **നിങ്ങളായിരുന്നെങ്കിൽ**, അന്ന് രാത്രി വീട്ടിലേക്ക് വിളിച്ച് എന്ത് പറയുമായിരുന്നു? | Curious. One real question. Leave room. |
+| z_01 | N | 96 ഇഷ്ടപ്പെട്ടതിൽ ഒരു തെറ്റുമില്ല, മനസ്സിൽ തൊടുന്ന ഒരു സിനിമ തന്നെയാണത്. | Warmly. |
+| z_02 | N | പക്ഷേ അടുത്ത തവണ കാണുമ്പോൾ, സിംഗപ്പൂരിലെ ആ മനുഷ്യനെക്കൂടി ഒന്ന് ഓർക്കണം. | Softly. |
+| z_03 | ഭർത്താവ് (സങ്കൽപ്പം) | മോള് ഉറങ്ങി. നീ കഴിച്ചോ? | Warmly. Exactly as before. |
+| z_04 | N | ജാനുവിന്റെ സ്ഥാനത്ത് **നിങ്ങളായിരുന്നെങ്കിൽ**, ആ മെസ്സേജിന് എന്ത് മറുപടി കൊടുക്കും? | Curious. The last question. Mean it. |
 
-## Facts behind the script
+## Facts behind script v3
 
-| Claim | Source | Limits |
-|---|---|---|
-| Events and dialogue in 96 | Auto-captions of the full film, all of the second half read; still frames of 15 moments seen | Not watched with sound. Watch lines c_02 to c_05, d_03, e_03 and f_02 once in the film before recording. |
-| Events in Past Lives | [Screenplay](https://www.scrite.io/wp-content/uploads/2024/03/Past-Lives-Script.pdf), read through a summary tool, plus captions of one promo clip | The finished film can differ. Check p_05 to p_12 in the film. |
-| Most married people call a secret emotional relationship cheating | [US survey, 2019](https://ifstudies.org/blog/what-counts-as-cheating-in-marriage-emotional-infidelity-in-a-national-sample): 80% of married respondents | American, and it shows opinion, not what is right |
-| Feeling that a spouse hides things lowers trust and raises conflict | [199 newlywed couples](https://dspace.library.uu.nl/handle/1874/385085) | Studied perceived hiding; abstract read, not the full paper |
-| Remembering an ex did not lower satisfaction | [Experiment with 172 dating adults in Korea](https://www.psypost.org/nostalgia-for-past-loves-can-surprisingly-boost-current-relationship-satisfactio/) | Unmarried people and one guided writing task, so it does not prove that contact with an ex is safe |
-| Mitra 181 women's helpline, Kerala | [Kerala State Women's Development Corporation](https://kswdc.org/projects/safety-and-security) | Confirm the number and hours again on release day |
+| Lines | What we say | Source | Limits | Status |
+|---|---|---|---|---|
+| h_01 to h_03, c_02, c_03 | Jaanu and Ram both lie to the same friend | Auto-captions of 96 at 1:24:42 and 1:25:12; still frame at 1:25:14 | Not heard with sound | Check once in the film |
+| a_02 to a_07 | Classmates, his family leaves over money, her marriage in Singapore, the reunion | [Wikipedia plot of 96](https://en.wikipedia.org/wiki/96_(film)); captions | | Two sources agree |
+| b_02 to b_05 | Ram came to her college, she turned the visitor away not knowing it was him, and he watched her wedding from the back | [Wikipedia plot of 96](https://en.wikipedia.org/wiki/96_(film)) | Dialogue is our own wording | Check once in the film |
+| d_01 to d_03 | Students take her for his wife; "even now" | Captions at 1:57:39 and 1:59:38; Wikipedia | Our Malayalam wording of her line | Check once in the film |
+| e_02 | "He is a very good man" | Captions at 2:11:04 | Our wording | Check once in the film |
+| e_04 to e_06, z_03 | The husband at home and his message | None | INVENTED. The narration says so at e_03 and the picture carries a label. | Imagined |
+| e_07 | The film does not say whether he knows | Nothing in the captions read shows it | Opening part searched by keyword only | Check once in the film |
+| p_02 to p_11 | Nora tells Arthur, his question, the sleep-talking, the goodbye | [Screenplay](https://www.scrite.io/wp-content/uploads/2024/03/Past-Lives-Script.pdf) read through a summary tool; [Wikipedia plot](https://en.wikipedia.org/wiki/Past_Lives_(film)) | The finished film can differ. Dialogue is our own wording | Check once in the film |
+| c_07, c_08 | Feeling that a spouse hides things lowers trust and raises conflict | [199 newlywed couples](https://dspace.library.uu.nl/handle/1874/385085) | Studied perceived hiding; abstract read, not the full paper. The reason in c_08 is the study's idea of feeling excluded | Verified from the abstract |
+| e_08 | Most married people call a secret emotional relationship cheating | [US survey, 2019](https://ifstudies.org/blog/what-counts-as-cheating-in-marriage-emotional-infidelity-in-a-national-sample): 80% of married respondents | American; shows opinion, not what is right | Verified |
+| q_01 to q_05 | The verdict | None | Our moral opinion, and the narration says so | Opinion |
+| g_02 to g_06 | The steps | None | Practical advice. No study tests them together | Advice |
+| g_07 | Mitra 181 women's helpline, Kerala | [Kerala State Women's Development Corporation](https://kswdc.org/projects/safety-and-security) | | Recheck on release day |
 
-Left out on purpose: the popular claim that suppressing thoughts of an old love makes them stronger. The original study could not be opened to check it.
+Left out of v3: the Korean nostalgia study, and Ram secretly following her home from college. Each was true to its source but pulled the story sideways.

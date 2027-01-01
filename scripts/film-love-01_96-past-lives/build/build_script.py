@@ -6,8 +6,8 @@ D = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(D.parents[1] / 'tools/voice-cues'))
 from build_cues import build
 rows, clips = build(D)
-S = [('h', '1. Hook'), ('a', '2. Ram and Jaanu'), ('b', '3. What is not wrong'), ('c', '4. Wrong 1: the phone call'), ('d', '5. Wrong 2: playing his wife'),
-     ('e', '6. Wrong 3: the husband we never see'), ('f', "7. Ram's part"), ('p', '8. Past Lives'), ('q', '9. The verdict'), ('g', '10. If this is your life'), ('z', '11. Ending')]
+S = [('h', '1. Hook: the lie in the car'), ('a', '2. The empty seat'), ('b', '3. "Was that you?"'), ('c', '4. Why hide it?'), ('d', '5. "Even now"'),
+     ('e', '6. The house the film never shows'), ('p', '7. Nora tells Arthur'), ('q', '8. Our answer'), ('k', '9. Smitha turns the phone over'), ('g', '10. Three things'), ('z', '11. Ending')]
 def bold(r):
     t, at = r['text'], 0
     for w in r['stress'].split('/'):
