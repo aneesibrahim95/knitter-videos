@@ -87,3 +87,12 @@ Tone, cue, stress and pause for all 83 lines (116 voice clips, ~7,563 spoken cha
 - Anees's full first-time watch: not started
 - Agent checks: pending video render
 - Release files, publication permission, URLs and visibility: not started
+
+
+## Script v3 (Claude, 1 Jan 2027)
+
+- Measured the same way: v1 ran at 127.7 words a minute, Pravasi 07 at 132.4. v2 ran at 106.8 with longer gaps. Speed was not the main cause.
+- Spoken lines were 7% of v2 by characters, against 22% in Pravasi 07 and 23% in Kerala 04. v3 has 13%.
+- v2 held one guide shot for about 118 s. v3 needs a new picture or action at every beat.
+- New look boards: `episodes/film-love-01/art/v3.js`. `scenes.js`, `sfx.py` and `UPLOAD_KIT.md` still belong to v2 and must be redone after approval.
+- Not checked by anyone with sound: the film lines marked in `claims.md`.

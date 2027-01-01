@@ -1,3 +1,5 @@
+> **1 Jan 2027, script v3 (Claude).** Anees found v1 rushed, hard to follow and not moving. v3 keeps the verdict below but plays the key scenes out with more spoken lines, and drops the Korean nostalgia study and Ram following Jaanu home. Line ids below belong to v1/v2. Scenes are drawn, no film clips. Script v3 and its look wait for Anees.
+
 The verdict: in 96, meeting an old love is not wrong. Hiding that night is. Past Lives tells almost the same story with the husband knowing, and that is the difference the video is built on.
 
 **Three things needed from Anees:** read the script aloud and mark what sounds unnatural, get the clips in the list below, and say yes or no to the title and the picture idea. No voice has been recorded and no credits have been spent.
